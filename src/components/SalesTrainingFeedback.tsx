@@ -1,10 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 export default function SalesTrainingFeedback() {
   const [form, setForm] = useState({ name: "", company: "", email: "", role: "", feedback: "", rating: "" });
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+  const submissionId = useRef<string | null>(null);
+  const pending = useRef(false);
 
   function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -12,18 +14,24 @@ export default function SalesTrainingFeedback() {
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
+    if (pending.current) return;
+    pending.current = true;
+    submissionId.current ??= crypto.randomUUID();
     setStatus("submitting");
     try {
       const res = await fetch("/api/sales-feedback", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
+        body: JSON.stringify({ ...form, submissionId: submissionId.current }),
       });
-      if (!res.ok) throw new Error("Failed");
+      const result = await res.json();
+      if (!res.ok || result.success !== true || result.captured !== true || result.submissionId !== submissionId.current) throw new Error("Failed");
       setStatus("success");
       setForm({ name: "", company: "", email: "", role: "", feedback: "", rating: "" });
     } catch {
       setStatus("error");
+    } finally {
+      pending.current = false;
     }
   }
 
