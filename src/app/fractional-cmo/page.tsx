@@ -10,7 +10,7 @@ import { offerFaqs } from "@/lib/marketing-offer";
 export const metadata: Metadata = {
     title: "Fractional CMO for Home Service Companies | Sequoia GEO",
     description: "Work directly with Aaron Husak as your fractional marketing leader. Leadership starts at $7,000 per month, with optional execution starting at $4,500 separately.",
-    alternates: { canonical: "https://www.sequoiageo.com/fractional-cmo" },
+    alternates: { types: { "text/markdown": "https://www.sequoiageo.com/content/pages/fractional-cmo.md" }, canonical: "https://www.sequoiageo.com/fractional-cmo" },
 };
 export default function FractionalCmoPage() {
     return <>

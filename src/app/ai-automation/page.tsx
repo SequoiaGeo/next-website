@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "AI Automation for Contractors: Follow-Up and Intake | Sequoia GEO",
   description:
     "Plan missed-call follow-up, estimate reminders and intake workflows around supported tools, human handoffs and measurable inquiries and booked jobs.",
-  alternates: { canonical: "https://www.sequoiageo.com/ai-automation" },
+  alternates: { types: { "text/markdown": "https://www.sequoiageo.com/content/pages/ai-automation.md" }, canonical: "https://www.sequoiageo.com/ai-automation" },
 };
 
 const automations = [

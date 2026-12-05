@@ -30,3 +30,14 @@ The linked pages describe services and evidence. A tracked AI mention is not a w
 - [Blog](https://www.sequoiageo.com/blog): Articles with author, publication and modification dates.
 - [Sitemap index](https://www.sequoiageo.com/sitemap-index.xml): Page, article, location and video sitemaps.
 - [Privacy policy](https://www.sequoiageo.com/privacy-policy): Visitor data practices.
+
+## Service and company Markdown
+
+- [Fractional Cmo](https://www.sequoiageo.com/content/pages/fractional-cmo.md): Alternate version of the published page.
+- [Services](https://www.sequoiageo.com/content/pages/services.md): Alternate version of the published page.
+- [Geo Agency](https://www.sequoiageo.com/content/pages/geo-agency.md): Alternate version of the published page.
+- [Websites](https://www.sequoiageo.com/content/pages/websites.md): Alternate version of the published page.
+- [Lsa Management](https://www.sequoiageo.com/content/pages/lsa-management.md): Alternate version of the published page.
+- [Ai Automation](https://www.sequoiageo.com/content/pages/ai-automation.md): Alternate version of the published page.
+- [About Sequoia Geo](https://www.sequoiageo.com/content/pages/about-sequoia-geo.md): Alternate version of the published page.
+- [Proof System](https://www.sequoiageo.com/content/pages/proof-system.md): Alternate version of the published page.

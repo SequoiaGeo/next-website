@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "About Sequoia GEO | Aaron Husak, Home Services Marketing Operator",
   description:
     "Aaron Husak has worked in home services since 2006, including 13 years building and running Balanced Comfort. Clients work directly with Aaron, not an account manager.",
-  alternates: { canonical: "https://www.sequoiageo.com/about-sequoia-geo" },
+  alternates: { types: { "text/markdown": "https://www.sequoiageo.com/content/pages/about-sequoia-geo.md" }, canonical: "https://www.sequoiageo.com/about-sequoia-geo" },
 };
 
 export default function AboutPage() {

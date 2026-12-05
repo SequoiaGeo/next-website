@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "The Sequoia Proof System | Evidence Standards",
   description:
     "How Sequoia GEO establishes what is true, corrects what is broken, verifies the result, and limits every marketing claim to the available evidence.",
-  alternates: {
+  alternates: { types: { "text/markdown": "https://www.sequoiageo.com/content/pages/proof-system.md" },
     canonical: "https://www.sequoiageo.com/proof-system",
   },
 };

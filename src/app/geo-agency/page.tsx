@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: "AI SEO Agency for Home Services | Sequoia GEO",
   description:
     "Evidence-first AI SEO for local and home service businesses. See what we change, how we measure AI search visibility, and what we never promise.",
-  alternates: {
+  alternates: { types: { "text/markdown": "https://www.sequoiageo.com/content/pages/geo-agency.md" },
     canonical: "https://www.sequoiageo.com/geo-agency",
   },
 };
