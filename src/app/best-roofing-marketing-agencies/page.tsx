@@ -4,460 +4,215 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import AiSearchEvidencePath from "@/components/AiSearchEvidencePath";
 
 export const metadata: Metadata = {
-  title: "Best Roofing Marketing Agencies 2026 | Ranked and Reviewed",
+  title: "Best Roofing Marketing Agencies 2026 | Buyer’s Guide",
   description:
-    "9 roofing marketing companies ranked by a founder whose home-services career began in 2006 and includes 13 years as an owner and operator. My own practice is on the list, disclosed.",
-  alternates: {
-    canonical: "https://www.sequoiageo.com/best-roofing-marketing-agencies",
+    "Compare nine roofing marketing providers by published services, local SEO, AI visibility, ownership, and reporting. An editorial shortlist with source links and a publisher disclosure.",
+  alternates: { canonical: "https://www.sequoiageo.com/best-roofing-marketing-agencies" },
+  openGraph: {
+    type: "article",
+    title: "Best Roofing Marketing Agencies 2026 | Buyer's Guide",
+    description: "Compare nine providers by published services, local SEO, AI visibility, ownership and reporting.",
+    url: "https://www.sequoiageo.com/best-roofing-marketing-agencies",
+    modifiedTime: "2026-12-04",
+    images: [{ url: "/og-image.png", alt: "Sequoia GEO roofing marketing buyer's guide" }],
   },
 };
 
+// Alphabetical display order, not a performance ranking.
 const agencies = [
   {
-    rank: 1,
-    name: "Hook Agency",
-    url: "hookagency.com",
-    bestFor: "Retail-focused residential roofing contractors ($2M+) who compete on brand quality, not price",
-    tag: "SEO + Web Design",
-    tagColor: "bg-blue-50 text-blue-700 border-blue-200",
-    meta: [
-      { label: "Best for", value: "$2M+ revenue roofing contractors" },
-      { label: "Pricing", value: "Custom quote required" },
-      { label: "Contracts", value: "No long-term contracts" },
-    ],
-    summary:
-      "Hook Agency serves residential roofing contractors as one of their primary verticals, explicitly targeting the top 5% of retail-oriented companies with a $2M+ revenue floor. Their approach combines custom WordPress websites with SEO and Google Ads as an integrated system. They publish named client case studies with specific results: Northface Construction gained 65% more monthly organic leads, Monarch Roofing saw 92.98% more qualified leads year-over-year, and Johnson Restoration reached 3.5 million Google views on roofing-specific search terms.",
-    strengths: [
-      "Multiple published roofing case studies with real client names and measurable lead growth",
-      "No long-term contracts with live reporting dashboards for all clients",
-      "Strong combined web design and SEO methodology built specifically for contractor brand positioning",
-    ],
-    considerations: [
-      "The $2M+ revenue floor excludes smaller or newer roofing operations",
-      "Less emphasis on storm and insurance restoration marketing, which is a major roofing category",
-      "Paid media is secondary to their organic/web design core",
-    ],
-    isOwnAgency: false,
-  },
-  {
-    rank: 2,
-    name: "Contractor Marketing Pros",
-    url: "contractormarketingpros.net",
-    bestFor: "Roofing contractors who want aggressive lead volume growth backed by the strongest case study evidence in the category",
-    tag: "Strongest Case Studies",
-    tagColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
-    meta: [
-      { label: "Best for", value: "$1M to $50M roofing contractors" },
-      { label: "Pricing", value: "3 tiers (costs not public)" },
-      { label: "Guarantee", value: "Performance guarantee stated" },
-    ],
-    summary:
-      "Originally founded as Roofing Marketing Pros with eight years of exclusive roofing focus, the agency recently rebranded to Contractor Marketing Pros. Their roofing case studies are among the most specific on this list: Adam Quenneville Roofing grew leads from 12 to 87 per month (625% increase) with $420,000 in first-year revenue growth; Rinaldi Roofing grew from $3M to $10M over 36 months at a $3.20 average cost per lead; Roof-Tastic generated 1,216 leads in six months. They offer a performance guarantee and a real-time ROI dashboard with full lead and revenue visibility.",
-    strengths: [
-      "Best-in-class published roofing case studies with specific revenue numbers and lead counts",
-      "Performance guarantee positions the engagement as low-risk for the contractor",
-      "Real-time ROI dashboard gives contractors complete transparency into what is generating what",
-    ],
-    considerations: [
-      "The rebrand from Roofing Marketing Pros to Contractor Marketing Pros may signal a shift away from pure roofing focus",
-      "Broader contractor scope may reduce roofing-specific attention and specialization over time",
-      "Three-tier pricing structure exists but monthly costs are not publicly listed",
-    ],
-    isOwnAgency: false,
-  },
-  {
-    rank: 3,
-    name: "Roofing Webmasters",
-    url: "roofingwebmasters.com",
-    bestFor: "Roofing contractors of any size wanting an SEO-first, content-driven approach with 16+ years of roofing-exclusive expertise",
-    tag: "16-Year Roofing Specialist",
-    tagColor: "bg-sky-50 text-sky-700 border-sky-200",
-    meta: [
-      { label: "Best for", value: "Any size, SEO-first strategy" },
-      { label: "Pricing", value: "Starting at $99/month, month-to-month" },
-      { label: "Specialty", value: "Roofing-exclusive for 16+ years" },
-    ],
-    summary:
-      "Roofing Webmasters has served roofing companies exclusively for over 16 years, with 1,000+ roofing contractors served across North America. Their signature product is DataPins, proprietary software that geotaggs jobsite photos and automates review collection to build local search ranking signals unique to each project location. They have also incorporated Answer Engine Optimization to help roofing clients appear in AI search results on ChatGPT, Gemini, and Perplexity. Entry pricing starts at $99/month with month-to-month terms, which is unusually accessible for a specialist agency.",
-    strengths: [
-      "DataPins proprietary tool creates differentiated local SEO signals through geotagged jobsite photos that no other agency offers",
-      "Sixteen years of exclusively roofing-focused SEO represents the deepest industry tenure on this list",
-      "Low entry cost and no long-term contracts reduce financial risk at the start of a new engagement",
-    ],
-    considerations: [
-      "Heavy SEO focus; less emphasis on paid media and full-funnel marketing for contractors who need faster lead volume",
-      "Specific case study revenue numbers were not publicly surfaced at time of research",
-      "Roofing-only; not a fit for diversified contractors who also do siding, windows, or HVAC",
-    ],
-    isOwnAgency: false,
-  },
-  {
-    rank: 4,
-    name: "Rival Digital",
-    url: "rivaldigital.com",
-    bestFor: "Multi-trade home service companies that include roofing and want a single agency across all verticals",
-    tag: "Full-Stack Digital",
-    tagColor: "bg-purple-50 text-purple-700 border-purple-200",
-    meta: [
-      { label: "Best for", value: "Multi-trade contractors" },
-      { label: "Pricing", value: "Custom quote required" },
-      { label: "Affiliation", value: "Nexstar Network partner" },
-    ],
-    summary:
-      "Rival Digital operates as a home services-exclusive agency across plumbing, HVAC, electrical, roofing, and several adjacent trades. Their founder Eric Thomas authored The HOME Advantage, a methodology book for home service marketing, and the agency holds Nexstar Network partnerships. Their full service stack includes AI search optimization, organic SEO, LSA management, PPC, digital PR, social media, and email marketing under one contract. Roofing is explicitly listed as a served vertical on their homepage.",
-    strengths: [
-      "Home services-exclusive focus across multiple trade verticals with a founder-backed methodology",
-      "Nexstar Network affiliation signals credibility with growth-oriented contractors",
-      "AI search optimization included as a standard service, not an add-on",
-    ],
-    considerations: [
-      "Not roofing-exclusive; attention distributed across multiple trade verticals simultaneously",
-      "No roofing-specific case studies or dedicated roofing pages were confirmed at time of research",
-      "Pricing is entirely opaque with no range or tier information available",
-    ],
-    isOwnAgency: false,
-  },
-  {
-    rank: 5,
-    name: "RYNO Strategic Solutions",
-    url: "rynoss.com",
-    bestFor: "Larger roofing contractors ($5M+) using ServiceTitan who need enterprise analytics and conversion coaching",
-    tag: "Analytics + ServiceTitan",
-    tagColor: "bg-indigo-50 text-indigo-700 border-indigo-200",
-    meta: [
-      { label: "Best for", value: "ServiceTitan users, $5M+ revenue" },
-      { label: "Pricing", value: "$5,000+/month (stated publicly)" },
-      { label: "Data", value: "30+ ad platform integrations" },
-    ],
-    summary:
-      "RYNO Strategic Solutions, formed by the 2024 merger of Blue Corona and RYNO, brings enterprise marketing infrastructure to roofing contractors. Their RYNOtrax2.0 platform integrates with ServiceTitan and 30+ ad channels to connect every lead to a booked job with full revenue attribution. Clients own their websites and all data outright. They layer CSR coaching on top of marketing to address conversion rate gaps. Their baseline investment of $5,000+/month is published on their roofing industry page.",
-    strengths: [
-      "ServiceTitan integration connects marketing spend to jobs booked, not just lead counts",
-      "Client retains full ownership of all digital assets with no platform lock-in",
-      "CSR coaching alongside marketing addresses the conversion gaps that most agencies ignore",
-    ],
-    considerations: [
-      "Scale of the combined entity may mean less personalized attention than smaller specialist agencies",
-      "The $5,000+/month floor positions them above smaller or early-stage roofing companies",
-      "Roofing is one of many verticals; less specialized than roofing-only agencies",
-    ],
-    isOwnAgency: false,
-  },
-  {
-    rank: 6,
-    name: "JobNimbus Marketing",
-    url: "jobnimbus.com",
-    bestFor: "Roofing contractors using or interested in the JobNimbus CRM who want tightly integrated marketing and operations data",
-    tag: "CRM-Native",
-    tagColor: "bg-rose-50 text-rose-700 border-rose-200",
-    meta: [
-      { label: "Best for", value: "JobNimbus CRM users" },
-      { label: "Pricing", value: "Custom quote required" },
-      { label: "Background", value: "Formerly Roofer Marketers" },
-    ],
-    summary:
-      "Roofer Marketers, a roofing-exclusive digital marketing agency, was acquired by and integrated into JobNimbus, one of the leading CRM and project management platforms for roofing contractors. Now operating as JobNimbus Marketing, the service offers websites, SEO, Google Ads, and Meta Ads with roofing-specific campaign structure built around storm cycles, insurance restoration patterns, and seasonal demand. The CRM integration means marketing and job data can connect directly for contractors using the JobNimbus platform.",
-    strengths: [
-      "Built-in understanding of storm season, insurance claim cycles, and seasonal roofing demand patterns",
-      "Native integration with the JobNimbus CRM connects marketing leads directly to job management data",
-      "Inherited roofing-specific expertise from Roofer Marketers, a previously standalone roofing specialist agency",
-    ],
-    considerations: [
-      "Marketing is now an extension of a software company rather than a standalone marketing agency",
-      "Contractors not using JobNimbus may find the CRM integration value limited or irrelevant",
-      "Specific results data and case study numbers were not surfaced at time of research",
-    ],
-    isOwnAgency: false,
-  },
-  {
-    rank: 7,
-    name: "Profit Roofing Systems",
-    url: "profitroofingsystems.com",
-    bestFor: "Roofing contractors who want a multi-channel approach combining digital marketing with field-level door-knocking coordination",
-    tag: "Digital + Field Marketing",
-    tagColor: "bg-orange-50 text-orange-700 border-orange-200",
-    meta: [
-      { label: "Best for", value: "Retail and storm market roofers" },
-      { label: "Pricing", value: "Custom quote required" },
-      { label: "Specialty", value: "NeighborGOOD door-knocking system" },
-    ],
-    summary:
-      "Profit Roofing Systems is a roofing-exclusive agency whose differentiator is combining digital marketing with a coordinated neighborhood door-knocking support system called NeighborGOOD and a proprietary hands-off automation system for call handling and lead follow-up. Their service stack covers SEO, Google Ads, Facebook Ads, social media, and website design alongside the field-level canvassing coordination. They communicate a no-risk guarantee. Some performance metrics on their website appeared as placeholder data at time of research, which limits independent verification.",
-    strengths: [
-      "Roofing-exclusive focus with genuine domain specialization",
-      "Combination of digital and field marketing (door-knocking) is a differentiated approach for storm market contractors",
-      "Performance guarantee communicated as a stated policy",
-    ],
-    considerations: [
-      "Key performance metrics on the website (revenue generated, appointments set) appeared as zeros at time of research, reducing independent verifiability",
-      "Team size, client count, and case study specifics are not publicly disclosed",
-      "Proprietary systems (Madmat, NeighborGOOD) are not explained in enough detail to evaluate before a call",
-    ],
-    isOwnAgency: false,
-  },
-  {
-    rank: 8,
+    id: "built-right-digital",
     name: "Built-Right Digital",
-    url: "builtrightdigital.com",
-    bestFor: "Roofing contractors who want transparent pricing tiers and storm or insurance restoration campaign expertise",
-    tag: "Transparent Pricing",
-    tagColor: "bg-green-50 text-green-700 border-green-200",
-    meta: [
-      { label: "Best for", value: "Any size, budget-conscious" },
-      { label: "Pricing", value: "$1,199 to $19,999/month (public)" },
-      { label: "Specialty", value: "Insurance/storm campaign expertise" },
-    ],
-    summary:
-      "Built-Right Digital publishes four public pricing tiers from $1,199 to $19,999 per month, which is nearly unique in the roofing marketing industry. Their roofing-specific work includes campaigns built around insurance restoration intent, storm damage targeting, and property-age data to reduce wasted ad spend. They report 1,000+ clients across home services with a 4.9-star rating and 5+ year average client tenure. They serve HVAC, plumbing, electrical, and other trades alongside roofing.",
-    strengths: [
-      "Fully public pricing tiers eliminate the discovery call required just to understand costs",
-      "Storm damage and insurance restoration campaign expertise specific to residential roofing",
-      "1,000+ clients with a 5+ year average tenure suggests strong retention",
-    ],
-    considerations: [
-      "Not roofing-exclusive; serves multiple home service trades simultaneously",
-      "The $1,199/month entry tier may deliver limited scope in highly competitive urban roofing markets",
-      "Specific roofing revenue or lead case studies were not prominently featured at time of research",
-    ],
-    isOwnAgency: false,
+    focus: "Websites and paid media",
+    summary: "Built-Right Digital publishes a roofing service offering alongside its broader home services practice. Its roofing page describes websites, SEO, Google Ads, Local Services Ads, and Meta advertising.",
+    fit: "Consider when you want to compare a defined package across website work and acquisition channels.",
+    questions: ["Which channels and deliverables are included in the proposed package?", "How are media spend, setup costs, tracking, and website handover handled?"],
+    source: "https://builtrightdigital.com/roofers/",
+    sourceLabel: "Built-Right Digital roofing services",
   },
   {
-    rank: 9,
+    id: "contractor-marketing-pros",
+    name: "Contractor Marketing Pros",
+    focus: "Multiple marketing channels",
+    summary: "Contractor Marketing Pros identifies itself as the successor to Roofing Marketing Pros and now serves multiple home service trades. Its published services include website design, SEO, paid advertising, and lead automation.",
+    fit: "Consider when your brief includes both acquisition and follow-up workflows.",
+    questions: ["Which parts of follow-up are automated, and who handles replies and missed calls?", "How does the report separate new inquiries, qualified roofing leads, appointments, and jobs booked?"],
+    source: "https://contractormarketingpros.net/",
+    sourceLabel: "Contractor Marketing Pros services and company background",
+  },
+  {
+    id: "hook-agency",
+    name: "Hook Agency",
+    focus: "Roofing SEO and website work",
+    summary: "Hook Agency’s roofing SEO page describes content, link building, technical changes, and monthly reporting, with designers and developers available for website changes. These are published service descriptions, not independently verified performance results.",
+    fit: "Consider when the main brief is improving the roofing website and organic search program.",
+    questions: ["What technical, content, and local search work will be delivered each month?", "Who owns the website, content, accounts, and reporting access after the engagement ends?"],
+    source: "https://hookagency.com/roofing-marketing/seo/",
+    sourceLabel: "Hook Agency roofing SEO services",
+  },
+  {
+    id: "jobnimbus-marketing",
+    name: "JobNimbus Marketing",
+    focus: "Roofing websites, SEO, and ads",
+    summary: "JobNimbus Marketing publishes website creation, roofing SEO, and paid advertising services using Google and Meta. Its service page discusses emergency repairs, storm damage, insurance restoration, and seasonal demand.",
+    fit: "Consider when evaluating marketing alongside your roofing operations software.",
+    questions: ["Does the proposed scope require a JobNimbus subscription, and what does each subscription cover?", "Can the team demonstrate how source data reaches your CRM and how records can be exported?"],
+    source: "https://www.jobnimbus.com/marketing",
+    sourceLabel: "JobNimbus Marketing services",
+  },
+  {
+    id: "profit-roofing-systems",
+    name: "Profit Roofing Systems",
+    focus: "Digital and neighborhood marketing",
+    summary: "Profit Roofing Systems lists SEO, Google Ads, Facebook Ads, social media, and website services. It also describes NeighborGOOD as neighborhood visibility and supported door-knocking work.",
+    fit: "Consider when your plan includes local field activity alongside digital acquisition.",
+    questions: ["What does neighborhood support include, and which tasks remain with your field team?", "How will digital inquiries and canvassing appointments be attributed without double counting?"],
+    source: "https://profitroofingsystems.com/",
+    sourceLabel: "Profit Roofing Systems services and NeighborGOOD overview",
+  },
+  {
+    id: "rival-digital",
+    name: "Rival Digital",
+    focus: "Roofing and broader home services",
+    summary: "Rival Digital has a dedicated roofing marketing page covering SEO, paid advertising, and Local Services Ads. Its service navigation also lists website design, local SEO, and AI search optimization.",
+    fit: "Consider when comparing roofing support with a broader home services marketing scope.",
+    questions: ["Which roofing deliverables and AI search activities are included in this proposal?", "Who executes each channel, and what evidence will show progress in the markets you serve?"],
+    source: "https://rivaldigital.com/industries/roofing/",
+    sourceLabel: "Rival Digital roofing services",
+  },
+  {
+    id: "roofing-webmasters",
+    name: "Roofing Webmasters",
+    focus: "Local SEO and AI search",
+    summary: "Roofing Webmasters publishes SEO, website design, local SEO, reputation, and answer engine optimization services. Its DataPins software is described as publishing jobsite information and supporting review requests.",
+    fit: "Consider when your team can supply project details and wants to evaluate a software-supported local search program.",
+    questions: ["What project information must your crews collect, and who checks accuracy before publication?", "What happens to the website, jobsite content, and data exports if the software subscription ends?"],
+    source: "https://www.roofingwebmasters.com/",
+    sourceLabel: "Roofing Webmasters services and DataPins overview",
+  },
+  {
+    id: "ryno-strategic-solutions",
+    name: "RYNO Strategic Solutions",
+    focus: "Marketing and call handling",
+    summary: "RYNO’s roofing page lists websites, paid media, SEO, generative engine optimization, Local Services Ads, CSR coaching, and RYNOtrax reporting. It also describes call classification and website ownership.",
+    fit: "Consider when the brief includes call handling and reporting alongside marketing delivery.",
+    questions: ["Can the team demonstrate attribution using your actual CRM and booking workflow?", "What assets can you export, and which reporting or coaching features carry separate fees?"],
+    source: "https://rynoss.com/industries/roofing/",
+    sourceLabel: "RYNO roofing services",
+  },
+  {
+    id: "sequoia-geo",
     name: "Sequoia GEO",
-    url: "sequoiageo.com",
-    bestFor: "Growth-stage roofing contractors ($2M to $15M) who want an operator-perspective partner who understands what a booked job actually costs",
-    tag: "Operator-Founded",
-    tagColor: "bg-[#C8EDD2]/50 text-[#1A5C3A] border-[#3A9E6A]/30",
-    meta: [
-      { label: "Best for", value: "$2M to $15M revenue contractors" },
-      { label: "Pricing", value: "Execution from $4,500 a month; leadership from $7,000 separately" },
-      { label: "Team scale", value: "Principal-led" },
-    ],
-    summary:
-      "Sequoia GEO is an operator-led marketing practice founded by Aaron Husak, who built Balanced Comfort HVAC to $17M+ in revenue and four consecutive Inc. 5000 rankings before a 2024 exit. While the practice's core case study base is in HVAC and plumbing, the operator-level marketing systems developed through that process translate directly to roofing contractors facing the same conversion and lead quality challenges. Aaron leads every engagement. Marketing execution starts at $4,500 a month with a 3-month initial term, month to month after.",
-    strengths: [
-      "Only practice on this list where the founder built and operated a $17M+ home service company with Inc. 5000 recognition",
-      "Revenue attribution extends past lead counts to booking rates, CSR quality, and appointment data",
-      "Aaron leads every engagement rather than handing the relationship to a junior account manager",
-    ],
-    considerations: [
-      "Primary case study background is HVAC and plumbing rather than roofing specifically",
-      "Principal-led structure means scope and communication expectations should be defined before work begins",
-      "Newer brand with less name recognition than companies who have been marketing themselves for a decade",
-    ],
-    isOwnAgency: true,
+    focus: "Local search and lead attribution",
+    summary: "Sequoia GEO’s roofing SEO scope covers Google Business Profile, service and location pages, technical health, content, reputation, and reporting to qualified inquiries and jobs booked. Sequoia GEO publishes this guide and is a provider on the shortlist.",
+    fit: "Consider when you want to evaluate local search work alongside the path from inquiry to booked work.",
+    questions: ["Which work will be delivered directly, and what access or staff participation is required?", "Which evidence comes from roofing work, and which comes from adjacent home service trades?"],
+    source: "https://www.sequoiageo.com/roofing-seo",
+    sourceLabel: "Sequoia GEO roofing SEO scope",
   },
 ];
 
-const howToChoose = [
-  { tier: "Under $1M revenue", rec: "Roofing Webmasters has the lowest entry point ($99/month, month-to-month) and 16 years of roofing-specific expertise. Built-Right Digital's transparent pricing tiers also reduce the risk of committing to an unknown number. Avoid agencies with $5K+/month minimums until the revenue base supports it." },
-  { tier: "$1M to $5M revenue", rec: "Hook Agency, Contractor Marketing Pros, and Rival Digital all have documented contractor track records at this scale. If lead volume and cost per lead are the primary metrics, Contractor Marketing Pros has the strongest published case studies in the roofing category specifically." },
-  { tier: "$5M to $15M revenue", rec: "At this scale, attribution quality becomes critical. RYNO's ServiceTitan integration connects ad spend to booked jobs. Sequoia GEO fills a similar need if you want a principal-level operator relationship rather than account manager handoffs, with a focus on conversion and CSR performance alongside media spend." },
-  { tier: "$15M+ or storm-market operations", rec: "RYNO and Contractor Marketing Pros have the infrastructure for large volume operations. Storm-market contractors specifically should evaluate Contractor Marketing Pros given their insurance restoration case study depth and Profit Roofing Systems if canvassing coordination is part of your storm response strategy." },
+const buyingCriteria = [
+  { title: "Match scope to the work you want", text: "Define residential or commercial work, repair or replacement, retail or storm demand, and the locations your crews can serve. Ask for a written delivery plan, channel responsibilities, total fees, media spend, initial term, cancellation terms, and any exclusivity limits. A package name does not establish its scope." },
+  { title: "Confirm ownership before signing", text: "Document ownership and administrator access for the domain, website, content, Google Business Profile, ad accounts, analytics, tracking numbers, and CRM data. Include export formats, transfer costs, and a handover process. Ask which software or licensed features stop working when you leave." },
+  { title: "Inspect the local SEO plan", text: "Ask how the provider will check crawlability, service and location accuracy, Google Business Profile information, review requests, and useful project evidence. Request examples of proposed pages and the reporting baseline. Pages should reflect services and locations the roofer can actually fulfill." },
+  { title: "Define AI visibility separately", text: "Ask which products, prompts, markets, and dates will be monitored, and how mentions, citations, recommendations, and referral visits will be distinguished. Keep the original answers or source captures. A monitored mention is an observation for that prompt and run, not proof of a qualified lead or a booked job." },
+  { title: "Measure qualified leads and jobs booked", text: "Agree on qualification rules, deduplication, service-area eligibility, and spam handling. Report calls, forms, qualified leads, booked inspections, and booked roofing jobs as separate stages. Define what counts as a booked job in your CRM, and show cost per qualified lead and cost per booked job with the period and cost basis attached." },
+  { title: "Test evidence and delivery capacity", text: "Request a relevant reference or a case study with dates, starting conditions, scope, spend, and metric definitions. Ask who does the work and how often you can review it. Provider case studies can inform a conversation, but results from another contractor do not establish what your market will produce." },
 ];
 
 export default function BestRoofingAgenciesPage() {
   return (
     <>
-      <BreadcrumbJsonLd
-        items={[
-          { name: "Home", url: "https://www.sequoiageo.com/" },
-          { name: "Best Roofing Marketing Agencies", url: "https://www.sequoiageo.com/best-roofing-marketing-agencies" },
-        ]}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Article",
-            "headline": "Best Roofing Marketing Agencies 2026",
-            "description": "9 roofing marketing agencies ranked and reviewed for 2026, with strengths, considerations, and who each agency is best for by revenue size and specialization.",
-            "author": { "@type": "Organization", "name": "Sequoia GEO" },
-            "publisher": { "@type": "Organization", "name": "Sequoia GEO", "url": "https://www.sequoiageo.com" },
-            "dateModified": "2026-08-31",
-            "mainEntityOfPage": "https://www.sequoiageo.com/best-roofing-marketing-agencies"
-          })
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "ItemList",
-            "name": "Best Roofing Marketing Agencies 2026",
-            "itemListOrder": "https://schema.org/ItemListOrderAscending",
-            "numberOfItems": agencies.length,
-            "itemListElement": agencies.map((agency) => ({
-              "@type": "ListItem",
-              "position": agency.rank,
-              "name": agency.name,
-              "url": `https://${agency.url}`,
-            })),
-          }),
-        }}
-      />
-
-      {/* Hero */}
-      <section className="bg-[#0D2318] py-20 sm:py-28">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8 text-center">
-          <p className="section-overline on-dark mb-4">Research & Rankings</p>
-          <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl leading-tight">
-            Best Roofing Marketing Agencies 2026
-          </h1>
-          <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]/80 max-w-2xl mx-auto">
-            9 agencies ranked and reviewed: roofing specialists, home services generalists, and everything in between. Who each agency is best for, what they are strong at, and where they fall short.
-          </p>
-          <p className="mt-4 text-sm text-[#C8EDD2]/50">
-            Last updated August 2026.
-          </p>
+      <BreadcrumbJsonLd items={[
+        { name: "Home", url: "https://www.sequoiageo.com/" },
+        { name: "Roofing Marketing Agency Buyer’s Guide", url: "https://www.sequoiageo.com/best-roofing-marketing-agencies" },
+      ]} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        "@context": "https://schema.org", "@type": "Article",
+        headline: "Best Roofing Marketing Agencies 2026: A Buyer’s Guide",
+        description: metadata.description,
+        author: { "@type": "Organization", name: "Sequoia GEO" },
+        publisher: { "@type": "Organization", name: "Sequoia GEO", url: "https://www.sequoiageo.com" },
+        dateModified: "2026-12-04",
+        mainEntityOfPage: "https://www.sequoiageo.com/best-roofing-marketing-agencies",
+      }) }} />
+      <article aria-labelledby="guide-title">
+        <header className="bg-[#0D2318] py-20 sm:py-28">
+          <div className="mx-auto max-w-4xl px-6 lg:px-8 text-center">
+            <p className="section-overline on-dark mb-4">Roofing Agency Buyer’s Guide</p>
+            <h1 id="guide-title" className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl leading-tight">Best Roofing Marketing Agencies 2026: A Buyer’s Guide</h1>
+            <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]/80 max-w-2xl mx-auto">Compare nine providers by published scope, ownership, local SEO, AI visibility, and the path from qualified leads to jobs booked.</p>
+            <p className="mt-4 text-sm text-[#C8EDD2]/80">By Sequoia GEO. Reviewed <time dateTime="2026-12-04">December 4, 2026</time>.</p>
+          </div>
+        </header>
+        <aside aria-label="Publisher disclosure" className="bg-amber-50 border-b border-amber-200">
+          <p className="mx-auto max-w-4xl px-6 lg:px-8 py-5 text-sm text-amber-900"><strong>Disclosure:</strong> Sequoia GEO publishes this guide and sells services covered here. This is an editorial shortlist, arranged alphabetically, with no performance scores or numerical ranking. Our inclusion creates a commercial interest that readers should consider.</p>
+        </aside>
+        <div className="mx-auto max-w-4xl px-6 lg:px-8 py-12">
+          <nav aria-label="Guide contents" className="rounded-2xl border border-gray-200 bg-[#fafaf8] p-6">
+            <h2 className="text-lg font-bold text-[#1a1a1a]">In this guide</h2>
+            <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-[#1A5C3A]">
+              <li><a href="#methodology" className="underline underline-offset-4">How to use this shortlist</a></li>
+              <li><a href="#providers" className="underline underline-offset-4">Compare nine providers</a></li>
+              <li><a href="#buying-criteria" className="underline underline-offset-4">Questions before you hire</a></li>
+            </ul>
+          </nav>
+          <section id="methodology" aria-labelledby="methodology-title" className="pt-10 scroll-mt-24">
+            <h2 id="methodology-title" className="text-2xl font-extrabold text-[#1a1a1a]">How to use this shortlist</h2>
+            <p className="mt-4 text-gray-600 leading-relaxed">The best fit depends on your service mix, market, budget, operating capacity, and existing accounts. We reviewed the official service pages linked below on December 4, 2026 to check what each provider publicly offers. The list includes roofing specialists, broader home services agencies, and a software company’s marketing service. It is not an exhaustive market survey.</p>
+            <p className="mt-4 text-gray-600 leading-relaxed">Published offerings are provider statements. We did not audit client accounts, independently validate case-study outcomes, or score delivery quality. The fit notes and questions are our editorial judgment. Get current pricing, scope, contract terms, and ownership commitments in writing from each provider.</p>
+          </section>
         </div>
-      </section>
-
-      {/* Disclosure */}
-      <section className="bg-amber-50 border-b border-amber-200">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8 py-4">
-          <p className="text-sm text-amber-800">
-            <strong>Disclosure:</strong> Sequoia GEO produced this research and is ranked last on purpose. The list is built to be useful, not self-promotional. Read the other eight first.
-          </p>
-        </div>
-      </section>
-
-      {/* Agency cards */}
-      <section className="bg-white py-16">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8 space-y-12">
-          {agencies.map((agency) => (
-            <div
-              key={agency.rank}
-              className={`rounded-2xl border p-8 shadow-sm ${agency.isOwnAgency ? "border-[#3A9E6A]/40 ring-2 ring-[#3A9E6A]/20" : "border-gray-200"}`}
-            >
-              <div className="flex flex-col items-start justify-between gap-4 mb-5 sm:flex-row">
-                <div className="flex items-center gap-3">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#0D2318] text-sm font-black text-white shrink-0">
-                    {agency.rank}
-                  </span>
-                  <div>
-                    <h2 className="text-xl font-extrabold text-[#1a1a1a]">{agency.name}</h2>
-                    <p className="text-xs text-gray-500">{agency.url}</p>
-                  </div>
+        <section id="providers" aria-labelledby="providers-title" className="bg-white pb-16 scroll-mt-24">
+          <div className="mx-auto max-w-4xl px-6 lg:px-8 space-y-8">
+            <h2 id="providers-title" className="text-2xl font-extrabold text-[#1a1a1a]">Nine providers to evaluate</h2>
+            {agencies.map((agency) => (
+              <section key={agency.id} id={agency.id} aria-labelledby={`${agency.id}-title`} className={`rounded-2xl border p-6 sm:p-8 shadow-sm scroll-mt-24 ${agency.id === "sequoia-geo" ? "border-[#3A9E6A]/40 ring-2 ring-[#3A9E6A]/20" : "border-gray-200"}`}>
+                <div className="flex flex-col items-start justify-between gap-4 sm:flex-row">
+                  <h3 id={`${agency.id}-title`} className="text-xl font-extrabold text-[#1a1a1a]">{agency.name}</h3>
+                  <span className="rounded-full border border-[#3A9E6A]/30 bg-[#C8EDD2]/50 px-3 py-1 text-sm font-semibold text-[#1A5C3A]">{agency.focus}</span>
                 </div>
-                <span className={`shrink-0 rounded-full border px-3 py-1 text-xs font-semibold ${agency.tagColor}`}>
-                  {agency.tag}
-                </span>
-              </div>
-
-              <p className="text-sm font-semibold text-[#1A5C3A] mb-4">{agency.bestFor}</p>
-
-              <div className="flex flex-wrap gap-3 mb-5">
-                {agency.meta.map((m) => (
-                  <div key={m.label} className="rounded-lg bg-[#fafaf8] border border-gray-200 px-3 py-2">
-                    <p className="text-xs text-gray-500">{m.label}</p>
-                    <p className="text-xs font-semibold text-[#1a1a1a] mt-0.5">{m.value}</p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="text-sm text-gray-600 leading-relaxed mb-5">{agency.summary}</p>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div>
-                  <p className="text-xs font-bold text-[#1A5C3A] uppercase tracking-wider mb-2">Strengths</p>
-                  <ul className="space-y-2">
-                    {agency.strengths.map((s) => (
-                      <li key={s} className="flex items-start gap-2 text-sm text-gray-700">
-                        <svg className="mt-0.5 h-4 w-4 shrink-0 text-[#1A5C3A]" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-                        </svg>
-                        {s}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <p className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">Considerations</p>
-                  <ul className="space-y-2">
-                    {agency.considerations.map((c) => (
-                      <li key={c} className="flex items-start gap-2 text-sm text-gray-600">
-                        <svg className="mt-0.5 h-4 w-4 shrink-0 text-gray-400" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" d="M15 12H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                        {c}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <AiSearchEvidencePath />
-
-      {/* How to choose */}
-      <section className="bg-[#fafaf8] py-16">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8">
-          <h2 className="text-2xl font-extrabold text-[#1a1a1a] mb-2">How to Choose the Right Agency by Revenue and Market Type</h2>
-          <p className="text-gray-500 text-sm mb-10 border-b border-gray-200 pb-6">The right roofing marketing agency depends on your revenue, your market type (retail vs. storm), and whether you need brand building, lead volume, or attribution clarity.</p>
-          <div className="space-y-4">
-            {howToChoose.map((item) => (
-              <div key={item.tier} className="flex flex-col gap-5 p-5 rounded-xl bg-white border border-gray-200 sm:flex-row">
-                <div className="shrink-0">
-                  <span className="inline-block max-w-full rounded-lg bg-[#C8EDD2] px-3 py-1 text-xs font-bold text-[#0D2318]">{item.tier}</span>
-                </div>
-                <p className="text-sm text-gray-600 leading-relaxed">{item.rec}</p>
-              </div>
+                <p className="mt-5 text-gray-600 leading-relaxed">{agency.summary}</p>
+                <p className="mt-4 text-sm font-semibold text-[#1A5C3A]">{agency.fit}</p>
+                <h4 className="mt-5 text-sm font-bold text-[#1a1a1a]">Ask before hiring</h4>
+                <ul className="mt-2 list-disc pl-5 space-y-2 text-sm leading-relaxed text-gray-700">{agency.questions.map((question) => <li key={question}>{question}</li>)}</ul>
+                <p className="mt-5 text-sm text-gray-600">Official source: <a href={agency.source} className="font-semibold text-[#1A5C3A] underline underline-offset-4">{agency.sourceLabel}</a>. Reviewed December 4, 2026.</p>
+              </section>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Related pages */}
-      <section className="bg-white py-12">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8">
-          <h2 className="text-lg font-extrabold text-[#1a1a1a] mb-5">Related: Roofing and Home Services Resources</h2>
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              { label: "Roofing SEO Services", href: "/roofing-seo" },
-              { label: "Best HVAC Agencies", href: "/best-hvac-marketing-agencies" },
-              { label: "Best Plumbing Agencies", href: "/best-plumbing-marketing-agencies" },
-              { label: "Local Services Ads Guide", href: "/lsa-guide" },
-              { label: "LSA Management", href: "/lsa-management" },
-              { label: "Fractional CMO for Roofing Companies", href: "/fractional-cmo-for-roofing-companies" },
-            ].map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="flex items-center justify-between rounded-xl border border-gray-200 bg-[#fafaf8] px-5 py-4 text-sm font-semibold text-[#1A5C3A] shadow-sm hover:border-[#3A9E6A]/40 hover:shadow-md transition"
-              >
-                {link.label}
-                <svg className="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                </svg>
-              </Link>
-            ))}
+        </section>
+        <section id="buying-criteria" aria-labelledby="criteria-title" className="bg-[#fafaf8] py-16 scroll-mt-24">
+          <div className="mx-auto max-w-4xl px-6 lg:px-8">
+            <h2 id="criteria-title" className="text-2xl font-extrabold text-[#1a1a1a]">Questions before you hire a roofing marketing agency</h2>
+            <div className="mt-8 grid gap-5 sm:grid-cols-2">{buyingCriteria.map((item) => (
+              <section key={item.title} className="rounded-xl border border-gray-200 bg-white p-6">
+                <h3 className="font-bold text-[#1A5C3A]">{item.title}</h3>
+                <p className="mt-3 text-sm text-gray-600 leading-relaxed">{item.text}</p>
+              </section>
+            ))}</div>
           </div>
+        </section>
+      </article>
+      <aside aria-label="Related AI search evidence"><AiSearchEvidencePath /></aside>
+      <aside aria-labelledby="resources-title" className="bg-white py-12">
+        <div className="mx-auto max-w-4xl px-6 lg:px-8">
+          <h2 id="resources-title" className="text-lg font-extrabold text-[#1a1a1a] mb-5">Roofing and home services resources</h2>
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">{[
+            { label: "Roofing SEO Services", href: "/roofing-seo" },
+            { label: "Best HVAC Agencies", href: "/best-hvac-marketing-agencies" },
+            { label: "Best Plumbing Agencies", href: "/best-plumbing-marketing-agencies" },
+            { label: "Local Services Ads Guide", href: "/lsa-guide" },
+            { label: "LSA Management", href: "/lsa-management" },
+            { label: "Fractional CMO for Roofing Companies", href: "/fractional-cmo-for-roofing-companies" },
+          ].map((link) => <Link key={link.href} href={link.href} className="rounded-xl border border-gray-200 bg-[#fafaf8] px-5 py-4 text-sm font-semibold text-[#1A5C3A] shadow-sm hover:border-[#3A9E6A]/40 hover:shadow-md transition">{link.label}</Link>)}</div>
         </div>
-      </section>
-
-      {/* CTA */}
+      </aside>
       <section className="bg-[#1A5C3A] py-16">
         <div className="mx-auto max-w-3xl px-6 text-center">
-          <h2 className="font-serif text-2xl font-extrabold text-white sm:text-3xl">
-            Want a second opinion on your roofing marketing?
-          </h2>
-          <p className="mt-4 text-base leading-relaxed text-[#C8EDD2]/80">
-            We audit your current setup before the first call: Google Ads, LSA, organic rankings, booking rates, and what the data is actually telling you.
-          </p>
-          <div className="mt-8">
-            <Link
-              href="/contact#book"
-              className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
-            >
-              Book a Free Strategy Call
-            </Link>
-          </div>
+          <h2 className="font-serif text-2xl font-extrabold text-white sm:text-3xl">Discuss your roofing marketing priorities</h2>
+          <p className="mt-4 text-base leading-relaxed text-[#C8EDD2]/80">Bring your current scope, reporting questions, and business goals. We can discuss the evidence needed to evaluate your next step.</p>
+          <Link href="/contact#book" className="mt-8 inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">Choose a Time With Aaron</Link>
         </div>
       </section>
     </>

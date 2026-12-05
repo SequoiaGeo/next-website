@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "2026-11-03.1",
+  "catalogVersion": "2026-12-04.1",
   "status": "approved_for_public_use",
   "approvedOn": "2026-08-30",
-  "reviewValidUntil": "2026-12-03",
-  "lastSourceReview": "2026-11-03: Reviewed all 13 source records against production pages and repository sources. Confirmed published prices, engagement terms, contact paths, methodology and dated case-study limits. Added fractional CMO leadership to the service list, corrected the AFCS approval description, and aligned service and trust citations. Original approval date, case-study measurement dates and excluded client-specific material remain unchanged. Next review due December 3, 2026.",
+  "reviewValidUntil": "2027-01-03",
+  "lastSourceReview": "2026-12-04: Reviewed all 13 source records against their current repository source files and supporting offer, agent, proof and case-study data. Confirmed current published prices and initial terms without changing them. Added the published standalone podcast and video service, aligned review and operations scope with current services, made client approval of provider changes explicit, and removed an unsupported Inc. 5000 attribution from the trust summary. Historical case-study measurement dates and original approval status are unchanged; this review does not remeasure client accounts or reverify private permission records. Next review due January 3, 2027.",
   "owner": "Sequoia GEO",
   "externalModelSpendLimitUsd": 0,
   "publicBoundary": "This interface reports approved public facts only. It does not claim to improve or control rankings, citations, or recommendations in ChatGPT, Gemini, or any other answer system.",
@@ -27,7 +27,8 @@
         "Google Ads & Local Service Ads",
         "Local SEO & Google Business Profile",
         "Marketing Attribution",
-        "Operational Insights"
+        "Operational Insights",
+        "Podcast & Video Content"
       ]
     },
     "pricing": {
@@ -172,6 +173,14 @@
       ]
     },
     {
+      "id": "podcast_video_content",
+      "name": "Podcast and video content",
+      "summary": "Guided interviews turned into edited videos and social clips. Available as a separately scoped content project without a fractional CMO engagement.",
+      "sourceIds": [
+        "services"
+      ]
+    },
+    {
       "id": "paid_search",
       "name": "Google Ads and Local Service Ads",
       "summary": "Campaign management connected to calls, booking handoffs, and jobs booked where the operating data supports that connection.",
@@ -198,7 +207,7 @@
     {
       "id": "review_systems",
       "name": "Review generation systems",
-      "summary": "Review-request workflows designed around the service and dispatch process.",
+      "summary": "Review-request workflows designed around the service process, with supported integrations and approvals defined before implementation.",
       "sourceIds": [
         "services"
       ]
@@ -224,7 +233,7 @@
     {
       "id": "vendor_management",
       "name": "Vendor management",
-      "summary": "Evaluation and coordination of existing marketing vendors against agreed operating and measurement outcomes.",
+      "summary": "Leadership evaluates and coordinates existing providers against agreed priorities and performance measures. The client approves provider and spending changes.",
       "sourceIds": [
         "services"
       ]
@@ -232,7 +241,7 @@
     {
       "id": "operational_insights",
       "name": "Operational insights",
-      "summary": "Booking-rate analysis, phone-handling review, and CSR feedback connected to the marketing handoff.",
+      "summary": "Coordination with sales and dispatch on inquiry handling and service capacity. The client team remains responsible for answering, selling and fulfilling jobs.",
       "sourceIds": [
         "services"
       ]
@@ -373,7 +382,7 @@
     ]
   },
   "trustPolicies": {
-    "summary": "Sequoia publishes a measurement method, proof rules, data safeguards, primary-source media links, an issuer record for its four Inc. 5000 years, and a training credential labeled as education rather than outcome proof.",
+    "summary": "Sequoia publishes a measurement method, proof rules, data safeguards, primary-source media links, and an AI Search training credential labeled as education rather than outcome proof.",
     "dataSafeguards": [
       "Credentials are not copied into model prompts.",
       "Personal customer and lead data is not placed into public AI chat tools.",

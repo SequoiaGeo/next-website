@@ -1,0 +1,32 @@
+# Sequoia GEO
+
+> Operator-led marketing for home service businesses. Aaron Husak leads marketing strategy, vendor coordination and separately scoped implementation across search, advertising, websites and inquiry tracking.
+
+Base URL: https://www.sequoiageo.com/
+
+The linked pages describe services and evidence. A tracked AI mention is not a website visit, qualified inquiry or booked job. Engagement scope and measurement depend on the client's accounts and available records.
+
+## Company and services
+
+- [About Aaron and Sequoia GEO](https://www.sequoiageo.com/about-sequoia-geo): Background and operating experience.
+- [Fractional CMO](https://www.sequoiageo.com/fractional-cmo): Marketing leadership, responsibilities and fit.
+- [Services](https://www.sequoiageo.com/services): Marketing execution and scope.
+- [AI search visibility](https://www.sequoiageo.com/geo-agency): AI search services and evidence standards.
+- [Websites](https://www.sequoiageo.com/websites): Website and inquiry-path work.
+- [Local Services Ads](https://www.sequoiageo.com/lsa-management): Management and lead assessment.
+- [Client work](https://www.sequoiageo.com/case-studies): Published client examples and their limitations.
+- [Measurement](https://www.sequoiageo.com/proof-system): How marketing activity connects to inquiries and booked jobs.
+- [Contact](https://www.sequoiageo.com/contact): Discuss scope and current priorities.
+
+## Guides
+
+- [Paid advertising and lead quality](https://www.sequoiageo.com/content/blog/paid-advertising-lead-quality-home-services.md): Google Ads, Meta, LSA and reconciling inquiries to booked jobs.
+- [Fractional CMO, agency or marketing manager](https://www.sequoiageo.com/content/blog/fractional-cmo-vs-agency-vs-marketing-manager.md): Compare responsibilities before hiring.
+- [AI search visibility tools](https://www.sequoiageo.com/content/blog/ai-search-visibility-tools-contractors.md): Tracking prompts and interpreting visibility.
+- [Roofing marketing agency comparison](https://www.sequoiageo.com/best-roofing-marketing-agencies): Provider shortlist, buyer questions and source links.
+
+## Discovery
+
+- [Blog](https://www.sequoiageo.com/blog): Articles with author, publication and modification dates.
+- [Sitemap index](https://www.sequoiageo.com/sitemap-index.xml): Page, article, location and video sitemaps.
+- [Privacy policy](https://www.sequoiageo.com/privacy-policy): Visitor data practices.

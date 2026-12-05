@@ -5,6 +5,7 @@ import { editBusinessProfileCard } from "@/data/edit-chatgpt-business-profile";
 import type { Metadata } from "next";
 import { podcastPostCards } from "@/data/podcast-posts";
 import { leadershipComparisonCard } from "@/data/leadership-comparison-post";
+import { paidAdsLeadQualityCard } from "@/data/paid-ads-lead-quality-post";
 
 export const metadata: Metadata = {
   title: "Blog | Sequoia GEO: Home Services Marketing Insights",
@@ -20,6 +21,7 @@ import { searchEverywhereCard } from "@/data/search-everywhere-post";
 import { aiDiscoveryCard, recommendationCard } from "@/data/ai-discovery-posts";
 
 const posts = [
+  paidAdsLeadQualityCard,
   editBusinessProfileCard,
   businessWalkthroughCard,
   ...geoGuideCards,

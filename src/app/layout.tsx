@@ -101,6 +101,7 @@ const organizationSchema = {
     name: "Aaron Husak",
     jobTitle: "Founder & Growth Operator",
     url: "https://www.sequoiageo.com/about-sequoia-geo",
+    worksFor: { "@id": "https://www.sequoiageo.com/#organization" },
     image: "https://www.sequoiageo.com/aaron-husak.webp",
     sameAs: [
       "https://www.linkedin.com/in/ahusak/",
@@ -159,6 +160,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <link rel="describedby" href="/llms.txt" type="text/markdown" />
         <link rel="preload" href="/fonts/sequoia-fraunces-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="preload" href="/fonts/sequoia-inter-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <script
