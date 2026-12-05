@@ -67,7 +67,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Trade-specific comparison pages
     { url: `${BASE_URL}/best-hvac-marketing-agencies`, lastModified: "2026-08-19", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-plumbing-marketing-agencies`, lastModified: "2026-08-19", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/best-roofing-marketing-agencies`, lastModified: "2026-08-19", changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/best-roofing-marketing-agencies`, lastModified: "2026-12-04", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-ai-seo-agencies-home-services`, lastModified: "2026-08-30", changeFrequency: "monthly", priority: 0.8 },
 
     // Case studies
@@ -113,7 +113,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/marketing-leak-calculator`, lastModified: "2026-04-18", changeFrequency: "monthly", priority: 0.6 },
 
     // Blog index
-    { url: `${BASE_URL}/blog`, lastModified: "2026-10-30", changeFrequency: "weekly", priority: 0.6 },
+    { url: `${BASE_URL}/blog`, lastModified: "2026-12-04", changeFrequency: "weekly", priority: 0.6 },
   ];
 
   // Programmatic HVAC city pages, generated from the same source list that

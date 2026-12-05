@@ -44,6 +44,7 @@ test("AI SEO pages do not revive known schema or recommendation overclaims", () 
     "src/app/geo-for-restoration/page.tsx",
     "src/app/hvac-seo/page.tsx",
     "src/app/blog/[slug]/page.tsx",
+    "src/data/blog-content.tsx",
   ].map(read).join("\n");
 
   assert.doesNotMatch(sources, /companies without schema markup are invisible/i);
