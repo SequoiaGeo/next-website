@@ -17,9 +17,11 @@ export const metadata: Metadata = {
   description: "Fractional CMO leadership for home-service companies, starting at $7,000 per month. Optional marketing execution starts at $4,500 separately. Work directly with Aaron Husak.",
   alternates: { canonical: "https://www.sequoiageo.com/" },
   openGraph: {
+    type: "website",
     title: "Home Services Marketing & Fractional CMO | Sequoia GEO",
     description: "Connect search, advertising, your website, and the booking handoff. Work directly with former home-service owner Aaron Husak.",
     url: "https://www.sequoiageo.com/",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Sequoia GEO home services marketing and fractional CMO leadership" }],
   },
   twitter: {
     card: "summary_large_image",
