@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Website Design for Plumbers and Home Services | Sequoia GEO",
   description:
     "Website design and rebuilds for plumbers and home-service businesses. Review real work, service-page planning, inquiry paths, and the scope of a website project.",
-  alternates: {
+  alternates: { types: { "text/markdown": "https://www.sequoiageo.com/content/pages/websites.md" },
     canonical: "https://www.sequoiageo.com/websites",
   },
 };

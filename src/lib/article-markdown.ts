@@ -7,10 +7,14 @@ export function articleMarkdown(node: ReactNode, canonical: string): string {
     if (typeof value === "string" || typeof value === "number") return String(value).replace(/\s+/g, " ");
     if (Array.isArray(value)) return value.map(walk).join("");
     if (!isValidElement(value)) return "";
-    const p = value.props as { children?: ReactNode; href?: string; src?: string; alt?: string; videoId?: string; title?: string };
+    const p = value.props as { children?: ReactNode; href?: string; src?: string; alt?: string; videoId?: string; title?: string; dangerouslySetInnerHTML?: { __html: string } };
     const tag = typeof value.type === "string" ? value.type : "component";
     if (["script", "style", "svg", "nav"].includes(tag)) return "";
-    const content = Children.toArray(p.children).map(walk).join("");
+    // Preserve authored inline HTML (valid in Markdown) only where HTML itself
+    // renders it. Never serialize arbitrary component props or schema scripts.
+    const content = tag !== "component" && p.dangerouslySetInnerHTML
+      ? p.dangerouslySetInnerHTML.__html
+      : Children.toArray(p.children).map(walk).join("");
     if (p.href) return `[${content.trim()}](${new URL(p.href, canonical).href})`;
     if (p.videoId) return `\n\n[${p.title || "Watch video"}](https://www.youtube.com/watch?v=${p.videoId})\n\n`;
     if (p.src) return `\n\n![${p.alt || ""}](${new URL(p.src, canonical).href})\n\n`;

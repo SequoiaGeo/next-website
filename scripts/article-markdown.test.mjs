@@ -13,6 +13,17 @@ runInNewContext(compiled, { exports: module.exports, module, require: createRequ
 const { articleMarkdown } = module.exports;
 const url = "https://www.sequoiageo.com/blog/example";
 
+test("authored HTML FAQs survive while schema and unused props stay private", () => {
+  const result = articleMarkdown([
+    h("p", { dangerouslySetInnerHTML: { __html: "Scope includes <strong>prep</strong>." } }),
+    h("script", { dangerouslySetInnerHTML: { __html: "hidden-schema" } }),
+    h("div", { "data-internal": "hidden-prop" }, "Public copy"),
+  ], url);
+  assert.match(result, /Scope includes <strong>prep<\/strong>\./);
+  assert.match(result, /Public copy/);
+  assert.doesNotMatch(result, /hidden-schema|hidden-prop/);
+});
+
 test("alternate preserves nested article text and resolves source links", () => {
   const body = h("div", null, h("h2", null, "Measure inquiries"), h("p", null, "A ", h("strong", null, "call click"), " is not a booked job. ", h("a", { href: "/proof-system" }, "Evidence")));
   const result = articleMarkdown(body, url);

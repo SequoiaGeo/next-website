@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Fractional CMO Leadership and Execution | Sequoia GEO",
   description:
     "Fractional CMO leadership starts at $7,000 per month. Optional execution starts at $4,500 separately across agreed search, website, content and advertising work.",
-  alternates: {
+  alternates: { types: { "text/markdown": "https://www.sequoiageo.com/content/pages/services.md" },
     canonical: "https://www.sequoiageo.com/services",
   },
 };
