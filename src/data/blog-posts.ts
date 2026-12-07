@@ -8,6 +8,7 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  { slug: "seo-local-search-visibility-home-service-businesses", dateISO: "2026-12-07" },
   { slug: "paid-advertising-lead-quality-home-services", dateISO: "2026-12-04" },
   { slug: "how-to-edit-chatgpt-business-profile", dateISO: "2026-11-13" },
   { slug: "how-to-claim-business-on-chatgpt", dateISO: "2026-11-12" },

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { podcastPosts } from "@/data/podcast-posts";
 import { leadershipComparisonPost, leadershipComparisonSlug } from "@/data/leadership-comparison-post";
 import { paidAdsLeadQualityPost, paidAdsLeadQualitySlug } from "@/data/paid-ads-lead-quality-post";
+import { homeServiceLocalSeoPost, homeServiceLocalSeoSlug } from "@/data/home-service-local-seo-post";
 
 export interface Post {
   image?: string;
@@ -24,6 +25,7 @@ import { searchEverywherePost, searchEverywhereSlug } from "@/data/search-everyw
 import { aiDiscoveryPost, aiDiscoverySlug, recommendationPost, recommendationSlug } from "@/data/ai-discovery-posts";
 
 export const posts: Record<string, Post> = {
+  [homeServiceLocalSeoSlug]: homeServiceLocalSeoPost,
   [paidAdsLeadQualitySlug]: paidAdsLeadQualityPost,
   [editBusinessProfileSlug]: editBusinessProfilePost,
   [businessWalkthroughSlug]: businessWalkthroughPost,
