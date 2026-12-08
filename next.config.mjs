@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async rewrites() { return [{ source: "/outback-proposal", destination: "/proposals/outback/index.html" }]; },
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "i.ytimg.com" },
@@ -7,6 +8,8 @@ const nextConfig = {
   },
   async headers() {
     return [
+      { source: "/outback-proposal", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
+      { source: "/proposals/outback/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
       {
         source: "/ask-sequoia",
         headers: [
