@@ -7,7 +7,7 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   title: "HVAC Marketing Led by a Home Services Owner | Sequoia GEO",
   description:
-    "HVAC marketing from an operator who grew an HVAC company to 4x Inc 5000. Google Ads, LSA, and local SEO built city by city. Find your market and get a free audit.",
+    "HVAC marketing with an owner's perspective. Connect local SEO, ads, inquiry handling, and jobs booked. Book a 15-minute review with Aaron Husak.",
   alternates: {
     canonical: "https://www.sequoiageo.com/hvac-marketing",
   },
@@ -25,14 +25,27 @@ export default function HvacMarketingIndexPage() {
       {/* Hero */}
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-4xl px-6 lg:px-8 text-center">
-          <p className="section-overline mb-4">Markets We Serve</p>
+          <p className="section-overline mb-4">HVAC Marketing, Owner to Owner</p>
           <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl leading-tight">
-            HVAC Marketing for{" "}
-            <span className="text-[#3A9E6A]">Mid-Size U.S. Markets</span>
+            HVAC Marketing Connected to{" "}
+            <span className="text-[#C8EDD2]">Calls and Jobs Booked</span>
           </h1>
           <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]/80 max-w-2xl mx-auto">
-            We focus on cities between 150,000 and 850,000 people: large enough to support real contractor revenue growth, small enough that national agencies have not saturated the market. These are the markets where local SEO authority and targeted paid media still win.
+            Your marketing should fit the services you want to sell and the work your crews can deliver. We connect local SEO, Google Business Profile, paid search, and inquiry handling so you can see what brings qualified calls and what becomes booked work.
           </p>
+          <p className="mt-6 text-base leading-relaxed text-white">
+            Aaron Husak spent 13 years building and running Balanced Comfort, growing a team to 130+ employees with four consecutive Inc. 5000 appearances. That operating experience shapes the priorities we set with you.
+          </p>
+          <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+            <Link href="/contact#book" className="inline-flex min-h-12 items-center justify-center rounded-lg bg-white px-6 py-4 text-base font-semibold text-[#0D2318] hover:bg-[#C8EDD2]">
+              Book a 15-Minute Owner-to-Owner Review
+            </Link>
+            <a href="tel:5595213122" className="inline-flex min-h-12 items-center text-base font-semibold text-white underline underline-offset-4">Call Aaron</a>
+          </div>
+          <p className="mt-4 text-base leading-relaxed text-[#C8EDD2]">
+            Discuss your search visibility, how inquiries are handled, and the priorities worth investigating next. No account access needed for the first conversation.
+          </p>
+          <Link href="/case-studies/balanced-comfort" className="mt-5 inline-flex min-h-11 items-center text-base text-white underline underline-offset-4">Read Aaron&apos;s operating background</Link>
         </div>
       </section>
 
@@ -74,7 +87,7 @@ export default function HvacMarketingIndexPage() {
           <h2 className="text-xl font-extrabold text-[#1a1a1a] mb-6">Why We Focus on These Markets</h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
             {[
-              { title: "Less agency saturation", desc: "National agencies pour budget into Dallas, Phoenix, and Chicago. Markets like Spokane, Knoxville, and Wichita are underserved. Local SEO authority is still buildable." },
+              { title: "Local competition", desc: "We review the companies appearing for your services in your market before choosing priorities. Market size alone does not tell us how competitive search will be." },
               { title: "High HVAC demand", desc: "We prioritize markets with extreme climates. Hot summers or cold winters (or both) mean HVAC is not optional. These markets generate the service call volume that supports contractor growth." },
               { title: "Real homeowner base", desc: "Mid-size cities have stable homeownership rates and housing stock old enough to generate consistent replacement demand rather than only new install work." },
             ].map((item) => (
@@ -292,17 +305,17 @@ export default function HvacMarketingIndexPage() {
       <section className="bg-[#1A5C3A] py-16">
         <div className="mx-auto max-w-3xl px-6 text-center">
           <h2 className="font-serif text-2xl font-extrabold text-white">
-            Your city not listed?
+            What should your HVAC marketing focus on next?
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#C8EDD2]/80">
-            We work with contractors across the US. Book a free audit call and we will tell you honestly what the marketing opportunity looks like in your market.
+            Bring your current priorities and questions. In a 15-minute owner-to-owner review, we discuss visibility, inquiry handling, and what needs a closer look before you commit to more marketing.
           </p>
           <div className="mt-8">
             <Link
-              href="/contact"
+              href="/contact#book"
               className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
             >
-              Book a Free Strategy Call
+              Book a 15-Minute Owner-to-Owner Review
             </Link>
           </div>
         </div>
@@ -311,8 +324,9 @@ export default function HvacMarketingIndexPage() {
       {/* On-page capture: request the audit without leaving the page */}
       <InlineLeadForm
         source="hvac_marketing_page"
-        heading="Get your free HVAC marketing audit"
-        subtext="Tell us where to send it. We review your rankings, your ads, and your booking path before the call. No pitch deck."
+        heading="Prefer to request an owner-to-owner review?"
+        subtext="Tell Aaron about your business and the marketing question you want to work through. This requests a conversation; it does not reserve an appointment."
+        buttonText="Request My Review"
       />
     </>
   );
