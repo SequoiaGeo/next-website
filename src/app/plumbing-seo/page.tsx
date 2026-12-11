@@ -126,8 +126,7 @@ export default function PlumbingSeoPage() {
             </p>
             <Link href="/case-studies/balanced-comfort" className="mt-3 inline-flex min-h-11 items-center text-base font-medium text-[#1A5C3A] underline underline-offset-4">Read Aaron&apos;s operating background</Link>
             <p className="mt-6 text-base leading-relaxed text-gray-500 sm:text-lg">
-              You work directly with Aaron, whose home-services career began in 2006 and includes 13 years as an owner and operator, and who is a former C-36
-              plumbing contractor, not an account manager. Looking to become a plumber{" "}
+              Looking to become a plumber{" "}
               <Link href="/geo-for-plumbers" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">
                 AI tools recommend
               </Link>{" "}
@@ -512,7 +511,7 @@ export default function PlumbingSeoPage() {
             </p>
           </div>
           <Link href="/contact#book" className="shrink-0 inline-flex items-center gap-2 rounded-lg border border-[#1A5C3A] px-6 py-3 text-sm font-semibold text-[#1A5C3A] hover:bg-[#1A5C3A] hover:text-white transition-colors">
-            Choose a Time With Aaron
+            Book a 15-Minute Owner-to-Owner Review
           </Link>
         </div>
       </section>
@@ -530,7 +529,7 @@ export default function PlumbingSeoPage() {
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link href="/contact#book" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">
-              Choose a Time With Aaron
+              Book a 15-Minute Owner-to-Owner Review
             </Link>
             <a href="tel:5595213122" className="text-base font-medium text-[#C8EDD2] hover:text-white transition-colors">(559) 521-3122</a>
           </div>
@@ -540,8 +539,8 @@ export default function PlumbingSeoPage() {
       {/* On-page capture: request the audit without leaving the page */}
       <InlineLeadForm
         source="plumbing_seo_page"
-        heading="Request a plumbing SEO baseline review"
-        subtext="Tell us where to send it. We review your search visibility, Google Business Profile, and booking path before the call. No pitch deck."
+        heading="Request an owner-to-owner plumbing SEO review"
+        subtext="Tell Aaron about your business and the SEO question you want to work through. This requests a conversation; it does not reserve an appointment."
       />
     </>
   );
