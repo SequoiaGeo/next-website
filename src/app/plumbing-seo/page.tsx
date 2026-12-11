@@ -7,16 +7,16 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
-  title: "Plumbing SEO Services Managed by a Former Plumbing Operator",
+  title: "Plumbing SEO Services, Owner-Led | Sequoia GEO",
   description:
-    "Plumbing SEO for local visibility, attributable calls, and jobs booked. Work directly with Aaron Husak, a former C-36 plumbing contractor.",
+    "Plumbing SEO focused on local visibility, qualified calls, and jobs booked. Review your priorities with Aaron Husak, a former plumbing operator, in a 15-minute call.",
   alternates: {
     canonical: "https://www.sequoiageo.com/plumbing-seo",
   },
   openGraph: {
-    title: "Plumbing SEO Services Managed by a Former Plumbing Operator",
+    title: "Plumbing SEO Services, Owner-Led | Sequoia GEO",
     description:
-      "Plumbing SEO for local visibility, attributable calls, and jobs booked. Work directly with Aaron Husak, a former C-36 plumbing contractor.",
+      "Plumbing SEO focused on local visibility, qualified calls, and jobs booked. Review your priorities with Aaron Husak, a former plumbing operator, in a 15-minute call.",
     url: "https://www.sequoiageo.com/plumbing-seo",
     type: "website",
   },
@@ -109,7 +109,7 @@ export default function PlumbingSeoPage() {
                 href="/contact#book"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
-                Choose a Time With Aaron
+                Book a 15-Minute Owner-to-Owner Review
                 <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
@@ -118,9 +118,15 @@ export default function PlumbingSeoPage() {
                 (559) 521-3122
               </a>
             </div>
+            <p className="mt-4 text-base leading-relaxed text-gray-600">
+              Discuss where homeowners find you, how inquiries reach your team, and which SEO priorities deserve attention. No account access needed for the first conversation.
+            </p>
+            <p className="mt-6 text-base leading-relaxed text-gray-600 sm:text-lg">
+              Aaron spent 13 years building and running Balanced Comfort, growing a team to 130+ employees with four consecutive Inc. 5000 appearances. You work with someone who has managed the handoff from marketing to phones, scheduling, and crews.
+            </p>
+            <Link href="/case-studies/balanced-comfort" className="mt-3 inline-flex min-h-11 items-center text-base font-medium text-[#1A5C3A] underline underline-offset-4">Read Aaron&apos;s operating background</Link>
             <p className="mt-6 text-base leading-relaxed text-gray-500 sm:text-lg">
-              You work directly with Aaron, whose home-services career began in 2006 and includes 13 years as an owner and operator, and who is a former C-36
-              plumbing contractor, not an account manager. Looking to become a plumber{" "}
+              Looking to become a plumber{" "}
               <Link href="/geo-for-plumbers" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">
                 AI tools recommend
               </Link>{" "}
@@ -505,7 +511,7 @@ export default function PlumbingSeoPage() {
             </p>
           </div>
           <Link href="/contact#book" className="shrink-0 inline-flex items-center gap-2 rounded-lg border border-[#1A5C3A] px-6 py-3 text-sm font-semibold text-[#1A5C3A] hover:bg-[#1A5C3A] hover:text-white transition-colors">
-            Choose a Time With Aaron
+            Book a 15-Minute Owner-to-Owner Review
           </Link>
         </div>
       </section>
@@ -523,7 +529,7 @@ export default function PlumbingSeoPage() {
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link href="/contact#book" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">
-              Choose a Time With Aaron
+              Book a 15-Minute Owner-to-Owner Review
             </Link>
             <a href="tel:5595213122" className="text-base font-medium text-[#C8EDD2] hover:text-white transition-colors">(559) 521-3122</a>
           </div>
@@ -533,8 +539,8 @@ export default function PlumbingSeoPage() {
       {/* On-page capture: request the audit without leaving the page */}
       <InlineLeadForm
         source="plumbing_seo_page"
-        heading="Request a plumbing SEO baseline review"
-        subtext="Tell us where to send it. We review your search visibility, Google Business Profile, and booking path before the call. No pitch deck."
+        heading="Request an owner-to-owner plumbing SEO review"
+        subtext="Tell Aaron about your business and the SEO question you want to work through. This requests a conversation; it does not reserve an appointment."
       />
     </>
   );

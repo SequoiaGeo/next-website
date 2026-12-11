@@ -62,7 +62,7 @@ export default function CookieBanner({ gaId, clarityId }: { gaId?: string; clari
   }
   return <>
     {accepted && <ConsentTracking gaId={gaId} clarityId={clarityId} />}
-    {!visible && <button type="button" onClick={() => setVisible(true)} className="fixed bottom-3 left-3 z-40 rounded-full border border-gray-300 bg-white px-4 py-2 text-sm font-semibold text-[#0D2318] shadow-sm">Cookie settings</button>}
+    {!visible && <button type="button" onClick={() => setVisible(true)} className="fixed bottom-24 left-3 z-40 md:bottom-3 rounded-full border border-gray-300 bg-white px-4 py-2 text-sm font-semibold text-[#0D2318] shadow-sm">Cookie settings</button>}
     {visible && <section aria-label="Cookie consent" aria-describedby="cookie-banner-desc" className="fixed inset-x-0 bottom-0 z-[9999] border-t-2 border-[#1A5C3A] bg-[#0D2318] p-5 text-white shadow-lg sm:px-8">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-5">
         <div className="min-w-0 flex-1 basis-80"><h2 className="mb-2 text-lg font-semibold">Your cookie choice</h2>
