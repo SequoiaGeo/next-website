@@ -23,9 +23,9 @@ export default function HvacMarketingIndexPage() {
         ]}
       />
       {/* Hero */}
-      <section className="bg-[#0D2318] py-20 sm:py-28">
+      <section className="bg-[#0D2318] py-12 sm:py-20">
         <div className="mx-auto max-w-4xl px-6 lg:px-8 text-center">
-          <p className="section-overline mb-4">HVAC Marketing, Owner to Owner</p>
+          <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-[#C8EDD2]">HVAC Marketing, Owner to Owner</p>
           <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl leading-tight">
             HVAC Marketing Connected to{" "}
             <span className="text-[#C8EDD2]">Calls and Jobs Booked</span>
@@ -107,15 +107,10 @@ export default function HvacMarketingIndexPage() {
             HVAC Marketing Services for Growing Contractors
           </h2>
           <p className="text-base text-gray-600 leading-relaxed mb-10 max-w-3xl">
-            Effective HVAC marketing combines multiple digital marketing channels into one
-            integrated strategy that produces booked calls. HVAC companies that rely on a single
-            marketing channel leave revenue on the table. The right HVAC marketing agency builds
-            a coordinated approach across search, paid media, social media, email marketing, and
-            reputation management, tailored to how HVAC businesses actually grow in each local
-            market. HVAC marketing services work best when every channel reinforces the others
-            rather than operating in isolation. The HVAC industry requires a different approach
-            than most industries because HVAC services are need-driven, seasonal, and local
-            by nature, making channel coordination critical to consistent HVAC lead flow.
+            Start with the services and locations your team can support. Then choose the
+            channels, website improvements, and follow-up process that fit those priorities.
+            We review qualified inquiries and jobs booked where attribution supports that connection,
+            keeping search visibility and advertising activity separate from customer outcomes.
             {" "}The demand and seasonality numbers behind this approach are in our{" "}
             <Link href="/hvac-statistics" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">2026 HVAC industry statistics</Link>.
           </p>
@@ -123,27 +118,27 @@ export default function HvacMarketingIndexPage() {
             {[
               {
                 title: "Local SEO",
-                body: "Local SEO puts HVAC companies at the top of search engine results when homeowners search for HVAC services in their area. HVAC digital marketing built around local SEO and search engine optimization drives more qualified contractor calls than almost any other digital marketing channel for HVAC contractors and HVAC businesses in mid-size markets. Search engines reward HVAC services companies that build consistent local authority over time.",
+                body: "Improve service-page coverage, business listings, internal links, and technical accessibility for the searches homeowners make in your service area. Review search visibility separately from calls and jobs booked.",
               },
               {
-                title: "Google Ads and SEO PPC",
-                body: "SEO PPC strategies give HVAC companies the strongest position across paid and organic search results simultaneously. Google Ads campaigns and Google Local Services Ads generate immediate HVAC leads while the organic strategy builds. PPC advertising requires consistent PPC management to control marketing spend and keep marketing dollars working efficiently. SEO PPC is how HVAC businesses capture both immediate demand and long-term search volume.",
+                title: "Google Ads and Local Services Ads",
+                body: "Choose the services and locations worth advertising, review search terms and lead quality, and adjust budgets around crew capacity. Google Ads and Local Services Ads have different charging models and need separate reporting.",
               },
               {
                 title: "Social Media Marketing",
-                body: "Social media marketing reaches homeowners on platforms they use daily outside of search. Social media advertising and social media management help HVAC companies build brand recognition across Facebook, Instagram, and Nextdoor. Social media marketing campaigns support existing customers and generate neighbor referrals that traditional advertising approaches cannot reach as effectively. Social media is an increasingly important channel in HVAC marketing strategy.",
+                body: "Use project examples, maintenance guidance, and service explanations to help homeowners evaluate your company. Test paid social with a defined offer and follow-up process rather than treating views as leads.",
               },
               {
                 title: "Email Marketing",
-                body: "Email marketing produces some of the highest returns of any digital marketing channel available to HVAC contractors. Regular email marketing campaigns keep HVAC clients engaged between service calls, generate maintenance agreement renewals, and drive repeat bookings. Content marketing delivered through email supports lead generation and reinforces HVAC marketing strategy for each customer segment.",
+                body: "Plan relevant maintenance reminders and follow-up for customers who have agreed to hear from you. Coordinate messaging with your service calendar and measure responses separately from email opens.",
               },
               {
                 title: "Content Marketing and HVAC Website",
-                body: "An optimized HVAC website paired with content marketing establishes authority with both search engines and homeowners. Content marketing across service pages, city-specific landing pages, and FAQ sections supports HVAC digital marketing services and drives organic lead generation. Digital marketing investment in content marketing compounds over time in ways that paid HVAC advertising campaigns cannot replicate.",
+                body: "Explain the work you do, where you do it, and what happens when someone contacts you. Keep service pages readable on phones, make contact options visible, and publish useful answers to customer questions.",
               },
               {
                 title: "Reputation and Local Listings",
-                body: "Online reviews and Google Business Profile management are foundational to any effective HVAC marketing program. Google Local Services Ads reward HVAC companies with strong reputation signals. Reputation management and consistent accumulation of online reviews across Google Local Services and review platforms support every other channel in the HVAC marketing strategy. Brand strategy built on trust translates directly into booked calls.",
+                body: "Keep business details accurate and help your team request and respond to customer feedback. Reviews provide evidence for homeowners evaluating a contractor; they do not guarantee rankings or bookings.",
               },
             ].map((item) => (
               <div key={item.title} className="rounded-xl border border-gray-200 bg-[#fafaf8] p-6">
@@ -199,55 +194,17 @@ export default function HvacMarketingIndexPage() {
           </h2>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
             <div className="space-y-5 text-[#C8EDD2]/80 text-base leading-relaxed">
-              <p>
-                The best HVAC marketing agencies focus on home service companies rather than
-                dividing attention across unrelated industries. Most traditional marketing
-                agencies apply the same digital marketing approach to HVAC companies that they
-                use for retail or professional services. HVAC marketing works differently because
-                the buying cycle is need-driven, not interest-driven. Homeowners do not browse
-                HVAC companies for fun. They search when something breaks or when seasonal demand
-                spikes. HVAC marketing strategy must account for this urgency at every stage.
-              </p>
-              <p>
-                A specialized HVAC marketing agency develops city-specific HVAC digital marketing
-                plans covering which digital marketing channels produce booked calls in your specific
-                market, what HVAC marketing spend makes sense for your revenue stage, and which
-                HVAC digital marketing tactics position your HVAC business ahead of local HVAC contractors.
-                Marketing agencies in 2026 without HVAC industry depth often prioritize activity
-                over revenue outcomes. The right marketing company connects each HVAC digital marketing
-                investment directly to booked jobs rather than clicks and impressions. Your HVAC marketing
-                partner should function as an extension of your business, not just a vendor
-                delivering reports.
-              </p>
-              <p>
-                HVAC companies evaluating the best HVAC marketing agencies should request case
-                studies from HVAC contractors in comparable markets rather than general digital
-                marketing results. Customized marketing strategies built around your HVAC business
-                model outperform templated HVAC marketing packages. Marketing services designed
-                specifically for HVAC companies and HVAC contractors deliver better outcomes than
-                generic digital marketing services applied without HVAC industry knowledge.
-                Traditional marketing approaches built for other industries rarely translate to the
-                seasonal, geography-dependent nature of HVAC business marketing.
-              </p>
-              <p>
-                The HVAC marketing industry continues to evolve, and customized strategies for HVAC
-                advertising are now within reach for mid-size HVAC businesses that were once priced
-                out of a specialized marketing agency. Working with the right agency partner brings
-                specialized expertise in HVAC social media marketing, HVAC marketing campaigns, and
-                brand development that generic digital marketing programs cannot match. Innovative
-                strategies from an internet marketing agency focused on the HVAC marketing industry
-                give contractors the HVAC marketing ideas and marketing company support they need to
-                compete in crowded markets. HVAC businesses that track how much revenue each
-                marketing investment generates keep customized strategies funded and underperforming
-                channels trimmed.
-              </p>
+              <p>Start with your business constraints: the services you want to grow, the areas you can dispatch to, and who answers when a prospective customer calls. A marketing plan should fit that operation.</p>
+              <p>Then check the evidence. Search impressions, phone taps, answered calls, qualified inquiries, and jobs booked describe different stages. We show which connections are verified and which still need tracking or a review of your records.</p>
+              <p>You work directly with Aaron on priorities and accountability. The first conversation identifies what deserves investigation; implementation scope and responsibilities are agreed separately.</p>
+              <Link href="/ai-seo-pricing" className="inline-flex min-h-11 items-center text-white underline underline-offset-4">Review leadership and execution pricing</Link>
             </div>
             <div className="space-y-4">
               {[
-                { title: "HVAC industry specialization", desc: "HVAC marketing agencies that focus exclusively on HVAC businesses and home service companies understand seasonal demand patterns, service territory limits, and how HVAC marketing strategies differ from general marketing approaches that work for other industries." },
-                { title: "Transparent HVAC lead reporting", desc: "The best HVAC marketing agencies report on booked calls, revenue generated, and cost per acquisition. Marketing services without clear attribution leave HVAC companies guessing which marketing campaigns and advertising campaigns are producing real revenue." },
-                { title: "Market-specific HVAC marketing", desc: "Effective HVAC marketing adapts to local competition and local demand. The approach that attracts customers in a saturated major market differs from the HVAC digital marketing approach that builds authority in an underserved mid-size city." },
-                { title: "Full-channel marketing services", desc: "Top HVAC marketing agencies combine SEO PPC, Google Ads, social media marketing, email marketing, content marketing, and reputation management into one coordinated HVAC marketing program that produces consistent lead flow for HVAC contractors and HVAC businesses." },
+                { title: "Service and crew fit", desc: "Set priorities around the work your technicians can deliver and the locations you serve." },
+                { title: "Defined lead reporting", desc: "Separate inquiries from qualified conversations and jobs booked. Label unverified sources instead of assigning credit by guesswork." },
+                { title: "Local search priorities", desc: "Review your actual search queries and competing results before choosing which pages or profiles need attention." },
+                { title: "Clear ownership", desc: "Agree who owns advertising, website changes, answering calls, and follow-up, so issues reach the right person." },
               ].map((item) => (
                 <div key={item.title} className="rounded-xl bg-white/10 border border-white/10 p-5">
                   <p className="font-semibold text-white mb-1">{item.title}</p>
@@ -269,27 +226,27 @@ export default function HvacMarketingIndexPage() {
             {[
               {
                 q: "What digital marketing channels generate the most HVAC leads?",
-                a: "For most HVAC businesses, SEO PPC combinations produce the highest HVAC lead volume. Google Ads and Google Local Services Ads capture homeowners actively searching for HVAC services and HVAC contractors. Local SEO builds organic lead generation that compounds over time without ongoing ad spend. Social media marketing and email marketing support brand awareness and repeat customer engagement. The most effective HVAC marketing approach balances all of these channels based on your market, competition level, and marketing budget. HVAC companies that diversify across multiple digital marketing channels and HVAC digital marketing tactics outperform those that depend on a single digital marketing source for new calls.",
+                a: "The right mix depends on your services, location, budget, and ability to answer inquiries. Start with your own source and booking records. Compare qualified inquiries and jobs booked by channel rather than assuming the channel with the most clicks is best.",
               },
               {
                 q: "How much should HVAC companies spend on marketing?",
-                a: "Most HVAC companies allocate 8 to 12 percent of revenue to marketing. Marketing dollars should be distributed across HVAC digital marketing services based on what produces booked calls in your specific market. HVAC businesses in highly competitive cities often need higher digital marketing investment in SEO PPC and Google Ads to gain visibility. Marketing spend on digital channels consistently outperforms traditional advertising like radio advertising and direct mail for HVAC contractors because digital marketing results are trackable and adjustable in real time. A focused marketing company helps HVAC businesses build marketing strategies that scale with revenue. The best HVAC marketing programs run coordinated marketing campaigns across all digital channels so that each season is covered by the right mix of paid and organic activity.",
+                a: "Build a budget around your available capacity, target services, and verified acquisition costs. Keep management fees, ad spend, and production costs distinct. Our leadership and execution pricing is published separately; we agree the scope before work begins.",
               },
               {
                 q: "What does an HVAC marketing agency do for contractors?",
-                a: "An HVAC marketing agency manages the complete HVAC digital marketing strategy for HVAC companies and HVAC contractors across all channels. HVAC marketing services typically include HVAC website optimization, local SEO, Google Ads management, social media management, email marketing, content marketing, and reputation management for HVAC services businesses. The best HVAC marketing agency functions as an internet marketing agency specialized in the HVAC industry rather than a general marketing company applying the same approach across unrelated industries. Marketing services built specifically for HVAC contractors and HVAC services companies produce better outcomes than broad HVAC digital marketing services not tuned to the seasonal demand patterns of the industry.",
+                a: "The scope can include search visibility, paid advertising, website improvements, business listings, and measurement. At Sequoia GEO, priorities are coordinated with your inquiry handling and field capacity. Agree the deliverables and who is responsible for each part before engaging a provider.",
               },
               {
                 q: "What are the most common HVAC marketing challenges?",
-                a: "Common HVAC marketing challenges include seasonal demand swings that make consistent lead generation difficult, competition from HVAC companies with larger digital marketing budgets, poor tracking that makes it impossible to identify which marketing campaigns and advertising campaigns are producing revenue, and over-dependence on a single digital marketing channel. The HVAC industry has steeper seasonality swings than most industries, making diversification critical. HVAC businesses and HVAC contractors that build HVAC digital marketing programs across SEO, SEO PPC, social media channels, content marketing, and email marketing develop more resilient approaches that hold up across slow and peak seasons. Traditional marketing alone cannot address these HVAC marketing challenges.",
+                a: "Common problems worth investigating include mismatched service areas, missed calls, unclear service pages, and reports that count every interaction as a lead. Establish which of these actually affects your business before adding spend or rebuilding the site.",
               },
               {
                 q: "Is SEO or PPC better for HVAC companies?",
-                a: "SEO PPC is not a choice between channels but a combination of HVAC digital marketing approaches working together. HVAC businesses that run Google Ads for immediate HVAC leads while building local SEO for long-term organic visibility consistently outperform HVAC companies that use only one channel. SEO PPC programs allow HVAC marketing budgets to flex by season. During peak demand periods, HVAC advertising spend can increase on paid channels. During slower periods, organic search engine traffic from content marketing and local SEO continues generating HVAC leads for contractors without additional marketing spend. The best HVAC marketing agencies and best HVAC marketing programs run both in parallel rather than forcing HVAC businesses to choose one channel.",
+                a: "They serve different roles. Paid search can buy placement for relevant searches while SEO improves your organic presence over time. Neither guarantees inquiries. Choose and evaluate each against your market, budget, and qualified outcomes.",
               },
               {
                 q: "How do HVAC companies attract new customers through digital marketing?",
-                a: "HVAC companies attract customers through coordinated HVAC digital marketing channels working together. Search engine optimization puts HVAC companies at the top of results when homeowners need HVAC services. Google Ads and PPC advertising generate immediate visibility for HVAC services searches. Social media marketing builds brand awareness and social proof. Email marketing campaigns engage existing customers to generate referrals and repeat service bookings. Google Business Profile management drives Google Local Services leads. Reputation management and online reviews build trust that converts searchers into callers. Effective HVAC marketing for home service companies combines all of these channels and marketing services into a coordinated HVAC marketing program built around what produces booked calls for HVAC services businesses in your specific city.",
+                a: "Make it clear which services you provide, where you work, and how to contact you. Support those claims with customer evidence, provide useful service information, and follow up on inquiries. Measure each step so you can identify what needs improvement.",
               },
             ].map((item) => (
               <div key={item.q} className="border-b border-gray-200 pb-8 last:border-0 last:pb-0">
