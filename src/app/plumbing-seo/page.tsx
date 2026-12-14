@@ -237,7 +237,7 @@ export default function PlumbingSeoPage() {
                 </h2>
                 <p className="mt-4 text-base leading-relaxed text-gray-600">
                   I spent 13 years operating a home services company that included plumbing and
-                  HVAC, and formerly held California&rsquo;s C-36 plumbing classification. You work
+                  HVAC. I managed the handoff from the first phone call to dispatch. You work
                   directly with me, not an account manager.
                 </p>
                 <p className="mt-4 text-base leading-relaxed text-gray-600">
@@ -248,7 +248,7 @@ export default function PlumbingSeoPage() {
               </div>
               <div className="grid grid-cols-2 gap-4">
                 {[
-                  { stat: "Former", label: "C-36 plumbing contractor" },
+                  { stat: "130+", label: "Employees at Balanced Comfort" },
                   { stat: "13 yrs", label: "Home services operator" },
                   { stat: "4x", label: "Inc 5000 (2021 to 2024)" },
                   { stat: "1:1", label: "Work directly with Aaron" },

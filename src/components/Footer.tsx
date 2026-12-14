@@ -80,10 +80,10 @@ export default function Footer() {
             </div>
             <p className="text-pale-green/80 text-sm leading-relaxed max-w-md mb-4">
               One accountable marketing leader for home-service businesses. Strategy, search, advertising and your website, with AI agents and specialists supporting execution under Aaron&rsquo;s direction.
-              Founded by Aaron Husak, whose home-services career began in 2006 and includes 13 years as an owner and operator.
+              Founded by Aaron Husak, whose home-services career began in 2006 and includes 13 years operating Balanced Comfort.
             </p>
             <p className="text-pale-green/60 text-xs leading-relaxed max-w-md mb-6">
-              4x Inc 5000 (2021 to 2024) &middot; Former California contractor qualifier &middot; Serving Nationwide
+              4x Inc 5000 (2021 to 2024) &middot; Serving Nationwide
             </p>
             <p className="mt-3 text-sm leading-relaxed text-gray-400">Headquarters: 9617 East Olive Avenue, Sanger, CA 93657</p>
             <div className="flex flex-col gap-2 text-sm">
