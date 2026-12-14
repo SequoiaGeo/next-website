@@ -5,7 +5,7 @@ export const leadershipComparisonCard = {
     slug: leadershipComparisonSlug,
     title: "Fractional CMO vs Marketing Agency: Who Leads the Plan?",
     excerpt: "Who sets priorities, who does the work, and who connects the pieces? A practical guide for home-service owners choosing marketing leadership, execution or both.",
-    date: "Updated November 25, 2026",
+    date: "Updated December 14, 2026",
     readTime: "8 min read",
     category: "Fractional CMO",
 };
@@ -14,12 +14,12 @@ export const leadershipComparisonPost = {
     description: "Fractional CMO vs marketing agency: compare responsibilities, execution, accountability and costs for home-service companies. Find the support you need.",
     date: "April 18, 2026",
     dateISO: "2026-04-18",
-    modifiedDate: "November 25, 2026",
-    modifiedDateISO: "2026-11-25",
+    modifiedDate: "December 14, 2026",
+    modifiedDateISO: "2026-12-14",
     readTime: leadershipComparisonCard.readTime,
     category: leadershipComparisonCard.category,
     content: <>
-    <p className="text-base text-gray-600">Updated November 25, 2026: added a sample leadership plan and scorecard to help evaluate the role. Originally published April 18, 2026.</p>
+    <p className="text-base text-gray-600">Updated December 14, 2026: added a hiring exercise for owners comparing providers. Originally published April 18, 2026.</p>
     <p>Your ad company wants more budget. Your SEO provider wants more pages. Someone needs photos for social media. Each has a report, and you are still the person deciding what matters, getting everyone aligned and asking whether the work is producing the inquiries your business needs.</p>
     <p>That is where the <strong>fractional CMO vs marketing agency</strong> decision becomes useful. You may need better execution. You may need someone to lead the whole marketing function. You may need both. Hiring another provider will not automatically settle which problem you have.</p>
     <div className="my-8 rounded-2xl border border-[#1A5C3A]/20 bg-[#fafaf8] p-6 sm:p-8">
@@ -88,6 +88,10 @@ export const leadershipComparisonPost = {
     <p><Link href="/ai-seo-pricing">Optional marketing execution starts at $4,500 per month</Link> separately. Its written scope specifies the channels, production volumes, approvals and responsibilities. If you engage Sequoia for both, the combined starting fee is <strong>$11,500 per month</strong>. Fees are in USD. Advertising spend and approved third-party software are additional, and major website builds are quoted separately.</p>
     <p>These are Sequoia&apos;s starting prices, not an industry average. You can engage us for leadership while keeping your existing providers. The <Link href="/ai-seo-pricing">pricing page</Link> explains the initial terms and what affects scope.</p>
 
+    <h2>Give each candidate the same hiring exercise</h2>
+    <p>Imagine your plumbing company has three crews with openings next week. Your agency wants to increase search spend, but you still have unreturned estimate requests. Give each candidate an anonymized list of those requests, the schedule and a channel report. Ask what they would do by Friday.</p>
+    <p>A marketing manager might organize callbacks and make sure the team records outcomes. An agency might narrow the campaign to the jobs and ZIP codes you can serve. A fractional CMO should decide which move comes first, coordinate both teams and explain when more spending would make sense.</p>
+    <p>Ask for an example from a business they helped operate. Who could approve a change? What did dispatch report back? How did they know whether the change worked? I spent 13 years operating Balanced Comfort, and those are the details I would want to hear before hiring someone.</p>
     <h2>Ask these questions before hiring either</h2>
     <ol>
       <li>Who personally sets the priorities and leads the decisions?</li>
@@ -99,7 +103,7 @@ export const leadershipComparisonPost = {
     </ol>
     <p>AI agents can support research, analysis, content and production within an agreed program. They still need direction, access controls and review. Their use does not tell you whether a provider understands your market or takes responsibility for the right decisions.</p>
     <p>The question I would start with is: <strong>Do you need people to carry out the plan, or do you also need someone to lead it?</strong></p>
-    <p><Link href="/contact#book">Talk with Aaron about who should lead your marketing.</Link> Bring your current priorities and provider setup. We can discuss whether you need leadership, execution or a combination.</p>
+    <p><Link href="/contact#book">Book a 15-minute owner-to-owner review with Aaron.</Link> Bring your current priorities and provider setup. We can discuss whether you need leadership, execution or a combination.</p>
     <p className="text-base text-gray-600">Results vary. Rankings, lead volume and AI recommendations are not guaranteed.</p>
   </>,
 };

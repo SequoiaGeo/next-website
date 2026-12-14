@@ -15,6 +15,8 @@ export const homeServiceLocalSeoPost = {
   description: "Learn what to assess in home-service SEO, how local profile and website work support visibility, and what Sequoia GEO offers.",
   date: homeServiceLocalSeoCard.date,
   dateISO: "2026-12-07",
+  modifiedDate: "December 14, 2026",
+  modifiedDateISO: "2026-12-14",
   readTime: homeServiceLocalSeoCard.readTime,
   category: homeServiceLocalSeoCard.category,
   content: <>
@@ -33,6 +35,9 @@ export const homeServiceLocalSeoPost = {
     </ul>
     <p>Profile upkeep and website improvements belong in the same plan. Posting regularly does not establish that a ranking change came from those posts. Measure the result rather than treating a completed checklist as proof of growth.</p>
 
+    <h2>Run a local search check with your dispatcher</h2>
+    <p>Pick one service and one town you want to grow. For example, pull up your water heater replacement page beside your Google Business Profile. Ask dispatch what happens when a homeowner in that town calls at 4 p.m. on Friday. Compare the hours, coverage, fees and next available step with what both listings say.</p>
+    <p>Correct discrepancies, record the date and review the next ten inquiries for that service. Count how many were in your area, how many booked and why others did not. If the website invites callers to schedule but the office only takes requests, <Link href="/blog/contractor-website-inquiries-estimates">clarify the booking and estimate process</Link>.</p>
     <h2>Choosing a home-service SEO agency</h2>
     <p>For HVAC, plumbing, and roofing businesses, relevant experience should show up in the agency&apos;s questions. Are you trying to grow replacement work, repairs, maintenance, or a particular service area? What happens when someone calls after hours? Which jobs are outside your scope?</p>
     <p>Compare proposals against the same requirements:</p>
@@ -50,6 +55,6 @@ export const homeServiceLocalSeoPost = {
     <p>Sequoia GEO provides fractional CMO leadership and separately scoped marketing execution for home-service businesses. Our <Link href="/hvac-seo">HVAC SEO</Link>, <Link href="/plumbing-seo">plumbing SEO</Link>, and <Link href="/roofing-seo">roofing SEO</Link> work connects service content, website improvements, local profile optimization, and measurement around the business&apos;s priorities.</p>
     <p>Generative Engine Optimization, or GEO, describes work focused on visibility in AI search. <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google says SEO fundamentals remain relevant to its generative AI search features</a>. That supports useful, accessible content and accurate business information. It does not mean Google&apos;s guidance predicts how ChatGPT will recommend a contractor.</p>
     <p>We treat AI visibility as a defined sample: record the prompts, models, dates, and brand mentions being measured. Then keep that result separate from website visits, unique qualified inquiries, and booked jobs. When the connection between a mention and a customer inquiry is unknown, the report should say so.</p>
-    <p>You should leave a performance review knowing what improved, what remains uncertain, and what happens next. <Link href="/fractional-cmo">Explore our fractional CMO role</Link> or <Link href="/contact">talk with Aaron about your search priorities</Link>. We can assess whether the next step is stronger direction, specific implementation work, or better measurement of what you already have.</p>
+    <p>You should leave a performance review knowing what improved, what remains uncertain, and what happens next. <Link href="/fractional-cmo">Explore our fractional CMO role</Link> or <Link href="/contact#book">book a 15-minute owner-to-owner review</Link>. We can assess whether the next step is stronger direction, specific implementation work, or better measurement of what you already have.</p>
   </>,
 };

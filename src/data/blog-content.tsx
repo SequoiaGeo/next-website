@@ -1,3 +1,4 @@
+import { contractorGuides } from "@/data/contractor-guides";
 import { geoGuidePosts } from "@/data/geo-guide-series";
 import { businessWalkthroughPost, businessWalkthroughSlug } from "@/data/chatgpt-business-walkthrough";
 import { editBusinessProfilePost, editBusinessProfileSlug } from "@/data/edit-chatgpt-business-profile";
@@ -25,6 +26,7 @@ import { searchEverywherePost, searchEverywhereSlug } from "@/data/search-everyw
 import { aiDiscoveryPost, aiDiscoverySlug, recommendationPost, recommendationSlug } from "@/data/ai-discovery-posts";
 
 export const posts: Record<string, Post> = {
+  ...contractorGuides,
   [homeServiceLocalSeoSlug]: homeServiceLocalSeoPost,
   [paidAdsLeadQualitySlug]: paidAdsLeadQualityPost,
   [editBusinessProfileSlug]: editBusinessProfilePost,

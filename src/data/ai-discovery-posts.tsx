@@ -97,5 +97,6 @@ export const recommendationPost = {
     <p>Use our <a href="/ai-search-methodology">AI search methodology</a> to define the baseline and our <a href="/blog/search-everywhere-optimization-home-services">search everywhere optimization guide</a> to connect the work across your website, listings and other channels.</p>
     <p>The goal is to learn where accurate business information reaches a relevant buyer and what happens next. A favorable answer is one piece of evidence. An inquiry and a booked job belong in their own columns.</p>
     <p><a href="/ai-search-assessment"><strong>Explore an AI search assessment</strong></a> to review a defined set of service questions, the public sources behind the answers and the gaps worth addressing.</p>
-  </>,
+  <p>For a repeatable test, use this <a href="/blog/measure-ai-search-hvac-plumbing">HVAC and plumbing AI visibility scorecard</a> to separate recommendations from inquiries and bookings.</p>
+    </>,
 };
