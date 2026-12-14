@@ -1,3 +1,4 @@
+import { websiteGuide, visibilityGuide } from "@/data/contractor-guides";
 import { geoGuideCards } from "@/data/geo-guide-series";
 import { businessWalkthroughCard } from "@/data/chatgpt-business-walkthrough";
 import { editBusinessProfileCard } from "@/data/edit-chatgpt-business-profile";
@@ -22,6 +23,8 @@ import { searchEverywhereCard } from "@/data/search-everywhere-post";
 import { aiDiscoveryCard, recommendationCard } from "@/data/ai-discovery-posts";
 
 const posts = [
+  visibilityGuide,
+  websiteGuide,
   homeServiceLocalSeoCard,
   paidAdsLeadQualityCard,
   editBusinessProfileCard,

@@ -8,7 +8,9 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
-  { slug: "seo-local-search-visibility-home-service-businesses", dateISO: "2026-12-07" },
+  { slug: "measure-ai-search-hvac-plumbing", dateISO: "2026-12-14" },
+  { slug: "contractor-website-inquiries-estimates", dateISO: "2026-12-14" },
+  { slug: "seo-local-search-visibility-home-service-businesses", dateISO: "2026-12-07", modifiedDateISO: "2026-12-14" },
   { slug: "paid-advertising-lead-quality-home-services", dateISO: "2026-12-04" },
   { slug: "how-to-edit-chatgpt-business-profile", dateISO: "2026-11-13" },
   { slug: "how-to-claim-business-on-chatgpt", dateISO: "2026-11-12" },
@@ -34,7 +36,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
   { slug: "local-seo-for-plumbers", dateISO: "2025-09-15" },
   { slug: "best-plumbing-seo-keywords", dateISO: "2026-04-18" },
   { slug: "which-marketing-agency-specializes-in-contractors", dateISO: "2026-04-18" },
-  { slug: "fractional-cmo-vs-agency-vs-marketing-manager", dateISO: "2026-04-18", modifiedDateISO: "2026-11-25" },
+  { slug: "fractional-cmo-vs-agency-vs-marketing-manager", dateISO: "2026-04-18", modifiedDateISO: "2026-12-14" },
   { slug: "contractor-marketing-services-local-seo", dateISO: "2026-04-18" },
   { slug: "geoblocking-contractor-website", dateISO: "2026-04-18" },
   { slug: "gbp-suspension-reinstatement-playbook", dateISO: "2026-04-18" },
