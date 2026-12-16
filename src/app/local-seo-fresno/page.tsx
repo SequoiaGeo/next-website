@@ -3,9 +3,9 @@ import BookingCalendar from "@/components/BookingCalendar";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Local SEO Fresno CA | Sequoia GEO: Fresno-Based SEO Consultant",
+  title: "Local SEO in Fresno, CA for Home Services | Sequoia GEO",
   description:
-    "Fresno-based SEO consultant helping local businesses rank on Google and convert search traffic into paying customers. Real attribution, not just rankings. Free strategy call.",
+    "Review your Google Maps visibility, service pages and calls with Aaron Husak, who ran Balanced Comfort for 13 years. Book a 15-minute Fresno local SEO review.",
   alternates: {
     canonical: "https://www.sequoiageo.com/local-seo-fresno",
   },
@@ -125,27 +125,22 @@ export default function LocalSeoFresnoPage() {
               <span className="text-[#1A5C3A]">Brings In Customers</span>
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-gray-600">
-              Sequoia GEO is a Fresno-based SEO consultancy. We help local businesses rank higher
-              on Google, show up in the Map Pack, and turn search traffic into paying customers.
-              Founded by Aaron Husak, who built a Fresno company to 4x Inc 5000 and 130+ employees
-              using the same strategies we use for our clients.
+              If your crews need more AC replacements in Fresno, a full calendar of repair calls can hide the problem.
+              We check which services show up in Google Maps and which inquiries lead to estimates.
             </p>
-            <p className="mt-4 text-lg leading-relaxed text-gray-500">
-              Most SEO agencies send you a monthly PDF with rankings and traffic numbers.
-              We connect every search optimization decision to actual business outcomes: phone calls,
-              form submissions, and customers. If we cannot show you how our work is producing revenue,
-              we are not doing our job. Local SEO is one piece of what our{" "}
+            <p className="mt-4 text-lg leading-relaxed text-gray-600">
+              Aaron Husak spent 13 years running Balanced Comfort. Bring one service and one neighborhood
+              you want to reach. We&rsquo;ll identify the first thing to check together. Learn more about our{" "}
               <Link href="/seo-agency-fresno" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">
                 Fresno SEO agency
-              </Link>{" "}
-              does.
+              </Link>.
             </p>
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
-                href="/contact"
+                href="#book" data-analytics-source="fresno_hero_review"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
-                Get a Free SEO Assessment
+                Book a 15-Minute Review
                 <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
@@ -345,9 +340,8 @@ export default function LocalSeoFresnoPage() {
               Find Out Where You Stand in Fresno Search
             </h2>
             <p className="mt-4 text-lg text-[#C8EDD2]/80">
-              Book a free 15-minute strategy call. We will look at your current Google visibility,
-              identify the highest-leverage gaps, and tell you exactly what it would take to
-              outrank your top Fresno competitors.
+              Bring a search you care about, such as water heater replacement in Clovis.
+              We&rsquo;ll discuss what a homeowner sees and where the path to a call could break down.
             </p>
             <p className="mt-3 text-base text-[#C8EDD2]/60">
               No pitch deck. No obligation. Just a straight read on your situation from someone
@@ -355,10 +349,10 @@ export default function LocalSeoFresnoPage() {
             </p>
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
-                href="/contact"
-                className="inline-flex items-center justify-center rounded-lg bg-[#3A9E6A] px-8 py-4 text-base font-semibold text-white shadow-lg transition hover:bg-[#2d7a52]"
+                href="#book" data-analytics-source="fresno_footer_review"
+                className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#0D2318] shadow-lg transition hover:bg-[#C8EDD2]"
               >
-                Book a Free Strategy Call
+                Book a 15-Minute Review
                 <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
@@ -372,10 +366,10 @@ export default function LocalSeoFresnoPage() {
       </section>
 
       {/* Booking Calendar */}
-      <section className="bg-[#fafaf8] py-16">
+      <section id="book" className="scroll-mt-24 bg-[#fafaf8] py-10">
         <div className="mx-auto max-w-3xl px-6 lg:px-8">
           <div className="text-center mb-8">
-            <h2 className="text-2xl font-extrabold text-[#1a1a1a]">Schedule Your Free Fresno SEO Call</h2>
+            <h2 className="text-2xl font-extrabold text-[#1a1a1a]">Book Your Fresno SEO Review</h2>
             <p className="mt-2 text-gray-600">Pick a time that works for you. 15 minutes. No pitch deck.</p>
           </div>
           <BookingCalendar />

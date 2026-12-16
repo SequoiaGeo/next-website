@@ -30,7 +30,7 @@ export default function ContactPage() {
               </a>
             </div>
             <p className="mt-4 text-lg text-gray-600">
-              Discuss your marketing priorities and whether Sequoia can help. Planning an agent? Bring one task you want handled and the tools your team uses. Choose a time below to book your Marketing Baseline Review.
+              Bring one service you want to grow and a recent inquiry. Aaron will help you identify what to check first, from how the customer found you to what happened after the call.
             </p>
             <div className="mt-4 inline-flex items-center gap-2 text-sm text-gray-500">
               <svg className="h-4 w-4 text-[#3A9E6A]" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
@@ -77,7 +77,7 @@ export default function ContactPage() {
         <div className="mx-auto max-w-3xl px-6 lg:px-8">
           <div className="mb-6 text-center">
             <h2 className="text-2xl font-bold text-[#1a1a1a]">Choose a time for your call</h2>
-            <p className="mt-2 text-sm text-gray-600">The baseline review takes 15 minutes and is held directly with Aaron.</p>
+            <p className="mt-2 text-sm text-gray-600">Your 15-minute owner-to-owner review is with Aaron Husak. No account access is needed.</p>
           </div>
           <BookingCalendar />
         </div>

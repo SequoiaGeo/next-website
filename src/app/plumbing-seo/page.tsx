@@ -106,7 +106,7 @@ export default function PlumbingSeoPage() {
             </p>
             <div className="mt-8 flex flex-col items-center gap-4 sm:mt-10 sm:flex-row sm:justify-center">
               <Link
-                href="/contact#book"
+                href="/contact#book" data-analytics-source="plumbing_seo_hero_review"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
                 Book a 15-Minute Owner-to-Owner Review
@@ -506,11 +506,12 @@ export default function PlumbingSeoPage() {
           <div>
             <p className="text-sm font-bold uppercase tracking-wider text-[#1A5C3A] mb-1">Already have an agency, but need one problem verified?</p>
             <p className="text-base text-gray-700">
-              Use the baseline review to verify a tracking, search visibility, or conversion issue
-              before deciding what changes and who should own the work.
+              Bring one question about search visibility or missed bookings to the review.
+              If you need someone to coordinate your existing vendors, explore{" "}
+              <Link href="/fractional-cmo-for-plumbing-companies" className="font-semibold text-[#1A5C3A] underline">fractional CMO services for plumbing companies</Link>.
             </p>
           </div>
-          <Link href="/contact#book" className="shrink-0 inline-flex items-center gap-2 rounded-lg border border-[#1A5C3A] px-6 py-3 text-sm font-semibold text-[#1A5C3A] hover:bg-[#1A5C3A] hover:text-white transition-colors">
+          <Link href="/contact#book" data-analytics-source="plumbing_seo_review_review" className="shrink-0 inline-flex items-center gap-2 rounded-lg border border-[#1A5C3A] px-6 py-3 text-sm font-semibold text-[#1A5C3A] hover:bg-[#1A5C3A] hover:text-white transition-colors">
             Book a 15-Minute Owner-to-Owner Review
           </Link>
         </div>
@@ -528,7 +529,7 @@ export default function PlumbingSeoPage() {
             Aaron to verify the largest constraint before anything changes.
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-            <Link href="/contact#book" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">
+            <Link href="/contact#book" data-analytics-source="plumbing_seo_footer_review" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">
               Book a 15-Minute Owner-to-Owner Review
             </Link>
             <a href="tel:5595213122" className="text-base font-medium text-[#C8EDD2] hover:text-white transition-colors">(559) 521-3122</a>

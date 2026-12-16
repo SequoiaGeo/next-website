@@ -13,19 +13,19 @@ import SnapshotExample from "@/components/SnapshotExample";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
 
 export const metadata: Metadata = {
-  title: "Home Services Marketing & Fractional CMO | Sequoia GEO",
-  description: "Fractional CMO leadership for home-service companies, starting at $7,000 per month. Optional marketing execution starts at $4,500 separately. Work directly with Aaron Husak.",
+  title: "Home Services Marketing Agency | Sequoia GEO",
+  description: "Work with former HVAC owner Aaron Husak on local SEO, paid search and tracking calls through to booked jobs. Book a 15-minute owner-to-owner review.",
   alternates: { canonical: "https://www.sequoiageo.com/" },
   openGraph: {
     type: "website",
-    title: "Home Services Marketing & Fractional CMO | Sequoia GEO",
+    title: "Home Services Marketing Agency | Sequoia GEO",
     description: "Connect search, advertising, your website, and the booking handoff. Work directly with former home-service owner Aaron Husak.",
     url: "https://www.sequoiageo.com/",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Sequoia GEO home services marketing and fractional CMO leadership" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Home Services Marketing & Fractional CMO | Sequoia GEO",
+    title: "Home Services Marketing Agency | Sequoia GEO",
     description: "GEO, SEO, websites, and digital marketing for HVAC, plumbing, roofing, and other home-service businesses.",
   },
 };
@@ -51,18 +51,29 @@ export default function Home() {
     <div className="forest-home">
       <Hero />
       <HomepageTestimonials />
+      <nav aria-label="Marketing by specialty" className="flex flex-wrap justify-center gap-x-7 gap-y-1 bg-white px-6 py-4 text-base font-semibold text-[#1A5C3A]">
+        {[
+          ["HVAC marketing", "/hvac-marketing"],
+          ["HVAC SEO", "/hvac-seo"],
+          ["Plumbing SEO", "/plumbing-seo"],
+          ["Fresno local SEO", "/local-seo-fresno"],
+          ["Fractional CMO services", "/fractional-cmo"],
+        ].map(([label, href]) => (
+          <Link key={href} href={href} className="inline-flex min-h-11 items-center underline underline-offset-4">{label}</Link>
+        ))}
+      </nav>
       <section id="how-it-works" aria-labelledby="how-we-start-heading" className="scroll-mt-28 bg-[#0D2318] py-12 text-white sm:py-16">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
-          <h2 id="how-we-start-heading" className="text-3xl font-extrabold tracking-tight sm:text-4xl">Here&rsquo;s how we start.</h2>
+          <h2 id="how-we-start-heading" className="text-3xl font-extrabold tracking-tight sm:text-4xl">What happens in your first 15 minutes?</h2>
           <ol className="mt-8 grid gap-8 md:grid-cols-3">
             {[
-              ["1. Tell Aaron what needs to work better.", "Book a 15-minute conversation about your goals, current marketing, and what’s getting in the way. We’ll determine whether there’s a fit."],
-              ["2. Agree on the work and who owns it.", "Define the scope, responsibilities, fees, and measures of progress. Aaron can lead your existing providers, or you can add a separately scoped Sequoia execution team."],
-              ["3. Put the first priorities into motion.", "During the first 30 days of the engagement, establish the baseline and a 90-day plan with priorities, owners, and deadlines. Regular reviews keep decisions and work moving."],
+              ["1. Pick one service.", "Tell Aaron which jobs you want more of and where your crews have room. A slow install schedule can hide behind a busy service department."],
+              ["2. Walk through a recent inquiry.", "Where did the customer find you? Who answered? Did the customer schedule, decline or need a callback? No account access is required."],
+              ["3. Decide what to check first.", "Leave with one specific check for your team. For example, compare replacement inquiries with estimates actually scheduled before increasing ad spend."],
             ].map(([title, body]) => <li key={title}><h3 className="text-xl font-bold text-[#C8EDD2]">{title}</h3><p className="mt-3 text-base leading-relaxed text-gray-200">{body}</p></li>)}
           </ol>
           <div className="mt-8 flex flex-wrap items-center gap-4 sm:gap-6">
-            <Link href="/contact#book" className="forest-button">Book a conversation with Aaron <span aria-hidden="true">&#8599;</span></Link>
+            <Link href="/contact#book" data-analytics-source="home_steps_review" className="forest-button">Book a 15-Minute Review <span aria-hidden="true">&#8599;</span></Link>
             <a href="tel:5595213122" className="inline-flex min-h-11 items-center text-lg font-semibold text-white underline underline-offset-4">(559) 521-3122</a>
           </div>
         </div>
@@ -99,13 +110,13 @@ export default function Home() {
       <section id="services" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <p className="mb-4 text-base font-semibold text-[#1A5C3A]">Digital marketing for the trades</p>
-          <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">One direction for your marketing.</h2>
+          <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Where do you need help?</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             {[
-              ["Get found for the work you want", "I set the search priorities around your services and communities, then coordinate SEO, AI search and local profiles so customers can find and evaluate your business.", "/geo-agency"],
-              ["Turn interest into customer inquiries", "Your advertising, service pages and contact paths should work together. I direct the improvements that help interested homeowners understand your offer and reach your team.", "/websites"],
-              ["Know what your marketing produces", "I bring the numbers together, review inquiry quality and use the evidence to decide what to continue, change or stop. You have one person accountable for the plan and its performance.", "/fractional-cmo"],
-            ].map(([title, body, href]) => <article key={title} className="border-t border-[#0D2318]/20 pt-6"><h3 className="text-xl font-bold text-[#0D2318]">{title}</h3><p className="mt-3 leading-relaxed text-gray-700">{body}</p><Link href={href} className="mt-5 inline-flex min-h-11 items-center font-bold text-[#1A5C3A] underline">Explore {title.toLowerCase()}</Link></article>)}
+              ["Marketing assessment", "Request a review of what homeowners see when they search for you, visit your website and try to get in touch.", "/audit"],
+              ["Marketing services", "See how we scope SEO, website work and paid search around the jobs your crews want. Execution is priced separately from leadership.", "/ai-seo-pricing"],
+              ["Fractional CMO leadership", "Already have a marketing team or agency? Aaron can set priorities, review spending and hold the people doing the work accountable.", "/fractional-cmo"],
+            ].map(([title, body, href]) => <article key={title} className="border-t border-[#0D2318]/20 pt-6"><h3 className="text-xl font-bold text-[#0D2318]">{title}</h3><p className="mt-3 leading-relaxed text-gray-700">{body}</p><Link href={href} className="mt-5 inline-flex min-h-11 items-center font-bold text-[#1A5C3A] underline">{title} details</Link></article>)}
           </div>
         </div>
       </section>
@@ -152,7 +163,7 @@ export default function Home() {
           <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Let&rsquo;s put your marketing in focus.</h2>
           <p className="mt-5 text-lg leading-relaxed text-gray-600">Tell Aaron about your home-service business and the marketing challenge you want to solve. We will discuss the next step and whether Sequoia is the right fit.</p>
           <div className="mt-8 flex flex-col items-center justify-center gap-5 sm:flex-row">
-            <Link href="/contact#book" className={primaryButton}>Book a call</Link>
+            <Link href="/contact#book" data-analytics-source="home_footer_review" className={primaryButton}>Book a 15-Minute Review</Link>
             <Link href="/ai-search-assessment" className="inline-flex min-h-12 items-center font-bold text-[#1A5C3A] underline underline-offset-4">Get My Free AI Search Snapshot</Link>
           </div>
         </div>
