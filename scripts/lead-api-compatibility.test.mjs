@@ -372,6 +372,29 @@ test("assessment optional email choice survives email, webhook and direct CRM wi
   }
 });
 
+test("organic snapshot requests preserve the source and market in the CRM", async () => {
+  process.env.HIGHLEVEL_PRIVATE_INTEGRATION_TOKEN = "pit_direct_fixture";
+  process.env.HIGHLEVEL_LOCATION_ID = "location_direct_fixture";
+  deliveryMode = "direct_success";
+  try {
+    for (const source of ["homepage_top", "ai_search_assessment_page", "contact_form", "sequoia_knowledge_interface"]) {
+      const start = outboundCalls.length;
+      await postLegacyBody(["api", "contact"], { ...LEGACY_CASES[1].body, source, businessWebsite: "example.com?private=yes", snapshotTrade: "HVAC", snapshotServiceArea: "Fresno, CA" });
+      const note = outboundCalls.slice(start).find(c => c.url.endsWith("/notes") && c.init?.method === "POST");
+      const evidence = JSON.parse(note.init.body).body;
+      assert.ok(evidence.includes("form_source: " + source));
+      assert.ok(evidence.includes("snapshot_trade: HVAC"));
+      assert.ok(evidence.includes("snapshot_service_area: Fresno, CA"));
+      assert.ok(evidence.includes("assessment_website: https://example.com"));
+      assert.ok(!evidence.includes("private=yes"));
+    }
+  } finally {
+    delete process.env.HIGHLEVEL_PRIVATE_INTEGRATION_TOKEN;
+    delete process.env.HIGHLEVEL_LOCATION_ID;
+    deliveryMode = "success";
+  }
+});
+
 test("paid Snapshot qualification remains in direct CRM when notification delivery fails", async () => {
   process.env.HIGHLEVEL_PRIVATE_INTEGRATION_TOKEN = "pit_direct_fixture";
   process.env.HIGHLEVEL_LOCATION_ID = "location_direct_fixture";
