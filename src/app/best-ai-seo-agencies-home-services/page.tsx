@@ -6,13 +6,18 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 export const metadata: Metadata = {
   title: "AI SEO Agencies for Home Services | 2026 Guide",
   description:
-    "Compare six AI SEO and GEO agencies using public services, home-services fit, measurement approach, operating model, and buyer questions.",
+    "Compare ten AI SEO and GEO agencies using public services, home-services fit, measurement approach, operating model, and buyer questions.",
   alternates: {
     canonical: "https://www.sequoiageo.com/best-ai-seo-agencies-home-services",
   },
 };
 
 const agencies = [
+  {"name": "Hook Agency", "focus": "Local SEO and AI answer tracking", "publicFit": "Contractors comparing Maps visibility with monitored ChatGPT questions.", "verify": "Ask which questions are specific to your market and how calls are verified.", "source": "https://hookagency.com/general-marketing-lp/"},
+  {"name": "RYNO Strategic Solutions", "focus": "Search and planning for home services", "publicFit": "Teams planning local campaigns around particular job types and service areas.", "verify": "Request a market-level example showing which AI search changes the team delivers.", "source": "https://rynoss.com/blog/home-services-marketing-playbook-2027/"},
+  {"name": "CI Web Group", "focus": "HVAC websites and structured service information", "publicFit": "HVAC owners evaluating a website rebuild alongside search visibility.", "verify": "Ask which changes can be delivered on your existing site.", "source": "https://ciwebgroup.com/featured-customers/grayducttechnologies"},
+  {"name": "Scorpion", "focus": "Contractor SEO and AI search guidance", "publicFit": "Owners evaluating how traditional SEO supports AI search.", "verify": "Ask for a sample report separating AI citations from qualified calls.", "source": "https://www.scorpion.co/home-services/insights/blog/verticals/home-services/how-home-services-contractors-should-respond-to-/"},
+
   {
     name: "First Page Sage",
     focus: "Content-led SEO and GEO",
@@ -72,7 +77,7 @@ const faqs = [
   {
     question: "Is this a ranking of the best AI SEO agencies?",
     answer:
-      "No. It is a comparison of six providers with visible AI SEO or GEO positioning that a home service company may encounter. The list is not exhaustive, and no composite score is presented as objective truth.",
+      "No. It is a comparison of ten providers with visible AI SEO or GEO positioning that a home service company may encounter. The list is not exhaustive, and no composite score is presented as objective truth.",
   },
   {
     question: "Why is Sequoia GEO included on a page Sequoia publishes?",
@@ -109,7 +114,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
         <div className="mx-auto max-w-5xl px-6 text-center lg:px-8">
           <p className="section-overline mb-4 text-[#3A9E6A]">Independent Verification Encouraged</p>
           <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            AI SEO agencies for home services: six providers to compare
+            AI SEO agencies for home services: ten providers to compare
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-[#C8EDD2]/80">
             There is no universal best agency. The right choice depends on the business, market,
@@ -119,11 +124,28 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
           <p className="mx-auto mt-6 max-w-3xl rounded-xl border border-amber-300/25 bg-amber-300/10 p-4 text-sm leading-relaxed text-amber-100">
             Disclosure: Sequoia GEO publishes this page and is included in the comparison. No provider
             paid for inclusion. The providers are not assigned a universal score or rank. Public service
-            information was reviewed on August 30, 2026 and may change.
+            information for the original six was reviewed August 30, 2026. We added Hook, RYNO, CI Web Group and Scorpion on December 16 after checking their public materials. Confirm terms directly.
           </p>
         </div>
       </section>
 
+      <section className="mx-auto max-w-6xl px-5 py-12 text-[#0D2318]">
+        <h2 className="text-3xl font-bold">Compare the scope before asking for a quote</h2>
+        <p className="my-5">The first four appeared frequently in our <Link href="/research/chatgpt-home-service-agencies" className="underline">study of 60 ChatGPT answers</Link>. Frequency tells you who came up. It cannot tell you who will do good work for your company.</p>
+        <table className="w-full table-fixed text-left text-base [overflow-wrap:anywhere]">
+          <caption className="sr-only">Agency scope and questions for buyers</caption>
+          <thead className="bg-[#0D2318] text-white"><tr><th className="w-[35%] p-3">Provider</th><th className="p-3">Focus and buying question</th></tr></thead>
+          <tbody>{agencies.map(a=><tr key={a.name} className="border-b border-gray-300 align-top even:bg-white">
+            <th scope="row" className="p-3"><a className="underline underline-offset-4" href={a.source}>{a.name}</a></th>
+            <td className="p-3"><strong>{a.focus}</strong><p className="mt-1">{a.verify}</p></td>
+          </tr>)}</tbody>
+        </table>
+        <p className="mt-5">Ask for separate prices for monitoring, website changes, local SEO and ongoing management. <Link href="/ai-seo-pricing" className="underline">Compare Sequoia’s current scope and terms</Link> with each written quote.</p>
+        <div className="mt-8 grid gap-6 sm:grid-cols-2">
+          <article><h3 className="text-xl font-bold">Hiring for HVAC</h3><p className="my-3">Ask to see an emergency repair search and a planned replacement search in the same zip code. Which pages did the answers cite?</p><Link href="/ai-seo-for-hvac" className="underline">Review HVAC examples</Link></article>
+          <article><h3 className="text-xl font-bold">Hiring for plumbing</h3><p className="my-3">Ask how the agency verifies after-hours coverage and separates a drain call from a replacement estimate.</p><Link href="/geo-for-plumbers" className="underline">Review plumbing examples</Link></article>
+        </div>
+      </section>
       <section className="bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="max-w-3xl">

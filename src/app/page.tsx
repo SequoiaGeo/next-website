@@ -13,20 +13,20 @@ import SnapshotExample from "@/components/SnapshotExample";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
 
 export const metadata: Metadata = {
-  title: "Home Services Marketing Agency | Sequoia GEO",
-  description: "Work with former HVAC owner Aaron Husak on local SEO, paid search and tracking calls through to booked jobs. Book a 15-minute owner-to-owner review.",
+  title: "AI Search Marketing for HVAC and Plumbing | Sequoia GEO",
+  description: "See which contractors appear when homeowners ask AI who to call. Request a local AI search review from former HVAC owner Aaron Husak.",
   alternates: { canonical: "https://www.sequoiageo.com/" },
   openGraph: {
     type: "website",
-    title: "Home Services Marketing Agency | Sequoia GEO",
-    description: "Connect search, advertising, your website, and the booking handoff. Work directly with former home-service owner Aaron Husak.",
+    title: "AI Search Marketing for HVAC and Plumbing | Sequoia GEO",
+    description: "See which contractors appear when homeowners ask AI who to call. Request a local AI search review from former HVAC owner Aaron Husak.",
     url: "https://www.sequoiageo.com/",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Sequoia GEO home services marketing and fractional CMO leadership" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Home Services Marketing Agency | Sequoia GEO",
-    description: "GEO, SEO, websites, and digital marketing for HVAC, plumbing, roofing, and other home-service businesses.",
+    title: "AI Search Marketing for HVAC and Plumbing | Sequoia GEO",
+    description: "See who appears in AI search and how to improve local visibility for HVAC, plumbing and roofing companies.",
   },
 };
 
@@ -50,9 +50,21 @@ export default function Home() {
   return (
     <div className="forest-home">
       <Hero />
+      <section className="bg-[#0D2318] px-6 py-10 text-white">
+        <div className="mx-auto max-w-5xl">
+          <p className="text-sm font-bold uppercase tracking-widest text-[#C8EDD2]">Sequoia GEO research · December 2026</p>
+          <h2 className="my-3 text-2xl font-bold sm:text-3xl">Who gets named when contractors ask ChatGPT for an agency?</h2>
+          <p className="max-w-3xl text-lg">We checked 60 answers. One agency appeared in all 60, even though its website was cited in just nine. Our own name came up once.</p>
+          <Link className="mt-4 inline-block font-bold underline underline-offset-4" href="/research/chatgpt-home-service-agencies">See the questions, results and data</Link>
+        </div>
+      </section>
       <HomepageTestimonials />
       <nav aria-label="Marketing by specialty" className="flex flex-wrap justify-center gap-x-7 gap-y-1 bg-white px-6 py-4 text-base font-semibold text-[#1A5C3A]">
         {[
+          ["AI SEO for HVAC", "/ai-seo-for-hvac"],
+          ["AI SEO for plumbers", "/geo-for-plumbers"],
+          ["AI SEO for roofers", "/ai-seo-for-roofers"],
+          ["Compare AI search agencies", "/best-ai-seo-agencies-home-services"],
           ["HVAC marketing", "/hvac-marketing"],
           ["HVAC SEO", "/hvac-seo"],
           ["Plumbing SEO", "/plumbing-seo"],
@@ -64,7 +76,7 @@ export default function Home() {
       </nav>
       <section id="how-it-works" aria-labelledby="how-we-start-heading" className="scroll-mt-28 bg-[#0D2318] py-12 text-white sm:py-16">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
-          <h2 id="how-we-start-heading" className="text-3xl font-extrabold tracking-tight sm:text-4xl">What happens in your first 15 minutes?</h2>
+          <h2 id="how-we-start-heading" className="text-3xl font-extrabold tracking-tight sm:text-4xl">Prefer a 15-minute conversation?</h2>
           <ol className="mt-8 grid gap-8 md:grid-cols-3">
             {[
               ["1. Pick one service.", "Tell Aaron which jobs you want more of and where your crews have room. A slow install schedule can hide behind a busy service department."],

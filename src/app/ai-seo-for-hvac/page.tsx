@@ -86,7 +86,7 @@ export default function AiSeoForHvacPage() {
               AI SEO for HVAC companies
             </p>
             <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
-              Help AI search understand your HVAC company before it decides which sources to use
+              AI SEO for HVAC companies
             </h1>
             <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-600">
               Sequoia GEO establishes what is true, corrects public contradictions, strengthens useful
@@ -98,7 +98,7 @@ export default function AiSeoForHvacPage() {
                 href="/ai-search-assessment"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white transition hover:bg-[#0D2318]"
               >
-                Request an AI Search Visibility Review
+                Request a Free AI Search Snapshot
               </Link>
               <Link
                 href="/ai-search-methodology"
@@ -111,6 +111,19 @@ export default function AiSeoForHvacPage() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-4xl px-5 py-10 text-[#0D2318]">
+        <h2 className="text-3xl font-bold">How we check local HVAC recommendations</h2>
+        <p className="my-4">We add your city to questions like these and record which businesses and sources appear. These examples show the checks we make before drawing conclusions.</p>
+        <table className="w-full table-fixed text-left text-base">
+          <thead className="bg-[#0D2318] text-white"><tr><th className="p-3">Homeowner question</th><th className="p-3">What we verify</th></tr></thead>
+          <tbody>{[["Who can repair my AC today?", "Dispatch hours, repair coverage and the number customers reach."], ["Who installs heat pumps near me?", "Local installation examples, equipment experience and the estimate request page."]].map(([q,v])=><tr key={q} className="border-b border-gray-300 align-top"><th scope="row" className="p-3">{q}</th><td className="p-3">{v}</td></tr>)}</tbody>
+        </table>
+        <div className="mt-5 flex flex-wrap gap-5 font-semibold underline underline-offset-4">
+          <Link href="/best-ai-seo-agencies-home-services">Compare AI search agencies</Link>
+          <Link href="/ai-seo-pricing">Check the scope and pricing</Link>
+          <Link href="/research/chatgpt-home-service-agencies">Explore our ChatGPT study</Link>
+        </div>
+      </section>
       <TradeAiSearchNav currentHref="/ai-seo-for-hvac" />
 
       <section className="bg-white py-20 sm:py-24">

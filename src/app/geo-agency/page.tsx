@@ -110,7 +110,7 @@ export default function GeoAgencyPage() {
               AI SEO and AI search visibility
             </div>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
-              Evidence-first AI SEO for businesses that need to be understood before they can be recommended
+              AI search optimization for home service companies
             </h1>
             <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-600">
               Sequoia GEO helps local and home service businesses correct public contradictions,
