@@ -1,3 +1,4 @@
+import AgencyGuides from "@/components/AgencyGuides";
 import type { Metadata } from "next";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -208,6 +209,7 @@ export default function BestRoofingAgenciesPage() {
           ].map((link) => <Link key={link.href} href={link.href} className="rounded-xl border border-gray-200 bg-[#fafaf8] px-5 py-4 text-sm font-semibold text-[#1A5C3A] shadow-sm hover:border-[#3A9E6A]/40 hover:shadow-md transition">{link.label}</Link>)}</div>
         </div>
       </aside>
+      <AgencyGuides />
       <section className="bg-[#1A5C3A] py-16">
         <div className="mx-auto max-w-3xl px-6 text-center">
           <h2 className="font-serif text-2xl font-extrabold text-white sm:text-3xl">Discuss your roofing marketing priorities</h2>

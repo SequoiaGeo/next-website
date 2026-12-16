@@ -1,3 +1,4 @@
+import AgencyGuides from "@/components/AgencyGuides";
 import Link from "next/link";
 import type { Metadata } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -432,6 +433,7 @@ export default function BestHvacMarketingAgenciesPage() {
       </section>
 
       {/* CTA */}
+      <AgencyGuides />
       <section className="bg-[#1A5C3A] py-16">
         <div className="mx-auto max-w-3xl px-6 text-center">
           <h2 className="font-serif text-2xl font-extrabold text-white sm:text-3xl">
