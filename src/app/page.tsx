@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import MarketingLeadershipOffer from "@/components/MarketingLeadershipOffer";
 import Hero from "@/components/Hero";
 import HomepageTestimonials from "@/components/HomepageTestimonials";
 import SearchEverywhere from "@/components/SearchEverywhere";
 import HomepageCaseStudies from "@/components/HomepageCaseStudies";
 import InlineLeadForm from "@/components/InlineLeadForm";
 import OperatorStory from "@/components/OperatorStory";
-import MarketingAgents from "@/components/MarketingAgents";
 
 import SnapshotExample from "@/components/SnapshotExample";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
@@ -39,8 +37,8 @@ const snapshotItems = [
 const questions = [
   ["Who do you work with?", "We focus on home-service businesses, including HVAC, plumbing, roofing, and restoration companies. Aaron spent 13 years building and operating Balanced Comfort."],
   ["What is GEO?", "Generative engine optimization helps AI search tools understand and evaluate your business. We work on clear service information, consistent business details, supporting evidence, and technical access. The work focuses on making your business understandable and supported by evidence."],
-  ["Do you also handle SEO and other marketing?", "Yes. Fractional CMO leadership starts at $7,000 per month. Optional execution starts at $4,500 separately and can include SEO, GEO, Google Business Profile, websites and paid media. Your agreement defines channels, output and responsibilities. Ad spend and approved software are additional."],
-  ["How do we start?", "Book a 15-minute conversation about your marketing priorities, or request an emailed AI Search Snapshot. We review the evidence and agree on a scope before paid work begins."],
+  ["Do you also handle SEO and other marketing?", "Yes. Broader marketing execution starts at $4,500 per month and can include SEO, GEO, Google Business Profile, websites and paid media. Fractional CMO leadership is available separately from $7,000 per month. Your agreement defines channels, output and responsibilities. Ad spend and approved software are additional."],
+  ["How do we start?", "Request an emailed AI Search Snapshot or book a 15-minute conversation about your market. We review the evidence and agree on a scope before paid work begins."],
   ["Can you build AI agents for our team?", "AI agents support research, content, analysis and production within the agreed marketing program, with Aaron directing and reviewing the work. Workflows inside your own business are scoped separately with access and approvals defined before launch."],
 ];
 const primaryButton = "forest-button";
@@ -117,25 +115,23 @@ export default function Home() {
         </div>
       </section>
       <div id="inquiry" className="scroll-mt-20">
-        <InlineLeadForm source="homepage_top" heading="Tell Aaron what needs to work better" subtext="Share your business and contact details. Aaron will follow up to discuss your marketing priorities. Prefer to choose a time now? Use the call booking link above." buttonText="Request a Conversation" collectCompany />
+        <InlineLeadForm source="homepage_top" heading="Ask Aaron about AI search in your market" subtext="Tell us which business to review. Aaron will follow up about the services and cities you want to be known for." buttonText="Request a Conversation" collectCompany />
       </div>
       <section id="services" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
-          <p className="mb-4 text-base font-semibold text-[#1A5C3A]">Digital marketing for the trades</p>
-          <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Where do you need help?</h2>
+          <p className="mb-4 text-base font-semibold text-[#1A5C3A]">Home service companies</p>
+          <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">What would you like to check first?</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             {[
-              ["Marketing assessment", "Request a review of what homeowners see when they search for you, visit your website and try to get in touch.", "/audit"],
-              ["Marketing services", "See how we scope SEO, website work and paid search around the jobs your crews want. Execution is priced separately from leadership.", "/ai-seo-pricing"],
-              ["Fractional CMO leadership", "Already have a marketing team or agency? Aaron can set priorities, review spending and hold the people doing the work accountable.", "/fractional-cmo"],
+              ["AI search assessment", "See who appears in local answers and which details may be missing or wrong.", "/ai-search-assessment"],
+              ["AI search services", "See how we check your website, business listings and the sources behind local answers.", "/geo-agency"],
+              ["Agencies and pricing", "Compare providers and the questions to ask about their work before signing.", "/best-ai-seo-agencies-home-services"],
             ].map(([title, body, href]) => <article key={title} className="border-t border-[#0D2318]/20 pt-6"><h3 className="text-xl font-bold text-[#0D2318]">{title}</h3><p className="mt-3 leading-relaxed text-gray-700">{body}</p><Link href={href} className="mt-5 inline-flex min-h-11 items-center font-bold text-[#1A5C3A] underline">{title} details</Link></article>)}
           </div>
         </div>
       </section>
 
-      <MarketingLeadershipOffer />
       <OperatorStory />
-      <MarketingAgents />
       <section id="snapshot" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <p className="mb-4 text-base font-semibold text-[#1A5C3A]">Free AI Search Snapshot</p>
@@ -172,8 +168,8 @@ export default function Home() {
       </section>
       <section id="contact" className="bg-white py-16 text-center sm:py-20">
         <div className="mx-auto max-w-3xl px-6 lg:px-8">
-          <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Let&rsquo;s put your marketing in focus.</h2>
-          <p className="mt-5 text-lg leading-relaxed text-gray-600">Tell Aaron about your home-service business and the marketing challenge you want to solve. We will discuss the next step and whether Sequoia is the right fit.</p>
+          <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Which jobs do you want homeowners to find you for?</h2>
+          <p className="mt-5 text-lg leading-relaxed text-gray-600">Choose one service and one city. Talk it through with Aaron or request a snapshot by email.</p>
           <div className="mt-8 flex flex-col items-center justify-center gap-5 sm:flex-row">
             <Link href="/contact#book" data-analytics-source="home_footer_review" className={primaryButton}>Book a 15-Minute Review</Link>
             <Link href="/ai-search-assessment" className="inline-flex min-h-12 items-center font-bold text-[#1A5C3A] underline underline-offset-4">Get My Free AI Search Snapshot</Link>

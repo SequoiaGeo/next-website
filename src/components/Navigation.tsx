@@ -8,14 +8,11 @@ import { trackCallIntent, trackCtaIntent } from "@/lib/analytics";
 
 const serviceLinks = [
   {
-    group: "GEO and Home Services Marketing",
+    group: "AI Search for Home Services",
     items: [
-      { label: "Podcast & Video Content", href: "/podcast-production" },
       { label: "AI SEO / Search Visibility", href: "/geo-agency" },
       { label: "AI Search Assessment", href: "/ai-search-assessment" },
-      { label: "Auto Detailing Marketing", href: "/auto-detailing-marketing" },
       { label: "AI SEO by Market", href: "/geo-agency#markets" },
-      { label: "AI Marketing Agents", href: "/marketing-agents" },
     ],
   },
   {
@@ -31,15 +28,12 @@ const serviceLinks = [
 
 const resourceLinks = [
   {
-    group: "Company and supporting services",
+    group: "Company and services",
     items: [
+      { label: "ChatGPT Agency Study", href: "/research/chatgpt-home-service-agencies" },
       { label: "How We Measure", href: "/ai-search-methodology" },
-      { label: "Fractional CMO Directory", href: "/resources/fractional-cmos-home-services" },
       { label: "Blog", href: "/blog" },
       { label: "Media and workshops", href: "/media" },
-      { label: "Website Design", href: "/websites" },
-      { label: "LSA Management", href: "/lsa-management" },
-      { label: "AI Automation", href: "/ai-automation" },
       { label: "Fractional CMO Leadership", href: "/fractional-cmo" },
     ],
   },
@@ -50,13 +44,6 @@ const resourceLinks = [
       { label: "Sequoia Proof System", href: "/proof-system" },
       { label: "AI and Client Data Policy", href: "/ai-and-client-data-policy" },
       { label: "AI SEO Agency Comparison", href: "/best-ai-seo-agencies-home-services" },
-    ],
-  },
-  {
-    group: "Tools",
-    items: [
-      { label: "Sales Training Tool", href: "/sales-training" },
-      { label: "GitHub Tools for Home Services", href: "/github-repos-home-service-businesses" },
     ],
   },
 ];
@@ -148,7 +135,7 @@ export default function Navigation() {
               aria-expanded={servicesOpen}
               aria-haspopup="true"
             >
-              Services
+              AI Search
               <svg
                 className={`h-3.5 w-3.5 transition-transform duration-200 ${servicesOpen ? "rotate-180" : ""}`}
                 fill="none"
@@ -194,7 +181,7 @@ export default function Navigation() {
             href="/ai-seo-pricing"
             className="text-sm font-medium whitespace-nowrap text-gray-700 hover:text-[#1A5C3A] transition-colors"
           >
-            Services &amp; Pricing
+            Pricing
           </Link>
 
           <Link
@@ -281,11 +268,11 @@ export default function Navigation() {
             (559) 521-3122
           </a>
           <Link
-            href="/contact#book"
-            onClick={() => trackCtaIntent("header_desktop", "schedule")}
+            href="/ai-search-assessment"
+            onClick={() => trackCtaIntent("header_desktop", "intake")}
             className="forest-button forest-nav-button"
           >
-            Book Now
+            Free AI Snapshot
           </Link>
         </div>
 
@@ -321,7 +308,7 @@ export default function Navigation() {
             aria-expanded={mobileServicesOpen}
             className="flex items-center justify-between text-lg font-medium text-gray-800 hover:text-[#1A5C3A] py-3 border-b border-gray-100 transition-colors w-full text-left"
           >
-            Services
+            AI Search
             <svg
               className={`h-4 w-4 transition-transform duration-200 ${mobileServicesOpen ? "rotate-180" : ""}`}
               fill="none"
@@ -366,7 +353,7 @@ export default function Navigation() {
             onClick={() => setMobileOpen(false)}
             className="text-lg font-medium text-gray-800 hover:text-[#1A5C3A] py-3 border-b border-gray-100 transition-colors"
           >
-            Services &amp; Pricing
+            Pricing
           </Link>
 
           <Link
@@ -447,14 +434,14 @@ export default function Navigation() {
               (559) 521-3122
             </a>
             <Link
-              href="/contact#book"
+              href="/ai-search-assessment"
               onClick={() => {
                 setMobileOpen(false);
-                trackCtaIntent("header_mobile", "schedule");
+                trackCtaIntent("header_mobile", "intake");
               }}
               className="forest-button w-full"
             >
-              Book Now
+              Free AI Snapshot
             </Link>
           </div>
         </div>

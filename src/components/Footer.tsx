@@ -2,6 +2,12 @@ import Link from "next/link";
 import Image from "next/image";
 
 const services = [
+  { label: "AI SEO / Search Visibility", href: "/geo-agency" },
+  { label: "AI Search Assessment", href: "/ai-search-assessment" },
+  { label: "AI SEO for HVAC", href: "/ai-seo-for-hvac" },
+  { label: "AI SEO for Plumbers", href: "/geo-for-plumbers" },
+  { label: "AI SEO for Roofers", href: "/ai-seo-for-roofers" },
+  { label: "AI SEO for Restoration", href: "/geo-for-restoration" },
   { label: "Podcast & Video Content", href: "/podcast-production" },
   { label: "ChatGPT Ads", href: "/chatgpt-ads" },
   { label: "HVAC SEO", href: "/hvac-seo" },
@@ -11,12 +17,6 @@ const services = [
   { label: "LSA Management", href: "/lsa-management" },
   { label: "Fractional CMO Leadership", href: "/fractional-cmo" },
   { label: "AI Automation", href: "/ai-automation" },
-  { label: "AI SEO / Search Visibility", href: "/geo-agency" },
-  { label: "AI Search Assessment", href: "/ai-search-assessment" },
-  { label: "AI SEO for HVAC", href: "/ai-seo-for-hvac" },
-  { label: "AI SEO for Plumbers", href: "/geo-for-plumbers" },
-  { label: "AI SEO for Roofers", href: "/ai-seo-for-roofers" },
-  { label: "AI SEO for Restoration", href: "/geo-for-restoration" },
   { label: "Fresno SEO Agency", href: "/seo-agency-fresno" },
   { label: "AI Marketing Agents", href: "/marketing-agents" },
 ];
@@ -28,7 +28,7 @@ const resources = [
   { label: "Ask Sequoia", href: "/ask-sequoia" },
   { label: "Free LSA Guide", href: "/lsa-guide" },
   { label: "AI SEO Guide", href: "/ai-website-seo-guide" },
-  { label: "Leadership & Execution Pricing", href: "/ai-seo-pricing" },
+  { label: "Search and Marketing Pricing", href: "/ai-seo-pricing" },
   { label: "Sequoia Proof System", href: "/proof-system" },
   { label: "AI Search Measurement Method", href: "/ai-search-methodology" },
   { label: "AI and Client Data Policy", href: "/ai-and-client-data-policy" },
@@ -79,7 +79,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-pale-green/80 text-sm leading-relaxed max-w-md mb-4">
-              One accountable marketing leader for home-service businesses. Strategy, search, advertising and your website, with AI agents and specialists supporting execution under Aaron&rsquo;s direction.
+              AI search for home service companies. Aaron Husak helps contractors see who gets recommended locally and improve the information homeowners find.
               Founded by Aaron Husak, whose home-services career began in 2006 and includes 13 years operating Balanced Comfort.
             </p>
             <p className="text-pale-green/60 text-xs leading-relaxed max-w-md mb-6">

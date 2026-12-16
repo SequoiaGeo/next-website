@@ -8,8 +8,8 @@ import FractionalCmoTradeLinks from "@/components/FractionalCmoTradeLinks";
 import { offerFaqs } from "@/lib/marketing-offer";
 
 const PAGE_URL = "https://www.sequoiageo.com/ai-seo-pricing";
-const TITLE = "Fractional CMO Pricing for Home Services: $7,000/Month | Sequoia GEO";
-const DESCRIPTION = "How much does a fractional CMO cost? Leadership for $5M to $20M home service companies starts at $7,000/month. AI SEO and GEO execution starts at $4,500.";
+const TITLE = "AI Search and Marketing Pricing for Home Services | Sequoia GEO";
+const DESCRIPTION = "Start with a free AI Search Snapshot. Compare ongoing marketing execution and optional fractional CMO leadership, initial terms and pricing.";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -20,30 +20,13 @@ export const metadata: Metadata = {
         locale: "en_US",
         url: PAGE_URL,
         siteName: "Sequoia GEO",
-        title: "Fractional CMO Pricing for Home Service Companies | Sequoia GEO",
+        title: TITLE,
         description: DESCRIPTION,
         images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Sequoia GEO fractional CMO and AI SEO pricing" }],
     },
 };
 
 const plans = [
-    {
-        name: "Fractional CMO leadership",
-        price: "$7,000",
-        cadence: "per month, starting",
-        term: "Six-month initial term, then month to month",
-        summary: "Aaron Husak leads your marketing function: priorities, positioning, budget recommendations, agencies and team, measurement, and AI search visibility strategy.",
-        includes: [
-            "Local AI Visibility Index when relevant to your plan",
-            "Rolling 90-day plan with owners and deadlines",
-            "AI search visibility strategy across ChatGPT, Google AI Overviews and Perplexity",
-            "Direction and review of your agencies, coordinator and providers",
-            "Weekly decision meetings and a monthly performance review",
-        ],
-        cta: "Discuss fractional CMO leadership",
-        href: "/contact#book",
-        featured: true,
-    },
     {
         name: "AI SEO and GEO execution",
         price: "$4,500",
@@ -58,6 +41,23 @@ const plans = [
             "Available on its own or under Sequoia leadership",
         ],
         cta: "Discuss AI SEO and GEO execution",
+        href: "/contact#book",
+        featured: true,
+    },
+    {
+        name: "Fractional CMO leadership",
+        price: "$7,000",
+        cadence: "per month, starting",
+        term: "Six-month initial term, then month to month",
+        summary: "Aaron Husak leads your marketing function: priorities, positioning, budget recommendations, agencies and team, measurement, and AI search visibility strategy.",
+        includes: [
+            "Local AI Visibility Index when relevant to your plan",
+            "Rolling 90-day plan with owners and deadlines",
+            "AI search visibility strategy across ChatGPT, Google AI Overviews and Perplexity",
+            "Direction and review of your agencies, coordinator and providers",
+            "Weekly decision meetings and a monthly performance review",
+        ],
+        cta: "Discuss fractional CMO leadership",
         href: "/contact#book",
         featured: false,
     },
@@ -140,21 +140,22 @@ const offerCatalogJsonLd = {
 
 export default function PricingPage() {
     return <>
- <BreadcrumbJsonLd items={[{ name: "Home", url: "https://www.sequoiageo.com/" }, { name: "Fractional CMO Pricing", url: PAGE_URL }]}/>
+ <BreadcrumbJsonLd items={[{ name: "Home", url: "https://www.sequoiageo.com/" }, { name: "Search and marketing pricing", url: PAGE_URL }]}/>
  <FaqJsonLd faqs={faqs}/>
  <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(offerCatalogJsonLd) }}/>
 
  <section className="bg-[#0D2318] py-20 text-white sm:py-24"><div className="mx-auto max-w-4xl px-6 lg:px-8">
-  <p className="font-semibold text-[#C8EDD2]">Fractional CMO pricing</p>
-  <h1 className="mt-4 text-4xl font-extrabold sm:text-5xl">Fractional CMO pricing for home service companies</h1>
-  <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]">Fractional CMO leadership starts at <strong className="text-white">$7,000 per month</strong>, with a Satisfaction Guarantee. Keep the agency you trust. Aaron leads the plan and coordinates your providers with your operations team. It is built for independent HVAC, plumbing, roofing and other home service companies doing $5 million to $20 million. Add AI SEO and GEO execution from $4,500 per month, or engage both from $11,500.</p>
-  <div className="mt-8 flex flex-wrap gap-4"><Link href="/contact#book" className="inline-flex min-h-12 items-center rounded-lg bg-white px-7 py-3 font-bold text-[#0D2318]">Discuss your plan with Aaron</Link><Link href="#pricing-plans" className="inline-flex min-h-12 items-center rounded-lg border border-white/40 px-7 py-3 font-bold text-white">Compare the options</Link></div>
+  <p className="font-semibold text-[#C8EDD2]">Home service companies</p>
+  <h1 className="mt-4 text-4xl font-extrabold sm:text-5xl">AI search and marketing pricing</h1>
+  <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]">Start with a <strong className="text-white">free AI Search Snapshot</strong> for your business. See where you appear, which sources show up and what to check first. You can use it with your current team.</p>
+  <p className="mt-5 text-lg text-white">Ongoing marketing execution starts at $4,500 per month. Fractional CMO leadership starts at $7,000 per month with a Satisfaction Guarantee. Both together start at $11,500 per month. Ad spend and approved software are additional.</p>
+  <div className="mt-8 flex flex-wrap gap-4"><Link href="/ai-search-assessment" className="inline-flex min-h-12 items-center rounded-lg bg-white px-7 py-3 font-bold text-[#0D2318]">Request my free snapshot</Link><Link href="#pricing-plans" className="inline-flex min-h-12 items-center rounded-lg border border-white/40 px-7 py-3 font-bold text-white">Compare the options</Link></div>
  </div></section>
 
  <section id="pricing-plans" aria-labelledby="pricing-plans-heading" className="bg-[#fafaf8] py-16 sm:py-20"><div className="mx-auto max-w-6xl px-6 lg:px-8">
   <p className="section-overline mb-4">Leadership first. Execution when you need it.</p>
-  <h2 id="pricing-plans-heading" className="max-w-3xl text-3xl font-extrabold tracking-tight text-[#0D2318] sm:text-4xl">What a fractional CMO costs at Sequoia GEO</h2>
-  <p className="mt-5 max-w-3xl text-lg leading-relaxed text-gray-700">Start with the leadership your business needs. Keep your existing team and providers, or add a defined Sequoia execution scope to carry out the plan. Optional marketing execution is priced separately and can also be engaged on its own.</p>
+  <h2 id="pricing-plans-heading" className="max-w-3xl text-3xl font-extrabold tracking-tight text-[#0D2318] sm:text-4xl">Compare ongoing services</h2>
+  <p className="mt-5 max-w-3xl text-lg leading-relaxed text-gray-700">Choose hands-on work, direction for your existing marketing team or both. Each service is available separately.</p>
   <div className="mt-9 grid gap-6 lg:grid-cols-3">
    {plans.map((plan) => <article key={plan.name} className={plan.featured ? "flex flex-col rounded-2xl bg-[#0D2318] p-7 text-white sm:p-8" : "flex flex-col rounded-2xl border border-[#0D2318]/20 bg-white p-7 sm:p-8"}>
     {plan.featured && <p className="mb-3 w-fit rounded-full bg-[#C8EDD2] px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#0D2318]">Primary engagement</p>}
