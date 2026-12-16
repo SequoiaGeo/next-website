@@ -125,7 +125,8 @@ test("proof system is visible from public discovery surfaces", () => {
   const footer = read("src/components/Footer.tsx");
   assert.doesNotMatch(footer, /2020 to 2023|CA Licensed Contractor/);
   assert.match(footer, /2021 to 2024/);
-  assert.match(footer, /Former California contractor qualifier/);
+  assert.match(footer, /13 years operating Balanced Comfort/);
+  assert.doesNotMatch(footer, /currently licensed|active contractor license/i);
 });
 
 test("AI search methodology names the proof system as its parent standard", () => {

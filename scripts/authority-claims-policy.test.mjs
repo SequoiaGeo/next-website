@@ -147,11 +147,21 @@ test("published Sequoia starting prices stay aligned", () => {
   const process = read("src/app/how-it-works/page.tsx");
   const websites = read("src/app/web-design-fresno/page.tsx");
 
-  assert.match(pricing, /Search Foundation starts at \$2,500/i);
-  assert.match(pricing, /Fractional Marketing Lead starts at \$5,000/i);
-  assert.match(pricing, /Complex Leadership starts at \$6,500/i);
-  assert.match(pricing, /Custom website projects start at \$7,500/i);
-  assert.match(process, /Engagements start at \$2,500 per month/i);
+  // Keep the displayed plans, structured offers and process page in sync.
+  for (const [name, price, term] of [
+    ["Fractional CMO leadership", 7000, "Six-month initial term, then month to month"],
+    ["AI SEO and GEO execution", 4500, "90-day initial term, then month to month"],
+    ["Leadership and execution", 11500, "Each part keeps its own initial term"],
+  ]) {
+    const card = pricing.split('name: "' + name + '",')[1]?.split("includes:")[0];
+    assert.ok(card?.includes('price: "$' + price.toLocaleString("en-US") + '"'), name);
+    assert.ok(card.includes('term: "' + term + '"'), term);
+    const label = price === 11500 ? "Fractional CMO leadership and execution" : name;
+    assert.ok(pricing.includes('{ name: "' + label + '", price: ' + price + ' }'), name + " structured price");
+  }
+  assert.match(process, /Fractional CMO leadership starts at \$7,000 per month/i);
+  assert.match(process, /Optional marketing execution starts at \$4,500 per month separately/i);
+  assert.match(process, /Leadership has a six-month initial term and execution a 90-day initial term/i);
   assert.match(websites, /Website Foundation starts at \$2,500/i);
   assert.match(websites, /Custom website projects start at \$7,500/i);
 });
