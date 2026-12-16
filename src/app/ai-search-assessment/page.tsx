@@ -96,7 +96,7 @@ export default function AiSearchAssessmentPage() {
           <div>
             <p className="section-overline mb-4 text-[#3A9E6A]">Free AI Search Snapshot</p>
             <h1 className="font-serif text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl">
-              See what AI search can actually verify about your business.
+              Who does AI recommend in your service area?
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#C8EDD2]/80">
               We document where your business appears, how consistently it appears, which sources
@@ -135,6 +135,10 @@ export default function AiSearchAssessmentPage() {
           </div>
 
           <div className="[&>section]:bg-transparent [&>section]:py-0 [&>section>div]:max-w-none [&>section>div]:px-0">
+            <details className="mb-5 rounded-xl bg-white p-4 text-[#0D2318]">
+              <summary className="cursor-pointer font-bold">Preview the assessment before you request it</summary>
+              <SnapshotExample />
+            </details>
             <InlineLeadForm
               source="ai_search_assessment_page"
               heading="Request your AI Search Snapshot"
@@ -149,7 +153,7 @@ export default function AiSearchAssessmentPage() {
       </section>
 
       <AiSearchTrustPanel />
-      <section aria-label="Assessment sample" className="mx-auto max-w-3xl px-6 pb-16"><SnapshotExample /></section>
+
 
       <section className="bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">

@@ -5,7 +5,7 @@ import { cities } from "./city-data";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "HVAC Marketing Led by a Home Services Owner | Sequoia GEO",
+  title: "HVAC Marketing Agency Led by a Former Owner | Sequoia GEO",
   description:
     "HVAC marketing with an owner's perspective. Connect local SEO, ads, inquiry handling, and jobs booked. Book a 15-minute review with Aaron Husak.",
   alternates: {
@@ -27,8 +27,8 @@ export default function HvacMarketingIndexPage() {
         <div className="mx-auto max-w-4xl px-6 lg:px-8 text-center">
           <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-[#C8EDD2]">HVAC Marketing, Owner to Owner</p>
           <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl leading-tight">
-            HVAC Marketing Connected to{" "}
-            <span className="text-[#C8EDD2]">Calls and Jobs Booked</span>
+            HVAC Marketing Agency{" "}
+            <span className="text-[#C8EDD2]">Led by a Former HVAC Owner</span>
           </h1>
           <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]/80 max-w-2xl mx-auto">
             Your marketing should fit the services you want to sell and the work your crews can deliver. We connect local SEO, Google Business Profile, paid search, and inquiry handling so you can see what brings qualified calls and what becomes booked work.
@@ -37,7 +37,7 @@ export default function HvacMarketingIndexPage() {
             Aaron Husak spent 13 years building and running Balanced Comfort, growing a team to 130+ employees with four consecutive Inc. 5000 appearances. That operating experience shapes the priorities we set with you.
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-            <Link href="/contact#book" className="inline-flex min-h-12 items-center justify-center rounded-lg bg-white px-6 py-4 text-base font-semibold text-[#0D2318] hover:bg-[#C8EDD2]">
+            <Link href="/contact#book" data-analytics-source="hvac_agency_hero_review" className="inline-flex min-h-12 items-center justify-center rounded-lg bg-white px-6 py-4 text-base font-semibold text-[#0D2318] hover:bg-[#C8EDD2]">
               Book a 15-Minute Owner-to-Owner Review
             </Link>
             <a href="tel:5595213122" className="inline-flex min-h-12 items-center text-base font-semibold text-white underline underline-offset-4">Call Aaron</a>
@@ -46,6 +46,24 @@ export default function HvacMarketingIndexPage() {
             Discuss your search visibility, how inquiries are handled, and the priorities worth investigating next. No account access needed for the first conversation.
           </p>
           <Link href="/case-studies/balanced-comfort" className="mt-5 inline-flex min-h-11 items-center text-base text-white underline underline-offset-4">Read Aaron&apos;s operating background</Link>
+        </div>
+      </section>
+
+      <section className="bg-[#fafaf8] px-6 py-12">
+        <div className="mx-auto max-w-3xl">
+          <h2 className="text-3xl font-bold text-[#0D2318]">Your phones are busy. Why is the install calendar empty?</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-700">
+            Start with last week&rsquo;s calls. Separate tune-ups and existing customer questions from new replacement inquiries.
+            For each replacement inquiry, look for an estimate appointment or a callback on the schedule.
+            If those inquiries are sitting unanswered, assign the callbacks first.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-gray-700">
+            If few homeowners are finding your replacement services, review your{" "}
+            <Link href="/hvac-seo" className="font-semibold text-[#1A5C3A] underline">HVAC SEO and service pages</Link>.
+            If several vendors are involved and no one owns follow-up, see how{" "}
+            <Link href="/fractional-cmo-for-hvac-companies" className="font-semibold text-[#1A5C3A] underline">fractional CMO leadership for HVAC companies</Link>{" "}
+            works with your existing team.
+          </p>
         </div>
       </section>
 
@@ -269,7 +287,7 @@ export default function HvacMarketingIndexPage() {
           </p>
           <div className="mt-8">
             <Link
-              href="/contact#book"
+              href="/contact#book" data-analytics-source="hvac_agency_footer_review"
               className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
             >
               Book a 15-Minute Owner-to-Owner Review

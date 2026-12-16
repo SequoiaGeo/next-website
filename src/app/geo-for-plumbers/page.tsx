@@ -123,7 +123,7 @@ export default function GeoForPlumbersPage() {
                 href="/ai-search-assessment"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
-                Request an AI Search Visibility Review
+                Request a Free AI Search Snapshot
                 <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
@@ -177,6 +177,19 @@ export default function GeoForPlumbersPage() {
       </section>
 
       {/* What GEO for plumbers covers */}
+      <section className="mx-auto max-w-4xl px-5 py-10 text-[#0D2318]">
+        <h2 className="text-3xl font-bold">How we check local plumbing recommendations</h2>
+        <p className="my-4">We add your city to questions like these and record which businesses and sources appear. These examples show the checks we make before drawing conclusions.</p>
+        <table className="w-full table-fixed text-left text-base">
+          <thead className="bg-[#0D2318] text-white"><tr><th className="p-3">Homeowner question</th><th className="p-3">What we verify</th></tr></thead>
+          <tbody>{[["Who can stop a leak tonight?", "Emergency coverage, service radius and the after-hours phone route."], ["Who replaces gas water heaters nearby?", "Installation scope, local project examples and estimate availability."]].map(([q,v])=><tr key={q} className="border-b border-gray-300 align-top"><th scope="row" className="p-3">{q}</th><td className="p-3">{v}</td></tr>)}</tbody>
+        </table>
+        <div className="mt-5 flex flex-wrap gap-5 font-semibold underline underline-offset-4">
+          <Link href="/best-ai-seo-agencies-home-services">Compare AI search agencies</Link>
+          <Link href="/ai-seo-pricing">Check the scope and pricing</Link>
+          <Link href="/case-studies/kabam-plumbing">Read the KABAM case study</Link>
+        </div>
+      </section>
       <TradeAiSearchNav currentHref="/geo-for-plumbers" />
       <section className="bg-white py-20">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">

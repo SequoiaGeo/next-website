@@ -86,7 +86,7 @@ export default function AiSeoForRoofersPage() {
               AI SEO for roofing companies
             </p>
             <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
-              Make your roofing services, markets, credentials, and proof easier to verify in AI search
+              AI SEO for roofing companies
             </h1>
             <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-600">
               Sequoia GEO establishes what is true, corrects conflicting public information, strengthens
@@ -95,7 +95,7 @@ export default function AiSeoForRoofersPage() {
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Link href="/ai-search-assessment" className="rounded-lg bg-[#1A5C3A] px-8 py-4 font-semibold text-white hover:bg-[#0D2318]">
-                Request an AI Search Visibility Review
+                Request a Free AI Search Snapshot
               </Link>
               <Link
                 href="/ai-search-methodology"
@@ -108,6 +108,19 @@ export default function AiSeoForRoofersPage() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-4xl px-5 py-10 text-[#0D2318]">
+        <h2 className="text-3xl font-bold">How we check local roofing recommendations</h2>
+        <p className="my-4">We add your city to questions like these and record which businesses and sources appear. These examples show the checks we make before drawing conclusions.</p>
+        <table className="w-full table-fixed text-left text-base">
+          <thead className="bg-[#0D2318] text-white"><tr><th className="p-3">Homeowner question</th><th className="p-3">What we verify</th></tr></thead>
+          <tbody>{[["Who can tarp a leaking roof after a storm?", "Verified emergency availability and actual response area."], ["Which roofer installs tile roofs here?", "Material-specific projects, licensing records and estimate options."]].map(([q,v])=><tr key={q} className="border-b border-gray-300 align-top"><th scope="row" className="p-3">{q}</th><td className="p-3">{v}</td></tr>)}</tbody>
+        </table>
+        <div className="mt-5 flex flex-wrap gap-5 font-semibold underline underline-offset-4">
+          <Link href="/best-ai-seo-agencies-home-services">Compare AI search agencies</Link>
+          <Link href="/ai-seo-pricing">Check the scope and pricing</Link>
+          <Link href="/research/chatgpt-home-service-agencies">Explore our ChatGPT study</Link>
+        </div>
+      </section>
       <TradeAiSearchNav currentHref="/ai-seo-for-roofers" />
 
       <section className="bg-white py-20 sm:py-24">

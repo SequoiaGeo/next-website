@@ -7,7 +7,7 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
-  title: "HVAC SEO & Marketing That Books Jobs | Sequoia GEO",
+  title: "HVAC SEO Services for Repair and Installation | Sequoia GEO",
   description:
     "HVAC SEO from an operator who ran a home services company for 13 years and grew it to 130+ employees. Rankings tied to qualified calls and jobs booked.",
   alternates: {
@@ -98,10 +98,10 @@ export default function HvacSeoPage() {
             </p>
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
-                href="/contact#book"
+                href="/contact#book" data-analytics-source="hvac_seo_hero_review"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
-                Choose a Time With Aaron
+                Book a 15-Minute Review
                 <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
@@ -146,10 +146,12 @@ export default function HvacSeoPage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
-              What an Agency Misses. What I See.
+              Which HVAC jobs do you need to fill?
             </h2>
             <p className="mt-4 text-lg text-[#C8EDD2]/80">
-              Most HVAC marketing agencies report on impressions and clicks. Here&rsquo;s what matters to an HVAC business owner.
+              A repair call and a replacement estimate fill different schedules. Compare each service with the crew time you have available.
+              For paid search and call follow-up, see our{" "}
+              <Link href="/hvac-marketing" className="font-semibold text-white underline">HVAC marketing services</Link>.
             </p>
           </div>
 
@@ -542,10 +544,10 @@ export default function HvacSeoPage() {
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link
-              href="/contact#book"
+              href="/contact#book" data-analytics-source="hvac_seo_footer_review"
               className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
             >
-              Choose a Time With Aaron
+              Book a 15-Minute Review
             </Link>
             <a href="tel:5595213122" className="text-base font-medium text-[#C8EDD2] hover:text-white transition-colors">
               (559) 521-3122

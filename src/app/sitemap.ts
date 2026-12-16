@@ -8,8 +8,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Static pages with stable lastModified dates (not new Date() which changes every build)
   const staticPages: MetadataRoute.Sitemap = [
     { url: `${BASE_URL}/auto-detailing-marketing`, lastModified: "2026-10-12", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/research/chatgpt-home-service-agencies`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.8 },
     // Core pages
-    { url: BASE_URL, lastModified: "2026-09-30", changeFrequency: "weekly", priority: 1.0 },
+    { url: BASE_URL, lastModified: "2026-12-16", changeFrequency: "weekly", priority: 1.0 },
     { url: `${BASE_URL}/about-sequoia-geo`, lastModified: "2026-08-21", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/media`, lastModified: "2026-11-23", changeFrequency: "weekly", priority: 0.6 },
     { url: `${BASE_URL}/podcast`, lastModified: "2026-11-23", changeFrequency: "monthly", priority: 0.6 },
@@ -32,12 +33,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/podcast-production`, lastModified: "2026-11-18", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/marketing-agents`, lastModified: "2026-09-30", changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/chatgpt-ads`, lastModified: "2026-07-27", changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/geo-agency`, lastModified: "2026-08-29", changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/ai-search-assessment`, lastModified: "2026-09-07", changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/geo-for-plumbers`, lastModified: "2026-08-29", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE_URL}/geo-agency`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE_URL}/ai-search-assessment`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE_URL}/geo-for-plumbers`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/geo-for-restoration`, lastModified: "2026-08-29", changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/ai-seo-for-hvac`, lastModified: "2026-08-29", changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/ai-seo-for-roofers`, lastModified: "2026-08-29", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE_URL}/ai-seo-for-hvac`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE_URL}/ai-seo-for-roofers`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/geo-agency/fresno-ca`, lastModified: "2026-08-29", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/geo-agency/colorado-springs-co`, lastModified: "2026-08-29", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/geo-agency/boise-id`, lastModified: "2026-08-29", changeFrequency: "monthly", priority: 0.8 },
@@ -68,7 +69,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/best-hvac-marketing-agencies`, lastModified: "2026-08-19", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-plumbing-marketing-agencies`, lastModified: "2026-08-19", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-roofing-marketing-agencies`, lastModified: "2026-12-04", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/best-ai-seo-agencies-home-services`, lastModified: "2026-08-30", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/best-ai-seo-agencies-home-services`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.8 },
 
     // Case studies
     { url: `${BASE_URL}/case-studies`, lastModified: "2026-08-30", changeFrequency: "monthly", priority: 0.8 },
@@ -98,7 +99,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/how-much-should-plumbers-spend-on-marketing`, lastModified: "2026-08-03", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/how-much-do-hvac-plumbing-leads-cost`, lastModified: "2026-08-03", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/how-much-does-seo-cost-for-contractors`, lastModified: "2026-08-03", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/ai-seo-pricing`, lastModified: "2026-11-06", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/ai-seo-pricing`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/google-lsa-changes-2026`, lastModified: "2026-08-03", changeFrequency: "weekly", priority: 0.8 },
 
     // Statistics pages

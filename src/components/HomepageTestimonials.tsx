@@ -17,15 +17,6 @@ const testimonials = [
     href: "https://www.google.com/maps?cid=5823435747371480489",
     link: "Read our Google reviews",
   },
-  {
-    name: "Mel",
-    company: "Mel’s Barbecue and Catering",
-    quote: "We’ve done a lot of catering gigs and we have future catering gigs that are coming up all thanks to Aaron Husak.",
-    source: "Client video testimonial",
-    href: "https://www.youtube.com/watch?v=odPENhsu9lU",
-    link: "Watch Mel’s testimonial",
-    disclosure: "Mel received website services at no charge and is a friend of Aaron.",
-  },
 ];
 
 export default function HomepageTestimonials() {
@@ -33,7 +24,7 @@ export default function HomepageTestimonials() {
     <section aria-labelledby="homepage-testimonials-heading" className="border-b border-[#173629]/15 bg-[#f7f3e9] py-10 sm:py-12">
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
         <h2 id="homepage-testimonials-heading" className="font-serif text-3xl font-bold text-[#0D2318] sm:text-4xl">Hear from the owners we work with.</h2>
-        <div className="mt-7 grid gap-5 md:grid-cols-3">
+        <div className="mt-7 grid gap-5 md:grid-cols-2">
           {testimonials.map((testimonial) => (
             <figure key={testimonial.name} className="flex h-full flex-col rounded-lg border border-[#173629]/15 bg-[#fffdf7] p-6">
               <blockquote className="flex-1 text-lg leading-relaxed text-[#173629]">
@@ -43,7 +34,7 @@ export default function HomepageTestimonials() {
                 <p className="font-bold text-[#0D2318]">{testimonial.name}</p>
                 <p className="mt-1 text-sm text-[#46574c]">{testimonial.company}</p>
                 <p className="mt-2 text-sm text-[#46574c]">{testimonial.source}</p>
-                {testimonial.disclosure && <p className="mt-2 text-sm leading-relaxed text-[#46574c]">{testimonial.disclosure}</p>}
+
               </figcaption>
               <Link href={testimonial.href} className="mt-3 inline-flex min-h-11 items-center font-semibold text-[#1A5C3A] underline underline-offset-4">{testimonial.link}</Link>
             </figure>
