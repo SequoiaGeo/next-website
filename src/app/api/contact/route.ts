@@ -61,6 +61,7 @@ const FORM_SOURCES = new Set([
   "contact_form",
   "sequoia_knowledge_interface",
   "homepage_top",
+  "ai_search_assessment_page",
   "homepage_website_assessment",
   "paid_snapshot_google",
   "paid_snapshot_chatgpt",
