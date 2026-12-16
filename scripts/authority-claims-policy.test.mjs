@@ -83,7 +83,7 @@ test("Evidence System copy discloses the collector activation limit", () => {
   const sources = [
     "src/app/geo-agency/page.tsx",
     "src/app/ai-search-methodology/page.tsx",
-    "src/app/ai-seo-pricing/page.tsx",
+    "src/app/pricing/page.tsx",
   ].map(read).join("\n");
 
   assert.match(sources, /pilot-only[^.]*first live (?:observation|validation)/i);
@@ -143,21 +143,22 @@ test("new authority pages follow Sequoia punctuation and pricing language rules"
 });
 
 test("published Sequoia starting prices stay aligned", () => {
-  const pricing = read("src/app/ai-seo-pricing/page.tsx");
+  const pricing = read("src/app/pricing/page.tsx");
   const process = read("src/app/how-it-works/page.tsx");
   const websites = read("src/app/web-design-fresno/page.tsx");
 
-  // Keep the displayed plans, structured offers and process page in sync.
+  const cards = read("src/components/SearchPlans.tsx");
   for (const [name, price, term] of [
-    ["Fractional CMO leadership", 7000, "Six-month initial term, then month to month"],
-    ["AI SEO and GEO execution", 4500, "90-day initial term, then month to month"],
-    ["Leadership and execution", 11500, "Each part keeps its own initial term"],
+    ["Owner Review", 750, "One time"],
+    ["AI Search Foundation", 1799, "90-day initial term"],
+    ["Core marketing execution", 4500, "90-day initial term"],
+    ["Fractional CMO leadership", 7000, "Six-month initial term"],
+    ["Leadership and Core", 11500, "Each keeps its initial term"],
   ]) {
-    const card = pricing.split('name: "' + name + '",')[1]?.split("includes:")[0];
-    assert.ok(card?.includes('price: "$' + price.toLocaleString("en-US") + '"'), name);
-    assert.ok(card.includes('term: "' + term + '"'), term);
-    const label = price === 11500 ? "Fractional CMO leadership and execution" : name;
-    assert.ok(pricing.includes('{ name: "' + label + '", price: ' + price + ' }'), name + " structured price");
+    const card = price < 7000 ? cards.split('name: "' + name + '",')[1]?.split("action:")[0] : pricing.split("<strong>" + name)[1]?.split("</p>")[0];
+    assert.ok(card?.includes("$" + price.toLocaleString("en-US")), name);
+    assert.ok(card.includes(term), term);
+    assert.ok(pricing.includes('{ name: "' + name + '", price: ' + price + ','), name + " structured price");
   }
   assert.match(process, /Fractional CMO leadership starts at \$7,000 per month/i);
   assert.match(process, /Optional marketing execution starts at \$4,500 per month separately/i);

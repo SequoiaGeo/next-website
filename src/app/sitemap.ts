@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/research/chatgpt-home-service-agencies`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.8 },
     ...guides.map(g => ({ url: BASE_URL + "/agency-guides/" + g.slug, lastModified: "2026-12-16" })),
     { url: BASE_URL + "/submit-your-agency", lastModified: "2026-12-16" },
+    { url: BASE_URL + "/ai-search-for-home-services", lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.8 },
     // Core pages
     { url: BASE_URL, lastModified: "2026-12-16", changeFrequency: "weekly", priority: 1.0 },
     { url: `${BASE_URL}/about-sequoia-geo`, lastModified: "2026-08-21", changeFrequency: "monthly", priority: 0.8 },
@@ -102,7 +103,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/how-much-should-plumbers-spend-on-marketing`, lastModified: "2026-08-03", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/how-much-do-hvac-plumbing-leads-cost`, lastModified: "2026-08-03", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/how-much-does-seo-cost-for-contractors`, lastModified: "2026-08-03", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/ai-seo-pricing`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/pricing`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/google-lsa-changes-2026`, lastModified: "2026-08-03", changeFrequency: "weekly", priority: 0.8 },
 
     // Statistics pages

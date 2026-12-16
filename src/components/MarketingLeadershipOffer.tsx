@@ -23,7 +23,7 @@ export default function MarketingLeadershipOffer({ detailed = false, showGuarant
      <p className="mt-4 text-3xl font-extrabold text-[#0D2318]">Starting at $4,500 per month</p>
      <p className="mt-5 leading-relaxed text-gray-700">The production and implementation required by the plan. Keep your existing providers, or engage Sequoia for a defined execution scope.</p>
      <ul className="mt-5 list-disc space-y-2 pl-5 leading-relaxed text-gray-700"><li>Agreed SEO, GEO, content, website and local-profile work</li><li>Advertising management and measurement where scoped</li><li>AI agents and specialists directed and reviewed by Aaron</li></ul>
-     <Link href="/ai-seo-pricing" className="mt-6 inline-flex min-h-11 items-center font-bold text-[#1A5C3A] underline underline-offset-4">See scope and pricing</Link>
+     <Link href="/pricing" className="mt-6 inline-flex min-h-11 items-center font-bold text-[#1A5C3A] underline underline-offset-4">See scope and pricing</Link>
     </article>
    </div>
    <p className="mt-6 text-base leading-relaxed text-gray-700">When you engage Sequoia for both leadership and execution, the combined fee starts at <strong>$11,500 per month</strong>. All fees are in USD. Ad spend and approved third-party software are additional. Channels, production volumes and responsibilities are agreed in writing. Major website builds are quoted separately.</p>

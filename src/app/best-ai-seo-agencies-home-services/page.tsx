@@ -141,7 +141,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
             <td className="p-3"><strong>{a.focus}</strong><p className="mt-1">{a.verify}</p></td>
           </tr>)}</tbody>
         </table>
-        <p className="mt-5">Ask for separate prices for monitoring, website changes, local SEO and ongoing management. <Link href="/ai-seo-pricing" className="underline">Compare Sequoia’s current scope and terms</Link> with each written quote.</p>
+        <p className="mt-5">Ask for separate prices for monitoring, website changes, local SEO and ongoing management. <Link href="/pricing" className="underline">Compare Sequoia’s current scope and terms</Link> with each written quote.</p>
         <div className="mt-8 grid gap-6 sm:grid-cols-2">
           <article><h3 className="text-xl font-bold">Hiring for HVAC</h3><p className="my-3">Ask to see an emergency repair search and a planned replacement search in the same zip code. Which pages did the answers cite?</p><Link href="/ai-seo-for-hvac" className="underline">Review HVAC examples</Link></article>
           <article><h3 className="text-xl font-bold">Hiring for plumbing</h3><p className="my-3">Ask how the agency verifies after-hours coverage and separates a drain call from a replacement estimate.</p><Link href="/geo-for-plumbers" className="underline">Review plumbing examples</Link></article>
@@ -232,7 +232,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
                 <Link href="/ai-search-assessment" className="rounded-lg bg-white px-6 py-3 text-center font-semibold text-[#1A5C3A]">
                   Request an assessment
                 </Link>
-                <Link href="/ai-seo-pricing" className="rounded-lg border border-white/20 px-6 py-3 text-center font-semibold text-white">
+                <Link href="/pricing" className="rounded-lg border border-white/20 px-6 py-3 text-center font-semibold text-white">
                   See pricing
                 </Link>
               </div>

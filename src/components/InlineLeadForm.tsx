@@ -11,6 +11,7 @@ import { trackCallIntent, trackCapturedLead, trackCtaIntent, trackEvent } from "
 import { readCampaignAttribution } from "@/lib/campaign-attribution";
 import { readAiAttribution } from "@/lib/ai-attribution";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
+import MarketFields from "@/components/MarketFields";
 import DiscoverySourceFields, {
   type DiscoveryEvidence,
 } from "@/components/DiscoverySourceFields";
@@ -77,8 +78,9 @@ export default function InlineLeadForm({
     trackEvent("form_start", { source, cta_contract: "intake" });
   }
 
-  const handleSubmit = async (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const market = new FormData(e.currentTarget);
     setLoading(true);
     setError(null);
     try {
@@ -87,6 +89,9 @@ export default function InlineLeadForm({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...form,
+          businessWebsite: market.get("businessWebsite"),
+          snapshotTrade: market.get("snapshotTrade"),
+          snapshotServiceArea: market.get("snapshotServiceArea"),
           source,
           campaignAttribution: readCampaignAttribution(),
           aiAttribution: readAiAttribution(),
@@ -236,6 +241,7 @@ export default function InlineLeadForm({
                   </div>
                 )}
 
+                {(source === "homepage_top" || source === "ai_search_assessment_page") && <MarketFields required />}
                 <DiscoverySourceFields
                   idPrefix={source}
                   value={form as DiscoveryEvidence}

@@ -28,7 +28,7 @@ const resources = [
   { label: "Ask Sequoia", href: "/ask-sequoia" },
   { label: "Free LSA Guide", href: "/lsa-guide" },
   { label: "AI SEO Guide", href: "/ai-website-seo-guide" },
-  { label: "Search and Marketing Pricing", href: "/ai-seo-pricing" },
+  { label: "Search and Marketing Pricing", href: "/pricing" },
   { label: "Sequoia Proof System", href: "/proof-system" },
   { label: "AI Search Measurement Method", href: "/ai-search-methodology" },
   { label: "AI and Client Data Policy", href: "/ai-and-client-data-policy" },

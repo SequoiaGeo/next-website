@@ -83,7 +83,7 @@ export default function AutoDetailingMarketingPage() {
           <div className="text-lg leading-relaxed text-gray-700">
             <p>You should be ready to share inquiry and appointment records, assign someone to follow up on estimates, and support the agreed service fees and any separate advertising budget.</p>
             <p className="mt-4">This is not a starter marketing package for a new solo mobile operator. It is ongoing work for a shop that can fulfill the opportunities it pursues.</p>
-            <Link href="/ai-seo-pricing" className="mt-5 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4">Check the scope and fees before booking</Link>
+            <Link href="/pricing" className="mt-5 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4">Check the scope and fees before booking</Link>
           </div>
         </div>
       </section>
@@ -169,7 +169,7 @@ export default function AutoDetailingMarketingPage() {
         </div>
         <div className="mt-10 flex flex-wrap gap-5">
           <Link href="/contact#book" className="btn btn-dark">Choose a time with Aaron</Link>
-          <Link href="/ai-seo-pricing" className="btn btn-secondary">Review services and pricing</Link>
+          <Link href="/pricing" className="btn btn-secondary">Review services and pricing</Link>
         </div>
       </section>
 

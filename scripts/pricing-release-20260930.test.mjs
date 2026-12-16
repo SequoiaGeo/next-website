@@ -6,7 +6,7 @@ import { answerSequoiaQuestion } from '../src/lib/sequoia-knowledge-engine.mjs';
 const read = (path) => readFileSync(path, 'utf8');
 test('approved prices and terms agree in catalog and pricing page', () => {
   const catalog = JSON.parse(read('src/data/sequoia-knowledge.catalog.json'));
-  const pricing = read('src/app/ai-seo-pricing/page.tsx') + read('src/lib/marketing-offer.ts') + read('src/components/MarketingLeadershipOffer.tsx');
+  const pricing = read('src/app/pricing/page.tsx') + read('src/lib/marketing-offer.ts') + read('src/components/MarketingLeadershipOffer.tsx');
   for (const [id, amount, term] of [
     ['search_foundation', 4500, '90-day'],
     ['fractional_marketing_lead', 7000, 'six-month'],

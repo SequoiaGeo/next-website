@@ -5,6 +5,7 @@ import { trackCallIntent, trackCapturedLead, trackEvent } from "@/lib/analytics"
 import { readCampaignAttribution } from "@/lib/campaign-attribution";
 import { readAiAttribution } from "@/lib/ai-attribution";
 import BookingCalendar from "@/components/BookingCalendar";
+import MarketFields from "@/components/MarketFields";
 import DiscoverySourceFields, {
   type DiscoveryEvidence,
 } from "@/components/DiscoverySourceFields";
@@ -96,8 +97,9 @@ export default function ContactForm({ showEngagementTerms = true }: { showEngage
     }
   }
 
-  const handleSubmit = async (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const market = new FormData(e.currentTarget);
     setLoading(true);
     setError(null);
 
@@ -107,6 +109,9 @@ export default function ContactForm({ showEngagementTerms = true }: { showEngage
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...form,
+          businessWebsite: market.get("businessWebsite"),
+          snapshotTrade: market.get("snapshotTrade"),
+          snapshotServiceArea: market.get("snapshotServiceArea"),
           source: knowledgeOriginRef.current
             ? "sequoia_knowledge_interface"
             : "contact_form",
@@ -353,6 +358,7 @@ export default function ContactForm({ showEngagementTerms = true }: { showEngage
                   </>
                 )}
 
+                <MarketFields />
                 <DiscoverySourceFields
                   idPrefix="contact"
                   value={form as DiscoveryEvidence}

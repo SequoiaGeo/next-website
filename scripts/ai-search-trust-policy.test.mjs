@@ -17,7 +17,7 @@ const readTree = (relativePath) =>
 test("public AI Search trust surfaces stay connected", () => {
   for (const page of [
     "src/app/geo-agency/page.tsx",
-    "src/app/ai-seo-pricing/page.tsx",
+    "src/app/pricing/page.tsx",
     "src/app/ai-search-assessment/page.tsx",
   ]) {
     assert.match(read(page), /AiSearchTrustPanel/);

@@ -135,7 +135,7 @@ export default function ContractorSeoCostPage() {
             </Link>{" "}
             pages. If you are evaluating the same starting point for GEO or AI-search work,
             read the{" "}
-            <Link href="/ai-seo-pricing" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">
+            <Link href="/pricing" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">
               GEO and AI SEO pricing guide
             </Link>.
           </p>

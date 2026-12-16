@@ -310,7 +310,7 @@ export default function AboutPage() {
             </p>
             <div className="mt-10">
               <Link
-                href="/ai-seo-pricing"
+                href="/pricing"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
                 See Engagements and Pricing

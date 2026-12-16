@@ -357,7 +357,7 @@ export default function WebsitesPage() {
               <p className="mt-3 leading-relaxed text-gray-600">Recurring work has a separate agreed scope: reviewing search performance, improving priority pages, reconciling public business information, and checking AI visibility when included. Launching a website does not mean that ongoing SEO or Google Business Profile management is included indefinitely.</p>
             </div>
           </div>
-          <p className="mt-6 leading-relaxed text-gray-600">For HVAC companies, <Link href="/hvac-seo" className="font-semibold text-[#1A5C3A] underline">see how the search work fits your services and seasons</Link>. Review <Link href="/ai-seo-pricing" className="font-semibold text-[#1A5C3A] underline">ongoing engagement pricing and exclusions</Link>. A full rebuild is not automatically included in a monthly search engagement.</p>
+          <p className="mt-6 leading-relaxed text-gray-600">For HVAC companies, <Link href="/hvac-seo" className="font-semibold text-[#1A5C3A] underline">see how the search work fits your services and seasons</Link>. Review <Link href="/pricing" className="font-semibold text-[#1A5C3A] underline">ongoing engagement pricing and exclusions</Link>. A full rebuild is not automatically included in a monthly search engagement.</p>
         </div>
       </section>
 

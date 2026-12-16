@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "2026-12-04.1",
+  "catalogVersion": "2026-12-16.1",
   "status": "approved_for_public_use",
   "approvedOn": "2026-08-30",
   "reviewValidUntil": "2027-01-03",
-  "lastSourceReview": "2026-12-04: Reviewed all 13 source records against their current repository source files and supporting offer, agent, proof and case-study data. Confirmed current published prices and initial terms without changing them. Added the published standalone podcast and video service, aligned review and operations scope with current services, made client approval of provider changes explicit, and removed an unsupported Inc. 5000 attribution from the trust summary. Historical case-study measurement dates and original approval status are unchanged; this review does not remeasure client accounts or reverify private permission records. Next review due January 3, 2027.",
+  "lastSourceReview": "December 16, 2026. Updated pricing, links and service scope. Earlier case study dates and permission status unchanged.",
   "owner": "Sequoia GEO",
   "externalModelSpendLimitUsd": 0,
   "publicBoundary": "This interface reports approved public facts only. It does not claim to improve or control rankings, citations, or recommendations in ChatGPT, Gemini, or any other answer system.",
@@ -33,14 +33,14 @@
     },
     "pricing": {
       "label": "Published pricing and conditions",
-      "path": "/ai-seo-pricing",
-      "sourceFile": "src/lib/marketing-offer.ts",
+      "path": "/pricing",
+      "sourceFile": "src/app/pricing/page.tsx",
       "sourceAnchors": [
-        "Fractional CMO leadership starts at $7,000 per month.",
-        "Optional marketing execution starts at $4,500 per month",
-        "Together, engagements start at $11,500 per month.",
-        "Leadership has a six-month initial term",
-        "Execution has a 90-day initial term"
+        "$750",
+        "$1,799",
+        "$4,500",
+        "$7,000",
+        "$11,500"
       ]
     },
     "methodology": {
@@ -146,10 +146,10 @@
     },
     "website_pricing": {
       "label": "Website project starting prices",
-      "path": "/ai-seo-pricing",
-      "sourceFile": "src/app/ai-seo-pricing/page.tsx",
+      "path": "/pricing",
+      "sourceFile": "src/app/pricing/page.tsx",
       "sourceAnchors": [
-        "Website Foundation starts at $2,500",
+        "Website setup starts at $2,500",
         "Custom website projects start at $7,500"
       ]
     }
@@ -249,8 +249,30 @@
   ],
   "publishedStartingPrices": [
     {
+      "id": "ai_owner_review",
+      "name": "Owner Review",
+      "amountUsd": 750,
+      "billing": "one_time_starting_price",
+      "conditions": "Credited in full when Foundation starts within 30 days of the review.",
+      "notAQuote": true,
+      "sourceIds": [
+        "pricing"
+      ]
+    },
+    {
+      "id": "ai_search_foundation",
+      "name": "AI Search Foundation",
+      "amountUsd": 1799,
+      "billing": "per_month_starting_price",
+      "conditions": "One location, trade and profile. 25 monthly questions and two pages. 90-day initial term then month to month with 30 days notice.",
+      "notAQuote": true,
+      "sourceIds": [
+        "pricing"
+      ]
+    },
+    {
       "id": "search_foundation",
-      "name": "Marketing execution",
+      "name": "Core marketing execution",
       "amountUsd": 4500,
       "billing": "per_month_starting_price",
       "conditions": "Optional, separately priced implementation. Written scope defines channels, production volumes, access and approvals. A 90-day initial term, then month to month. Media and approved software are additional.",
@@ -272,7 +294,7 @@
     },
     {
       "id": "website_foundation",
-      "name": "Website Foundation",
+      "name": "Website setup",
       "amountUsd": 2500,
       "billing": "one_time_starting_price",
       "conditions": "One location, up to five standard pages, a contact form, basic analytics and technical search setup, two written revision rounds, launch, and handoff.",
@@ -294,6 +316,7 @@
     }
   ],
   "pricingConditions": [
+    "The AI Search Snapshot is free. Paid review is optional.",
     "Starting prices are not quotes. Scope is defined before work begins.",
     "Ad spend stays in the client's advertising accounts and is billed by the platform.",
     "Third-party software and major website work are discussed separately.",

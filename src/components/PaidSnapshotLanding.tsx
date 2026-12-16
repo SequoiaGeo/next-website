@@ -71,7 +71,7 @@ export default function PaidSnapshotLanding({ source }: { source: "paid_snapshot
     <section className="bg-[#0D2318] px-6 py-12 text-white sm:py-16">
       <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-2">
         <div><p className="text-sm font-bold text-[#C8EDD2]">IS THIS A FIT?</p><h2 className="mt-3 font-serif text-3xl font-bold">For owners ready to act on the findings.</h2><p className="mt-4 leading-relaxed text-[#D5E5DA]">This is built for established service businesses with a team, capacity for more of the right work, and an owner or manager involved in marketing decisions.</p></div>
-        <div><h3 className="text-xl font-bold">Free review. Clear paid-service expectations.</h3><p className="mt-4 leading-relaxed text-[#D5E5DA]">There is no obligation to hire us. If you need ongoing help, Marketing execution starts at <strong className="text-white">$4,500 per month</strong>, with a three-month initial term. Advertising spend is separate.</p><Link href="/ai-seo-pricing" className="mt-4 inline-block font-semibold text-white underline underline-offset-4">Review services, pricing and terms</Link></div>
+        <div><h3 className="text-xl font-bold">Free review. Clear paid-service expectations.</h3><p className="mt-4 leading-relaxed text-[#D5E5DA]">There is no obligation to hire us. If you need ongoing help, AI Search Foundation costs <strong className="text-white">$1,799 per month</strong>, with a three-month initial term. Advertising spend is separate.</p><Link href="/pricing" className="mt-4 inline-block font-semibold text-white underline underline-offset-4">Review services, pricing and terms</Link></div>
       </div>
     </section>
     <section className="mx-auto max-w-4xl px-6 py-12 sm:py-16">

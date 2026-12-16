@@ -99,7 +99,7 @@ export default function ContractorsGuideAISearchPage() {
             ← Back to Sequoia GEO
           </Link>
           <Link
-            href="/ai-seo-pricing"
+            href="/pricing"
             className="text-sm font-semibold text-[#1A5C3A] transition-colors hover:text-[#0D2318]"
           >
             View GEO pricing
@@ -325,7 +325,7 @@ export default function ContractorsGuideAISearchPage() {
             </Link>
           </div>
           <p className="mt-5 text-sm text-[#C8EDD2]/55">
-            Need the scope first? <Link href="/ai-seo-pricing" className="underline hover:text-white">Review GEO pricing.</Link>
+            Need the scope first? <Link href="/pricing" className="underline hover:text-white">Review GEO pricing.</Link>
           </p>
         </div>
       </section>

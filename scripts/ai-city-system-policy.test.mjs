@@ -47,7 +47,8 @@ test("all city pages use nationwide Service schema and a visible presence disclo
   assert.match(data, /does not claim a Boise office/);
   assert.match(data, /does not claim a Chattanooga office/);
   assert.match(data, /does not claim a Reno office/);
-  assert.match(data, /based in Fresno/);
+  assert.match(data, /based in Sanger/);
+  assert.match(data, /does not represent a Fresno office/);
 });
 
 test("official verification links use the verified primary-source domains", () => {

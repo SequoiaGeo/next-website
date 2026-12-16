@@ -25,7 +25,7 @@ const operationsFiles = [
 test("the free offer is consistently named AI Search Snapshot", () => {
   assert.match(assessment, /Free AI Search Snapshot/);
   assert.match(assessment, /Request your AI Search Snapshot/);
-  assert.match(assessment, /Request My AI Search Snapshot/);
+  assert.match(assessment, /Get My Free AI Search Snapshot/);
   assert.match(
     assessment,
     /We document where your business appears, how consistently it appears, which sources\s+support the answer, and what the evidence can actually prove\./,

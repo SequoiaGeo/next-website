@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
 import InlineLeadForm from "@/components/InlineLeadForm";
 import { cities } from "./city-data";
@@ -215,7 +215,7 @@ export default function HvacMarketingIndexPage() {
               <p>Start with your business constraints: the services you want to grow, the areas you can dispatch to, and who answers when a prospective customer calls. A marketing plan should fit that operation.</p>
               <p>Then check the evidence. Search impressions, phone taps, answered calls, qualified inquiries, and jobs booked describe different stages. We show which connections are verified and which still need tracking or a review of your records.</p>
               <p>You work directly with Aaron on priorities and accountability. The first conversation identifies what deserves investigation; implementation scope and responsibilities are agreed separately.</p>
-              <Link href="/ai-seo-pricing" className="inline-flex min-h-11 items-center text-white underline underline-offset-4">Review leadership and execution pricing</Link>
+              <Link href="/pricing" className="inline-flex min-h-11 items-center text-white underline underline-offset-4">Review leadership and execution pricing</Link>
             </div>
             <div className="space-y-4">
               {[

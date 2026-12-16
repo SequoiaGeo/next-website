@@ -179,11 +179,12 @@ export async function POST(req: Request) {
     }
     const isPaidSnapshot = ["paid_snapshot_google", "paid_snapshot_chatgpt"].includes(body.source);
     const qualificationText = (value: unknown) => typeof value === "string" ? value.replace(/[\u0000-\u001F\u007F]/g, " ").replace(/\s+/g, " ").trim().slice(0, 160) : "";
-    const snapshotQualification = isPaidSnapshot ? {
+    const marketForm = ["homepage_top", "ai_search_assessment_page", "contact_form", "sequoia_knowledge_interface"].includes(body.source);
+    const snapshotQualification = isPaidSnapshot || marketForm ? {
       trade: qualificationText(body.snapshotTrade),
       serviceArea: qualificationText(body.snapshotServiceArea),
     } : undefined;
-    const businessWebsite = isWebsiteAssessment ? normalizeAssessmentWebsite(body.businessWebsite) : "";
+    const businessWebsite = isWebsiteAssessment || marketForm ? normalizeAssessmentWebsite(body.businessWebsite) : "";
     const marketingEmailConsent = isWebsiteAssessment ? assessmentMarketingConsent(body.marketingEmailConsent) : undefined;
 
     // --- Spam / bot protection (honeypot and validation) ---
@@ -214,7 +215,13 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "Please enter a valid public business website." }, { status: 400 });
     }
 
-    const { name, phone, email, company, message, smsConsent } = spam.clean;
+    const { name, phone, email, company, smsConsent } = spam.clean;
+    const message = marketForm ? [
+      spam.clean.message,
+      businessWebsite && "Business website: " + businessWebsite,
+      snapshotQualification?.trade && "Trade: " + snapshotQualification.trade,
+      snapshotQualification?.serviceArea && "Service area: " + snapshotQualification.serviceArea,
+    ].filter(Boolean).join("\n") : spam.clean.message;
     const leadId = randomUUID();
     // Optional per-page source tag from inline lead forms (e.g. "hvac_seo_page").
     // Sanitized to a safe slug; falls back to the generic contact-form label.
