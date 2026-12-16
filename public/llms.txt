@@ -1,12 +1,14 @@
 # Sequoia GEO
 
-> Operator-led marketing for home service businesses. Aaron Husak leads marketing strategy, vendor coordination and separately scoped implementation across search, advertising, websites and inquiry tracking.
+> AI search for home service companies. Start with a free AI Search Snapshot, a $750 Owner Review or monthly AI Search Foundation at $1,799.
 
 Base URL: https://www.sequoiageo.com/
 
 The linked pages describe services and evidence. A tracked AI mention is not a website visit, qualified inquiry or booked job. Engagement scope and measurement depend on the client's accounts and available records.
 
 ## Company and services
+- [Home service AI search](https://www.sequoiageo.com/ai-search-for-home-services)
+- [Service scope and pricing](https://www.sequoiageo.com/pricing)
 
 - [About Aaron and Sequoia GEO](https://www.sequoiageo.com/about-sequoia-geo): Background and operating experience.
 - [Fractional CMO](https://www.sequoiageo.com/fractional-cmo): Marketing leadership, responsibilities and fit.

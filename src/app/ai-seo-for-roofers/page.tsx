@@ -117,7 +117,7 @@ export default function AiSeoForRoofersPage() {
         </table>
         <div className="mt-5 flex flex-wrap gap-5 font-semibold underline underline-offset-4">
           <Link href="/best-ai-seo-agencies-home-services">Compare AI search agencies</Link>
-          <Link href="/ai-seo-pricing">Check the scope and pricing</Link>
+          <Link href="/pricing">Check the scope and pricing</Link>
           <Link href="/research/chatgpt-home-service-agencies">Explore our ChatGPT study</Link>
         </div>
       </section>
@@ -185,9 +185,9 @@ export default function AiSeoForRoofersPage() {
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Link href="/ai-search-assessment" className="rounded-lg bg-[#1A5C3A] px-8 py-4 font-semibold text-white hover:bg-[#0D2318]">
-              Request the Review
+              Get My Free AI Search Snapshot
             </Link>
-            <Link href="/ai-seo-pricing" className="font-semibold text-[#1A5C3A] underline underline-offset-4">
+            <Link href="/pricing" className="font-semibold text-[#1A5C3A] underline underline-offset-4">
               Review AI SEO pricing and scope
             </Link>
           </div>

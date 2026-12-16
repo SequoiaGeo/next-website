@@ -1313,7 +1313,7 @@ export const posts: Record<string, Post> = {
         <p>
           Pricing typically falls into three ranges based on time commitment and scope:
         </p>
-<p className="mt-5 leading-relaxed">These are illustrative engagement categories, not a current Sequoia quote. Review <Link href="/ai-seo-pricing" className="font-semibold underline underline-offset-4">current Sequoia leadership and execution pricing</Link> for starting fees, responsibilities and terms.</p>
+<p className="mt-5 leading-relaxed">These are illustrative engagement categories, not a current Sequoia quote. Review <Link href="/pricing" className="font-semibold underline underline-offset-4">current Sequoia leadership and execution pricing</Link> for starting fees, responsibilities and terms.</p>
 
         <h3>$2,000 to $4,000/month: Advisory level</h3>
         <p>
@@ -4998,7 +4998,7 @@ export const posts: Record<string, Post> = {
         </ul>
         <p>
           Scope changes the price. Multi-location reconciliation, original research, custom development, technical implementation, content production, and stakeholder management require more work than a diagnostic. Review the current inclusions and starting terms on the{" "}
-          <Link href="/ai-seo-pricing" className="text-[#1A5C3A] font-semibold hover:text-[#0D2318] transition-colors">AI SEO pricing page</Link>.
+          <Link href="/pricing" className="text-[#1A5C3A] font-semibold hover:text-[#0D2318] transition-colors">AI SEO pricing page</Link>.
         </p>
 
         <h2>When to Start</h2>

@@ -107,7 +107,7 @@ export default function AiSearchAssessmentPage() {
               later inquiry came from an observed answer.
             </p>
             <div className="mt-6 rounded-xl border border-white/15 bg-white/5 p-5 text-base leading-relaxed text-gray-200">
-              <p><strong className="text-white">What you receive:</strong> Documented findings, their public sources, and a prioritized correction path. Use it with your team or existing provider, or discuss a paid engagement with Sequoia.</p>
+              <p><strong className="text-white">What you receive:</strong> Aaron reviews 10 to 20 local homeowner questions and emails you who appeared, the sources cited and three priorities. Use it with your team or existing provider, or discuss a paid engagement with Sequoia.</p>
               <p className="mt-3">Requesting the snapshot does not book a meeting. If deeper verification requires account access, we explain what is needed first.</p>
               <details className="mt-4"><summary className="cursor-pointer font-bold text-white">Delivery and follow-up</summary><div className="mt-3"><SnapshotNextSteps /></div></details>
               <Link href="/ai-search-methodology" className="mt-4 inline-flex font-bold text-white underline underline-offset-4">See how we assess and measure</Link>
@@ -142,8 +142,8 @@ export default function AiSearchAssessmentPage() {
             <InlineLeadForm
               source="ai_search_assessment_page"
               heading="Request your AI Search Snapshot"
-              subtext="Tell me which business to review. I examine the public surface personally before requesting access to anything else."
-              buttonText="Request My AI Search Snapshot"
+              subtext="Tell me which business to review. I’ll check what homeowners can find using public information."
+              buttonText="Get My Free AI Search Snapshot"
               collectCompany
               companyLabel="Business name"
               companyPlaceholder="Your business"
@@ -238,7 +238,7 @@ export default function AiSearchAssessmentPage() {
             <Link href="/ai-search-methodology" className="rounded-lg bg-[#1A5C3A] px-6 py-3 font-semibold text-white">
               Read the AI search methodology
             </Link>
-            <Link href="/ai-seo-pricing" className="rounded-lg border border-[#1A5C3A] px-6 py-3 font-semibold text-[#1A5C3A]">
+            <Link href="/pricing" className="rounded-lg border border-[#1A5C3A] px-6 py-3 font-semibold text-[#1A5C3A]">
               Review engagement pricing
             </Link>
           </div>
@@ -268,7 +268,7 @@ export default function AiSearchAssessmentPage() {
             evidence and access are needed next.
           </p>
           <a href="#assessment-form" className="mt-7 inline-flex rounded-lg bg-white px-7 py-3.5 font-semibold text-[#1A5C3A]">
-            Request My AI Search Snapshot
+            Get My Free AI Search Snapshot
           </a>
         </div>
       </section>

@@ -92,7 +92,7 @@ test("answers are deterministic, cited, and refuse unsupported or instruction-sh
   assert.deepEqual(first, second);
   assert.equal(first.refused, false);
   assert.equal(first.intent, "pricing");
-  assert.ok(first.citations.some((citation) => citation.path === "/ai-seo-pricing"));
+  assert.ok(first.citations.some((citation) => citation.path === "/pricing"));
   assert.equal(first.boundary, catalog.publicBoundary);
 
   const unsupported = answerSequoiaQuestion(catalog, "What is the weather tomorrow?");
@@ -114,7 +114,7 @@ test("answers are deterministic, cited, and refuse unsupported or instruction-sh
   assert.ok(aiSearch.citations.some((citation) => citation.path === "/ai-search-methodology"));
 
   const suggestionExpectations = [
-    ["What does working with Sequoia cost?", "pricing", "/ai-seo-pricing"],
+    ["What does working with Sequoia cost?", "pricing", "/pricing"],
     ["Is Sequoia right for my business?", "service_fit", "/services"],
     ["How does Sequoia measure AI search visibility?", "methodology", "/ai-search-methodology"],
     ["What happens after I request my free audit?", "free_audit", "/audit"],

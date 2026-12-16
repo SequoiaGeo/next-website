@@ -9,6 +9,7 @@ export default function Hero() {
       <div className="forest-hero-content">
         <p className="forest-eyebrow">Led by Aaron Husak, former HVAC company owner</p>
         <h1 id="hero-heading">AI Search Marketing for HVAC and Plumbing Companies</h1>
+        <Link href="/pricing" className="mt-4 inline-block text-base font-semibold text-[#C8EDD2] underline underline-offset-4">Free Snapshot · $750 Owner Review · Monthly work from $1,799</Link>
         <p className="forest-hero-promise">When a homeowner asks ChatGPT who to call in your city, does your company come up? I’ll show you who gets named, which sources appear and what I’d fix first.</p>
         <ul className="forest-hero-evidence" aria-label="Why work with Aaron">
           <li>13 years running Balanced Comfort</li>

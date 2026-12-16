@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SearchPlans from "@/components/SearchPlans";
 import Hero from "@/components/Hero";
 import HomepageTestimonials from "@/components/HomepageTestimonials";
 import SearchEverywhere from "@/components/SearchEverywhere";
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
     title: "AI Search Marketing for HVAC and Plumbing | Sequoia GEO",
     description: "See which contractors appear when homeowners ask AI who to call. Request a local AI search review from former HVAC owner Aaron Husak.",
     url: "https://www.sequoiageo.com/",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Sequoia GEO home services marketing and fractional CMO leadership" }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Sequoia GEO AI search for home services" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -37,7 +38,7 @@ const snapshotItems = [
 const questions = [
   ["Who do you work with?", "We focus on home-service businesses, including HVAC, plumbing, roofing, and restoration companies. Aaron spent 13 years building and operating Balanced Comfort."],
   ["What is GEO?", "Generative engine optimization helps AI search tools understand and evaluate your business. We work on clear service information, consistent business details, supporting evidence, and technical access. The work focuses on making your business understandable and supported by evidence."],
-  ["Do you also handle SEO and other marketing?", "Yes. Broader marketing execution starts at $4,500 per month and can include SEO, GEO, Google Business Profile, websites and paid media. Fractional CMO leadership is available separately from $7,000 per month. Your agreement defines channels, output and responsibilities. Ad spend and approved software are additional."],
+  ["Do you also handle SEO and other marketing?", "Yes. Foundation costs $1,799 per month. Core execution starts at $4,500 per month. Advertising management is a separate quote. Fractional CMO leadership is available separately from $7,000 per month. Your agreement defines channels, output and responsibilities. Ad spend and approved software are additional."],
   ["How do we start?", "Request an emailed AI Search Snapshot or book a 15-minute conversation about your market. We review the evidence and agree on a scope before paid work begins."],
   ["Can you build AI agents for our team?", "AI agents support research, content, analysis and production within the agreed marketing program, with Aaron directing and reviewing the work. Workflows inside your own business are scoped separately with access and approvals defined before launch."],
 ];
@@ -57,6 +58,7 @@ export default function Home() {
         </div>
       </section>
       <HomepageTestimonials />
+      <SearchPlans />
       <nav aria-label="Marketing by specialty" className="flex flex-wrap justify-center gap-x-7 gap-y-1 bg-white px-6 py-4 text-base font-semibold text-[#1A5C3A]">
         {[
           ["AI SEO for HVAC", "/ai-seo-for-hvac"],
@@ -115,7 +117,7 @@ export default function Home() {
         </div>
       </section>
       <div id="inquiry" className="scroll-mt-20">
-        <InlineLeadForm source="homepage_top" heading="Ask Aaron about AI search in your market" subtext="Tell us which business to review. Aaron will follow up about the services and cities you want to be known for." buttonText="Request a Conversation" collectCompany />
+        <InlineLeadForm source="homepage_top" heading="Request your free AI Search Snapshot" subtext="Tell us which business to review. Aaron will follow up about the services and cities you want to be known for." buttonText="Get My Free AI Search Snapshot" collectCompany />
       </div>
       <section id="services" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">

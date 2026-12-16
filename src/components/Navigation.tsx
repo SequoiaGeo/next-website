@@ -178,7 +178,7 @@ export default function Navigation() {
           </Link>
 
           <Link
-            href="/ai-seo-pricing"
+            href="/pricing"
             className="text-sm font-medium whitespace-nowrap text-gray-700 hover:text-[#1A5C3A] transition-colors"
           >
             Pricing
@@ -349,7 +349,7 @@ export default function Navigation() {
           </Link>
 
           <Link
-            href="/ai-seo-pricing"
+            href="/pricing"
             onClick={() => setMobileOpen(false)}
             className="text-lg font-medium text-gray-800 hover:text-[#1A5C3A] py-3 border-b border-gray-100 transition-colors"
           >

@@ -133,7 +133,7 @@ export default function GeoAgencyPage() {
               </Link>
             </div>
             <Link
-              href="/ai-seo-pricing"
+              href="/pricing"
               className="mt-5 inline-block text-sm font-semibold text-[#1A5C3A] underline decoration-[#3A9E6A]/50 underline-offset-4 hover:text-[#0D2318]"
             >
               See AI SEO pricing and scope
@@ -427,7 +427,7 @@ export default function GeoAgencyPage() {
             <Link href="/ai-search-assessment" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">
               Request a Free AI Search Snapshot
             </Link>
-            <Link href="/ai-seo-pricing" className="inline-flex items-center justify-center rounded-lg border border-white/40 px-8 py-4 text-base font-semibold text-white transition hover:border-white">
+            <Link href="/pricing" className="inline-flex items-center justify-center rounded-lg border border-white/40 px-8 py-4 text-base font-semibold text-white transition hover:border-white">
               View Pricing
             </Link>
           </div>

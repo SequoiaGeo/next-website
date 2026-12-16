@@ -186,7 +186,7 @@ export default function GeoForPlumbersPage() {
         </table>
         <div className="mt-5 flex flex-wrap gap-5 font-semibold underline underline-offset-4">
           <Link href="/best-ai-seo-agencies-home-services">Compare AI search agencies</Link>
-          <Link href="/ai-seo-pricing">Check the scope and pricing</Link>
+          <Link href="/pricing">Check the scope and pricing</Link>
           <Link href="/case-studies/kabam-plumbing">Read the KABAM case study</Link>
         </div>
       </section>
@@ -314,7 +314,7 @@ export default function GeoForPlumbersPage() {
             <Link className="underline" href="/ai-search-methodology">How we measure AI visibility</Link>
             <Link className="underline" href="/case-studies/kabam-plumbing">Review our plumbing work</Link>
             <Link className="underline" href="/best-ai-seo-agencies-home-services">Compare AI SEO providers</Link>
-            <Link className="underline" href="/ai-seo-pricing">Scope and pricing</Link>
+            <Link className="underline" href="/pricing">Scope and pricing</Link>
           </div>
         </div>
       </section>
@@ -411,8 +411,8 @@ export default function GeoForPlumbersPage() {
             honestly whether GEO work makes sense for you. No pitch, just data.
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-            <Link href="/contact" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">
-              Get the Free AI Visibility Check
+            <Link href="/ai-search-assessment" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">
+              Get My Free AI Search Snapshot
             </Link>
             <a href="tel:5595213122" className="text-base font-medium text-[#C8EDD2] hover:text-white transition-colors">(559) 521-3122</a>
           </div>
@@ -423,7 +423,7 @@ export default function GeoForPlumbersPage() {
       <section className="bg-[#fafaf8] py-16">
         <div className="mx-auto max-w-3xl px-6 lg:px-8">
           <div className="text-center mb-8">
-            <h2 className="text-2xl font-extrabold text-[#1a1a1a]">Schedule Your Free AI Visibility Check</h2>
+            <h2 className="text-2xl font-extrabold text-[#1a1a1a]">Book a 15-minute call with Aaron</h2>
             <p className="mt-2 text-gray-600">Pick a time that works for you. 15 minutes. No pitch deck.</p>
           </div>
           <BookingCalendar />

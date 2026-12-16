@@ -18,6 +18,7 @@ export default function TradeAiSearchNav({ currentHref }: { currentHref: string 
           </p>
         </div>
 
+        <p className="mt-5 text-[#0D2318]">Start with a <Link className="underline" href="/ai-search-assessment">free AI Search Snapshot</Link>. <Link className="underline" href="/pricing">Compare the $750 Owner Review and monthly service from $1,799.</Link></p>
         <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {aiSearchTradeSurfaces.map((surface) => {
             const active = surface.href === currentHref;
@@ -51,7 +52,7 @@ export default function TradeAiSearchNav({ currentHref }: { currentHref: string 
           <Link href="/ai-search-methodology" className="text-[#1A5C3A] underline underline-offset-4">
             Read the measurement method
           </Link>
-          <Link href="/ai-seo-pricing" className="text-[#1A5C3A] underline underline-offset-4">
+          <Link href="/pricing" className="text-[#1A5C3A] underline underline-offset-4">
             Review pricing and scope
           </Link>
         </div>

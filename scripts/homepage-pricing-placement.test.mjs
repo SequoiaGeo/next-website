@@ -12,16 +12,10 @@ const visibleHtml = (file) => read(file)
   .replace(/<[^>]+>/g, " ")
   .replace(/\s+/g, " ");
 
-test("homepage leads with leadership and uses the shared approved offer", () => {
-  const homepageCopy = [
-    "src/components/Hero.tsx",
-    "src/app/page.tsx",
-    "src/components/MarketingLeadershipOffer.tsx",
-  ].map(read).join("\n");
-  assert.doesNotMatch(homepageCopy, /\$2,500|Engagements start at/i);
-  assert.match(homepageCopy, /Starting at \$7,000 per month/);
-  assert.match(homepageCopy, /Starting at \$4,500 per month/);
-  assert.match(homepageCopy, /Optional marketing execution/);
+test("homepage leads with a free Snapshot and visible paid options", () => {
+  const hero = read("src/components/Hero.tsx");
+  assert.ok(hero.includes("Free Snapshot · $750 Owner Review · Monthly work from $1,799"));
+  assert.ok(read("src/app/page.tsx").includes("<SearchPlans />"));
 });
 
 test("desktop and first-level mobile navigation expose pricing without a submenu", () => {
@@ -29,10 +23,10 @@ test("desktop and first-level mobile navigation expose pricing without a submenu
   const desktop = navigation.split("{/* Desktop navigation */}")[1].split("{/* Desktop CTA */}")[0];
   const mobile = navigation.split("{/* Mobile menu */}")[1];
   for (const source of [desktop, mobile]) {
-    assert.match(source, /href="\/ai-seo-pricing"[\s\S]*?>\s*Services &amp; Pricing\s*<\/Link>/);
+    assert.match(source, /href="\/pricing"[\s\S]*?>\s*Pricing\s*<\/Link>/);
   }
-  assert.ok(mobile.indexOf('href="/ai-seo-pricing"') < mobile.indexOf("{/* Mobile Resources accordion */}"));
-  assert.match(mobile, /href="\/ai-seo-pricing"\s+onClick=\{\(\) => setMobileOpen\(false\)\}/);
+  assert.ok(mobile.indexOf('href="/pricing"') < mobile.indexOf("{/* Mobile Resources accordion */}"));
+  assert.match(mobile, /href="\/pricing"\s+onClick=\{\(\) => setMobileOpen\(false\)\}/);
 });
 
 test("homepage links to assessment without changing the contact-page term default", () => {
@@ -44,7 +38,7 @@ test("homepage links to assessment without changing the contact-page term defaul
 });
 
 test("published fees and terms remain available and Ask Sequoia still cites them", () => {
-  const pricing = read("src/app/ai-seo-pricing/page.tsx") + read("src/lib/marketing-offer.ts");
+  const pricing = read("src/app/pricing/page.tsx") + read("src/lib/marketing-offer.ts");
   assert.match(pricing, /\$4,500/);
   assert.match(pricing, /Leadership has a six-month initial term/);
   const catalog = JSON.parse(read("src/data/sequoia-knowledge.catalog.json"));
@@ -55,17 +49,18 @@ test("published fees and terms remain available and Ask Sequoia still cites them
   const answer = answerSequoiaQuestion(catalog, "What does working with Sequoia cost?");
   assert.equal(answer.refused, false);
   assert.equal(answer.intent, "pricing");
-  assert.ok(answer.citations.some((citation) => citation.path === "/ai-seo-pricing"));
+  assert.ok(answer.citations.some((citation) => citation.path === "/pricing"));
 });
 
 test("built homepage and pricing show separate leadership and execution fees", () => {
   const homepage = visibleHtml(".next/server/app/index.html");
   assert.doesNotMatch(homepage, /\$2,500|Engagements start at/i);
-  assert.match(homepage, /Starting at \$7,000 per month/);
-  assert.match(homepage, /Starting at \$4,500 per month/);
-  assert.match(homepage, /Services &amp; Pricing/);
-  const pricing = visibleHtml(".next/server/app/ai-seo-pricing.html");
+  assert.ok(homepage.includes("$1,799") && homepage.includes("$750"));
+  assert.ok(homepage.includes("$4,500"));
+  assert.match(homepage, /Pricing/);
+  const pricing = visibleHtml(".next/server/app/pricing.html");
   assert.match(pricing, /\$4,500/);
   assert.match(pricing, /90-day initial term/);
+  for (const price of ["$750", "$1,799", "$7,000", "$11,500"]) assert.ok(pricing.includes(price));
   assert.match(visibleHtml(".next/server/app/contact.html"), /Initial term depends on the service, then month to month/);
 });

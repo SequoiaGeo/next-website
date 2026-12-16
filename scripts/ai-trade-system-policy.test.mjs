@@ -30,7 +30,7 @@ test("the national hub and four trade pages share one AI search architecture", (
   assert.match(hub, /TradeAiSearchNav/);
   for (const file of tradePages) assert.match(read(file), /TradeAiSearchNav/);
 
-  for (const route of ["/geo-agency", "/ai-search-methodology", "/ai-seo-pricing"]) {
+  for (const route of ["/geo-agency", "/ai-search-methodology", "/pricing"]) {
     assert.match(sharedNav, new RegExp(route));
   }
 });
