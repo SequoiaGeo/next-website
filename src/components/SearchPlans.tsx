@@ -43,6 +43,17 @@ const offers = [
     ],
     action: "Discuss Core execution", href: "/contact#book",
   },
+  {
+    id: "growth", name: "AI Search Growth", price: "$6,950", cadence: "Per month across included locations",
+    fit: "Run up to three locations and two trades under one brand and website. See which markets generate qualified calls and booked jobs.",
+    scope: [
+      "Cover up to three physical locations and three Google Business Profiles, with Local Services Ads management across all included locations.",
+      "Each month we check 100 homeowner questions, monitor 20 competitors, create or improve eight pages and review up to 40 tracked calls across the business.",
+      "Compare results by location with Aaron each month. We match booked jobs to revenue when your CRM, access and records support it. Custom integrations cost extra.",
+      "The monthly quantities are shared across locations and trades. The 90-day initial term includes the 30-day early exit option.",
+    ],
+    action: "Discuss Growth with Aaron", href: "/contact#book",
+  },
 ];
 
 export default function SearchPlans({ detail = false }: {detail?: boolean}) {
@@ -51,16 +62,17 @@ export default function SearchPlans({ detail = false }: {detail?: boolean}) {
       <h2 className="font-serif text-3xl font-bold sm:text-4xl">What would you like us to handle?</h2>
       <p className="my-5 max-w-3xl text-lg">Choose a first look, a plan your team can use, or monthly work. The paid review is optional.</p>
       <div className={detail ? "grid gap-6 lg:grid-cols-2" : "grid gap-4 sm:grid-cols-2 lg:grid-cols-4"}>
-        {offers.map(o => <article key={o.id} id={o.id} className={"flex min-w-0 scroll-mt-32 flex-col rounded-2xl border p-6 " + (o.id === "foundation" ? "border-[#1A5C3A] bg-[#e7f4e9]" : "border-gray-200 bg-white")}>
+        {offers.map(o => <article key={o.id} id={o.id} className={"flex min-w-0 scroll-mt-32 flex-col rounded-2xl border p-6 " + (o.id === "growth" ? "col-span-full border-[#1A5C3A] bg-[#e7f4e9] sm:p-8" : o.id === "foundation" ? "border-[#1A5C3A] bg-[#e7f4e9]" : "border-gray-200 bg-white")}>
+          {o.id === "growth" && <p className="mb-2 text-sm font-bold uppercase tracking-widest text-[#24593b]">For multi-location shops</p>}
           <h3 className="text-xl font-bold">{o.name}</h3>
           <p className="mb-1 mt-5 text-4xl font-extrabold">{o.price}</p>
           <p className="font-semibold text-[#24593b]">{o.cadence}</p>
           <p className="my-5 leading-relaxed">{o.fit}</p>
-          {detail && <ul className="mb-6 list-disc space-y-3 pl-5 leading-relaxed">{o.scope.map(x=><li key={x}>{x}</li>)}</ul>}
+          {detail && <ul className={"mb-6 list-disc pl-5 leading-relaxed " + (o.id === "growth" ? "grid gap-x-10 gap-y-3 md:grid-cols-2" : "space-y-3")}>{o.scope.map(x=><li key={x}>{x}</li>)}</ul>}
           <Link className="mt-auto inline-flex min-h-12 items-center justify-center rounded-lg bg-[#0D2318] px-4 py-3 text-center font-bold text-white hover:bg-[#1A5C3A]" href={detail || o.id === "snapshot" ? o.href : "/pricing#"+o.id}>{detail || o.id === "snapshot" ? o.action : "See "+o.name+" details"}</Link>
         </article>)}
       </div>
-      <p className="mt-6 max-w-4xl leading-relaxed">Core includes Local Services Ads management for one location. Google Ads campaigns, Meta, additional locations, extra trades and major site work cost extra. Ad spend and approved third-party software, including paid tracking tools, are additional. We commit to the agreed work. Rankings, citations, leads and booked jobs cannot be guaranteed.</p>
+      <p className="mt-6 max-w-4xl leading-relaxed">Core includes Local Services Ads management for one location. Growth includes it for up to three. Google Ads campaigns, Meta, work beyond plan limits and major website projects cost extra. Ad spend and approved third-party software, including paid tracking tools, are additional. We commit to the agreed work. Rankings, citations, leads and booked jobs cannot be guaranteed.</p>
       <p className="mt-4 max-w-4xl">Monthly plans have a <Link href={detail ? "#guarantee" : "/pricing#guarantee"} className="font-bold underline">30-day early exit and work guarantee</Link>. Give written notice within the first 30 days. Fees remain due through the 30-day notice period.</p>
     </div>
   </section>;
