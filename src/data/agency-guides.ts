@@ -1,5 +1,5 @@
 export type Guide = {
-  slug: string; title: string; intro: string; test: string; decision: string;
+  slug: string; reviewed?: string; title: string; intro: string; test: string; decision: string;
   rows: [string, string, string, string][];
 };
 const hook = "https://hookagency.com/general-marketing-lp/";
@@ -7,6 +7,34 @@ const infuse = "https://infuseai.agency/home-services";
 const method = "/ai-search-methodology";
 
 export const guides: Guide[] = [
+  {
+    "slug": "ai-search-with-an-existing-web-team",
+    "reviewed": "2026-12-17",
+    "title": "Already have a website team? Compare three AI search providers before paying twice.",
+    "intro": "Your web company bills you for two service pages a month. An AI search proposal includes two more. Before you sign, ask both teams who will update the page a homeowner actually finds.",
+    "test": "Try this with one job you want more of. Ask each provider how they would handle an AC replacement page showing an expired financing offer. Who finds the error, who can change it, and who checks the answer again?",
+    "decision": "Ask for one example with a page address, the correction, the person responsible for publishing, and a date to recheck. If both providers include the same work, ask for a revised scope. Keep a copy of the original answer so you can tell whether the source changed and whether the AI answer changed too.",
+    "rows": [
+      [
+        "Hook Agency",
+        "https://hookagency.com/general-marketing-lp/",
+        "If your concern is access. Hook describes client ownership of logins, assets and performance data. Its Local SEO + AEO plan lists monthly reporting on local rankings, Google Business Profile visibility and 25 or more ChatGPT prompts.",
+        "Can my current team keep publishing while you provide the monthly findings? Show me how we'd share the change history."
+      ],
+      [
+        "InfuseAI",
+        "https://infuseai.agency/home-services",
+        "If your site needs technical changes. Its process covers what crawlers can read, business details in the page code and content by service area. That matters when an offer appears correctly on screen but old terms remain elsewhere on the site.",
+        "Will you change our templates directly or send requirements to our developer? Who checks other cities using the same template?"
+      ],
+      [
+        "Sequoia GEO",
+        "https://www.sequoiageo.com/pricing",
+        "If your team can make the fixes. The $750 Owner Review supplies a dated baseline, prioritized fixes and a worksheet for matching inquiries to booked jobs. Foundation costs $1,799 a month for one trade and location with a 90-day initial term. It includes two new or improved pages monthly. Compare that page allowance with your current agreement.",
+        "Can we use the written review on our own? Who would repeat the searches once our developer finishes?"
+      ]
+    ]
+  },
   {
     slug: "hvac-ai-search", title: "AI search agencies for HVAC contractors",
     intro: "Your repair schedule is full. You have room for two installations next week. Which agency can tell you who shows up when a homeowner asks for a second opinion on a replacement?",

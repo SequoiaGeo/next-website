@@ -27,7 +27,7 @@ export default function Page(props: Props) {
     </header>
     <article className="mx-auto max-w-4xl px-5 py-10 text-lg leading-relaxed">
       <aside className="mb-9 border-l-4 border-[#1A5C3A] pl-5 text-base">
-        <strong>How we chose this shortlist · December 16, 2026</strong>
+        <strong>How we chose this shortlist · {new Date((g.reviewed ?? "2026-12-16") + "T00:00:00Z").toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" })}</strong>
         <p>Sequoia GEO publishes this comparison and is one of the providers. We included agencies whose public materials document a relevant service, method or ownership history. Each name links to the evidence we used. Order does not indicate rank. We haven’t independently audited client outcomes. Payment and link exchanges cannot buy placement.</p>
       </aside>
       <AgencyEvidence slug={g.slug} />
@@ -40,6 +40,7 @@ export default function Page(props: Props) {
         <p className="rounded-xl bg-[#edf4ed] p-4"><strong>Ask them</strong> “{question}”</p>
       </section>)}
       <h2 className="mb-3 mt-9 font-serif text-3xl font-bold">Before you sign</h2><p>{g.decision}</p>
+      {g.slug === "ai-search-with-an-existing-web-team" && <p className="mt-4">Confirm current terms before signing. See <Link className="underline" href="/ai-search-methodology">how we check AI answers</Link>.</p>}
       <div className="mt-8 rounded-2xl bg-[#0D2318] p-6 text-white">
         <h2 className="font-serif text-2xl font-bold">See who gets recommended in your area</h2>
         <p className="my-4">Sequoia’s free Snapshot checks public answers and sources for your business. Bring one service and one city.</p>
