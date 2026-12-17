@@ -13,6 +13,7 @@ async function request(path,accept) {
 async function check(path) {
   const md = await request(path,'text/markdown');
   assert.match(md.headers.get('content-type'),/^text\/markdown/,path);
+  assert.match(md.headers.get("vary") || "", /(^|,\s*)accept(,|$)/i,path);
   assert(md.body.startsWith('Source: https://www.sequoiageo.com'+path+'\n'),path);
   assert.match(md.body,/^# .+/m,path);
   assert.doesNotMatch(md.body,/<script|undefined|\[object Object\]|<form|<input/i,path);
