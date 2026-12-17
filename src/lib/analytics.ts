@@ -28,7 +28,7 @@ type LeadParams = {
 
 let lastPhoneIntentAt = 0;
 // Labels this experience without changing event names or conversion eligibility.
-export const EXPERIENCE_VERSION = "sequoia-forest-20261017";
+export const EXPERIENCE_VERSION = "sequoia-search-20261217";
 let lastCtaClickAt = 0;
 const emittedLeadIds = new Set<string>();
 
@@ -82,6 +82,7 @@ export function trackCallIntent(source: string) {
   const campaignAttribution = readCampaignAttribution();
   const aiAttribution = readAiAttribution();
   window.gtag("event", "phone_click", {
+    experience_version: EXPERIENCE_VERSION,
     event_category: "CTA",
     event_label: source,
     interaction_source: source,

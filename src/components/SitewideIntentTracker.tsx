@@ -5,6 +5,7 @@ import {
   ctaClickWasTrackedRecently,
   phoneIntentWasTrackedRecently,
   trackCallIntent,
+  trackEvent,
   trackCtaIntent,
 } from "@/lib/analytics";
 
@@ -18,6 +19,10 @@ export default function SitewideIntentTracker() {
       if (!link) return;
 
       const href = link.getAttribute("href") || "";
+      if (link.protocol === "mailto:") {
+        trackEvent("email_click", { source: "sitewide_email", landing_path: window.location.pathname });
+        return;
+      }
       if (href.startsWith("tel:")) {
         if (phoneIntentWasTrackedRecently()) return;
         const source =
@@ -27,6 +32,7 @@ export default function SitewideIntentTracker() {
         return;
       }
 
+      if (link.origin !== window.location.origin) return;
       const ctaContract = link.hash === "#book"
         ? "schedule"
         : link.hash === "#contact" || (link.origin === window.location.origin && link.pathname === "/ai-search-assessment")
