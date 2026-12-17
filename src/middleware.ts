@@ -14,7 +14,7 @@ function wantsMarkdown(accept: string) {
   return markdown > html;
 }
 
-export function middleware(request: NextRequest) {
+export async function middleware(request: NextRequest) {
   const entry = primaryPages.find(p=>p.path === request.nextUrl.pathname);
   if (!entry || !["GET","HEAD"].includes(request.method) || request.headers.has("rsc") ||
       request.headers.has("next-router-prefetch") || request.nextUrl.searchParams.has("_rsc")) return NextResponse.next();
@@ -23,7 +23,31 @@ export function middleware(request: NextRequest) {
   const target = request.nextUrl.clone();
   target.pathname = alternate;
   target.search = "";
-  const result = markdown ? NextResponse.rewrite(target) : NextResponse.next();
+  // Next overwrites Vary on a rewrite. Serve the static representation directly
+  // for explicit Markdown requests only. Never forward cookies, query or Host.
+  let result = NextResponse.next();
+  if (markdown) {
+    result = NextResponse.rewrite(target);
+    const origin = process.env.VERCEL_ENV === "production"
+      ? "https://www.sequoiageo.com"
+      : !process.env.VERCEL && request.nextUrl.port === (process.env.PORT || "34371") && ["127.0.0.1", "localhost"].includes(request.nextUrl.hostname)
+        ? "http://127.0.0.1:" + request.nextUrl.port : null;
+    if (origin) {
+      try {
+        const resource = await fetch(origin + alternate, {
+          method: request.method, redirect: "manual", credentials: "omit",
+          signal: AbortSignal.timeout(4000),
+        });
+        if (resource.status === 200 && resource.headers.get("content-type")?.startsWith("text/markdown")) {
+          result = new NextResponse(request.method === "HEAD" ? null : await resource.text(), {
+            headers: { "Content-Type": "text/markdown; charset=utf-8", "X-Content-Type-Options":"nosniff" },
+          });
+        }
+      } catch {
+        // Keep the static rewrite as a fallback if the edge fetch is unavailable.
+      }
+    }
+  }
   result.headers.append("Vary","Accept");
   result.headers.set("Link", '<https://www.sequoiageo.com'+alternate+'>; rel="alternate"; type="text/markdown", <https://www.sequoiageo.com/sitemap-index.xml>; rel="sitemap"');
   if (markdown) result.headers.set("Cache-Control","private, no-store");
