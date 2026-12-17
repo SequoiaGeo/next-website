@@ -161,8 +161,15 @@ test("published Sequoia starting prices stay aligned", () => {
     assert.ok(pricing.includes('{ name: "' + name + '", price: ' + price + ','), name + " structured price");
   }
   assert.match(process, /Fractional CMO leadership starts at \$7,000 per month/i);
-  assert.match(process, /Optional marketing execution starts at \$4,500 per month separately/i);
-  assert.match(process, /Leadership has a six-month initial term and execution a 90-day initial term/i);
+  assert.match(process, /Foundation is \$1,799 per month/i);
+  assert.match(process, /Core starts at \$4,500 per month including Local Services Ads management for one location/i);
+  assert.match(pricing, /second location costs \$1,950 a month.*\$6,450/);
+  assert.match(pricing, /fees through day 60/i);
+  const comparison = read("src/components/PlanComparison.tsx");
+  assert.match(comparison, /40 charged leads/);
+  assert.match(comparison, /20 calls or transcripts/);
+  assert.doesNotMatch(pricing + cards + comparison, /\bhours?\b|First month included|Satisfaction Guarantee/i);
+  assert.match(process, /Both have 90-day initial terms.*leadership starts.*initial six months/i);
   assert.match(websites, /Website Foundation starts at \$2,500/i);
   assert.match(websites, /Custom website projects start at \$7,500/i);
 });
