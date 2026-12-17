@@ -61,7 +61,7 @@ const FORM_SOURCES = new Set([
   "contact_form",
   "sequoia_knowledge_interface",
   "homepage_top",
-  "ai_search_assessment_page",
+  "agent_snapshot", "ai_search_assessment_page",
   "homepage_website_assessment",
   "paid_snapshot_google",
   "paid_snapshot_chatgpt",
@@ -170,6 +170,13 @@ export async function POST(req: Request) {
     if (!body || typeof body !== "object" || Array.isArray(body)) {
       return NextResponse.json({ error: "Invalid request" }, { status: 400 });
     }
+    if (body.source === "agent_snapshot") {
+      if (body.confirmed !== true || ["name","phone","email","company","snapshotTrade","snapshotServiceArea"].some(
+        key => typeof body[key] !== "string" || !body[key].trim() || body[key].length > 160
+      )) return NextResponse.json({error:"Review all required fields before sending."},{status:400});
+      body.smsConsent = false;
+      body.message = "Free AI Search Snapshot requested via the agent-assisted form.";
+    }
     const isWebsiteAssessment = ["homepage_website_assessment", "paid_snapshot_google", "paid_snapshot_chatgpt"].includes(body.source);
     if (body.source === "estimate_review") {
       if (body.estimateAiConsent !== true) {
@@ -180,7 +187,7 @@ export async function POST(req: Request) {
     }
     const isPaidSnapshot = ["paid_snapshot_google", "paid_snapshot_chatgpt"].includes(body.source);
     const qualificationText = (value: unknown) => typeof value === "string" ? value.replace(/[\u0000-\u001F\u007F]/g, " ").replace(/\s+/g, " ").trim().slice(0, 160) : "";
-    const marketForm = ["homepage_top", "ai_search_assessment_page", "contact_form", "sequoia_knowledge_interface"].includes(body.source);
+    const marketForm = ["homepage_top", "agent_snapshot", "ai_search_assessment_page", "contact_form", "sequoia_knowledge_interface"].includes(body.source);
     const snapshotQualification = isPaidSnapshot || marketForm ? {
       trade: qualificationText(body.snapshotTrade),
       serviceArea: qualificationText(body.snapshotServiceArea),

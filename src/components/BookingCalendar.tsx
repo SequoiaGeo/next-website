@@ -9,7 +9,7 @@ import { readAiAttribution } from "@/lib/ai-attribution";
 // Do NOT use the calendar.app.google short link here: it serves
 // X-Frame-Options: SAMEORIGIN on the redirect hop, so browsers refuse to
 // render it inside an iframe and visitors see a blank/error block.
-const EMBED_URL =
+export const EMBED_URL =
   "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0zleyjvuE5ofrkOrNv5DBdhbFYo3fH52XO9wVYtgKdsmmBsLdNw8JVYxrGPsIZrNwICjtwsscR?gv=true";
 
 // Shareable short link, used for open-in-new-tab fallbacks only.
