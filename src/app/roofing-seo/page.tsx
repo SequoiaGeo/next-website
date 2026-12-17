@@ -29,7 +29,7 @@ const roofingFaqs = [
   },
   {
     q: "How much does roofing SEO cost?",
-    a: "Marketing execution starts at $4,500 per month with an initial term of three months, then continue month to month. The scope depends on the market, the starting point, and the verified constraints. Ad spend is separate, and the business retains ownership of its domain, analytics, ad accounts, and published pages.",
+    a: "AI Search Foundation costs $1,799 per month. Core starts at $4,500 per month and includes Local Services Ads management for one location. Both have a 90-day initial term and a 30-day early exit option. The scope depends on the market, the starting point, and the verified constraints. Ad spend is separate, and the business retains ownership of its domain, analytics, ad accounts, and published pages.",
   },
   {
     q: "Do I need roofing SEO if I am already running Google Ads?",

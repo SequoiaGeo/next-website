@@ -158,7 +158,7 @@ export default function HowItWorksPage() {
             <div className="mt-8 rounded-xl border border-[#3A9E6A]/20 bg-white px-6 py-5 shadow-sm">
               <p className="text-sm font-bold text-[#1a1a1a]">Pricing</p>
               <p className="mt-1 text-sm leading-relaxed text-gray-600">
-                Fractional CMO leadership starts at $7,000 per month. Optional marketing execution starts at $4,500 per month separately. Leadership has a six-month initial term and execution a 90-day initial term, each month to month afterward. Ad spend and approved software are additional. The agreement defines the work and responsibilities.
+                The Snapshot is free. The optional Owner Review costs $750. Foundation is $1,799 per month. Core starts at $4,500 per month including Local Services Ads management for one location. Both have 90-day initial terms. Fractional CMO leadership starts at $7,000 per month for an initial six months. <Link href="/pricing#guarantee" className="underline">See early exit and work guarantee terms</Link>. Ad spend and approved software are additional. The agreement defines the work and responsibilities.
               </p>
             </div>
             <p className="mt-6 text-sm text-gray-500">

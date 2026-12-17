@@ -13,16 +13,16 @@ export default function MarketingLeadershipOffer({ detailed = false, showGuarant
     <article className="rounded-2xl bg-[#0D2318] p-7 text-white sm:p-9">
      <h3 className="text-2xl font-bold">Fractional CMO leadership</h3>
      <p className="mt-4 text-3xl font-extrabold">Starting at $7,000 per month</p>
-     {showGuarantee && <p className="mt-2 font-semibold">Satisfaction Guarantee</p>}
-     <p className="mt-5 leading-relaxed text-[#C8EDD2]">The priorities, positioning, marketing plan, budget recommendations, team and vendor direction, and performance oversight.</p>
+     {showGuarantee && <p className="mt-2 font-semibold"><Link className="underline" href="/pricing#guarantee">30-day early exit and work guarantee</Link></p>}
+     <p className="mt-5 leading-relaxed text-[#C8EDD2]">The priorities, positioning, marketing plan, budget recommendations, team and vendor direction, and performance oversight, including matching booked work to revenue where records allow.</p>
      <ul className="mt-5 list-disc space-y-2 pl-5 leading-relaxed text-[#C8EDD2]"><li>A rolling 90-day plan with owners and deadlines</li><li>Weekly decision meetings and monthly performance reviews</li><li>Direct leadership from Aaron across your team and providers</li></ul>
      <Link href="/fractional-cmo" className="mt-6 inline-flex min-h-11 items-center font-bold text-white underline underline-offset-4">Explore the leadership role</Link>
     </article>
     <article className="rounded-2xl border border-[#0D2318]/20 bg-white p-7 sm:p-9">
      <h3 className="text-2xl font-bold text-[#0D2318]">Optional marketing execution</h3>
      <p className="mt-4 text-3xl font-extrabold text-[#0D2318]">Starting at $4,500 per month</p>
-     <p className="mt-5 leading-relaxed text-gray-700">The production and implementation required by the plan. Keep your existing providers, or engage Sequoia for a defined execution scope.</p>
-     <ul className="mt-5 list-disc space-y-2 pl-5 leading-relaxed text-gray-700"><li>Agreed SEO, GEO, content, website and local-profile work</li><li>Advertising management and measurement where scoped</li><li>AI agents and specialists directed and reviewed by Aaron</li></ul>
+     <p className="mt-5 leading-relaxed text-gray-700">Core includes Local Services Ads management for one location and a monthly review of up to 20 tracked calls. For local visibility alone, AI Search Foundation costs $1,799 per month.</p>
+     <ul className="mt-5 list-disc space-y-2 pl-5 leading-relaxed text-gray-700"><li>Agreed SEO, GEO, content, website and local-profile work</li><li>Google Ads and Meta campaigns cost extra</li><li>AI agents and specialists directed and reviewed by Aaron</li></ul>
      <Link href="/pricing" className="mt-6 inline-flex min-h-11 items-center font-bold text-[#1A5C3A] underline underline-offset-4">See scope and pricing</Link>
     </article>
    </div>

@@ -23,25 +23,23 @@ const offers = [
   },
   {
     id: "foundation", name: "AI Search Foundation", price: "$1,799", cadence: "Per month",
-    fit: "You want us to make the changes for one trade, one location and one Google Business Profile.",
+    fit: "You want your business to show up for the right local searches. Your team handles calls and follow-up.",
     scope: [
-      "First month included. Agree on your service area, check listings and website facts, set up call tracking and record how new inquiries reach you.",
-      "Each month we check 25 homeowner questions across ChatGPT, Gemini and Google AI Overviews. We track five local competitors and the sources behind recommendations.",
-      "We create or improve two website pages per month, correct business information and pursue five relevant directory or citation opportunities. Publishers control inclusion.",
-      "We manage your Google Business Profile with four posts per month and responses to new reviews.",
-      "Get a one-page monthly report and a 30-minute review with Aaron. We match inquiries to booked jobs where your records allow and flag unknown sources.",
-      "90-day initial term, then month to month with 30 days’ notice.",
+      "The first monthly fee includes setup for one trade, location, website, Google Business Profile and service area.",
+      "We check 25 homeowner questions, track five competitors, work on two pages and publish four profile posts each month.",
+      "Get a one-page report on inquiries and their sources, plus a 30-minute monthly review with Aaron. We flag bookings where your records show a direct match.",
+      "90-day initial term, then month to month with 30 days’ written notice. See the early exit terms below.",
     ],
     action: "Discuss Foundation with Aaron", href: "/contact#book",
   },
   {
     id: "core", name: "Core marketing execution", price: "$4,500", cadence: "Per month, starting",
-    fit: "You need a team to handle a larger publishing schedule and follow inquiries through to booked work.",
+    fit: "You want one team to manage local search and Local Services Ads and find out which inquiries turn into booked jobs.",
     scope: [
-      "Includes Foundation for one trade, location and Google Business Profile. Monthly totals increase to 50 homeowner questions and four new or improved service or local pages.",
-      "We manage listings and reviews, correct website issues within the agreed scope and build content from approved job examples.",
-      "We review call sources and booking records with your team, report gaps and agree on next actions at the monthly owner call.",
-      "90-day initial term, then month to month. Google Ads and Local Services Ads management are quoted separately.",
+      "One location includes AI search, local SEO and Local Services Ads management. You pay Google directly for ads.",
+      "Each month we check 50 homeowner questions, work on four pages, publish eight profile posts and review up to 20 tracked calls.",
+      "Review qualified inquiries, booked jobs and follow-up gaps with Aaron each month. Matching jobs to revenue is a separate paid service.",
+      "90-day initial term, then month to month. See the early exit terms below.",
     ],
     action: "Discuss Core execution", href: "/contact#book",
   },
@@ -62,7 +60,8 @@ export default function SearchPlans({ detail = false }: {detail?: boolean}) {
           <Link className="mt-auto inline-flex min-h-12 items-center justify-center rounded-lg bg-[#0D2318] px-4 py-3 text-center font-bold text-white hover:bg-[#1A5C3A]" href={detail || o.id === "snapshot" ? o.href : "/pricing#"+o.id}>{detail || o.id === "snapshot" ? o.action : "See "+o.name+" details"}</Link>
         </article>)}
       </div>
-      <p className="mt-6 max-w-4xl leading-relaxed">Extra locations, additional trades, advertising management and major site work are quoted separately. Ad spend and approved third-party software, including paid tracking tools, are additional. We commit to the agreed work. Rankings, citations, leads and booked jobs cannot be guaranteed.</p>
+      <p className="mt-6 max-w-4xl leading-relaxed">Core includes Local Services Ads management for one location. Google Ads campaigns, Meta, additional locations, extra trades and major site work cost extra. Ad spend and approved third-party software, including paid tracking tools, are additional. We commit to the agreed work. Rankings, citations, leads and booked jobs cannot be guaranteed.</p>
+      <p className="mt-4 max-w-4xl">Monthly plans have a <Link href={detail ? "#guarantee" : "/pricing#guarantee"} className="font-bold underline">30-day early exit and work guarantee</Link>. Give written notice within the first 30 days. Fees remain due through the 30-day notice period.</p>
     </div>
   </section>;
 }

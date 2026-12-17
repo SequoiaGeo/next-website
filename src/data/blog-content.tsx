@@ -1317,23 +1317,20 @@ export const posts: Record<string, Post> = {
 
         <h3>$2,000 to $4,000/month: Advisory level</h3>
         <p>
-          Usually 4 to 8 hours per month. Strategy sessions, gut-checks on decisions, high-level
+          An advisor provides strategy sessions, feedback on decisions and high-level
           recommendations. This works if you have a capable internal team that can execute and just
           needs senior guidance. It doesn&rsquo;t work if you need someone embedded in your operations.
         </p>
 
         <h3>$4,000 to $8,000/month: Operational engagement</h3>
         <p>
-          Usually 10 to 20 hours per month. Regular strategy sessions, vendor management and
-          accountability, budget decisions, hiring support. This is the range where a Fractional CMO
-          engagement genuinely replaces the need for a full-time hire for most companies doing
-          $2M to $10M revenue.
+          The engagement includes regular strategy sessions, vendor management and
+          accountability, budget decisions and hiring support.
         </p>
 
         <h3>$8,000 to $15,000+/month: Senior leadership replacement</h3>
         <p>
-          20+ hours per month, sometimes structured as a 3 to 4 day per week commitment. Full
-          marketing leadership, team management, board-level reporting. At this range you&rsquo;re
+          The leader takes responsibility for marketing strategy, team management and board reporting. At this range you&rsquo;re
           comparing against a full-time CMO hire ($150K to $250K+ salary plus benefits and equity).
         </p>
 
@@ -4991,8 +4988,8 @@ export const posts: Record<string, Post> = {
           Pricing should tell you what work and access are included. Sequoia publishes starting prices so a buyer can evaluate fit before a call. These are Sequoia&rsquo;s current starting points, not a claim about a universal market rate.
         </p>
         <ul>
-          <li><strong>AI visibility audit.</strong> Starting at $2,500 for a defined public-surface and AI-search assessment with prioritized corrections.</li>
-          <li><strong>AI SEO and growth management.</strong> Starting at $4,500 per month for focused execution and measurement.</li>
+          <li><strong>AI search assessment.</strong> Start with a free Snapshot or a $750 written Owner Review.</li>
+          <li><strong>AI search and local marketing.</strong> Foundation costs $1,799 monthly. Core starts at $4,500 monthly including Local Services Ads management for one location, plus ad spend.</li>
           <li><strong>Fractional CMO leadership.</strong> Starting at $7,000 per month for priorities, budget recommendations, team and vendor direction, weekly meetings and performance oversight. Marketing execution is priced separately, starting at $4,500 per month.</li>
           <li><strong>New websites.</strong> Starting at $2,500 for a focused Next.js build, with more extensive custom work priced from the actual requirements.</li>
         </ul>

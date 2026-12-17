@@ -69,7 +69,7 @@ const roofingFaqs = [
     },
     {
         question: "How much does a fractional CMO for a roofing company cost?",
-        answer: "Fractional CMO leadership starts at $7,000 per month, including AI search visibility strategy. Optional AI SEO and GEO execution starts at $4,500 per month, and both together start at $11,500 per month. Leadership has a six-month initial term and then continues month to month. Ad spend, direct mail and approved software are additional.",
+        answer: "Fractional CMO leadership starts at $7,000 per month, including AI search visibility strategy. AI Search Foundation costs $1,799 monthly. Core starts at $4,500 monthly with Local Services Ads management for one location. Leadership and Core together start at $11,500 monthly. Leadership has a six-month initial term and then continues month to month. Ad spend, direct mail and approved software are additional.",
     },
     {
         question: "We do a lot of insurance and storm work. Is that a problem?",

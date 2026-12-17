@@ -7,14 +7,14 @@ import InlineLeadForm from "@/components/InlineLeadForm";
 export const metadata: Metadata = {
   title: "How Much Does SEO Cost for Contractors?",
   description:
-    "Contractor SEO runs from $4,500 a month here, 3-month initial term, month to month after. What that buys, and the honest cases where you should not buy it.",
+    "Compare AI Search Foundation at $1,799 a month with Core from $4,500 including Local Services Ads management. See scope, terms and when to wait.",
   alternates: {
     canonical: "https://www.sequoiageo.com/how-much-does-seo-cost-for-contractors",
   },
   openGraph: {
     title: "How Much Does SEO Cost for Contractors?",
     description:
-      "Contractor SEO runs from $4,500 a month here, 3-month initial term, month to month after. What that buys, and the honest cases where you should not buy it.",
+      "Compare AI Search Foundation at $1,799 a month with Core from $4,500 including Local Services Ads management. See scope, terms and when to wait.",
     url: "https://www.sequoiageo.com/how-much-does-seo-cost-for-contractors",
     type: "website",
   },
@@ -24,12 +24,12 @@ const faqs = [
   {
     question: "What does contractor SEO cost per month?",
     answer:
-      "From this practice, marketing execution starts at $4,500 a month with a 3-month initial term, then month to month. Ad spend, when we run ads, is separate: your money, your accounts, billed to you directly by Google.",
+      "AI Search Foundation costs $1,799 a month. Core starts at $4,500 a month including Local Services Ads management for one location. Both start with a 90-day term. Ad spend, when we run ads, is separate: your money, your accounts, billed to you directly by Google.",
   },
   {
-    question: "Why is there a 3-month initial term?",
+    question: "How does the 90-day initial term work?",
     answer:
-      "Because the work compounds and a shorter window proves nothing either way. After the initial term you are month to month. If the work is not earning the fee, you leave. Keeping you is my job, not the contract's.",
+      "Give written notice on or before day 30 to exit early. Fees remain due through the 30-day notice period. Otherwise the initial term applies, then service continues month to month.",
   },
   {
     question: "Do you discount the fee?",
@@ -65,8 +65,7 @@ export default function ContractorSeoCostPage() {
             How Much Does SEO Cost for Contractors?
           </h1>
           <p className="mt-6 text-xl leading-relaxed text-gray-700">
-            Here, it starts at $4,500 a month, with a 3-month initial term and month to
-            month after that. Ad spend, when we run ads at all, is separate: it stays in
+            AI Search Foundation costs $1,799 a month. Core starts at $4,500 a month including Local Services Ads management for one location. <Link className="underline" href="/pricing#comparison">Compare both plans and terms</Link>. Ad spend, when we run ads at all, is separate: it stays in
             accounts you own and Google bills you directly. I publish the price because I
             spent 13 years running a home services company, got pitched by every marketing
             vendor in the book, and learned exactly what a hidden number signals.
@@ -93,21 +92,21 @@ export default function ContractorSeoCostPage() {
         <div className="mx-auto max-w-5xl px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a]">
-              What $4,500 a Month Buys
+              What Core includes from $4,500 a month
             </h2>
             <p className="mt-4 text-lg text-gray-600">
-              Outcomes, not activity. These are the four things the fee is accountable for.
+              We manage Local Services Ads for one location and review up to 40 charged leads a month. You pay Google directly for ad spend.
             </p>
           </div>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
             {[
               {
-                title: "Your company named when buyers ask",
-                body: "When homeowners ask Google or an AI tool who to call, the answer names a handful of companies. The work exists to make yours one of them, in the map pack and in the AI answers that are replacing it.",
+                title: "AI search visibility",
+                body: "We check 50 homeowner questions monthly, track 10 competitors and create or improve four pages. We document which businesses appear and what sources support them.",
               },
               {
                 title: "Calls, tracked to booked jobs",
-                body: "The deliverable is a phone that rings with the right jobs, and reporting that shows what each call cost and what it booked. Rankings are an input. They are never the report.",
+                body: "We review up to 20 tracked calls each month and separate qualified inquiries from bookings. We report cost per booked job when spend and booking records support it.",
               },
               {
                 title: "An operator doing the work",

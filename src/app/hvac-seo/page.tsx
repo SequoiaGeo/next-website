@@ -49,7 +49,7 @@ const faqs = [
   {
     question: "What does HVAC SEO cost with Sequoia GEO?",
     answer:
-      "Marketing execution starts at $4,500 a month with a 3-month initial term, month to month after. Ad spend is separate, stays yours, and is billed to you directly by Google.",
+      "AI Search Foundation costs $1,799 per month. Core starts at $4,500 per month and includes Local Services Ads management for one location. Both have a 90-day initial term and a 30-day early exit option. Ad spend is separate, stays yours, and is billed to you directly by Google.",
   },
 ];
 
@@ -538,9 +538,7 @@ export default function HvacSeoPage() {
             Ready to see what your HVAC marketing is actually producing?
           </h2>
           <p className="mt-4 text-lg text-[#C8EDD2]/80">
-            Every engagement starts with a Marketing Baseline Review. I look at your spend, your booking rate,
-            your phone handling, and your revenue, before touching a single campaign. Engagements
-            start at $4,500 a month.
+            Start with a free AI Search Snapshot. Foundation costs $1,799 a month. Core starts at $4,500 a month and includes Local Services Ads management and call review.
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link

@@ -206,7 +206,7 @@ const agencies = [
     tagColor: "bg-[#C8EDD2]/50 text-[#1A5C3A] border-[#3A9E6A]/30",
     meta: [
       { label: "Best for", value: "$2M to $15M revenue contractors" },
-      { label: "Pricing", value: "Execution from $4,500 a month; leadership from $7,000 separately" },
+      { label: "Pricing", value: "Free Snapshot, $750 Owner Review, Foundation at $1,799 a month, Core with Local Services Ads management from $4,500 a month plus ad spend, leadership from $7,000 a month" },
       { label: "Team scale", value: "Principal-led" },
     ],
     summary:

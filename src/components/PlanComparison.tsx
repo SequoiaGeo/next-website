@@ -1,0 +1,37 @@
+const comparison = [
+  ["AI search", "25 fixed homeowner questions and five local competitors", "50 fixed homeowner questions and 10 local competitors, plus a quarterly market review"],
+  ["Website", "Two new or materially improved pages", "Four new or materially improved pages"],
+  ["Google Business Profile", "Four posts and replies to new reviews up to the monthly limit in your agreement", "Eight posts and replies to up to 25 new reviews, plus a review request process checked monthly"],
+  ["Directory and media outreach", "Five directory or citation opportunities pursued", "10 directory, citation or digital PR opportunities pursued"],
+  ["Technical work", "Metadata, internal links and structured data on the pages we work on", "Up to 10 URL fixes or one shared technical issue, plus one conversion improvement"],
+  ["Local Services Ads", "No ad management", "One account. Weekly review of up to 40 charged leads per month in total"],
+  ["Calls and bookings", "Inquiry sources and bookings evident in your records. No call listening", "Review up to 20 calls or transcripts. Separate answered calls, qualified inquiries and bookings"],
+  ["Owner review", "One-page report and a 30-minute meeting with Aaron", "Monthly report and 60-minute meeting with Aaron. Cost per booked job where spend and bookings are known"],
+  ["Matching jobs to revenue", "Outside this plan", "Optional paid CRM setup and ongoing matching. Included with fractional CMO leadership"],
+];
+
+const details = [
+  ["What does setup cover?", "Your first monthly fee covers access checks, a dated baseline, corrections to key business information and setup for one agreed call-tracking configuration. You own the tracking account and approve the provider, numbers, recording settings and consent process. You pay the provider directly."],
+  ["How do you test AI recommendations?", "We repeat the same questions in ChatGPT, Gemini and Google AI Overviews each month. We record the market, date, businesses named and sources cited. Answers can vary by searcher and date. We report missing answers and unknown inquiry sources separately."],
+  ["What counts as a page?", "One service, location or answer page addresses one customer question in your existing design. We use facts and photos you supply or approve and include one consolidated round of factual revisions per page. Redesigns, migrations, custom development and booking or CRM integrations require separate scope."],
+  ["What if you need something from us?", "You provide access and approve claims, offers and customer examples. We flag sensitive or disputed reviews for your decision. We report outreach separately from published listings. Publishers decide what goes live. Monthly quantities apply to that cycle and do not accumulate. If access or approval delays work, we document the blocker and agree on the next step."],
+  ["Who handles Local Services Ads and customer calls?", "On Core we manage job types, service area, schedule, photos, profile links and pacing within your approved budget. We review charged leads weekly and pursue eligible credits where Google allows. Google controls eligibility and credits. Your team answers inquiries, requests reviews from real customers and books jobs. We sample authorized calls across channels and outcomes to identify where follow-up breaks down."],
+];
+
+export default function PlanComparison() {
+  return <section id="comparison" className="scroll-mt-28 bg-[#0D2318] px-5 py-14 text-white">
+    <div className="mx-auto max-w-5xl">
+      <h2 className="font-serif text-3xl font-bold sm:text-4xl">Compare the monthly work</h2>
+      <p className="my-5 max-w-3xl text-lg">Each plan covers one trade, one location, one website, one Google Business Profile and one agreed service area. Core quantities are totals. They replace the Foundation quantities.</p>
+      <div className="overflow-hidden rounded-2xl bg-white text-[#0D2318]">
+        <div className="hidden bg-[#c8edd2] p-5 font-bold md:grid md:grid-cols-[1fr_1.5fr_1.5fr] md:gap-6"><span>Each month</span><span>Foundation · $1,799</span><span>Core · From $4,500</span></div>
+        {comparison.map(([name,foundation,core])=><div key={name} className="grid gap-3 border-b border-[#d4dfd6] p-5 last:border-0 md:grid-cols-[1fr_1.5fr_1.5fr] md:gap-6">
+          <h3 className="font-bold">{name}</h3>
+          <p><strong className="block text-[#24593b] md:sr-only">Foundation</strong>{foundation}</p>
+          <p><strong className="block text-[#24593b] md:sr-only">Core</strong>{core}</p>
+        </div>)}
+      </div>
+      <div className="mt-7">{details.map(([title,body])=><details className="border-b border-white/25 py-4" key={title}><summary className="cursor-pointer text-lg font-semibold">{title}</summary><p className="mt-3 max-w-3xl leading-relaxed">{body}</p></details>)}</div>
+    </div>
+  </section>;
+}
