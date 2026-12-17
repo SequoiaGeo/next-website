@@ -282,6 +282,17 @@
       ]
     },
     {
+      "id": "ai_search_growth",
+      "name": "AI Search Growth",
+      "amountUsd": 6950,
+      "billing": "per_month",
+      "conditions": "One brand and website, up to three locations, three profiles and two trades. Includes Local Services Ads management, location reports and revenue matching with suitable CRM data. Shared monthly totals across locations. Ad spend, approved software and custom integrations are separate. 90-day initial term with the 30-day early exit and work guarantee.",
+      "notAQuote": true,
+      "sourceIds": [
+        "pricing"
+      ]
+    },
+    {
       "id": "fractional_marketing_lead",
       "name": "Fractional CMO leadership",
       "amountUsd": 7000,

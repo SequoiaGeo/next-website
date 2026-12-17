@@ -7,12 +7,14 @@ import AiSearchTrustPanel from "@/components/AiSearchTrustPanel";
 
 export const metadata = {
   title: "AI Search Pricing for Home Services | Sequoia GEO",
-  description: "Compare the free AI Search Snapshot, $750 Owner Review, $1,799 monthly Foundation and Core marketing execution from $4,500 a month.",
+  description: "Compare Foundation at $1,799, Core from $4,500 and AI Search Growth at $6,950 per month for up to three locations and two trades.",
   alternates: {canonical:"https://www.sequoiageo.com/pricing"},
 };
 
 const workGuarantee = "If we miss a named deliverable within our control, notify us within 15 days after the monthly report. We will complete it without an extra charge, agree on a comparable substitute or credit the portion of the fee attributable to work we cannot complete. We cannot guarantee rankings, AI recommendations, citations, calls, leads or booked jobs.";
 const faqs = [
+  {question:"What would three locations and two trades cost?",answer:"AI Search Growth costs $6,950 per month for one brand and website. That covers up to three locations, three Google Business Profiles and two trades across all three markets. There is no extra fee for the second trade or included profiles. Ad spend and approved third-party software are separate."},
+  {question:"How is Growth different from adding a location to Core?",answer:"An additional Core location gets its own monthly allocation of work. Growth shares one monthly allowance across all included locations and trades. For example, we can put five of eight pages toward HVAC in one market and three toward plumbing in another. You get reporting for each location."},
   {question:"Can I keep my current agency?",answer:"Yes. You can take the free Snapshot or the $750 written review to your team. If we also implement changes, we agree who owns each task before starting."},
   {question:"What do you need from me?",answer:"For the free review, tell us your trade, service area and business. For monthly work we agree on access to your site, Google Business Profile and relevant call and booking records. Never send passwords through the form."},
   {question:"What does the monthly report show?",answer:"See what changed, where competitors appeared and which sources were cited. We separate phone taps from inquiries and identify booked jobs when your records support the match."},
@@ -28,13 +30,14 @@ const catalog = {
     { name: "Owner Review", price: 750, unit: "one time" },
     { name: "AI Search Foundation", price: 1799, unit: "month" },
     { name: "Core marketing execution", price: 4500, unit: "month" },
+    { name: "AI Search Growth", price: 6950, unit: "month" },
     { name: "Additional Core location", price: 1950, unit: "month" },
     { name: "Google Ads management with Core", price: 1500, unit: "month" },
     { name: "Fractional CMO leadership", price: 7000, unit: "month" },
     { name: "Leadership and Core", price: 11500, unit: "month" },
   ].map(({name,price,unit})=>({
     "@type":"Offer",itemOffered:{"@type":"Service",name},
-    priceSpecification:{"@type":"UnitPriceSpecification",priceCurrency:"USD",unitText:unit,...(price>=4500 || price===1500?{minPrice:price}:{price})}
+    priceSpecification:{"@type":"UnitPriceSpecification",priceCurrency:"USD",unitText:unit,...([1500,4500,7000,11500].includes(price)?{minPrice:price}:{price})}
   }))
 };
 export default function PricingPage(){
@@ -46,6 +49,7 @@ export default function PricingPage(){
       <div className="mx-auto max-w-6xl">
         <h1 className="max-w-4xl font-serif text-4xl font-bold sm:text-6xl">AI search pricing for home service companies</h1>
         <p className="my-6 max-w-3xl text-xl">See who gets recommended in your service area for free. A written Owner Review costs $750 once. Monthly implementation starts at $1,799.</p>
+        <p className="mb-5 text-lg"><Link className="font-bold underline underline-offset-4" href="#growth">Managing multiple locations? Explore Growth at $6,950 a month.</Link></p>
         <Link className="inline-block rounded-lg bg-[#C8EDD2] px-5 py-4 font-bold text-[#0D2318]" href="/ai-search-assessment">Get My Free AI Search Snapshot</Link>
         <Link className="inline-block p-4 font-semibold underline" href="#comparison">Compare deliverables</Link>
       </div>
@@ -68,8 +72,8 @@ export default function PricingPage(){
           <p className="mt-3">We confirm the budget and campaign scope in writing. You pay ad spend directly to Google.</p>
         </article>
       </div>
-      <p><strong>Example monthly fees.</strong> Two Core locations start at $6,450. One Core location with Google Ads management starts at $6,000. Add your ad spend and any approved software to either total.</p>
-      <p>Ask for a written quote for additional Foundation locations, trades, profiles or Meta campaigns. Core clients can add revenue matching for a separate setup fee and monthly charge. We agree on CRM access and record volume before work begins.</p>
+      <p><strong>Example monthly fees.</strong> Two Core locations start at $6,450. One Core location with Google Ads management starts at $6,000. Growth covers up to three locations and two trades for $6,950. Add your ad spend and any approved software to the plan fee.</p>
+      <p>Ask for a written quote for locations, trades or profiles beyond your plan limits, or for Meta campaigns. Core clients can add revenue matching for a separate setup fee and monthly charge. We agree on CRM access and record volume before work begins.</p>
     </section>
     <section className="mx-auto max-w-5xl space-y-6 px-5 py-14 text-lg leading-relaxed text-[#0D2318]">
       <h2 className="font-serif text-3xl font-bold">Need someone to lead the whole marketing team?</h2>
@@ -77,8 +81,8 @@ export default function PricingPage(){
       <p><strong>Leadership and Core together start at $11,500 per month.</strong> You get both scopes with a shared scorecard. Each keeps its initial term. You can buy either separately.</p>
       <div id="guarantee" className="scroll-mt-28 space-y-4 rounded-2xl border border-[#bed2c3] p-6">
         <h2 className="font-serif text-3xl font-bold">30-day early exit and work guarantee</h2>
-        <p>For Foundation, Core or leadership, you can give written notice on or before day 30 to end the service early. Fees continue for the 30-day notice period. For example, notice on day 30 means fees through day 60. We continue work during notice unless you request a pause in writing.</p>
-        <p>We do not refund completed work. You keep your accounts, website, data and paid-for final work. If you stay beyond the early exit window, your initial term applies. Foundation and Core each start with 90 days. Leadership starts with six months. Each continues month to month afterward. Your agreement specifies notice and billing details.</p>
+        <p>For Foundation, Core, Growth or leadership, you can give written notice on or before day 30 to end the service early. Fees continue for the 30-day notice period. For example, notice on day 30 means fees through day 60. We continue work during notice unless you request a pause in writing.</p>
+        <p>We do not refund completed work. You keep your accounts, website, data and paid-for final work. If you stay beyond the early exit window, your initial term applies. Foundation, Core and Growth each start with 90 days. Leadership starts with six months. Each continues month to month afterward. Your agreement specifies notice and billing details.</p>
         <h3 className="font-bold">What happens if we miss agreed work?</h3>
         <p>{workGuarantee}</p>
         <p>We document delays due to missing access, publisher decisions or platform restrictions and explain the next step. These decisions are outside our control.</p>
