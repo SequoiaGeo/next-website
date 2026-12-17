@@ -62,6 +62,7 @@ export function GET(_request: Request, { params }: { params: { file: string } })
   const Page = pages[slug as keyof typeof pages];
   const body = `Source: ${canonical}\n\n${articleMarkdown(Page(), canonical).replaceAll("Open the interactive content on the article", "Open the interactive page")}\n`;
   return new Response(body, { headers: {
+    "Vary": "Accept",
     "Content-Type": "text/markdown; charset=utf-8",
     "Link": `<${canonical}>; rel="canonical", <https://www.sequoiageo.com/llms.txt>; rel="describedby"`,
     "X-Content-Type-Options": "nosniff",
