@@ -91,7 +91,7 @@ export default function ServicesPage() {
               When homeowners ask who to hire, does your company come up?
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-gray-600">
-              Choose a service and a city. We check who appears in AI answers, compare the sources with your services and show you what to correct first.</p>
+              Sequoia GEO checks 10 to 20 questions homeowners ask about your trade in your city. Your free AI Search Snapshot names the companies that appear, shows which sources AI cites and gives you three priorities.</p>
             <p className="mt-4 text-base text-gray-500">
               <Link href="/ai-search-assessment" className="inline-block rounded-lg bg-[#0D2318] p-4 font-bold text-white">Get My Free AI Search Snapshot</Link> <Link href="/ai-search-for-home-services" className="inline-block p-4 font-bold text-[#0D2318] underline">How AI search works</Link>
             </p>
@@ -99,6 +99,11 @@ export default function ServicesPage() {
         </div>
       </section>
 
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
+        "@context":"https://schema.org","@type":"Service",name:"AI search services for contractors",
+        serviceType:"AI search visibility for home service companies",url:"https://www.sequoiageo.com/services",
+        provider:{"@type":"Organization",name:"Sequoia GEO",url:"https://www.sequoiageo.com/"}
+      })}} />
       <SearchPlans />
       <div className="mx-auto max-w-5xl px-6 pt-10"><h2 className="text-3xl font-bold">Additional services by agreement</h2><p className="mt-4">For teams that need fractional leadership, Aaron leads the strategy, priorities, budget recommendations and providers. You approve hiring and spending commitments. The services below are scoped separately.</p></div>
       {/* Services grid */}

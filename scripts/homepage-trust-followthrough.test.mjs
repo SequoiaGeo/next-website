@@ -40,7 +40,7 @@ test('buyer navigation stays accessible and retains direct pricing', () => {
 
 test('measurement retains separate stages and adds a release label', () => {
   const analytics = read('src/lib/analytics.ts');
-  assert.match(analytics, /EXPERIENCE_VERSION = "sequoia-forest-20261017"/);
+  assert.match(analytics, /EXPERIENCE_VERSION = "sequoia-search-20261217"/);
   assert.match(analytics, /dispatchCapturedLead\(response/);
   const form = read('src/components/InlineLeadForm.tsx');
   assert.match(form, /trackEvent\("form_view"/);

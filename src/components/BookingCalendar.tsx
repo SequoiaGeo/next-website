@@ -29,6 +29,7 @@ function bookingEventParams(interactionType: BookingInteraction) {
     source: "booking_calendar",
     cta_contract: "schedule",
     interaction_type: interactionType,
+    funnel_stage: interactionType === "widget_view" ? "scheduler_view" : "scheduler_intent",
     page_path: window.location.pathname,
     first_touch_landing_path: aiLandingPath || campaignLandingPath || window.location.pathname,
   };

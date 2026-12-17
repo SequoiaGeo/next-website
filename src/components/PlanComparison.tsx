@@ -25,13 +25,21 @@ export default function PlanComparison() {
       <h2 className="font-serif text-3xl font-bold sm:text-4xl">Compare the monthly work</h2>
       <p className="my-5 max-w-3xl text-lg">Each plan covers one brand and one website. The numbers below are monthly totals for the entire plan, shared across enrolled locations and trades.</p>
       <div className="overflow-hidden rounded-2xl bg-white text-[#0D2318]">
-        <div className="hidden bg-[#c8edd2] p-5 font-bold md:grid md:grid-cols-[1fr_1.4fr_1.4fr_1.4fr] md:gap-6"><span>Each month</span><span>Foundation · $1,799</span><span>Core · From $4,500</span><span>Growth · $6,950</span></div>
-        {comparison.map(([name,foundation,core,growth])=><div key={name} className="grid gap-3 border-b border-[#d4dfd6] p-5 last:border-0 md:grid-cols-[1fr_1.4fr_1.4fr_1.4fr] md:gap-6">
-          <h3 className="font-bold">{name}</h3>
-          <p><strong className="block text-[#24593b] md:sr-only">Foundation</strong>{foundation}</p>
-          <p><strong className="block text-[#24593b] md:sr-only">Core</strong>{core}</p>
-          <p><strong className="block text-[#24593b] md:sr-only">Growth</strong>{growth}</p>
-        </div>)}
+        <table role="table" className="block w-full text-left md:table md:table-fixed">
+          <caption className="sr-only">Monthly scope and pricing for one brand and website</caption>
+          <thead role="rowgroup" className="sr-only bg-[#c8edd2] md:not-sr-only"><tr role="row">
+            {["Each month", "Foundation · $1,799", "Core · From $4,500", "Growth · $6,950"].map(label =>
+              <th key={label} role="columnheader" scope="col" className="p-4">{label}</th>)}
+          </tr></thead>
+          <tbody role="rowgroup" className="block md:table-row-group">
+            {comparison.map(([name,...values]) => <tr role="row" key={name} className="block border-b border-[#d4dfd6] p-5 align-top last:border-0 md:table-row">
+              <th role="rowheader" scope="row" className="block md:table-cell md:p-4">{name}</th>
+              {values.map((value,i) => <td role="cell" key={i} className="block pt-3 md:table-cell md:p-4">
+                <strong aria-hidden="true" className="block text-[#24593b] md:hidden">{["Foundation","Core","Growth"][i]}</strong>{value}
+              </td>)}
+            </tr>)}
+          </tbody>
+        </table>
       </div>
       <div className="mt-7">{details.map(([title,body])=><details className="border-b border-white/25 py-4" key={title}><summary className="cursor-pointer text-lg font-semibold">{title}</summary><p className="mt-3 max-w-3xl leading-relaxed">{body}</p></details>)}</div>
     </div>
