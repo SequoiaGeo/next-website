@@ -1,0 +1,44 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const base = process.argv[2] || 'http://127.0.0.1:34371';
+const read = file => readFileSync(file,'utf8');
+const paths = [...read('src/lib/primary-pages.ts').matchAll(/\{ path: "([^"]+)"/g)].map(m=>m[1]);
+for (const [,slug] of read('src/data/agency-guides.ts').matchAll(/"?slug"?: "([^"]+)"/g)) paths.push('/agency-guides/'+slug);
+assert(paths.length >= 27);
+async function request(path,accept) {
+  const response = await fetch(base+path,{headers:{accept},redirect:'manual'});
+  assert.equal(response.status,200,path);
+  return {headers:response.headers, body:await response.text()};
+}
+async function check(path) {
+  const md = await request(path,'text/markdown');
+  assert.match(md.headers.get('content-type'),/^text\/markdown/,path);
+  assert(md.body.startsWith('Source: https://www.sequoiageo.com'+path+'\n'),path);
+  assert.match(md.body,/^# .+/m,path);
+  assert.doesNotMatch(md.body,/<script|undefined|\[object Object\]|<form|<input/i,path);
+  const html = await request(path,'text/html,application/xhtml+xml,*/*;q=0.8');
+  assert.match(html.headers.get('content-type'),/^text\/html/,path);
+  assert(html.body.includes('<h1'),path);
+  const alt=html.headers.get('link')?.match(/<https:\/\/www.sequoiageo.com(\/content\/pages\/[^>]+\.md)>; rel="alternate"/);
+  assert(alt,'Missing Markdown Link '+path);
+  const direct=await request(alt[1],'*/*');
+  assert.equal(direct.body===md.body,true,path);
+  if(path==='/pricing'){
+    for(const price of ['$1,799','$4,500','$6,950','$750','$1,950']) assert(md.body.includes(price),price);
+    assert.match(md.body,/^\| Each month .+\n\| --- \| --- \| --- \| --- \|\n\| Coverage/m);
+  }
+  if(path.startsWith('/agency-guides/')) assert.match(md.body,/^\| Agency and source .+\n\| --- \| --- \| --- \|\n\| /m,path);
+  return [path,md.headers.get('vary'),html.headers.get('vary')];
+}
+for(let i=0;i<paths.length;i+=5){
+  const results=await Promise.allSettled(paths.slice(i,i+5).map(check));
+  results.forEach((r,j)=>{
+    if(r.status==='rejected'){console.error(paths[i+j],r.reason.message.slice(0,150));process.exitCode=1}
+    else if(!i&&!j) console.log(r.value);
+  });
+}
+for(const accept of ['*/*','text/markdown;q=0','text/html,text/markdown;q=0.4']){
+  assert.match((await request('/',accept)).headers.get('content-type'),/^text\/html/);
+}
+assert.equal((await fetch(base+'/content/pages/unlisted.md')).status,404);
+console.log(paths.length,'primary pages checked');

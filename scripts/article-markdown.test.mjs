@@ -46,3 +46,10 @@ test("videos and interactive forms direct readers to real destinations", () => {
   assert.match(result, /Open the interactive content on the article/);
   assert.doesNotMatch(result, /undefined/);
 });
+
+test("definition terms remain separate and mobile-only duplicate headings are omitted", () => {
+  const result = articleMarkdown(h("dl", null,
+    h("dt", null, "Public sources"), h("dd", null, "Check sources."),
+    h("strong", {"aria-hidden": "true"}, "Repeated header")), url);
+  assert.equal(result, "**Public sources**\n\nCheck sources.");
+});

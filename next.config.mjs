@@ -8,7 +8,6 @@ const nextConfig = {
   },
   async headers() {
     return [
-      { source: "/", headers: [{ key: "Link", value: '<https://www.sequoiageo.com/sitemap-index.xml>; rel="sitemap"' }] },
       { source: "/outback-proposal", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
       { source: "/proposals/outback/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
       {

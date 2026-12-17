@@ -8,10 +8,39 @@ import Automation from "@/app/ai-automation/page";
 import About from "@/app/about-sequoia-geo/page";
 import Proof from "@/app/proof-system/page";
 
+import Page0 from "@/app/page";
+import Page1 from "@/app/pricing/page";
+import Page2 from "@/app/ai-search-for-home-services/page";
+import Page3 from "@/app/ai-search-assessment/page";
+import Page4 from "@/app/ai-search-methodology/page";
+import Page5 from "@/app/ai-seo-for-hvac/page";
+import Page6 from "@/app/geo-for-plumbers/page";
+import Page7 from "@/app/ai-seo-for-roofers/page";
+import Page8 from "@/app/case-studies/page";
+import Page9 from "@/app/contact/page";
+import Page10 from "@/app/best-ai-seo-agencies-home-services/page";
+import Page11 from "@/app/research/chatgpt-home-service-agencies/page";
+import Guide from "@/app/agency-guides/[specialty]/page";
+import { guides } from "@/data/agency-guides";
+import { primaryPages } from "@/lib/primary-pages";
+
 export const dynamic = "force-static";
 export const dynamicParams = false;
 // Explicit public-page allowlist. Never expose drafts or arbitrary app modules.
-const pages = {
+const pages: Record<string, () => React.ReactNode> = {
+  "home": Page0,
+  "pricing": Page1,
+  "ai-search-for-home-services": Page2,
+  "ai-search-assessment": Page3,
+  "ai-search-methodology": Page4,
+  "ai-seo-for-hvac": Page5,
+  "geo-for-plumbers": Page6,
+  "ai-seo-for-roofers": Page7,
+  "case-studies": Page8,
+  "contact": Page9,
+  "best-ai-seo-agencies-home-services": Page10,
+  "chatgpt-home-service-agencies": Page11,
+  ...Object.fromEntries(guides.map(g => ["guide-"+g.slug, () => Guide({ params:{ specialty:g.slug } })])),
   "fractional-cmo": FractionalCmo,
   services: Services,
   "geo-agency": Geo,
@@ -27,9 +56,11 @@ export function generateStaticParams() {
 export function GET(_request: Request, { params }: { params: { file: string } }) {
   const slug = params.file.endsWith(".md") ? params.file.slice(0, -3) : "";
   if (!Object.prototype.hasOwnProperty.call(pages, slug)) return new Response("Not found", { status: 404 });
-  const canonical = `https://www.sequoiageo.com/${slug}`;
+  const entry = primaryPages.find(row => row.file === slug);
+  if (!entry) return new Response("Not found", { status:404 });
+  const canonical = "https://www.sequoiageo.com" + entry.path;
   const Page = pages[slug as keyof typeof pages];
-  const body = `Source: ${canonical}\n\n${articleMarkdown(Page(), canonical)}\n`;
+  const body = `Source: ${canonical}\n\n${articleMarkdown(Page(), canonical).replaceAll("Open the interactive content on the article", "Open the interactive page")}\n`;
   return new Response(body, { headers: {
     "Content-Type": "text/markdown; charset=utf-8",
     "Link": `<${canonical}>; rel="canonical", <https://www.sequoiageo.com/llms.txt>; rel="describedby"`,
