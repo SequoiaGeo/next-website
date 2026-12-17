@@ -45,5 +45,5 @@ export function articleMarkdown(node: ReactNode, canonical: string): string {
     if (["p", "div", "section", "article", "aside", "ul", "ol", "table", "blockquote", "details"].includes(tag)) return `\n\n${content.trim()}\n\n`;
     return content;
   }
-  return walk(node).replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim();
+  return walk(node).replace(/\)\[/g, ") [").replace(/\)\(publisher\)/g, ") (publisher)").replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim();
 }

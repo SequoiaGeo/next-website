@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const base = process.argv[2] || 'http://127.0.0.1:34371';
 const read = file => readFileSync(file,'utf8');
-const paths = [...read('src/lib/primary-pages.ts').matchAll(/path: "([^"]+)"/g)].map(m=>m[1]);
+const paths = [...read('src/lib/primary-pages.ts').matchAll(/\{ path: "([^"]+)"/g)].map(m=>m[1]);
 for (const [,slug] of read('src/data/agency-guides.ts').matchAll(/"?slug"?: "([^"]+)"/g)) paths.push('/agency-guides/'+slug);
 assert(paths.length >= 27);
 async function request(path,accept) {
