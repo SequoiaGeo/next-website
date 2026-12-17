@@ -51,7 +51,7 @@ const faqs = [
   {
     question: "What does plumbing SEO cost with Sequoia GEO?",
     answer:
-      "Marketing execution starts at $4,500 a month with an initial term of three months, then continue month to month. Ad spend is separate and stays yours. Google bills you directly, and nothing is marked up or routed through Sequoia GEO. You own your domain, analytics, ad accounts, and the pages built for your business.",
+      "AI Search Foundation costs $1,799 per month. Core starts at $4,500 per month and includes Local Services Ads management for one location. Both have a 90-day initial term and a 30-day early exit option. Ad spend is separate and stays yours. Google bills you directly, and nothing is marked up or routed through Sequoia GEO. You own your domain, analytics, ad accounts, and the pages built for your business.",
   },
   {
     question: "Can you verify one problem if I already have an agency?",
