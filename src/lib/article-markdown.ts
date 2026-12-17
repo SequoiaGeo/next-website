@@ -29,7 +29,7 @@ export function articleMarkdown(node: ReactNode, canonical: string): string {
     if (/^h[1-6]$/.test(tag)) return `\n\n${"#".repeat(Number(tag[1]))} ${content.trim()}\n\n`;
     if (tag === "strong" || tag === "b") return `**${content.trim()}**`;
     if (tag === "em" || tag === "i") return `*${content.trim()}*`;
-    if (tag === "summary" || tag === "caption") return "\n\n**" + content.trim() + "**\n\n";
+    if (tag === "summary" || tag === "caption" || tag === "dt" || tag === "figcaption") return "\n\n**" + content.trim() + "**\n\n";
     if (tag === "br") return "\n";
     if (tag === "li") return `\n- ${content.trim()}\n`;
     if (tag === "th" || tag === "td") return `${content.trim().replace(/\s+/g, " ").replace(/\|/g, "\\|")} | `;
@@ -42,7 +42,7 @@ export function articleMarkdown(node: ReactNode, canonical: string): string {
     if (tag === "code") return `\`${content}\``;
     if (tag === "hr") return "\n\n---\n\n";
     if (tag === "component" && !p.children) return `\n\n[Open the interactive content on the article](${canonical})\n\n`;
-    if (["p", "div", "section", "article", "aside", "ul", "ol", "table", "blockquote", "details"].includes(tag)) return `\n\n${content.trim()}\n\n`;
+    if (["p", "dd", "div", "section", "article", "aside", "ul", "ol", "table", "blockquote", "details"].includes(tag)) return `\n\n${content.trim()}\n\n`;
     return content;
   }
   return walk(node).replace(/\)\[/g, ") [").replace(/\)\(publisher\)/g, ") (publisher)").replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim();
