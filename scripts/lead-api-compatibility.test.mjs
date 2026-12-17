@@ -372,14 +372,24 @@ test("assessment optional email choice survives email, webhook and direct CRM wi
   }
 });
 
+test("agent Snapshot requires confirmation and market before outreach", async () => {
+  const start = outboundCalls.length;
+  const draft = {...LEGACY_CASES[1].body, source:"agent_snapshot",snapshotTrade:"Plumbing",snapshotServiceArea:"Fresno, CA"};
+  for(const body of [draft,{...draft,confirmed:true,snapshotTrade:" "}]) {
+    const {response}=await invokeLegacyBody(["api","contact"],body);
+    assert.equal(response.status,400);
+  }
+  assert.equal(outboundCalls.length,start);
+});
+
 test("organic snapshot requests preserve the source and market in the CRM", async () => {
   process.env.HIGHLEVEL_PRIVATE_INTEGRATION_TOKEN = "pit_direct_fixture";
   process.env.HIGHLEVEL_LOCATION_ID = "location_direct_fixture";
   deliveryMode = "direct_success";
   try {
-    for (const source of ["homepage_top", "ai_search_assessment_page", "contact_form", "sequoia_knowledge_interface"]) {
+    for (const source of ["homepage_top", "ai_search_assessment_page", "contact_form", "sequoia_knowledge_interface", "agent_snapshot"]) {
       const start = outboundCalls.length;
-      await postLegacyBody(["api", "contact"], { ...LEGACY_CASES[1].body, source, businessWebsite: "example.com?private=yes", snapshotTrade: "HVAC", snapshotServiceArea: "Fresno, CA" });
+      await postLegacyBody(["api", "contact"], { ...LEGACY_CASES[1].body, source, confirmed:source==="agent_snapshot", businessWebsite: "example.com?private=yes", snapshotTrade: "HVAC", snapshotServiceArea: "Fresno, CA" });
       const note = outboundCalls.slice(start).find(c => c.url.endsWith("/notes") && c.init?.method === "POST");
       const evidence = JSON.parse(note.init.body).body;
       assert.ok(evidence.includes("form_source: " + source));

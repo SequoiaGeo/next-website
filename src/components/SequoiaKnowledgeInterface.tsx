@@ -1,5 +1,6 @@
 "use client";
 
+import { useAgentActions, snapshotSchema } from "./AgentActions";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -48,6 +49,9 @@ const TOOL_NAMES = [
   "get_ai_search_methodology",
   "get_case_study_evidence",
   "get_contact_options",
+  "request_ai_search_snapshot",
+  "schedule_owner_review",
+  "get_snapshot_request_status",
   "prepare_consultation_request",
 ] as const;
 
@@ -83,6 +87,7 @@ export default function SequoiaKnowledgeInterface() {
   const pathname = usePathname();
   const [enabled, setEnabled] = useState(false);
   const activeRef = useRef(false);
+  const { open, snapshotStatus, dialog } = useAgentActions(enabled);
 
   useEffect(() => {
     let disposed = false;
@@ -222,6 +227,27 @@ export default function SequoiaKnowledgeInterface() {
         execute: wrapTool("get_contact_options", () => getContactOptions(catalog)),
       },
       {
+        name: "request_ai_search_snapshot",
+        description: "Open a free AI Search Snapshot request. Supply only information the visitor authorized. Missing fields can be completed in the visible form. Pause for the visitor to review and send. Check get_snapshot_request_status in this document before reporting acceptance. Never retry automatically.",
+        inputSchema: snapshotSchema,
+        annotations: {readOnlyHint:false, destructiveHint:false, openWorldHint:true},
+        execute: wrapTool("request_ai_search_snapshot", input => open("snapshot",input)),
+      },
+      {
+        name: "schedule_owner_review",
+        description: "Open Aaron Husak’s live 15-minute Google Calendar schedule. Use the returned scheduling URL to choose an available time in the visitor’s timezone. Obtain approval of the exact slot and guest details before booking. Only Google's confirmation proves a reservation. Never send contact details to this tool.",
+        inputSchema: emptySchema,
+        annotations: {readOnlyHint:false, destructiveHint:false, openWorldHint:true},
+        execute: wrapTool("schedule_owner_review", input => open("calendar",input)),
+      },
+      {
+        name: "get_snapshot_request_status",
+        description: "Check this document's agent-assisted Snapshot request without returning contact details. Only accepted means the request was captured. No status indicates a booked appointment.",
+        inputSchema: emptySchema,
+        annotations: readOnlyAnnotations(),
+        execute: wrapTool("get_snapshot_request_status", () => ({status:snapshotStatus.current})),
+      },
+      {
         name: "prepare_consultation_request",
         description: "Prepare a structured consultation draft in this browser tab. It never submits, sends, or books anything. The visitor must review and submit the normal form personally in the same tab.",
         inputSchema: {
@@ -308,8 +334,9 @@ export default function SequoiaKnowledgeInterface() {
         }
       }
     };
-  }, [enabled]);
+  }, [enabled, open, snapshotStatus]);
 
+  if (enabled && dialog) return dialog;
   if (!enabled || pathname === "/" || pathname === "/ask-sequoia" || pathname === "/clovis" || pathname === "/ai-search-snapshot/google" || pathname === "/ai-search-snapshot/chatgpt") return null;
 
   return (
