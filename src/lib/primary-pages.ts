@@ -1,0 +1,25 @@
+import { guides } from "@/data/agency-guides";
+
+export const primaryPages = [
+  { path: "/", file: "home" },
+  { path: "/pricing", file: "pricing" },
+  { path: "/ai-search-for-home-services", file: "ai-search-for-home-services" },
+  { path: "/ai-search-assessment", file: "ai-search-assessment" },
+  { path: "/ai-search-methodology", file: "ai-search-methodology" },
+  { path: "/ai-seo-for-hvac", file: "ai-seo-for-hvac" },
+  { path: "/geo-for-plumbers", file: "geo-for-plumbers" },
+  { path: "/ai-seo-for-roofers", file: "ai-seo-for-roofers" },
+  { path: "/case-studies", file: "case-studies" },
+  { path: "/contact", file: "contact" },
+  { path: "/best-ai-seo-agencies-home-services", file: "best-ai-seo-agencies-home-services" },
+  { path: "/research/chatgpt-home-service-agencies", file: "chatgpt-home-service-agencies" },
+  { path: "/fractional-cmo", file: "fractional-cmo" },
+  { path: "/services", file: "services" },
+  { path: "/geo-agency", file: "geo-agency" },
+  { path: "/websites", file: "websites" },
+  { path: "/lsa-management", file: "lsa-management" },
+  { path: "/ai-automation", file: "ai-automation" },
+  { path: "/about-sequoia-geo", file: "about-sequoia-geo" },
+  { path: "/proof-system", file: "proof-system" },
+  ...guides.map(({slug}) => ({path: "/agency-guides/"+slug, file:"guide-"+slug})),
+];

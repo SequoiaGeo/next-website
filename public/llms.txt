@@ -6,6 +6,13 @@ Base URL: https://www.sequoiageo.com/
 
 The linked pages describe services and evidence. A tracked AI mention is not a website visit, qualified inquiry or booked job. Engagement scope and measurement depend on the client's accounts and available records.
 
+## Markdown
+Request text/markdown on the primary pages or use the direct links below.
+- [Homepage](https://www.sequoiageo.com/content/pages/home.md)
+- [Plan comparison](https://www.sequoiageo.com/content/pages/pricing.md)
+- [Methodology](https://www.sequoiageo.com/content/pages/ai-search-methodology.md)
+- [AI search research](https://www.sequoiageo.com/content/pages/chatgpt-home-service-agencies.md)
+
 ## Company and services
 - [Home service AI search](https://www.sequoiageo.com/ai-search-for-home-services)
 - [Service scope and pricing](https://www.sequoiageo.com/pricing): Core starts at $4,500 per month including Local Services Ads management for one location. Another Core location adds $1,950 per month. AI Search Growth costs $6,950 per month for one brand and website with up to three locations, three profiles and two trades. Work is shared across locations and includes Local Services Ads management. Google Ads management starts at $1,500 extra per month. Ad spend is separate. See the 30-day early exit and work guarantee on the pricing page.
