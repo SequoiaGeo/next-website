@@ -174,10 +174,10 @@ export default function Footer() {
             </ul>
             <div className="mt-6">
               <p className="text-xs font-semibold uppercase tracking-wider text-accent-green mb-2">
-                Business Hours
+                Phone availability
               </p>
               <p className="text-sm text-pale-green/70">
-                Mon to Fri, 9AM to 7PM Pacific
+                We answer calls 24/7. Consultations are by appointment.
               </p>
             </div>
           </div>
