@@ -267,7 +267,7 @@ export default function AiSearchAssessmentPage() {
             Request the public snapshot first. If the findings support deeper work, we decide what
             evidence and access are needed next.
           </p>
-          <a href="#assessment-form" className="mt-7 inline-flex rounded-lg bg-white px-7 py-3.5 font-semibold text-[#1A5C3A]">
+          <a href="/ai-search-assessment" className="mt-7 inline-flex rounded-lg bg-white px-7 py-3.5 font-semibold text-[#1A5C3A]">
             Get My Free AI Search Snapshot
           </a>
         </div>

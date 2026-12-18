@@ -7,7 +7,7 @@ export default function Hero() {
       <Image src="/images/sequoia-painted-landscape-hero.webp" alt="" fill priority sizes="100vw" className="forest-hero-image" />
       <div className="forest-hero-shade" aria-hidden="true" />
       <div className="forest-hero-content">
-        <p className="forest-eyebrow">Led by Aaron Husak, former HVAC company owner</p>
+        <p className="forest-eyebrow">AI search expertise from a former HVAC owner</p>
         <h1 id="hero-heading">AI Search Marketing for HVAC and Plumbing Companies</h1>
         <Link href="/pricing" className="mt-4 inline-block text-base font-semibold text-[#C8EDD2] underline underline-offset-4">Free Snapshot · $750 Owner Review · Monthly work from $1,799</Link>
         <p className="forest-hero-promise">When a homeowner asks ChatGPT who to call in your city, does your company come up? I’ll show you who gets named, which sources appear and what I’d fix first.</p>
@@ -15,7 +15,7 @@ export default function Hero() {
           <li>13 years running Balanced Comfort</li>
           <li>Grew the team to 133 employees</li>
           <li>Four consecutive Inc. 5000 appearances</li>
-          <li>Work directly with Aaron on search visibility</li>
+          <li>Best fit for teams running 10 to 30 trucks</li>
         </ul>
         <p className="mt-4 text-base leading-relaxed text-white">Selected for <a href="https://www.contractingbusiness.com/columns/article/21277790/introducing-contracting-business-influencer-team" className="font-semibold underline underline-offset-4">Contracting Business&rsquo;s 2024 Team of Influencers</a>.</p>
         <div className="forest-hero-actions">

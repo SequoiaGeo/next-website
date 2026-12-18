@@ -57,6 +57,11 @@ export default function Home() {
           <Link className="mt-4 inline-block font-bold underline underline-offset-4" href="/research/chatgpt-home-service-agencies">See the questions, results and data</Link>
         </div>
       </section>
+      <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
+        <h2 className="font-serif text-3xl font-bold">Work with an AI search expert who ran an HVAC company</h2>
+        <p className="mt-4 max-w-3xl text-lg leading-8">Aaron Husak spent 13 years running Balanced Comfort. His first question is which jobs your crews have room for. Then he checks who appears when homeowners ask for that work, what the sources say and whether calls turn into appointments.</p>
+        <div className="mt-5 flex flex-wrap gap-5 font-bold underline"><Link href="/research/car-and-air">See Car and Air’s results across three engines</Link><Link href="/research">Explore all research</Link></div>
+      </section>
       <HomepageTestimonials />
       <SearchPlans />
       <nav aria-label="Marketing by specialty" className="flex flex-wrap justify-center gap-x-7 gap-y-1 bg-white px-6 py-4 text-base font-semibold text-[#1A5C3A]">

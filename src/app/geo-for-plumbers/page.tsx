@@ -1,3 +1,4 @@
+import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
 import BookingCalendar from "@/components/BookingCalendar";
 import type { Metadata } from "next";
@@ -106,6 +107,7 @@ export default function GeoForPlumbersPage() {
               AI SEO for Plumbers: Help Homeowners{" "}
               <span className="text-[#1A5C3A]">Find and Choose Your Company</span>
             </h1>
+            <FieldExpert job="water heater installations" />
             <p className="mt-6 text-xl leading-relaxed text-gray-600">
               When a homeowner asks who can fix a leaking pipe, clear a blocked drain, or replace a
               water heater, can AI search find accurate information about your company? Sequoia GEO

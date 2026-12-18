@@ -15,7 +15,7 @@ const fields = [
   ["snapshotServiceArea","City and state","text","off"],
   ["name","Your name","text","name"],
   ["email","Email for the Snapshot","email","email"],
-  ["phone","Phone","tel","tel"],
+  ["phone","Phone (optional)","tel","tel"],
 ] as const;
 export const snapshotSchema = {
   type:"object", additionalProperties:false,
@@ -120,9 +120,9 @@ export function useAgentActions(enabled:boolean) {
       <p>Review what your assistant prepared. Aaron will check your market and email you the findings. This request is free and does not book a call.</p>
       <input type="text" hidden tabIndex={-1} autoComplete="off" name="website" />
       <div className="grid gap-3 sm:grid-cols-2">
-        {fields.map(([key,label,type,autoComplete])=><label key={key} className="min-w-0 font-semibold">{label}
+        {fields.map(([key,label,type,autoComplete])=><label key={key} className="min-w-0 font-semibold">{label}{key!=="businessWebsite" && key!=="phone" && " (required)"}
           <input className="mt-1 block min-h-12 w-full rounded-lg border border-gray-500 px-3 text-base font-normal"
-            type={type} name={key} autoComplete={autoComplete} defaultValue={draft.current[key]||""} required={key!=="businessWebsite"}
+            type={type} name={key} autoComplete={autoComplete} defaultValue={draft.current[key]||""} required={key!=="businessWebsite" && key!=="phone"}
             maxLength={160} pattern={type==="text"?".*\\S.*":undefined} disabled={status==="sending"} />
         </label>)}
       </div>

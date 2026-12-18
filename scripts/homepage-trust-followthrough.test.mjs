@@ -13,7 +13,7 @@ test('fit guidance and shared branding match the search offer', () => {
 
 test('sample separates observed evidence from proposed corrections', () => {
   const sample = read('src/components/SnapshotExample.tsx');
-  for (const label of ['Business identity', 'Public sources', 'Correction priorities', 'not findings or results for a particular client']) assert.ok(sample.includes(label));
+  for (const label of ['Business identity', 'Public sources', 'Correction priorities', '/research/sample-snapshot']) assert.ok(sample.includes(label));
   assert.match(sample, /\/ai-search-methodology/);
   for (const path of ['src/app/page.tsx', 'src/app/ai-search-assessment/page.tsx']) assert.match(read(path), /<SnapshotExample\s*\/>/);
 });
@@ -21,8 +21,8 @@ test('sample separates observed evidence from proposed corrections', () => {
 test('delivery expectations are shared before and after snapshot submission', () => {
   for (const path of ['src/app/page.tsx', 'src/app/ai-search-assessment/page.tsx', 'src/components/InlineLeadForm.tsx']) assert.match(read(path), /<SnapshotNextSteps\s*\/>/);
   const next = read('src/components/SnapshotNextSteps.tsx');
-  assert.match(next, /expected delivery date/);
-  assert.match(next, /shared by email/);
+  assert.match(next, /within two business days/);
+  assert.match(next, /email your findings/);
   assert.doesNotMatch(next, /within \d|one business day|instant results/);
   const form = read('src/components/InlineLeadForm.tsx');
   assert.match(form, /source === "ai_search_assessment_page"/);

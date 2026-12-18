@@ -330,7 +330,7 @@ export default function GoogleAdsFresnoPage() {
               },
               {
                 q: "Can you take over an existing Google Ads account?",
-                a: "Yes, and we often do. If you have been running Google Ads without strong results, a free audit from us will identify what is wasting budget and what can be fixed quickly."
+                a: "Yes, and we often do. If you have been running Google Ads without strong results, a marketing review from us will identify what is wasting budget and what can be fixed quickly."
               },
             ].map((item) => (
               <div key={item.q} className="border border-gray-200 rounded-xl p-6">
@@ -352,10 +352,10 @@ export default function GoogleAdsFresnoPage() {
             We will review your current campaigns or build a projection for what a new campaign could produce. No obligation, no sales pressure, just an honest read on whether Google Ads makes sense for your business right now.
           </p>
           <Link
-            href="/contact"
+            href="/ai-search-assessment"
             className="inline-block bg-white text-[#0D2318] px-10 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
           >
-            Book a Free Audit Call
+            Get My Free AI Search Snapshot
           </Link>
         </div>
       </section>

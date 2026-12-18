@@ -107,10 +107,10 @@ export default function LSAGuidePage() {
                   <p className="text-xs font-semibold text-[#1a1a1a] mb-2">Want someone to audit your LSA?</p>
                   <p className="text-xs text-gray-500 mb-4">We check the basics most agencies skip: call tracking, profile accuracy, bid strategy, dispute history.</p>
                   <Link
-                    href="/contact"
+                    href="/ai-search-assessment"
                     className="block w-full text-center rounded-lg bg-[#1A5C3A] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#0D2318]"
                   >
-                    Book a Free Audit
+                    Get My Free AI Search Snapshot
                   </Link>
                 </div>
               </div>
@@ -387,7 +387,7 @@ export default function LSAGuidePage() {
               href="/contact"
               className="inline-flex items-center justify-center rounded-lg border-2 border-[#1A5C3A] px-7 py-3.5 text-sm font-semibold text-[#1A5C3A] transition hover:bg-[#1A5C3A] hover:text-white"
             >
-              Submit Your Info for a Free Audit
+              Submit Your Info for a Marketing Review
             </Link>
             <Link
               href="/how-it-works"

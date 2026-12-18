@@ -1,3 +1,4 @@
+import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
 import type { Metadata } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -88,6 +89,7 @@ export default function AiSeoForRoofersPage() {
             <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               AI SEO for roofing companies
             </h1>
+            <FieldExpert job="roof replacements" />
             <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-600">
               Sequoia GEO establishes what is true, corrects conflicting public information, strengthens
               first-hand roofing evidence, and measures generated answers without confusing visibility

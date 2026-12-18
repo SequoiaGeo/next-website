@@ -171,7 +171,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "Invalid request" }, { status: 400 });
     }
     if (body.source === "agent_snapshot") {
-      if (body.confirmed !== true || ["name","phone","email","company","snapshotTrade","snapshotServiceArea"].some(
+      if (body.confirmed !== true || ["name","email","company","snapshotTrade","snapshotServiceArea"].some(
         key => typeof body[key] !== "string" || !body[key].trim() || body[key].length > 160
       )) return NextResponse.json({error:"Review all required fields before sending."},{status:400});
       body.smsConsent = false;
@@ -184,6 +184,12 @@ export async function POST(req: Request) {
       }
       body.message = "Free AI Estimate Review requested. Permission granted for a redacted sample to be reviewed using ChatGPT, Claude and Gemini plus human review. Consent version 2026-09-25. No document collected by this form. Sample to follow by email. No marketing consent granted.";
       body.smsConsent = false;
+    }
+    const isSnapshotRequest = ["agent_snapshot","ai_search_assessment_page","homepage_top"].includes(body.source);
+    if (isSnapshotRequest) {
+      if (["company","snapshotTrade","snapshotServiceArea"].some(key => typeof body[key] !== "string" || !body[key].trim() || body[key].length > 160))
+        return NextResponse.json({error:"Enter your business name, trade, city and state."},{status:400});
+      if (!body.phone?.trim?.()) body.smsConsent = false;
     }
     const isPaidSnapshot = ["paid_snapshot_google", "paid_snapshot_chatgpt"].includes(body.source);
     const qualificationText = (value: unknown) => typeof value === "string" ? value.replace(/[\u0000-\u001F\u007F]/g, " ").replace(/\s+/g, " ").trim().slice(0, 160) : "";
@@ -206,7 +212,7 @@ export async function POST(req: Request) {
       ? emailCheck.ok
         ? { ok: true as const, clean: { ...emailCheck.clean, phone: "", company: "", smsConsent: false, message: isProfileHelp ? profileMessage : "Free AI search assessment requested for: " + businessWebsite + (snapshotQualification?.trade ? " | Trade: " + snapshotQualification.trade : "") + (snapshotQualification?.serviceArea ? " | Service area: " + snapshotQualification.serviceArea : "") } }
         : emailCheck
-      : checkLead(body);
+      : checkLead(body, isSnapshotRequest);
     if (!spam.ok) {
       if (spam.silentDrop) {
         // Looks like a bot. Return a 200 so it gets no signal, but send nothing.
@@ -215,7 +221,7 @@ export async function POST(req: Request) {
       }
       // Real validation failure, tell the user what to fix.
       return NextResponse.json(
-        { error: isWebsiteAssessment || isProfileHelp ? "Please enter your name and a valid email." : "Please enter a valid name, phone, and email." },
+        { error: isSnapshotRequest ? "Check your name, email and any phone number entered." : isWebsiteAssessment || isProfileHelp ? "Please enter your name and a valid email." : "Please enter a valid name, phone, and email." },
         { status: 400 }
       );
     }

@@ -502,7 +502,7 @@ export default function LsaStatisticsPage() {
       <InlineLeadForm
         source="lsa_statistics_page"
         heading="See how your LSA performance stacks up"
-        subtext="Tell us where to send your free audit. We review your Local Services Ads against the benchmarks on this page before the call. No pitch deck."
+        subtext="Tell us where to send your marketing review. We review your Local Services Ads against the benchmarks on this page before the call. No pitch deck."
       />
     </>
   );

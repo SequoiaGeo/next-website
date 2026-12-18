@@ -499,7 +499,7 @@ export default function LeavingMyMarketingAgencyPage() {
               Not Sure What You Own? Start There.
             </h2>
             <p className="mt-4 text-lg text-[#C8EDD2]/80">
-              We&rsquo;ll do a free audit of your accounts, access, and current setup. No pitch at the end. Just a clear picture of what you&rsquo;re working with and what a clean transition would look like.
+              We&rsquo;ll do a marketing review of your accounts, access, and current setup. No pitch at the end. Just a clear picture of what you&rsquo;re working with and what a clean transition would look like.
             </p>
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link

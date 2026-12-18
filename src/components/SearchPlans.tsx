@@ -26,7 +26,7 @@ const offers = [
     fit: "You want your business to show up for the right local searches. Your team handles calls and follow-up.",
     scope: [
       "The first monthly fee includes setup for one trade, location, website, Google Business Profile and service area.",
-      "We check 25 homeowner questions, track five competitors, work on two pages and publish four profile posts each month.",
+      "We check 25 homeowner questions, track five competitors, work on two pages and publish four profile posts each month. Automated review replies have no monthly cap.",
       "Get a one-page report on inquiries and their sources, plus a 30-minute monthly review with Aaron. We flag bookings where your records show a direct match.",
       "90-day initial term, then month to month with 30 days’ written notice. See the early exit terms below.",
     ],
@@ -38,8 +38,8 @@ const offers = [
     scope: [
       "One location includes AI search, local SEO and Local Services Ads management. You pay Google directly for ads.",
       "Each month we check 50 homeowner questions, work on four pages, publish eight profile posts and review up to 20 tracked calls.",
-      "Review qualified inquiries, booked jobs and follow-up gaps with Aaron each month. Matching jobs to revenue is a separate paid service.",
-      "90-day initial term, then month to month. See the early exit terms below.",
+      "Review qualified inquiries, booked jobs and follow-up gaps with Aaron each month. Revenue matching included for one compatible CRM with accessible job and invoice records. Custom integrations and historical cleanup quoted separately.",
+      "90-day initial term, then month to month. Give 30 days of written notice to end service at or after the initial term. You can give notice during the term. See the early exit terms below.",
     ],
     action: "Discuss Core execution", href: "/contact#book",
   },
@@ -49,7 +49,7 @@ const offers = [
     scope: [
       "Cover up to three physical locations and three Google Business Profiles, with Local Services Ads management across all included locations.",
       "Each month we check 100 homeowner questions, monitor 20 competitors, create or improve eight pages and review up to 40 tracked calls across the business.",
-      "Compare results by location with Aaron each month. We match booked jobs to revenue when your CRM, access and records support it. Custom integrations cost extra.",
+      "Compare results by location with Aaron each month. Revenue matching included for one compatible CRM with accessible job and invoice records. Custom integrations and historical cleanup quoted separately.",
       "The monthly quantities are shared across locations and trades. The 90-day initial term includes the 30-day early exit option.",
     ],
     action: "Discuss Growth with Aaron", href: "/contact#book",
@@ -60,7 +60,7 @@ export default function SearchPlans({ detail = false }: {detail?: boolean}) {
   return <section id="pricing-plans" className="bg-[#fafaf8] px-5 py-14 text-[#0D2318]">
     <div className="mx-auto max-w-6xl">
       <h2 className="font-serif text-3xl font-bold sm:text-4xl">What would you like us to handle?</h2>
-      <p className="my-5 max-w-3xl text-lg">Choose a first look, a plan your team can use, or monthly work. The paid review is optional.</p>
+      <p className="my-5 max-w-3xl text-lg">Our expertise fits home service teams running 10 to 30 trucks. The paid review is optional.</p>
       <div className={detail ? "grid gap-6 lg:grid-cols-2" : "grid gap-4 sm:grid-cols-2 lg:grid-cols-4"}>
         {offers.map(o => <article key={o.id} id={o.id} className={"flex min-w-0 scroll-mt-32 flex-col rounded-2xl border p-6 " + (o.id === "growth" ? "col-span-full border-[#1A5C3A] bg-[#e7f4e9] sm:p-8" : o.id === "foundation" ? "border-[#1A5C3A] bg-[#e7f4e9]" : "border-gray-200 bg-white")}>
           {o.id === "growth" && <p className="mb-2 text-sm font-bold uppercase tracking-widest text-[#24593b]">For multi-location shops</p>}

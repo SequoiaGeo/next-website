@@ -1,3 +1,4 @@
+import reports from "@/data/field-reports.json";
 import { guides } from "@/data/agency-guides";
 import { MetadataRoute } from "next";
 import { blogPostsMeta } from "@/data/blog-posts";
@@ -138,5 +139,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  return [...staticPages, ...cityPages, ...blogPages];
+  const changed = new Set(["/plumbing-statistics","/leaving-my-marketing-agency","/marketing-leak-calculator","/local-services-ads-statistics","/", "/research", "/ai-seo-for-hvac", "/ai-seo-for-roofers", "/ai-website-seo-guide", "/best-hvac-marketing-agencies", "/best-plumbing-marketing-agencies", "/blog", "/case-studies", "/csr-calculator", "/geo-for-plumbers", "/google-ads-fresno", "/how-much-does-seo-cost-for-contractors", "/how-much-should-hvac-companies-spend-on-marketing", "/how-much-should-plumbers-spend-on-marketing", "/hvac-seo", "/lsa-guide", "/", "/plumbing-seo", "/pricing", "/restoration-seo", "/sales-training"]);
+  const studies = ["", ...reports.map(r=>"/"+r.slug)].map(path=>({url:BASE_URL+"/research"+path,lastModified:"2026-12-18"}));
+  return [...staticPages, ...cityPages, ...blogPages, ...studies].map(page=>
+    changed.has(new URL(page.url).pathname) || page.url.includes("/hvac-marketing/")
+      ? {...page,lastModified:"2026-12-18"} : page);
+
 }

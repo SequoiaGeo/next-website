@@ -57,7 +57,7 @@ function asString(value: unknown): string {
 /**
  * Run honeypot and field validation against an incoming lead payload.
  */
-export function checkLead(fields: LeadFields): SpamCheckResult {
+export function checkLead(fields: LeadFields, phoneOptional = false): SpamCheckResult {
   // 1. Honeypot: real users never see or fill this. Any value = bot. Drop silently.
   const honeypot = asString(fields.website);
   if (honeypot) {
@@ -75,7 +75,7 @@ export function checkLead(fields: LeadFields): SpamCheckResult {
   if (name.length < LIMITS.name.min || name.length > LIMITS.name.max) {
     return { ok: false, silentDrop: false, reason: "invalid name length" };
   }
-  if (phone.length < LIMITS.phone.min || phone.length > LIMITS.phone.max) {
+  if ((!phoneOptional || phone) && (phone.length < LIMITS.phone.min || phone.length > LIMITS.phone.max)) {
     return { ok: false, silentDrop: false, reason: "invalid phone length" };
   }
   if (email.length < LIMITS.email.min || email.length > LIMITS.email.max || !EMAIL_RE.test(email)) {
@@ -85,7 +85,7 @@ export function checkLead(fields: LeadFields): SpamCheckResult {
     return { ok: false, silentDrop: false, reason: "message too long" };
   }
   // Phone should contain at least 7 digits (allows +, spaces, (), -).
-  if ((phone.match(/\d/g) || []).length < 7) {
+  if ((!phoneOptional || phone) && (phone.match(/\d/g) || []).length < 7) {
     return { ok: false, silentDrop: false, reason: "invalid phone" };
   }
 

@@ -408,14 +408,14 @@ export default function MarketingLeakCalculator() {
             <div className="rounded-2xl border border-gray-200 bg-white p-6">
               <p className="text-base font-semibold text-[#1a1a1a] mb-1">Want to know specifically where yours is leaking?</p>
               <p className="text-sm text-gray-500 mb-4">
-                The first conversation is a free audit. Bring your inquiry and booking records so we can review the baseline, assumptions and unresolved gaps.
+                The first conversation is a marketing review. Bring your inquiry and booking records so we can review the baseline, assumptions and unresolved gaps.
               </p>
               <Link
                 href="/contact"
                 onClick={() => trackEvent("calculator_cta_click", { lead_source: "marketing_leak_calculator", annual_gap: Math.round(results.annualGap) })}
                 className="inline-flex items-center justify-center w-full rounded-lg bg-[#1A5C3A] px-6 py-4 text-sm font-semibold text-white transition hover:bg-[#0D2318]"
               >
-                Submit Your Info for a Free Audit
+                Submit Your Info for a Marketing Review
                 <svg className="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>

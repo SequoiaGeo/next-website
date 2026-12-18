@@ -440,10 +440,10 @@ export const posts: Record<string, Post> = {
 <p className="mt-5 leading-relaxed">Use the call-routing worksheet to <Link href="/resources/where-are-my-calls-going" className="font-semibold underline underline-offset-4">trace your call routing and lead records</Link> before comparing platforms or counting forwarded calls as new inquiries.</p>
         <div className="mt-8">
           <Link
-            href="/audit"
+            href="/ai-search-assessment"
             className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-7 py-3 text-base font-semibold text-white transition hover:bg-[#0D2318]"
           >
-            Get Your Free Audit
+            Get My Free AI Search Snapshot
           </Link>
         </div>
         <p className="mt-10 text-sm italic text-gray-500">

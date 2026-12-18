@@ -1,3 +1,4 @@
+import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import FaqJsonLd from "@/components/FaqJsonLd";
@@ -97,6 +98,7 @@ export default function PlumbingSeoPage() {
               Plumbing SEO Services Built to Generate{" "}
               <span className="text-[#1A5C3A]">Calls and Jobs Booked</span>
             </h1>
+            <FieldExpert job="sewer repairs" />
             <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">
               Plumbing SEO helps a plumbing company appear when local customers search for a
               plumber, emergency service, drain cleaning, water heaters, sewer work, and other

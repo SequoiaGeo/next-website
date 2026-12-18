@@ -117,10 +117,10 @@ export default async function CityPage({
 
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href="/contact"
+                href="/ai-search-assessment"
                 className="inline-flex items-center justify-center rounded-lg bg-[#3A9E6A] px-7 py-3.5 text-sm font-semibold text-white transition hover:bg-[#1A5C3A]"
               >
-                Get a Free Audit
+                Get My Free AI Search Snapshot
               </Link>
               <Link
                 href="/lsa-guide"
@@ -276,7 +276,7 @@ export default async function CityPage({
             Ready to talk about your {data.city} marketing?
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#C8EDD2]/80">
-            We run a free audit of your current setup before the first call: Google Ads, LSA, organic rankings, booking rates, and what the data is telling you that your current agency is not.
+            Request a review of your current marketing and the questions worth checking first.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <Link

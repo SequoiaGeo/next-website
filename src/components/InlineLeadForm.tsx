@@ -38,6 +38,7 @@ export default function InlineLeadForm({
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const snapshot = source === "homepage_top" || source === "ai_search_assessment_page";
   const [form, setForm] = useState({
     name: "",
     phone: "",
@@ -159,6 +160,7 @@ export default function InlineLeadForm({
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-gray-600">{subtext}</p>
 
+              {snapshot && <div className="mt-4 rounded-xl bg-[#ecf5ee] p-4 text-base text-[#0D2318]">Get five local questions, the companies and sources we find, and three priorities by email within two business days. <a href="/research/sample-snapshot" className="font-bold underline">Preview a sample Snapshot</a></div>}
               <form onSubmit={handleSubmit} onFocusCapture={trackFormStart} className="mt-6 space-y-4">
                 {/* Honeypot: hidden from real users; bots that fill it get dropped server-side. */}
                 <div
@@ -179,7 +181,7 @@ export default function InlineLeadForm({
 
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div>
-                    <label htmlFor={`name-${source}`} className="block text-sm font-medium text-[#1a1a1a]">Name</label>
+                    <label htmlFor={`name-${source}`} className="block text-sm font-medium text-[#1a1a1a]">Name (required)</label>
                     <input
                       id={`name-${source}`}
                       name="name"
@@ -193,15 +195,15 @@ export default function InlineLeadForm({
                     />
                   </div>
                   <div>
-                    <label htmlFor={`phone-${source}`} className="block text-sm font-medium text-[#1a1a1a]">Phone</label>
+                    <label htmlFor={`phone-${source}`} className="block text-sm font-medium text-[#1a1a1a]">Phone {snapshot ? "(optional)" : "(required)"}</label>
                     <input
                       id={`phone-${source}`}
                       name="phone"
                       autoComplete="tel"
                       type="tel"
-                      required
+                      required={!snapshot}
                       value={form.phone}
-                      onChange={(e) => setForm({ ...form, phone: e.target.value })}
+                      onChange={(e) => setForm({ ...form, smsConsent: e.target.value.trim() ? form.smsConsent : false, phone: e.target.value })}
                       className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
                       placeholder="(555) 555-5555"
                     />
@@ -209,7 +211,7 @@ export default function InlineLeadForm({
                 </div>
 
                 <div>
-                  <label htmlFor={`email-${source}`} className="block text-sm font-medium text-[#1a1a1a]">Email</label>
+                  <label htmlFor={`email-${source}`} className="block text-sm font-medium text-[#1a1a1a]">Email (required)</label>
                   <input
                     id={`email-${source}`}
                     name="email"
@@ -226,14 +228,14 @@ export default function InlineLeadForm({
                 {collectCompany && (
                   <div>
                     <label htmlFor={`company-${source}`} className="block text-sm font-medium text-[#1a1a1a]">
-                      {companyLabel}
+                      {companyLabel} {snapshot ? "(required)" : "(optional)"}
                     </label>
                     <input
                       id={`company-${source}`}
                       name="company"
                       autoComplete="organization"
                       type="text"
-                      value={form.company}
+                      required={snapshot} value={form.company}
                       onChange={(e) => setForm({ ...form, company: e.target.value })}
                       className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
                       placeholder={companyPlaceholder}
@@ -252,7 +254,7 @@ export default function InlineLeadForm({
                   <input
                     id={`smsConsent-${source}`}
                     type="checkbox"
-                    checked={form.smsConsent}
+                    disabled={snapshot && !form.phone.trim()} checked={form.smsConsent && (!snapshot || !!form.phone.trim())}
                     onChange={(e) => setForm({ ...form, smsConsent: e.target.checked })}
                     className="mt-0.5 h-4 w-4 rounded border-gray-300 text-[#1A5C3A] focus:ring-[#3A9E6A]"
                   />

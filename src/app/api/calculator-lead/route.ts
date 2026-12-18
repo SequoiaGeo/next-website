@@ -189,11 +189,11 @@ export async function POST(req: Request) {
             </p>
           </div>
           <p style="color: #555; line-height: 1.6; margin: 0 0 12px;">
-            The first conversation is a free audit. Bring your inquiry and booking records so we can review the baseline, assumptions and unresolved gaps.
+            The first conversation is a marketing review. Bring your inquiry and booking records so we can review the baseline, assumptions and unresolved gaps.
           </p>
           <p style="margin: 0 0 24px;">
             <a href="https://www.sequoiageo.com/contact" style="display: inline-block; background: #1A5C3A; color: white; font-weight: 600; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-size: 15px;">
-              Book your free audit
+              Book your marketing review
             </a>
           </p>
           <hr style="border: none; border-top: 1px solid #eee; margin: 24px 0;" />
