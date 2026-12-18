@@ -86,6 +86,18 @@ const organizationSchema = {
     addressCountry: "US",
   },
   telephone: "+1-559-521-3122",
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "General inquiries",
+    telephone: "+1-559-521-3122",
+    description: "We answer calls 24/7. Consultations are by appointment.",
+    hoursAvailable: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      opens: "00:00",
+      closes: "23:59",
+    },
+  },
   email: "aaron@sequoiageo.com",
   areaServed: {
     "@type": "Country",
