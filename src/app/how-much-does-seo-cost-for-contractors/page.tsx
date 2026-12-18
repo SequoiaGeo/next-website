@@ -72,10 +72,10 @@ export default function ContractorSeoCostPage() {
           </p>
           <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
             <Link
-              href="/contact"
+              href="/ai-search-assessment"
               className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
             >
-              Get Your Free Audit
+              Get My Free AI Search Snapshot
             </Link>
             <a
               href="tel:5595213122"
@@ -225,7 +225,7 @@ export default function ContractorSeoCostPage() {
       {/* On-page capture */}
       <InlineLeadForm
         source="how_much_does_seo_cost_for_contractors"
-        heading="Get a free audit before you spend a dollar"
+        heading="Get a marketing review before you spend a dollar"
         subtext="Tell me where to send it. I will tell you whether SEO is even the right buy for your situation, including when the answer is not yet. No pitch deck."
       />
 

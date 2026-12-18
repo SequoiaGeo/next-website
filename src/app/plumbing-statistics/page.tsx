@@ -294,7 +294,7 @@ export default function PlumbingStatisticsPage() {
             Want to know what these numbers mean for your plumbing business?
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#C8EDD2]/80">
-            We run a free audit of your current marketing before the first call. No proposals until we both understand what the real problem is.
+            Request a review of your current marketing and the questions worth checking first.
           </p>
           <div className="mt-8">
             <Link
@@ -314,7 +314,7 @@ export default function PlumbingStatisticsPage() {
       <InlineLeadForm
         source="plumbing_statistics_page"
         heading="See where your plumbing business stands against these numbers"
-        subtext="Tell us where to send your free audit. We compare your marketing against the benchmarks on this page before the call. No pitch deck."
+        subtext="Tell us where to send your marketing review. We compare your marketing against the benchmarks on this page before the call. No pitch deck."
       />
     </>
   );

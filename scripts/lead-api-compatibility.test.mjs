@@ -452,3 +452,17 @@ test("profile help rejects missing issue and does not capture honeypot", async (
   assert.equal(bot.payload.captured, undefined);
   assert.equal(outboundCalls.length, start);
 });
+
+test("Snapshot accepts email without phone but still requires a business", async () => {
+  for (const source of ["homepage_top","ai_search_assessment_page","agent_snapshot"]) {
+    const body={...LEGACY_CASES[1].body, source, confirmed:true, phone:"", company:"Test HVAC", snapshotTrade:"HVAC", snapshotServiceArea:"Fresno, CA"};
+    const start=outboundCalls.length;
+    for (const invalid of [{...body,company:" "},{...body,phone:"12"}]) {
+      const {response}=await invokeLegacyBody(["api","contact"],invalid);
+      assert.equal(response.status,400);
+    }
+    assert.equal(outboundCalls.length,start);
+    const {response}=await invokeLegacyBody(["api","contact"],body);
+    assert.equal(response.status,200);
+  }
+});

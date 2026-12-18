@@ -37,6 +37,7 @@ export default function CaseStudiesPage() {
             <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
               Establish what is true. Correct what is broken. Verify the result.
             </h1>
+            <Link className="my-6 block rounded-xl bg-[#faf9f4] p-6 text-left text-[#0d3023]" href="/research/car-and-air"><strong className="text-xl">Car and Air Atlanta · December 2026</strong><span className="my-2 block">Gemini visibility rose from 19.4% to 29.6% while ChatGPT fell from 11.5% to 9.7% across 28 matched questions.</span><span className="font-bold underline">Read the dated comparison</span></Link>
             <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]/80">
               Founder operating history, client implementation records, and diagnostic field
               notes, each labeled to the level of evidence available. We report only what follows
@@ -501,15 +502,15 @@ export default function CaseStudiesPage() {
           {/* CTA inline */}
           <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
             <Link
-              href="/contact"
+              href="/ai-search-assessment"
               className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
             >
-              Get Your Free Audit
+              Get My Free AI Search Snapshot
               <svg className="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
               </svg>
             </Link>
-            <p className="text-sm text-gray-500">48-hour turnaround. No pitch deck. Just your numbers.</p>
+            <p className="text-sm text-gray-500">Five questions and three priorities by email within two business days.</p>
           </div>
 
         </div>
@@ -717,15 +718,15 @@ export default function CaseStudiesPage() {
 
           <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center">
             <Link
-              href="/contact"
+              href="/ai-search-assessment"
               className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
             >
-              Get Your Free Audit
+              Get My Free AI Search Snapshot
               <svg className="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
               </svg>
             </Link>
-            <p className="text-sm text-gray-500">48-hour turnaround. No pitch deck. Just your numbers.</p>
+            <p className="text-sm text-gray-500">Five questions and three priorities by email within two business days.</p>
           </div>
 
         </div>

@@ -1,3 +1,4 @@
+import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
 import type { Metadata } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -88,6 +89,7 @@ export default function AiSeoForHvacPage() {
             <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               AI SEO for HVAC companies
             </h1>
+            <FieldExpert job="heat pump installations" />
             <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-600">
               Sequoia GEO establishes what is true, corrects public contradictions, strengthens useful
               HVAC evidence, and measures generated answers without treating a mention as a lead.

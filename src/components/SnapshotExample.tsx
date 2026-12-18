@@ -12,7 +12,7 @@ export default function SnapshotExample() {
         <div className="py-4"><dt className="font-bold text-[#1A5C3A]">Correction priorities</dt><dd className="mt-1 text-gray-700">Prioritize verified inconsistencies and explain what must be confirmed before making changes.</dd></div>
       </dl>
       <div className="border-t border-gray-200 px-5 py-4 text-sm leading-relaxed text-gray-600">
-        This describes our assessment process, not findings or results for a particular client.
+        <Link href="/research/sample-snapshot" className="font-bold underline">Open a sample Snapshot with five real San Antonio questions and three actions</Link>
         <Link href="/ai-search-methodology" className="mt-3 block font-bold text-[#1A5C3A] underline underline-offset-4">Read the measurement method</Link>
       </div>
     </figure>

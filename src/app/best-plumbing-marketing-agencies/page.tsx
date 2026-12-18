@@ -18,26 +18,24 @@ const agencies = [
   {
     rank: 1,
     name: "Hook Agency",
-    url: "hookagency.com",
-    bestFor: "Established plumbing contractors ($2M+ revenue) prioritizing brand and organic growth",
+    url: "hookagency.com/pricing",
+    bestFor: "Contractors comparing websites and search marketing",
     tag: "SEO + Web Design",
     tagColor: "bg-blue-50 text-blue-700 border-blue-200",
     meta: [
-      { label: "Best for", value: "$2M+ revenue contractors" },
-      { label: "Pricing", value: "Custom quote required" },
+      { label: "Best for", value: "Contractors comparing websites and search marketing" },
+      { label: "Pricing", value: "Publishes starting prices. Confirm service scope and ad spend separately." },
       { label: "Team scale", value: "Mid-size agency" },
     ],
     summary:
-      "Hook Agency targets the top 5% of growth-mode plumbing and home service contractors, with an explicit revenue floor of $2M or more. Their core offering pairs custom WordPress websites with SEO and Google Ads in an integrated system, built on the premise that design and organic search work better together than as separate engagements. They operate without long-term contracts and give clients access to live reporting dashboards. The agency publicly cites 170+ five-star Google reviews and shares named case study results showing lead growth percentages across their contractor clients.",
+      "Hook Agency combines contractor websites and search marketing. Its pricing page lists starting prices. Ask for a written breakdown of SEO, paid campaigns and website costs before comparing proposals.",
     strengths: [
-      "Deep contractor focus across plumbing, HVAC, roofing, and electrical with a consistent methodology",
-      "No long-term contracts; live reporting dashboards visible at any time",
-      "Named client case studies with verifiable lead growth metrics",
+      "Public starting prices make it possible to compare initial scope",
+      "Contractor website and search services are available together",
     ],
     considerations: [
-      "The $2M+ revenue threshold makes them a poor fit for smaller or earlier-stage plumbing operations",
-      "Pricing is not transparent; requires a strategy call to get any number",
-      "Primarily web and SEO focused; less emphasis on paid media, LSA, or reputation management",
+      "Ask which search services are included at the starting price",
+      "Confirm ad spend, reporting access and the cancellation window in writing",
     ],
     isOwnAgency: false,
   },
@@ -201,18 +199,18 @@ const agencies = [
     rank: 8,
     name: "Sequoia GEO",
     url: "sequoiageo.com",
-    bestFor: "Growth-stage plumbing contractors ($2M to $15M) who want an operator-perspective partner",
+    bestFor: "Growth-stage plumbing contractors (typically 10 to 30 trucks) who want an operator-perspective partner",
     tag: "Operator-Founded",
     tagColor: "bg-[#C8EDD2]/50 text-[#1A5C3A] border-[#3A9E6A]/30",
     meta: [
-      { label: "Best for", value: "$2M to $15M revenue contractors" },
+      { label: "Best for", value: "Teams with 10 to 30 trucks" },
       { label: "Pricing", value: "Free Snapshot, $750 Owner Review, Foundation at $1,799 a month, Core with Local Services Ads management from $4,500 a month plus ad spend, leadership from $7,000 a month" },
       { label: "Team scale", value: "Principal-led" },
     ],
     summary:
-      "Full disclosure: this one is mine. I put it last on purpose. Read the other seven first. Sequoia GEO is an operator-led marketing practice founded by Aaron Husak, who built Balanced Comfort HVAC from a solo operation to $17M+ in annual revenue and four consecutive Inc. 5000 rankings (2021 to 2024). The practice serves HVAC, plumbing, and home service contractors doing $2M to $15M. Marketing services include Google Ads, LSA, local SEO, GBP management, and web design, but the core differentiator is direct access to Aaron and a focus on booking rates, CSR performance, and conversion gaps alongside campaign execution.",
+      "Full disclosure: this one is mine. I put it last on purpose. Read the other seven first. Sequoia GEO is an operator-led marketing practice founded by Aaron Husak, who built Balanced Comfort HVAC from a solo operation to $17M+ in annual revenue and four consecutive Inc. 5000 rankings (2021 to 2024). The practice serves HVAC, plumbing, and home service contractors running 10 to 30 trucks. Marketing services include Google Ads, LSA, local SEO, GBP management, and web design, but the core differentiator is direct access to Aaron and a focus on booking rates, CSR performance, and conversion gaps alongside campaign execution.",
     strengths: [
-      "Only shop on this list where the founder built and operated a $17M+ home service company with Inc. 5000 recognition",
+      "Founder spent 13 years running Balanced Comfort, an Inc. 5000 home service business",
       "Aaron leads every engagement rather than handing the relationship to a junior account manager",
       "Revenue attribution connects past the lead: booking rates, CSR call quality, and appointment data",
     ],
@@ -318,7 +316,7 @@ export default function BestPlumbingAgenciesPage() {
             "description": "8 plumbing marketing agencies ranked and reviewed for 2026, with strengths, considerations, and who each agency is best for by revenue size.",
             "author": { "@type": "Organization", "name": "Sequoia GEO" },
             "publisher": { "@type": "Organization", "name": "Sequoia GEO", "url": "https://www.sequoiageo.com" },
-            "dateModified": "2026-08-31",
+            "dateModified": "2026-12-18",
             "mainEntityOfPage": "https://www.sequoiageo.com/best-plumbing-marketing-agencies"
           })
         }}
@@ -353,7 +351,7 @@ export default function BestPlumbingAgenciesPage() {
             8 agencies ranked and reviewed: what each one is best at, who they are the right fit for, and where they fall short. Based on direct research across agency websites, case studies, and public pricing.
           </p>
           <p className="mt-4 text-sm text-[#C8EDD2]/50">
-            Last updated August 2026.
+            Hook pricing and Sequoia GEO scope updated December 18, 2026.
           </p>
         </div>
       </section>
@@ -380,8 +378,8 @@ export default function BestPlumbingAgenciesPage() {
       <InlineLeadForm
         source="best_plumbing_agencies_midlist"
         heading="Want an honest read before you pick one?"
-        subtext="I audit your current plumbing marketing before the first call. You see what is working, what is not, and which of these eight actually fits your company."
-        buttonText="Get Your Free Audit"
+        subtext="See which companies appear in your market and what to check first."
+        buttonText="Request a plumbing marketing review"
       />
 
       {/* Agency cards, ranks 4 to 8 */}
@@ -488,7 +486,7 @@ export default function BestPlumbingAgenciesPage() {
             Want a second opinion on your current plumbing marketing?
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#C8EDD2]/80">
-            We run a free audit of your current setup before the first call. Google Ads, LSA, SEO, booking rates, and what the numbers are actually saying.
+            Request a review of your current marketing and the questions worth checking first.
           </p>
           <div className="mt-8">
             <Link

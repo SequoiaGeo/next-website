@@ -48,6 +48,7 @@ export default function PricingPage(){
     <section className="bg-[#0D2318] px-5 py-16 text-white">
       <div className="mx-auto max-w-6xl">
         <h1 className="max-w-4xl font-serif text-4xl font-bold sm:text-6xl">AI search pricing for home service companies</h1>
+        <p className="mt-5 max-w-3xl text-lg">Designed for home service teams running 10 to 30 trucks. Fleet size is a guide. Your locations, trades and workload determine the scope. Existing clients keep their signed terms.</p>
         <p className="my-6 max-w-3xl text-xl">See who gets recommended in your service area for free. A written Owner Review costs $750 once. Monthly implementation starts at $1,799.</p>
         <p className="mb-5 text-lg"><Link className="font-bold underline underline-offset-4" href="#growth">Managing multiple locations? Explore Growth at $6,950 a month.</Link></p>
         <Link className="inline-block rounded-lg bg-[#C8EDD2] px-5 py-4 font-bold text-[#0D2318]" href="/ai-search-assessment">Get My Free AI Search Snapshot</Link>
@@ -62,7 +63,7 @@ export default function PricingPage(){
         <article className="rounded-2xl bg-[#edf4ed] p-6">
           <h3 className="text-xl font-bold">Another Core location</h3>
           <p className="my-3 text-3xl font-bold">+$1,950/month</p>
-          <p>The second location gets its own market, Google Business Profile and Local Services Ads management. Each month we check 25 local questions, work on two pages, publish eight posts, respond to up to 15 reviews and pursue five citation or digital PR opportunities.</p>
+          <p>The second location gets its own market, Google Business Profile and Local Services Ads management. Each month we check 25 local questions, work on two pages, publish eight posts, provide uncapped automated review replies and pursue five citation or digital PR opportunities.</p>
           <p className="mt-3">You get separate location reporting. Both locations share the owner meeting, quarterly analysis and technical work.</p>
         </article>
         <article className="rounded-2xl bg-[#edf4ed] p-6">
@@ -73,16 +74,18 @@ export default function PricingPage(){
         </article>
       </div>
       <p><strong>Example monthly fees.</strong> Two Core locations start at $6,450. One Core location with Google Ads management starts at $6,000. Growth covers up to three locations and two trades for $6,950. Add your ad spend and any approved software to the plan fee.</p>
-      <p>Ask for a written quote for locations, trades or profiles beyond your plan limits, or for Meta campaigns. Core clients can add revenue matching for a separate setup fee and monthly charge. We agree on CRM access and record volume before work begins.</p>
+      <p>Ask for a written quote for locations, trades or profiles beyond your plan limits, or for Meta campaigns. </p>
+      <p><strong>Core and Growth include revenue matching for one CRM.</strong> We match inquiries to booked jobs and invoices when the records share an identifier. We flag records we cannot match. Custom integrations and historical cleanup are quoted separately.</p>
+      <p>Automated review replies have no monthly cap across included profiles. Sensitive or disputed reviews go to you for approval.</p>
     </section>
     <section className="mx-auto max-w-5xl space-y-6 px-5 py-14 text-lg leading-relaxed text-[#0D2318]">
       <h2 className="font-serif text-3xl font-bold">Need someone to lead the whole marketing team?</h2>
-      <p><strong>Fractional CMO leadership starts at $7,000 per month.</strong> Aaron directs your existing team and agencies, sets a rolling 90-day plan and makes budget recommendations. You get weekly decision meetings and a monthly performance review. Leadership includes matching inquiries and booked jobs to revenue where your CRM records permit. You approve spending and hiring. Six-month initial term, then month to month.</p>
+      <p><strong>Fractional CMO leadership starts at $7,000 per month.</strong> Aaron directs your existing team and agencies, sets a rolling 90-day plan and makes budget recommendations. You get weekly decision meetings and a monthly performance review. Leadership includes matching inquiries and booked jobs to revenue where your CRM records permit. You approve spending and hiring. Six-month initial term, then month to month. Give 30 days of written notice to end service at or after the initial term. You can give notice during the term.</p>
       <p><strong>Leadership and Core together start at $11,500 per month.</strong> You get both scopes with a shared scorecard. Each keeps its initial term. You can buy either separately.</p>
       <div id="guarantee" className="scroll-mt-28 space-y-4 rounded-2xl border border-[#bed2c3] p-6">
         <h2 className="font-serif text-3xl font-bold">30-day early exit and work guarantee</h2>
         <p>For Foundation, Core, Growth or leadership, you can give written notice on or before day 30 to end the service early. Fees continue for the 30-day notice period. For example, notice on day 30 means fees through day 60. We continue work during notice unless you request a pause in writing.</p>
-        <p>We do not refund completed work. You keep your accounts, website, data and paid-for final work. If you stay beyond the early exit window, your initial term applies. Foundation, Core and Growth each start with 90 days. Leadership starts with six months. Each continues month to month afterward. Your agreement specifies notice and billing details.</p>
+        <p>We do not refund completed work. You keep your accounts, website, data and paid-for final work. If you stay beyond the early exit window, your initial term applies. Foundation, Core and Growth each start with 90 days. Leadership starts with six months. Each continues month to month afterward. For Core and leadership, you can give 30 days of written notice during the initial term to end at or after its completion.</p>
         <h3 className="font-bold">What happens if we miss agreed work?</h3>
         <p>{workGuarantee}</p>
         <p>We document delays due to missing access, publisher decisions or platform restrictions and explain the next step. These decisions are outside our control.</p>

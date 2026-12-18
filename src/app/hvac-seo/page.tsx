@@ -1,3 +1,4 @@
+import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
 import type { Metadata } from "next";
 import InlineLeadForm from "@/components/InlineLeadForm";
@@ -81,6 +82,7 @@ export default function HvacSeoPage() {
               HVAC SEO Built by Someone Who{" "}
               <span className="text-[#1A5C3A]">Ran an HVAC Company</span>
             </h1>
+            <FieldExpert job="system replacements" />
             <p className="mt-6 text-xl leading-relaxed text-gray-600">
               Help homeowners find your HVAC business when they need a repair, replacement,
               or maintenance visit. I improve your service pages, Google Business Profile,

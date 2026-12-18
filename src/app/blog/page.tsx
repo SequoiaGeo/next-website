@@ -245,7 +245,7 @@ export default function BlogPage() {
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-gray-600">
               No agency fluff. Real analysis from someone who ran a home services company for 13 years
-              and now manages marketing for contractors doing $2M to $15M.
+              and now manages marketing for contractors running 10 to 30 trucks.
             </p>
             <div className="mt-4 flex items-center justify-center gap-3 text-sm text-gray-500">
               <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#0D2318]">
@@ -324,10 +324,10 @@ export default function BlogPage() {
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link
-              href="/contact"
+              href="/ai-search-assessment"
               className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
             >
-              Get Your Free Audit
+              Get My Free AI Search Snapshot
             </Link>
             <a href="tel:5595213122" className="text-base font-medium text-[#C8EDD2] hover:text-white transition-colors">
               (559) 521-3122

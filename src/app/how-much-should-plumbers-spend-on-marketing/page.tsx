@@ -75,10 +75,10 @@ export default function PlumberMarketingBudgetPage() {
           </p>
           <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
             <Link
-              href="/contact"
+              href="/ai-search-assessment"
               className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
             >
-              Get Your Free Audit
+              Get My Free AI Search Snapshot
             </Link>
             <a
               href="tel:5595213122"

@@ -16,25 +16,22 @@ const agencies = [
   {
     rank: 1,
     name: "Hook Agency",
-    url: "https://hookagency.com",
-    displayUrl: "hookagency.com",
+    url: "https://hookagency.com/pricing/",
+    displayUrl: "hookagency.com/pricing",
     tag: "Best for Google-only contractors",
     tagColor: "bg-blue-100 text-blue-800",
-    idealFor: "$1M to $15M HVAC and roofing companies that want Google Search, Maps, and Ads managed under one roof",
-    pricing: "Public: $3,500 to $15,000+/month (annual commitment required)",
+    idealFor: "Confirm the quoted scope in writing",
+    pricing: "Publishes starting prices. Confirm service scope and ad spend separately.",
     teamScale: "~30 in-house staff",
     summary:
-      "Hook Agency is a home services-only marketing agency that has made a deliberate bet on Google, SEO, Ads, and Maps, and nothing else. They serve contractors in the $1M to $15M revenue range with transparent, publicly-listed retainer pricing, which is rare in this industry. Their proprietary RankMap.AI platform targets Google Maps rankings specifically, and their published team-to-client ratio of roughly 1:3 is lower than most competitors. With 170+ five-star Google reviews and an Inc 5000 ranking, they are one of the most visible agencies in the home services space.",
+      "Hook Agency combines contractor websites and search marketing. Its pricing page lists starting prices. Ask for a written breakdown of SEO, paid campaigns and website costs before comparing proposals.",
     strengths: [
-      "Publicly published pricing, no discovery call required to get a number",
-      "Proprietary RankMap.AI tool for Google Maps optimization",
-      "Google-only focus means deep specialization, not diluted generalist services",
-      "Documented case studies with specific ranking and traffic metrics",
+      "Public starting prices make it possible to compare initial scope",
+      "Contractor website and search services are available together",
     ],
     considerations: [
-      "Annual contracts required on all plans",
-      "Does not offer social media, Meta Ads, or video production",
-      "Minimum $3,500/month entry point may be high for early-stage contractors",
+      "Ask which search services are included at the starting price",
+      "Confirm ad spend, reporting access and the cancellation window in writing",
     ],
   },
   {
@@ -80,7 +77,7 @@ const agencies = [
       "Broad service scope including video production and CTV advertising",
     ],
     considerations: [
-      "Pricing is not transparent, requires full sales process to get a number",
+      "Confirm the quoted scope in writing",
       "Clutch reviews note aggressive contract terms and lead quality variability",
       "Better suited for large operators than for contractors under $2M to $3M in revenue",
     ],
@@ -299,7 +296,7 @@ export default function BestHvacMarketingAgenciesPage() {
                       href="/audit"
                       className="text-sm font-semibold text-[#1A5C3A] hover:underline"
                     >
-                      Start with the free audit
+                      Start with the marketing review
                     </Link>
                   ) : (
                     /* Named, not linked. Naming competitors is what makes this a real

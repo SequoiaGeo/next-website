@@ -2,13 +2,13 @@ const comparison = [
   ["Coverage", "One location, one profile and one trade", "One location, one profile and one trade", "Up to three locations, three profiles and two trades across those locations"],
   ["AI search", "25 fixed homeowner questions and five local competitors", "50 fixed homeowner questions and 10 local competitors, plus a quarterly market review", "100 fixed homeowner questions, 20 competitors and a quarterly market review"],
   ["Website", "Two new or materially improved pages", "Four new or materially improved pages", "Eight new or materially improved pages"],
-  ["Google Business Profile", "Four posts and replies to new reviews up to the monthly limit in your agreement", "Eight posts and replies to up to 25 new reviews, plus a review request process checked monthly", "18 posts and responses to up to 60 reviews across included profiles"],
+  ["Google Business Profile", "Four posts and uncapped automated review replies", "Eight posts, uncapped automated review replies and a monthly review request check", "18 posts and uncapped automated review replies across included profiles"],
   ["Directory and media outreach", "Five directory or citation opportunities pursued", "10 directory, citation or digital PR opportunities pursued", "20 directory, citation or digital PR opportunities pursued"],
   ["Technical work and conversions", "Metadata, internal links and structured data on the pages we work on", "Up to 10 URL fixes or one shared technical issue, plus one conversion improvement", "Two conversion improvements across the shared website"],
   ["Local Services Ads", "No ad management", "One account. Weekly review of up to 40 charged leads per month in total", "All included locations. Review up to 100 charged leads per month in total"],
   ["Calls and bookings", "Inquiry sources and bookings evident in your records. No call listening", "Review up to 20 calls or transcripts. Separate answered calls, qualified inquiries and bookings", "Review up to 40 tracked calls and compare qualified inquiries and bookings by location"],
   ["Monthly reporting", "One-page report and a 30-minute meeting with Aaron", "Monthly report and 60-minute meeting with Aaron. Cost per booked job where spend and bookings are known", "Location-specific reporting and a monthly strategy meeting with Aaron"],
-  ["Matching jobs to revenue", "Outside this plan", "Optional paid CRM setup and ongoing matching. Included with fractional CMO leadership", "Included with compatible CRM access and consistent job records. Custom integrations cost extra"],
+  ["Matching jobs to revenue", "Outside this plan", "Revenue matching included for one compatible CRM with accessible job and invoice records. Custom integrations and historical cleanup quoted separately.", "Revenue matching included for one compatible CRM with accessible job and invoice records. Custom integrations and historical cleanup quoted separately."],
 ];
 
 const details = [

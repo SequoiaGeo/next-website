@@ -541,10 +541,10 @@ export default function SalesTrainingPage() {
           </p>
           <div className="mt-6 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link
-              href="/contact"
+              href="/ai-search-assessment"
               className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
             >
-              Get Your Free Audit
+              Get My Free AI Search Snapshot
             </Link>
           </div>
         </div>

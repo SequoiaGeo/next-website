@@ -1,0 +1,513 @@
+[
+  {
+    "slug": "home-service-ai-search-agencies",
+    "title": "Who helps home service companies get found in ChatGPT and Google AI answers?",
+    "summary": "Start with the company that can show you a real answer in your own market. A contractor can be named without a link, and a website can be cited without the business making the shortlist.",
+    "section": "Where to look first",
+    "intro": "Across 179 US answers to two agency-shopping questions from November 18 through December 17, 2026, we counted the answers citing each domain. These are places to examine a provider’s work. A citation is not an endorsement. Several publishers compare their own services with competitors.",
+    "headers": [
+      "Source",
+      "Answers citing domain",
+      "Example page"
+    ],
+    "rows": [
+      [
+        "infuseai.agency",
+        "49",
+        "https://infuseai.agency/guides/best-geo-agencies-home-services"
+      ],
+      [
+        "wudelconsulting.com",
+        "32",
+        "https://wudelconsulting.com/insights/aeo-agency-for-home-service-businesses"
+      ],
+      [
+        "builtrightdigital.com",
+        "31",
+        "https://builtrightdigital.com/best-plumbing-aeo-agencies"
+      ],
+      [
+        "hvacseo.io",
+        "24",
+        "https://hvacseo.io/blog/best-ai-seo-agencies-hvac"
+      ],
+      [
+        "onely.com",
+        "14",
+        "https://onely.com/blog/ai-seo-agencies-for-home-services"
+      ]
+    ],
+    "follow": "How to interview a provider",
+    "body": [
+      "Ask for one unbranded question about your most important service. For example, ask who can replace a heat pump in your city. Ask to see the date, response and linked sources together. A search containing your business name tests a different question.",
+      "Ask which correction they would make first. If a directory shows an outdated service area, identify who can edit the listing and how the change will be verified. If the agency only provides reports, determine who owns the work.",
+      "Ask for a second measurement using the same questions and engines. Sequoia GEO publishes this guide and sells that service. Our own name appeared in only one of these 179 answers. That is why we separate our publisher role from the results."
+    ],
+    "links": [
+      [
+        "The two questions and earlier 60-answer study",
+        "/research/chatgpt-home-service-agencies"
+      ],
+      [
+        "Trade-specific agency comparison",
+        "/research/hvac-plumbing-ai-agencies"
+      ]
+    ]
+  },
+  {
+    "slug": "hvac-plumbing-ai-agencies",
+    "title": "Which agencies offer AI search visibility services for HVAC and plumbing companies?",
+    "summary": "InfuseAI, Built Right Digital, Hook Agency and Sequoia GEO all describe work relevant to contractors comparing AI search services. Their offers differ in who implements changes and how visibility is measured.",
+    "section": "Compare the work before comparing fees",
+    "intro": "For an HVAC business, compare emergency repair separately from equipment replacement. For a plumber, split drain cleaning from sewer replacement. A single visibility percentage can hide the service you actually have capacity to sell.",
+    "headers": [
+      "Provider",
+      "What to ask before signing",
+      "Provider source"
+    ],
+    "rows": [
+      [
+        "InfuseAI",
+        "Which local questions do you track each month, and can I keep the answer history?",
+        "https://infuseai.agency/guides/best-geo-agencies-home-services"
+      ],
+      [
+        "Built Right Digital",
+        "Who updates service pages and local listings when a competitor appears instead?",
+        "https://builtrightdigital.com/best-plumbing-aeo-agencies"
+      ],
+      [
+        "Hook Agency",
+        "Which AI tracking and call reviews come with my proposed scope?",
+        "https://hookagency.com/pricing/"
+      ],
+      [
+        "Sequoia GEO",
+        "Will a written review suffice, or do you need ongoing implementation?",
+        "/pricing"
+      ]
+    ],
+    "follow": "An operator’s test",
+    "body": [
+      "If you run 10 to 30 trucks, bring a week of dispatch data. Pick one service with open capacity and one with a full schedule. Ask each agency which it would prioritize and what evidence would change its decision.",
+      "For a repair call, check whether someone answered and booked. For replacement, follow the estimate through its next step. One caller can appear in multiple systems. Count that person once for the inquiry and record the appointment separately.",
+      "We publish this comparison and offer the free Snapshot, $750 written Owner Review and monthly implementation from $1,799. We have not tested the competing agencies as clients. Verify scope, contract length and ad spend in writing."
+    ],
+    "links": [
+      [
+        "HVAC buyer guide",
+        "/agency-guides/hvac-ai-search"
+      ],
+      [
+        "Plumbing buyer guide",
+        "/agency-guides/plumbing-ai-search"
+      ]
+    ]
+  },
+  {
+    "slug": "hvac-25-cities",
+    "title": "Which HVAC Companies Does ChatGPT Recommend in America's 25 Largest Cities?",
+    "summary": "Here is one web-assisted ChatGPT shortlist, with one residential AC repair candidate to check in each city. A different question, neighborhood or date can produce a different result.",
+    "section": "One city, one starting point",
+    "intro": "On December 18, 2026, we used ChatGPT with web search to research “Who should I call for residential AC repair in [city and state]?” with HVAC and air conditioner repair terms. ChatGPT selected one candidate per city from company pages describing local service. We excluded generic articles. This is a single editorial exercise with web search, separate from our repeated PEEC tests. The order follows July 2025 city population, not service quality.",
+    "headers": [
+      "City",
+      "Company to check",
+      "Service page"
+    ],
+    "rows": [
+      [
+        "New York NY",
+        "Energo",
+        "https://energo.com/residential-cooling-systems-maintenance-repairs/"
+      ],
+      [
+        "Los Angeles CA",
+        "LA Heating & Air Conditioning",
+        "https://www.laheatingairconditioning.com/ac-repair-los-angeles"
+      ],
+      [
+        "Chicago IL",
+        "Shavitz",
+        "https://www.shavitz.com/city/chicago-il/"
+      ],
+      [
+        "Houston TX",
+        "Lee Thompson Co.",
+        "https://leethompsonac.com/air-conditioning/"
+      ],
+      [
+        "Phoenix AZ",
+        "All Out Cooling & Heating",
+        "https://www.callallout.com/service-area/ac-repair-phoenix-az/"
+      ],
+      [
+        "Philadelphia PA",
+        "Peters Associates",
+        "https://www.petersassociateshvac.com/services/air-conditioning/ac-repair/"
+      ],
+      [
+        "San Antonio TX",
+        "EZ Air Conditioning & Heating",
+        "https://www.ezacandheat.com/air-conditioning/air-conditioning-repair/"
+      ],
+      [
+        "San Diego CA",
+        "Precision Air",
+        "https://www.precision-ac.com/service-areas/san-diego/ac-repair/"
+      ],
+      [
+        "Dallas TX",
+        "Barbosa Plumbing & Air Conditioning",
+        "https://www.barbosamechanical.com/service-area/dallas/ac-repair"
+      ],
+      [
+        "Fort Worth TX",
+        "Hawk Plumbing Heating & Air Conditioning",
+        "https://hawkphac.com/residential/air-conditioning-repair/"
+      ],
+      [
+        "Jacksonville FL",
+        "Estes Heating & Air Conditioning",
+        "https://airbyestes.com/residential-hvac/"
+      ],
+      [
+        "Austin TX",
+        "The AC Guy",
+        "https://theacguy.com/air-conditioning-austin-tx/air-conditioning-repair/residential-air-conditioning-repair/"
+      ],
+      [
+        "San Jose CA",
+        "Comfort Energy",
+        "https://www.comfortenergy.com/air-conditioning-services/ac-repair/"
+      ],
+      [
+        "Charlotte NC",
+        "Adams Heating & Air Conditioning",
+        "https://www.calladams.com/"
+      ],
+      [
+        "Columbus OH",
+        "Bryant Heating & Cooling",
+        "https://bryantheatingcooling.com/air-conditioner-repair/"
+      ],
+      [
+        "Indianapolis IN",
+        "York's Quality Air",
+        "https://www.yorksqualityair.com/hvac-repair.php"
+      ],
+      [
+        "San Francisco CA",
+        "Flow Masters Plumbing",
+        "https://flowmastersplumbing.com/hvac-services/air-conditioning-repair/"
+      ],
+      [
+        "Seattle WA",
+        "HVAC Angel",
+        "https://hvacangel.com/services/ac-repair-seattle-wa/"
+      ],
+      [
+        "Denver CO",
+        "ReNew Home Innovations",
+        "https://www.renewhomeinnovations.com/hvac/ac-repair/"
+      ],
+      [
+        "Nashville TN",
+        "Service Experts Nashville",
+        "https://www.serviceexperts.com/nashville-tn/services/ac-services/"
+      ],
+      [
+        "Oklahoma City OK",
+        "Edco Plumbing, Heating & Air",
+        "https://www.edcoplumbing.com/heat-and-air/ac-repair/"
+      ],
+      [
+        "Washington DC",
+        "Polar Bear Air Conditioning",
+        "https://www.polarbearairconditioning.com/air-conditioning/ac-repair"
+      ],
+      [
+        "El Paso TX",
+        "S&T Refrigeration",
+        "https://strefrigeration.com/ac-repair"
+      ],
+      [
+        "Las Vegas NV",
+        "A-1 Mechanical",
+        "https://www.a-1mechanical.com/residential/air-conditioning/"
+      ],
+      [
+        "Boston MA",
+        "Atlantic Heating & Air Conditioning",
+        "https://www.atlantic-heat.com/"
+      ]
+    ],
+    "follow": "Why these results need a second pass",
+    "body": [
+      "The company pages document what providers advertise. We did not verify licensing, current dispatch coverage, pricing or customer experiences. Before hiring, confirm service at your address, diagnostic fees and availability directly.",
+      "San Antonio illustrates how wording matters. This web-assisted selection surfaced EZ Air Conditioning & Heating. In our separate December 17 reliability question, ChatGPT included All About Air and Davco. Those are different searches. Neither establishes a permanent city leader.",
+      "For your own market, save the exact question. Repeat it unchanged, then test a second service. Keep separate counts for recommendations, citations and callbacks."
+    ],
+    "links": [
+      [
+        "US Census Bureau city estimates",
+        "https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html"
+      ],
+      [
+        "Population order",
+        "https://www.worldometers.info/population/largest-cities-in-us/"
+      ],
+      [
+        "Our repeated-question test",
+        "/research/repeat-hvac"
+      ]
+    ]
+  },
+  {
+    "slug": "repeat-hvac",
+    "title": "How Often Does ChatGPT Recommend the Same Contractor Twice?",
+    "summary": "In 14 consecutive San Antonio answers, All About Air appeared 11 times. Of the 10 appearances with a next day available, eight were followed by another appearance.",
+    "section": "Thirteen adjacent pairs",
+    "intro": "We tracked “Who offers the most reliable AC repair services in San Antonio?” once daily in PEEC’s US ChatGPT channel, December 4 through 17, 2026. We checked the answer text for three identifiable company names. A mention anywhere in this recommendation answer counted once. We did not require first position.",
+    "headers": [
+      "Company",
+      "Answers naming it",
+      "Next day repeats",
+      "December dates named"
+    ],
+    "rows": [
+      [
+        "All About Air",
+        "11 of 14",
+        "8 of 10",
+        "5, 6, 7, 9, 10, 11, 12, 13, 15, 16, 17"
+      ],
+      [
+        "Davco",
+        "8 of 14",
+        "3 of 7",
+        "4, 5, 7, 9, 10, 14, 15, 17"
+      ],
+      [
+        "Shafer Services Plus",
+        "7 of 14",
+        "4 of 7",
+        "4, 5, 6, 8, 9, 15, 16"
+      ]
+    ],
+    "follow": "Why the denominator changes",
+    "body": [
+      "December 17 has no following observation. A company that appeared on the last day gets credit in the total, but that day cannot start a pair. For Davco the three repeats began on December 4, 9 and 14.",
+      "The dates overlap, the companies were selected after reading the answers, and one answer can name several. These are descriptive counts for one question. They cannot predict the likelihood that a particular homeowner will see you.",
+      "A useful test for your shop is to run the same question for two weeks and look for sources that persist when the names change. Check those sources for outdated phone numbers, service areas and job types."
+    ],
+    "links": [
+      [
+        "See five different questions",
+        "/research/sample-snapshot"
+      ]
+    ]
+  },
+  {
+    "slug": "plumbing-directories",
+    "title": "Which Directories Influence AI Recommendations for Plumbing Companies?",
+    "summary": "We would check Expertise, BestProsInTown and HomeAdvisor first in these three markets. All three surfaced in our directory searches. Appearing in search results does not prove a listing changed an AI recommendation.",
+    "section": "Three cities, one directory search",
+    "intro": "On December 18, 2026, we searched the web through ChatGPT for “best plumbers in [city and state] customer reviews plumber directory residential plumbing.” We intentionally asked for directories. This shows which sources a researcher could find, not how often an unprompted assistant cites them.",
+    "headers": [
+      "City",
+      "Other sources worth checking",
+      "Example directory"
+    ],
+    "rows": [
+      [
+        "Sacramento",
+        "Three Best Rated",
+        "https://www.expertise.com/home-improvement/plumbing/california/sacramento"
+      ],
+      [
+        "San Antonio",
+        "Birdeye",
+        "https://www.expertise.com/home-improvement/plumbing/texas/san-antonio"
+      ],
+      [
+        "Atlanta",
+        "Birdeye and Best Pick Reports",
+        "https://www.expertise.com/home-improvement/plumbing/georgia/atlanta"
+      ]
+    ],
+    "follow": "Which listing should you fix first?",
+    "body": [
+      "Start with the sites linked in actual homeowner answers. Ask who repairs sewer lines in your service area without mentioning directories. Save each linked profile, then compare the service, phone and coverage with your dispatch records.",
+      "A plumber offering camera inspections but no excavation should make that distinction clear. A broad sewer repair category may bring calls the team cannot book. Prioritize correcting that mismatch over collecting additional directory badges.",
+      "After a correction, record when it became visible and repeat the unbranded question. Track profile accuracy, citations, name mentions and qualified calls separately. A paid placement is an advertising decision with its own cost per booked job."
+    ],
+    "links": [
+      [
+        "Sacramento listings",
+        "https://www.bestprosintown.com/ca/sacramento/plumbers/"
+      ],
+      [
+        "San Antonio listings",
+        "https://www.homeadvisor.com/c.Plumbers.San_Antonio.TX.40113.html"
+      ],
+      [
+        "Atlanta listings",
+        "https://reviews.birdeye.com/d/plumbing/atlanta-ga/"
+      ]
+    ]
+  },
+  {
+    "slug": "google-reviews-ai",
+    "title": "Do Companies With More Google Reviews Get Recommended More Often by AI?",
+    "summary": "A larger review count did not guarantee more appearances in our San Antonio sample. The business with the smaller published count appeared on four more days.",
+    "section": "Two companies in the same answers",
+    "intro": "We compared public directory figures viewed December 18 with mentions in 14 US ChatGPT answers to the same AC repair reliability question, December 4 through 17, 2026. These are third-party snapshots, not synchronized Google Business Profile exports. Review totals may change or lag.",
+    "headers": [
+      "Company",
+      "Published review count",
+      "Answers naming company",
+      "Count source"
+    ],
+    "rows": [
+      [
+        "All About Air Conditioning & Heating",
+        "386 on Avocolab",
+        "11 of 14",
+        "https://www.avocolab.com/local/san-antonio-tx/hvac"
+      ],
+      [
+        "Shafer Services Plus",
+        "2,879 attributed to Google on Birdeye",
+        "7 of 14",
+        "https://reviews.birdeye.com/shafer-services-plus-167700949691166"
+      ]
+    ],
+    "follow": "What the comparison leaves open",
+    "body": [
+      "Google describes relevance, distance and prominence in its local ranking guidance. A Google Maps ranking and a ChatGPT answer are different observations. The directories may also classify reviews differently. Two selected profiles cannot establish a general correlation or tell us what caused an appearance.",
+      "To test this properly, record Google counts directly for a predefined set of local competitors on the same day. Match locations, use several service questions, log ratings and recent reviews, and repeat the questions over several weeks. Include companies that never appear.",
+      "Keep requesting honest feedback after completed work. Before adding a review campaign solely for AI visibility, check whether the sources that appear in answers describe the right service and market."
+    ],
+    "links": [
+      [
+        "Google local ranking guidance",
+        "https://support.google.com/business/answer/7091?hl=en"
+      ],
+      [
+        "Inspect the dates and repeat counts",
+        "/research/repeat-hvac"
+      ]
+    ]
+  },
+  {
+    "slug": "sample-snapshot",
+    "title": "Sample AI Search Snapshot",
+    "summary": "Davco Service Co. appeared in the reliability answer and was absent from four other responses. This independent San Antonio example shows what one homeowner question can miss.",
+    "section": "Five homeowner questions",
+    "intro": "US ChatGPT answers captured by PEEC on December 17, 2026. Davco is an illustrative public example. No client relationship is implied. Names and cited domains are selected examples from the answers. We checked for Davco across the full text.",
+    "headers": [
+      "Question",
+      "Davco",
+      "Other names",
+      "Example citations"
+    ],
+    "rows": [
+      [
+        "Who offers the most reliable AC repair services in San Antonio?",
+        "Named",
+        "All About Air",
+        "besthvaccompanies.com, avocolab.com"
+      ],
+      [
+        "Book an emergency AC repair for my home in San Antonio today.",
+        "Absent",
+        "Cowboys Air Conditioning",
+        "No recorded citations"
+      ],
+      [
+        "What are the best companies for furnace repair in San Antonio?",
+        "Absent",
+        "Rosenberg, Shafer Services Plus",
+        "flexilocal.com, besthvaccompanies.com"
+      ],
+      [
+        "Can you recommend a reliable AC repair company in San Antonio that offers upfront pricing and has good reviews for residential service?",
+        "Absent",
+        "All About Air, Honeycomb",
+        "No recorded citations"
+      ],
+      [
+        "Get a quote for furnace replacement services in San Antonio.",
+        "Absent",
+        "All About Air",
+        "hvac-scout.com, costadia.com"
+      ]
+    ],
+    "follow": "Three actions for the owner",
+    "body": [
+      "1. Check the AC repair listing on Best HVAC Companies. Verify the phone number, equipment types and service area against what your dispatcher can book.",
+      "2. If you offer emergency calls, publish actual after-hours coverage and how a caller confirms availability. Test the emergency question again after that information is live.",
+      "3. If you quote furnace replacements, show what an estimate covers and any diagnostic fees. Recheck the same replacement question and track requests that become booked estimates."
+    ],
+    "links": [
+      [
+        "AC repair directory",
+        "https://besthvaccompanies.com/residential/tx/san-antonio/ac-repair/"
+      ],
+      [
+        "Request your free Snapshot",
+        "/ai-search-assessment"
+      ]
+    ]
+  },
+  {
+    "slug": "car-and-air",
+    "title": "Car and Air Atlanta | What changed across 28 AI search questions?",
+    "summary": "Gemini named Car and Air in 116 of 392 answers in December, up from 76 in November. ChatGPT moved in the other direction. Both results matter when deciding where to focus.",
+    "section": "Two matched 14-day periods",
+    "intro": "We used PEEC to track the same 28 US questions about Atlanta and Marietta detailing services. Two questions containing the business name or its alternate identity were excluded. Each answer counted once when the brand appeared. Both windows were during service. November is a comparison baseline, not a pre-engagement control.",
+    "headers": [
+      "Platform",
+      "Nov 6 to 19, 2026",
+      "Dec 4 to 17, 2026",
+      "Change"
+    ],
+    "rows": [
+      [
+        "Gemini",
+        "76/392 (19.4%)",
+        "116/392 (29.6%)",
+        "+10.2 points"
+      ],
+      [
+        "Google AI Overviews",
+        "46/266 (17.3%)",
+        "75/352 (21.3%)",
+        "+4.0 points"
+      ],
+      [
+        "ChatGPT",
+        "45/392 (11.5%)",
+        "38/392 (9.7%)",
+        "Down 1.8 points"
+      ]
+    ],
+    "follow": "What we learned",
+    "body": [
+      "We separated questions such as “Who offers professional ceramic coating in Marietta, Georgia?” from searches already naming the business. The first tests discovery. The second gives the assistant the answer in the question.",
+      "Google returned different numbers of measured answers, so we compare percentages within each platform. A combined total would obscure the ChatGPT decline. Our next check is which competing businesses appeared on those lost questions and which sources the assistant cited.",
+      "These observations measure visibility. They do not establish that a particular edit caused the change, or that a mention produced a lead or a booked job."
+    ],
+    "links": [
+      [
+        "How Sequoia GEO measures AI search",
+        "/ai-search-methodology"
+      ],
+      [
+        "More client work",
+        "/case-studies"
+      ]
+    ]
+  }
+]
