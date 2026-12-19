@@ -1,3 +1,4 @@
+import PageUpdate from "@/components/PageUpdate";
 import AgencyGuides from "@/components/AgencyGuides";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -5,6 +6,7 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import FaqJsonLd from "@/components/FaqJsonLd";
 
 export const metadata: Metadata = {
+  other: { "dcterms.modified": "2026-12-19" },
   title: "AI SEO Agencies for Home Services | 2026 Guide",
   description:
     "Compare ten AI SEO and GEO agencies using public services, home-services fit, measurement approach, operating model, and buyer questions.",
@@ -13,55 +15,7 @@ export const metadata: Metadata = {
   },
 };
 
-const agencies = [
-  {"name": "Hook Agency", "focus": "Local SEO and AI answer tracking", "publicFit": "Contractors comparing Maps visibility with monitored ChatGPT questions.", "verify": "Ask which questions are specific to your market and how calls are verified.", "source": "https://hookagency.com/general-marketing-lp/"},
-  {"name": "RYNO Strategic Solutions", "focus": "Search and planning for home services", "publicFit": "Teams planning local campaigns around particular job types and service areas.", "verify": "Request a market-level example showing which AI search changes the team delivers.", "source": "https://rynoss.com/blog/home-services-marketing-playbook-2027/"},
-  {"name": "CI Web Group", "focus": "HVAC websites and structured service information", "publicFit": "HVAC owners evaluating a website rebuild alongside search visibility.", "verify": "Ask which changes can be delivered on your existing site.", "source": "https://ciwebgroup.com/featured-customers/grayducttechnologies"},
-  {"name": "Scorpion", "focus": "Contractor SEO and AI search guidance", "publicFit": "Owners evaluating how traditional SEO supports AI search.", "verify": "Ask for a sample report separating AI citations from qualified calls.", "source": "https://www.scorpion.co/home-services/insights/blog/verticals/home-services/how-home-services-contractors-should-respond-to-/"},
-
-  {
-    name: "First Page Sage",
-    focus: "Content-led SEO and GEO",
-    publicFit: "Established organizations evaluating content, thought leadership, digital PR, and AI Search together.",
-    verify: "Ask how local-provider recommendation questions differ from the broader B2B and enterprise work shown publicly.",
-    source: "https://firstpagesage.com/company/",
-  },
-  {
-    name: "iPullRank",
-    focus: "Enterprise and mid-market AI Search",
-    publicFit: "Organizations needing technical SEO, content strategy, measurement, and AI Search expertise across a larger web presence.",
-    verify: "Ask whether the engagement and delivery model fit a local or regional home service operator.",
-    source: "https://ipullrank.com/",
-  },
-  {
-    name: "Searchbloom",
-    focus: "SEO with a published AI SEO framework",
-    publicFit: "Businesses that want established SEO work connected to a documented AI SEO vocabulary and operating framework.",
-    verify: "Ask for home-services examples and the exact distinction between citations, recommendations, and business outcomes in reporting.",
-    source: "https://www.searchbloom.com/ai-seo/faq/",
-  },
-  {
-    name: "Thrive Internet Marketing Agency",
-    focus: "Full-service digital marketing and managed AI SEO",
-    publicFit: "Companies comparing AI SEO with a broader mix of SEO, local search, content, paid media, and web services.",
-    verify: "Ask which team owns the work, how home-service prompts are selected, and which reported metrics are independently verifiable.",
-    source: "https://thriveagency.com/digital-marketing-services/ai-seo-services/",
-  },
-  {
-    name: "WebFX",
-    focus: "Full-service AI SEO for home services",
-    publicFit: "Home service brands looking for a larger agency with a public AI SEO service specifically positioned for the industry.",
-    verify: "Ask how account ownership, local entity corrections, prompt observation, content, and attribution are divided across the team.",
-    source: "https://www.webfx.com/industries/home-services/agency/ai-seo/",
-  },
-  {
-    name: "Sequoia GEO",
-    focus: "Operator-led AI Search for home services",
-    publicFit: "Owners who want to work directly with the person leading the assessment, strategy, verification, and recommendations.",
-    verify: "Because Sequoia publishes this guide, verify our claims, references, pricing, capacity, and case-study evidence with the same skepticism applied to every provider.",
-    source: "/geo-agency",
-  },
-];
+import AgencyTable from "@/components/AgencyTable";
 
 const criteria = [
   ["Home-services context", "Can the agency distinguish local licenses, service areas, emergency work, reviews, dispatch reality, and the way homeowners choose providers?"],
@@ -99,7 +53,8 @@ const faqs = [
 
 export default function BestAiSeoAgenciesHomeServicesPage() {
   return (
-    <main className="min-h-screen bg-[#fafaf8]">
+    <div className="min-h-screen bg-[#fafaf8]">
+      <PageUpdate path="/best-ai-seo-agencies-home-services" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -133,14 +88,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
       <section className="mx-auto max-w-6xl px-5 py-12 text-[#0D2318]">
         <h2 className="text-3xl font-bold">Compare the scope before asking for a quote</h2>
         <p className="my-5">The first four appeared frequently in our <Link href="/research/chatgpt-home-service-agencies" className="underline">study of 60 ChatGPT answers</Link>. Frequency tells you who came up. It cannot tell you who will do good work for your company.</p>
-        <table className="w-full table-fixed text-left text-base [overflow-wrap:anywhere]">
-          <caption className="sr-only">Agency scope and questions for buyers</caption>
-          <thead className="bg-[#0D2318] text-white"><tr><th className="w-[35%] p-3">Provider</th><th className="p-3">Focus and buying question</th></tr></thead>
-          <tbody>{agencies.map(a=><tr key={a.name} className="border-b border-gray-300 align-top even:bg-white">
-            <th scope="row" className="p-3"><a className="underline underline-offset-4" href={a.source}>{a.name}</a></th>
-            <td className="p-3"><strong>{a.focus}</strong><p className="mt-1">{a.verify}</p></td>
-          </tr>)}</tbody>
-        </table>
+        <AgencyTable keys={["hook","ryno","ci","scorpion","sage","ipull","bloom","thrive","webfx","sequoia"]} />
         <p className="mt-5">Ask for separate prices for monitoring, website changes, local SEO and ongoing management. <Link href="/pricing" className="underline">Compare Sequoia’s current scope and terms</Link> with each written quote.</p>
         <div className="mt-8 grid gap-6 sm:grid-cols-2">
           <article><h3 className="text-xl font-bold">Hiring for HVAC</h3><p className="my-3">Ask to see an emergency repair search and a planned replacement search in the same zip code. Which pages did the answers cite?</p><Link href="/ai-seo-for-hvac" className="underline">Review HVAC examples</Link></article>
@@ -169,42 +117,6 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
         </div>
       </section>
 
-      <section className="bg-[#fafaf8] py-20 sm:py-24">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <p className="section-overline mb-4">Provider Shortlist</p>
-            <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Different operating models, not a universal ranking</h2>
-            <p className="mt-5 text-lg leading-relaxed text-gray-600">
-              Each summary is based on the provider&rsquo;s linked public page. It does not verify private
-              client performance, current capacity, price, contract terms, or the team assigned to your account.
-            </p>
-          </div>
-          <div className="mt-12 grid gap-6 lg:grid-cols-2">
-            {agencies.map((agency) => {
-              const external = agency.source.startsWith("http");
-              return (
-                <article key={agency.name} className="flex flex-col rounded-2xl border border-gray-200 bg-white p-8 shadow-sm">
-                  <p className="text-xs font-bold uppercase tracking-widest text-[#1A5C3A]">{agency.focus}</p>
-                  <h3 className="mt-3 text-2xl font-extrabold text-[#0D2318]">{agency.name}</h3>
-                  <div className="mt-5 space-y-4 text-sm leading-relaxed text-gray-600">
-                    <p><strong className="text-[#1a1a1a]">Publicly presented fit:</strong> {agency.publicFit}</p>
-                    <p><strong className="text-[#1a1a1a]">Verify before hiring:</strong> {agency.verify}</p>
-                  </div>
-                  <a
-                    href={agency.source}
-                    target={external ? "_blank" : undefined}
-                    rel={external ? "noopener noreferrer" : undefined}
-                    className="mt-7 inline-flex font-semibold text-[#1A5C3A] underline underline-offset-4"
-                  >
-                    Review the provider&rsquo;s public page
-                  </a>
-                </article>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
       <section className="bg-[#0D2318] py-20 sm:py-24">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-2">
@@ -224,13 +136,11 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
               <p className="section-overline mb-4 text-[#3A9E6A]">Sequoia&rsquo;s Standard</p>
               <h2 className="text-2xl font-extrabold text-white">Verify the problem before selling the correction.</h2>
               <p className="mt-5 text-sm leading-relaxed text-[#C8EDD2]/75">
-                Sequoia starts with the public surface, documents what can and cannot be supported,
-                and keeps visibility stages separate. The first review is free. Paid work begins only
-                after the evidence defines the actual scope.
+                The AI Search Snapshot is free. The optional $750 Owner Review includes a written plan. Check the work and its limits in our <Link href="/case-studies" className="underline">client case studies</Link>.
               </p>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                 <Link href="/ai-search-assessment" className="rounded-lg bg-white px-6 py-3 text-center font-semibold text-[#1A5C3A]">
-                  Request an assessment
+                  Get my free Snapshot
                 </Link>
                 <Link href="/pricing" className="rounded-lg border border-white/20 px-6 py-3 text-center font-semibold text-white">
                   See pricing
@@ -256,6 +166,6 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

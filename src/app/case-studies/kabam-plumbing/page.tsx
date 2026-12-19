@@ -3,9 +3,10 @@ import type { Metadata } from "next";
 import YouTubeFacade from "@/components/YouTubeFacade";
 
 export const metadata: Metadata = {
+  other: { "dcterms.modified": "2026-12-19" },
   title: "KABAM Plumbing Case Study | Sequoia GEO",
   description:
-    "How an independent, owner-operated plumber in Sun City Center, Florida holds a 5.0 rating across 154 Google reviews and competes against consolidated brands with a managed profile and a rebuilt website.",
+    "How an independent, owner-operated plumber in Sun City Center, Florida held a 5.0 rating across 154 Google reviews on July 8, 2026 and competes against consolidated brands with a managed profile and a rebuilt website.",
   alternates: {
     canonical: "https://www.sequoiageo.com/case-studies/kabam-plumbing",
   },
@@ -15,7 +16,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "The independent plumber holding a 5.0 with 154 reviews in a consolidator's market",
+    "KABAM Plumbing’s local search and review history",
   description:
     "How KABAM Plumbing Services in Sun City Center, Florida competes against private equity consolidated brands with a managed Google Business Profile, a rebuilt website, and measurement instead of vibes.",
   author: {
@@ -27,12 +28,12 @@ const articleJsonLd = {
     "@id": "https://www.sequoiageo.com/#organization",
   },
   datePublished: "2026-07-08",
-  dateModified: "2026-08-15",
+  dateModified: "2026-12-19",
   mainEntityOfPage: "https://www.sequoiageo.com/case-studies/kabam-plumbing",
 };
 
 const stats = [
-  { value: "5.0", label: "Across 154 Google reviews" },
+  { value: "5.0", label: "154 Google reviews · July 8, 2026" },
   { value: "116", label: "Profile call-button clicks in six months" },
   { value: "16.9K → 18.8K", label: "Search impressions in under a month" },
   { value: "1,200+", label: "Impressions on a single service-area page" },
@@ -81,12 +82,10 @@ export default function KabamPlumbingCaseStudy() {
               KABAM Plumbing Services
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]/80">
-              The independent plumber holding a 5.0 with 154 reviews in a consolidator&rsquo;s
-              market. Owner-operated in Sun City Center, Florida. Mike Bissett answers his own
-              phone.
+              KABAM Plumbing in Sun City Center, Florida had a 5.0 rating across 154 Google reviews on July 8, 2026. Here’s how the shop tracked local demand.
             </p>
             <p className="mt-4 text-sm text-[#C8EDD2]/60">
-              By Aaron Husak · Published July 8, 2026
+              By Aaron Husak · Published July 8, 2026 · Updated December 19, 2026
             </p>
           </div>
 
@@ -175,7 +174,7 @@ export default function KabamPlumbingCaseStudy() {
               <p>
                 <strong>A 5.0-star rating across 154 Google reviews.</strong> Not 4.8. Five
                 point zero, and the count keeps growing without the score budging: 141 reviews
-                at the May measurement, 154 as of this writing. The consolidated brands win on
+                at the May measurement, 154 on July 8, 2026. The consolidated brands win on
                 review volume; a perfect score with real volume behind it is the
                 independent&rsquo;s counterpunch.
               </p>

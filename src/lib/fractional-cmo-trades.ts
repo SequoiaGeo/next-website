@@ -61,7 +61,6 @@ export const clientProof: Record<"afcs" | "kabam" | "amazingAir", ClientProofPoi
 export const operatorProof = [
     { value: "13 years", label: "Operating a home-service company" },
     { value: "133", label: "Employees, starting from zero" },
-    { value: "$17M+", label: "Annual revenue before the 2024 exit" },
     { value: "4x", label: "Inc. 5000, 2021 to 2024" },
     { value: "4,000+", label: "Five-star reviews reported" },
 ];

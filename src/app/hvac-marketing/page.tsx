@@ -34,7 +34,7 @@ export default function HvacMarketingIndexPage() {
             Your marketing should fit the services you want to sell and the work your crews can deliver. We connect local SEO, Google Business Profile, paid search, and inquiry handling so you can see what brings qualified calls and what becomes booked work.
           </p>
           <p className="mt-6 text-base leading-relaxed text-white">
-            Aaron Husak spent 13 years building and running Balanced Comfort, growing a team to 130+ employees with four consecutive Inc. 5000 appearances. That operating experience shapes the priorities we set with you.
+            Aaron Husak spent 13 years building and running Balanced Comfort, growing a team to 133 employees with four consecutive Inc. 5000 appearances. That operating experience shapes the priorities we set with you.
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link href="/contact#book" data-analytics-source="hvac_agency_hero_review" className="inline-flex min-h-12 items-center justify-center rounded-lg bg-white px-6 py-4 text-base font-semibold text-[#0D2318] hover:bg-[#C8EDD2]">

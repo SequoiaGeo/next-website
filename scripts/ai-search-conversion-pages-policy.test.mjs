@@ -9,7 +9,7 @@ const read = (relativePath) => fs.readFileSync(path.join(root, relativePath), "u
 const pages = {
   assessment: read("src/app/ai-search-assessment/page.tsx"),
   report: read("src/app/home-services-ai-recommendation-report/page.tsx"),
-  comparison: read("src/app/best-ai-seo-agencies-home-services/page.tsx"),
+  comparison: read("src/app/best-ai-seo-agencies-home-services/page.tsx") + read("src/data/agency-providers.ts"),
   cases: read("src/app/case-studies/page.tsx"),
   audit: read("src/app/audit/page.tsx"),
 };

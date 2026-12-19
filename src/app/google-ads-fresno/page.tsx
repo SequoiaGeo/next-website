@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Google Ads Agency Fresno CA | Sequoia GEO: Fresno PPC Management",
   description:
-    "Fresno-based Google Ads management. We build and run campaigns tied to booked jobs, not just clicks. 4x Inc 5000 operator. Free Google Ads audit for Fresno businesses.",
+    "Fresno-based Google Ads management. We build and run campaigns tied to booked jobs, not just clicks. 4x Inc 5000 operator. Free AI Search Snapshot for Fresno businesses.",
   alternates: {
     canonical: "https://www.sequoiageo.com/google-ads-fresno",
   },
@@ -110,10 +110,10 @@ export default function GoogleAdsFresnoPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              href="/contact"
+              href="/ai-search-assessment"
               className="bg-[#2D6A4F] text-white px-8 py-4 rounded-lg font-semibold hover:bg-[#1B4332] transition-colors"
             >
-              Get a Free Google Ads Audit
+              Get My Free AI Search Snapshot
             </Link>
             <Link
               href="/case-studies"
@@ -346,10 +346,10 @@ export default function GoogleAdsFresnoPage() {
       <section className="bg-[#0D2318] py-20 px-6">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold text-white mb-4">
-            Get a Free Google Ads Audit for Your Fresno Business
+            Which Fresno companies appear in AI answers?
           </h2>
-          <p className="text-gray-400 mb-8">
-            We will review your current campaigns or build a projection for what a new campaign could produce. No obligation, no sales pressure, just an honest read on whether Google Ads makes sense for your business right now.
+          <p className="text-gray-300 mb-8">
+            Start with a free AI Search Snapshot. Aaron checks 10 to 20 questions and sends three priorities by email within two business days.
           </p>
           <Link
             href="/ai-search-assessment"
@@ -363,9 +363,9 @@ export default function GoogleAdsFresnoPage() {
       {/* Booking Calendar */}
       <section className="py-16 px-6 bg-[#FAF7F2]">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-2xl font-bold text-[#1A1A1A] mb-4">Schedule Your Free Google Ads Audit</h2>
+          <h2 className="text-2xl font-bold text-[#1A1A1A] mb-4">Schedule a conversation with Aaron</h2>
           <p className="text-gray-600 mb-8">
-            Pick a time that works for you. 30 minutes, no pitch, just an honest conversation about your Google Ads situation.
+            Pick a time to discuss your goals and the work you need.
           </p>
           <BookingCalendar />
         </div>

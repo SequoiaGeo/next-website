@@ -35,6 +35,7 @@ test("rendering assets remain crawlable and service sitemap dates match this edi
   assert.match(robots, /"\/api\/"/);
   const sitemap = read("src/app/sitemap.ts");
   for (const trade of ["hvac", "plumbing", "roofing"]) {
-    assert.ok(sitemap.includes(`/${trade}-seo\`, lastModified: "2026-09-09"`));
+    const modified = trade === "roofing" ? "2026-09-09" : "2026-12-19";
+    assert.ok(sitemap.includes(`/${trade}-seo\`, lastModified: "${modified}"`));
   }
 });

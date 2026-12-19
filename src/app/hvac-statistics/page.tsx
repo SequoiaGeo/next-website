@@ -18,6 +18,7 @@ const summary = [
 ];
 
 export const metadata: Metadata = {
+  other: { "dcterms.modified": "2026-12-19" },
   title,
   description,
   alternates: {
@@ -51,7 +52,7 @@ export default function HvacStatisticsPage() {
               "name": "Sequoia GEO",
               "url": "https://www.sequoiageo.com"
             },
-            "dateModified": "2026-12-14",
+            "dateModified": "2026-12-19",
             "mainEntityOfPage": "https://www.sequoiageo.com/hvac-statistics"
           })
         }}
@@ -59,7 +60,7 @@ export default function HvacStatisticsPage() {
 
       <section className="bg-[#0D2318] py-10 text-white sm:py-16">
         <div className="mx-auto max-w-5xl px-5">
-          <p className="text-sm text-[#C8EDD2]">U.S. industry data · Updated December 14, 2026</p>
+          <p className="text-sm text-[#C8EDD2]">U.S. industry data · Updated December 19, 2026</p>
           <h1 className="mt-3 font-serif text-4xl font-bold sm:text-5xl">HVAC Industry Statistics 2026</h1>
           <dl className="my-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
             {summary.map(([value, label, source, href]) => (
@@ -136,7 +137,7 @@ export default function HvacStatisticsPage() {
           <div className="rounded-2xl border border-[#3A9E6A]/30 bg-[#fafaf8] p-6">
             <h3 className="text-lg font-bold text-[#1a1a1a] mb-2">How I evaluate a marketing budget</h3>
             <p className="leading-relaxed text-gray-700">
-              I spent 13 years running Balanced Comfort, grew the team to 130+ employees and earned four consecutive Inc. 5000 listings. Before raising spend, I want to see which calls became jobs and whether the crew has room for more work.
+              I spent 13 years running Balanced Comfort, grew the team to 133 employees and earned four consecutive Inc. 5000 listings. Before raising spend, I want to see which calls became jobs and whether the crew has room for more work.
             </p>
             <Link href="/contact#book" className="my-4 flex w-fit rounded-lg bg-[#1A5C3A] px-5 py-3 text-center font-semibold text-white">{booking}</Link>
             <Link

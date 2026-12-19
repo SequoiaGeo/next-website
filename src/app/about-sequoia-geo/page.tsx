@@ -68,7 +68,7 @@ export default function AboutPage() {
               </p>
               <p>
                 Over the next 13 years, he built Balanced Comfort into one of the Central Valley&rsquo;s
-                largest residential HVAC companies. 130+ employees. Offices across multiple cities. More
+                largest residential HVAC companies. 133 employees. Offices across multiple cities. More
                 than 4,000 five-star Google reviews. Four consecutive appearances on the Inc. 5000 list
                 of fastest-growing private companies in America.
               </p>
@@ -209,7 +209,7 @@ export default function AboutPage() {
             </div>
 
             <p className="text-center text-sm text-gray-500">
-              Balanced Comfort, Fresno CA, 130+ employees at peak &bull; 4x Inc 5000 (2021 to 2024) &bull; CSLB License #1027318
+              Balanced Comfort, Fresno CA, 133 employees at peak &bull; 4x Inc 5000 (2021 to 2024) &bull; CSLB License #1027318
             </p>
           </div>
         </div>

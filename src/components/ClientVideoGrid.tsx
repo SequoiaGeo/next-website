@@ -70,10 +70,10 @@ export default function ClientVideoGrid() {
         <div className="text-center mb-10 pt-6 border-t border-gray-200">
           <p className="section-overline mb-3">How I Think</p>
           <h2 className="text-2xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-3xl leading-tight">
-            Free audit examples on real contractor sites
+            Examples from contractor website reviews
           </h2>
           <p className="mt-3 text-base text-gray-600 max-w-2xl mx-auto">
-            Public audit walkthroughs on contractor sites I am not engaged with. Watch how I think when I look at a site before you book your own free audit.
+            Public audit walkthroughs on contractor sites I am not engaged with. Watch how I think when I look at a site before you request an AI Search Snapshot.
           </p>
         </div>
 

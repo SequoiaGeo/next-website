@@ -1,3 +1,4 @@
+import PageUpdate from "@/components/PageUpdate";
 import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -8,6 +9,7 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
+  other: { "dcterms.modified": "2026-12-19" },
   title: "Plumbing SEO Services, Owner-Led | Sequoia GEO",
   description:
     "Plumbing SEO focused on local visibility, qualified calls, and jobs booked. Review your priorities with Aaron Husak, a former plumbing operator, in a 15-minute call.",
@@ -79,6 +81,7 @@ export default function PlumbingSeoPage() {
         description={"SEO for plumbing companies, run by a home services operator rather than an account manager, measured against booked jobs."}
         url={"https://www.sequoiageo.com/plumbing-seo"}
       />
+      <PageUpdate path="/plumbing-seo" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -94,6 +97,7 @@ export default function PlumbingSeoPage() {
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               Plumbing SEO Services
             </div>
+            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 19, 2026</p>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               Plumbing SEO Services Built to Generate{" "}
               <span className="text-[#1A5C3A]">Calls and Jobs Booked</span>
@@ -124,7 +128,7 @@ export default function PlumbingSeoPage() {
               Discuss where homeowners find you, how inquiries reach your team, and which SEO priorities deserve attention. No account access needed for the first conversation.
             </p>
             <p className="mt-6 text-base leading-relaxed text-gray-600 sm:text-lg">
-              Aaron spent 13 years building and running Balanced Comfort, growing a team to 130+ employees with four consecutive Inc. 5000 appearances. You work with someone who has managed the handoff from marketing to phones, scheduling, and crews.
+              Aaron spent 13 years building and running Balanced Comfort, growing a team to 133 employees with four consecutive Inc. 5000 appearances. You work with someone who has managed the handoff from marketing to phones, scheduling, and crews.
             </p>
             <Link href="/case-studies/balanced-comfort" className="mt-3 inline-flex min-h-11 items-center text-base font-medium text-[#1A5C3A] underline underline-offset-4">Read Aaron&apos;s operating background</Link>
             <p className="mt-6 text-base leading-relaxed text-gray-500 sm:text-lg">
@@ -250,7 +254,7 @@ export default function PlumbingSeoPage() {
               </div>
               <div className="grid grid-cols-2 gap-4">
                 {[
-                  { stat: "130+", label: "Employees at Balanced Comfort" },
+                  { stat: "133", label: "Employees at Balanced Comfort" },
                   { stat: "13 yrs", label: "Home services operator" },
                   { stat: "4x", label: "Inc 5000 (2021 to 2024)" },
                   { stat: "1:1", label: "Work directly with Aaron" },

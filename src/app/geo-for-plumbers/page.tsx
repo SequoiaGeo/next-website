@@ -87,7 +87,7 @@ export default function GeoForPlumbersPage() {
                 "name": "Who runs GEO for plumbers at Sequoia GEO?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Founder Aaron Husak spent 13 years running a home services company to more than 130 employees and four Inc 5000 appearances. That operator experience keeps the work focused on accurate measurement, qualified inquiries, and jobs booked instead of treating an AI mention as a business result.",
+                  "text": "Founder Aaron Husak spent 13 years running a home services company to 133 employees and four Inc 5000 appearances. That operator experience keeps the work focused on accurate measurement, qualified inquiries, and jobs booked instead of treating an AI mention as a business result.",
                 },
               },
             ],
@@ -336,7 +336,7 @@ export default function GeoForPlumbersPage() {
                   began working in home services in 2006 and spent 13 years as an owner and operator.
                 </p>
                 <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  Aaron Husak grew a home services company to more than 130 employees and four Inc 5000
+                  Aaron Husak grew a home services company to 133 employees and four Inc 5000
                   appearances before launching this agency. He knows what a booked plumbing job is worth,
                   what homeowners actually search, and why visibility must be kept separate from qualified
                   inquiries and jobs booked. That lens keeps the work centered on verified corrections and
@@ -348,7 +348,7 @@ export default function GeoForPlumbersPage() {
                   { stat: "GEO", label: "Core discipline, not a bolt-on" },
                   { stat: "13 yrs", label: "Home services operator" },
                   { stat: "4x", label: "Inc 5000 (2021 to 2024)" },
-                  { stat: "130+", label: "Team built from scratch" },
+                  { stat: "133", label: "Team built from scratch" },
                 ].map((item) => (
                   <div key={item.label} className="rounded-xl bg-[#C8EDD2] p-5 text-center">
                     <div className="text-2xl font-extrabold text-[#0D2318]">{item.stat}</div>

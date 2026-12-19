@@ -68,7 +68,7 @@ export default function PlumberMarketingBudgetPage() {
             Plan on 6 to 10 percent of gross revenue. The band comes from my own books, not
             a survey. I ran Balanced Comfort for 13 years and held California contractor
             licenses, including C-36 Plumbing, while I operated it. We built past $17
-            million in annual revenue with more than 130 employees, spending low seven
+            million in annual revenue with 133 employees, spending low seven
             figures a year on advertising. Low seven figures against $17 million is 6 to 10
             percent. Four straight Inc 5000 lists, 2021 through 2024, came out of that
             spend rate.

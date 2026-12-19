@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import type { Metadata } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import ServiceJsonLd from "@/components/ServiceJsonLd";
@@ -301,7 +301,7 @@ export default function RestorationSeoPage() {
                   mold remediation inquiries.
                 </p>
                 <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  I built Balanced Comfort over a decade from startup to 130+ employees and $17M+ in annual revenue before a successful exit in 2024.
+                  I built Balanced Comfort over a decade from startup to 133 employees before a successful exit in 2024.
                   That experience is what I bring to every restoration client I work with.
                 </p>
               </div>
@@ -310,7 +310,7 @@ export default function RestorationSeoPage() {
                   { stat: "B Gen", label: "CA Contractor License" },
                   { stat: "13 yrs", label: "Industry operator" },
                   { stat: "4x", label: "Inc 5000 (2021 to 2024)" },
-                  { stat: "130+", label: "Employees at peak" },
+                  { stat: "133", label: "Employees at peak" },
                 ].map((item) => (
                   <div key={item.label} className="rounded-xl bg-[#C8EDD2] p-5 text-center">
                     <div className="text-2xl font-extrabold text-[#0D2318]">{item.stat}</div>

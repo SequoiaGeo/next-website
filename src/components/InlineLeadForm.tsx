@@ -160,7 +160,7 @@ export default function InlineLeadForm({
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-gray-600">{subtext}</p>
 
-              {snapshot && <div className="mt-4 rounded-xl bg-[#ecf5ee] p-4 text-base text-[#0D2318]">Get five local questions, the companies and sources we find, and three priorities by email within two business days. <a href="/research/sample-snapshot" className="font-bold underline">Preview a sample Snapshot</a></div>}
+              {snapshot && <div className="mt-4 rounded-xl bg-[#ecf5ee] p-4 text-base text-[#0D2318]">We check 10 to 20 local homeowner questions. Within two business days, we’ll email you the companies named, the sources cited and three priorities. <a href="/research/sample-snapshot" className="font-bold underline">Preview five sample questions and results</a></div>}
               <form onSubmit={handleSubmit} onFocusCapture={trackFormStart} className="mt-6 space-y-4">
                 {/* Honeypot: hidden from real users; bots that fill it get dropped server-side. */}
                 <div
@@ -190,7 +190,7 @@ export default function InlineLeadForm({
                       required
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
-                      className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
+                      className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
                       placeholder="Your name"
                     />
                   </div>
@@ -204,7 +204,7 @@ export default function InlineLeadForm({
                       required={!snapshot}
                       value={form.phone}
                       onChange={(e) => setForm({ ...form, smsConsent: e.target.value.trim() ? form.smsConsent : false, phone: e.target.value })}
-                      className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
+                      className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
                       placeholder="(555) 555-5555"
                     />
                   </div>
@@ -220,7 +220,7 @@ export default function InlineLeadForm({
                     required
                     value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
-                    className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
+                    className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
                     placeholder="you@company.com"
                   />
                 </div>
@@ -237,7 +237,7 @@ export default function InlineLeadForm({
                       type="text"
                       required={snapshot} value={form.company}
                       onChange={(e) => setForm({ ...form, company: e.target.value })}
-                      className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
+                      className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
                       placeholder={companyPlaceholder}
                     />
                   </div>
@@ -258,8 +258,8 @@ export default function InlineLeadForm({
                     onChange={(e) => setForm({ ...form, smsConsent: e.target.checked })}
                     className="mt-0.5 h-4 w-4 rounded border-gray-300 text-[#1A5C3A] focus:ring-[#3A9E6A]"
                   />
-                  <label htmlFor={`smsConsent-${source}`} className="text-xs leading-relaxed text-gray-500">
-                    I agree to receive SMS messages from Sequoia GEO. Message and data rates may apply. You can opt out at any time. See our{" "}
+                  <label htmlFor={`smsConsent-${source}`} className="text-sm leading-relaxed text-gray-600">
+                    <strong>Optional.</strong> I agree to receive SMS messages from Sequoia GEO. Message and data rates may apply. You can opt out at any time. See our{" "}
                     <a href="/privacy-policy" className="underline hover:text-[#1A5C3A]">privacy policy</a>.
                   </label>
                 </div>

@@ -1377,7 +1377,7 @@ export const posts: Record<string, Post> = {
 
         <h2>The Right Use Case</h2>
         <p>
-          A Fractional CMO engagement works best for home service companies doing $2M to $15M revenue
+          A Fractional CMO engagement works best for home service companies
           that have outgrown founder-led marketing but aren&rsquo;t yet at the scale to justify a full-time
           marketing executive. If you&rsquo;re spending more than $5,000/month on marketing and don&rsquo;t
           have clear attribution to revenue, the case depends on the decisions that need leadership, implementation capacity and the cost of the engagement.
@@ -5101,13 +5101,13 @@ export const posts: Record<string, Post> = {
             Curious if your business is showing up in AI search?
           </p>
           <p className="mt-2 text-base text-[#1A5C3A]">
-            I offer a free AI visibility audit for home service and professional service businesses. I&rsquo;ll check your profile across ChatGPT, Perplexity, Gemini, and Claude and give you a realistic picture of where you stand. No sales pressure. Just data.
+            The free AI Search Snapshot checks 10 to 20 local questions. Within two business days, you’ll get an email with the companies named, sources cited and three priorities.
           </p>
           <Link
-            href="/contact"
+            href="/ai-search-assessment"
             className="mt-4 inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-7 py-3 text-base font-semibold text-white transition hover:bg-[#0D2318]"
           >
-            Get Your Free AI Visibility Audit
+            Get Your Free AI Search Snapshot
           </Link>
         </div>
       </div>

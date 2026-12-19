@@ -1,11 +1,11 @@
-const studies = [
+export const studies = [
   {
     name: "A Fireman’s Chimney Sweep (AFCS)",
     service: "Website rebuild and SEO",
     headline: "365% more organic Google clicks",
     work: "Rebuilt the website around its chimney services and service areas, mapped legacy URLs, and improved mobile contact paths.",
     result: "Google Search Console recorded 26 clicks in the first 30-day period and 121 in the second.",
-    evidence: "June 5 to July 4 versus September 14 to October 13, 2026. Verified October 16. Both windows follow launch; seasonal demand may contribute.",
+    evidence: "June 5 to July 4 versus September 14 to October 13, 2026. Verified October 16. Both windows follow launch. Seasonal demand may contribute.",
     type: "Measured search activity",
   },
   {
@@ -14,7 +14,7 @@ const studies = [
     headline: "50% more organic Google clicks",
     work: "We rebuilt the Amazing Air Solutions website, fixed the mobile navigation and booking integration, and redirected old links to the relevant pages.",
     result: "Google Search Console recorded 40 clicks in the first 30-day period and 60 in the second.",
-    evidence: "April 10 to May 9 versus September 14 to October 13, 2026. Verified October 16. Impressions declined from 29,465 to 25,796; the click change is an observation during the engagement.",
+    evidence: "April 10 to May 9 versus September 14 to October 13, 2026. Verified October 16. Impressions declined from 29,465 to 25,796. The click change is an observation during the engagement.",
     type: "Measured search activity",
   },
   {

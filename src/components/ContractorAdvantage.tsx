@@ -12,7 +12,7 @@ export default function ContractorAdvantage() {
     },
     {
       label: "Built a Contractor Company",
-      us: "1 to 130+ employees, Inc. 5000 4x",
+      us: "1 to 133 employees, Inc. 5000 4x",
       them: "Never owned a contractor business",
     },
     {

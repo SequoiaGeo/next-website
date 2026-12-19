@@ -146,7 +146,7 @@ export default async function BlogPostPage({
                   </span>
                 </div>
                 <p className="mt-2 text-sm leading-relaxed text-gray-600">
-                  13 years building Balanced Comfort Heating &amp; Air from startup to 130+ employees.
+                  13 years building Balanced Comfort Heating &amp; Air from startup to 133 employees.
                   4x Inc 5000 (2021 to 2024). Former California contractor qualifier: B, C-2, C-20, C-36.
                   Now working directly with local and home service businesses as a growth operator and marketing lead.
                 </p>

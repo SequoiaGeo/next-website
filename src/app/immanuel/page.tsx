@@ -52,7 +52,7 @@ export default function ImmanuelBannerPage() {
               13 years as an owner
             </dt>
             <dd className="mt-0.5 text-[10px] leading-tight text-[#8fb8a1] sm:text-xs">
-              Built it to 130+ employees
+              Built it to 133 employees
             </dd>
           </div>
           <div className="px-1 text-center sm:px-2">
@@ -69,7 +69,7 @@ export default function ImmanuelBannerPage() {
           <p className="text-[13px] leading-relaxed text-[#b9d4c4]">
             <span className="font-bold text-white">Who you are talking to.</span> I am Aaron Husak.
             My home-services career began in 2006. I spent 13 years running Balanced Comfort Heating &amp; Air here in the valley, growing
-            it to 130+ employees and four straight years on the Inc. 5000. I bought advertising as
+            it to 133 employees and four straight years on the Inc. 5000. I bought advertising as
             an owner spending my own margin, not as an account manager spending someone
             else&rsquo;s. Now I run a small marketing practice out of Sanger, a few clients at a
             time, and I do the work myself.
