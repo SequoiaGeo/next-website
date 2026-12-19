@@ -6,7 +6,7 @@ const offers = [
     fit: "You want to see who comes up before committing to a project.",
     scope: [
       "Aaron checks 10 to 20 homeowner questions for your trade and market using public information.",
-      "Get an emailed summary of businesses named, sources cited and three priorities to check. No account access required.",
+      "Within two business days, get an emailed summary of businesses named, sources cited and three priorities to check. No account access required.",
     ],
     action: "Get My Free AI Search Snapshot", href: "/ai-search-assessment",
   },
@@ -50,7 +50,7 @@ const offers = [
       "Cover up to three physical locations and three Google Business Profiles, with Local Services Ads management across all included locations.",
       "Each month we check 100 homeowner questions, monitor 20 competitors, create or improve eight pages and review up to 40 tracked calls across the business.",
       "Compare results by location with Aaron each month. Revenue matching included for one compatible CRM with accessible job and invoice records. Custom integrations and historical cleanup quoted separately.",
-      "The monthly quantities are shared across locations and trades. The 90-day initial term includes the 30-day early exit option.",
+      "The monthly quantities are shared across locations and trades. The 90-day initial term includes the 30-day early exit option. Growth continues month to month afterward. Check your agreement for notice requirements.",
     ],
     action: "Discuss Growth with Aaron", href: "/contact#book",
   },
@@ -64,7 +64,7 @@ export default function SearchPlans({ detail = false }: {detail?: boolean}) {
       <div className={detail ? "grid gap-6 lg:grid-cols-2" : "grid gap-4 sm:grid-cols-2 lg:grid-cols-4"}>
         {offers.map(o => <article key={o.id} id={o.id} className={"flex min-w-0 scroll-mt-32 flex-col rounded-2xl border p-6 " + (o.id === "growth" ? "col-span-full border-[#1A5C3A] bg-[#e7f4e9] sm:p-8" : o.id === "foundation" ? "border-[#1A5C3A] bg-[#e7f4e9]" : "border-gray-200 bg-white")}>
           {o.id === "growth" && <p className="mb-2 text-sm font-bold uppercase tracking-widest text-[#24593b]">For multi-location shops</p>}
-          <h3 className="text-xl font-bold">{o.name}</h3>
+          <h3 className={!detail && o.id !== "growth" ? "text-xl font-bold lg:min-h-14" : "text-xl font-bold"}>{o.name}</h3>
           <p className="mb-1 mt-5 text-4xl font-extrabold">{o.price}</p>
           <p className="font-semibold text-[#24593b]">{o.cadence}</p>
           <p className="my-5 leading-relaxed">{o.fit}</p>

@@ -291,7 +291,7 @@ export default function ContractorsGuideAISearchPage() {
               <p className="text-sm font-semibold text-[#1a1a1a]">Aaron Husak</p>
               <p className="text-sm font-medium text-[#1A5C3A]">Founder, Sequoia GEO</p>
               <p className="mt-2 text-sm leading-relaxed text-gray-600">
-                Aaron spent 13 years operating and scaling a home services company to more than 130
+                Aaron spent 13 years operating and scaling a home services company to 133
                 employees and four Inc. 5000 appearances. Sequoia GEO clients work directly with Aaron,
                 not an account manager.
               </p>

@@ -4,6 +4,7 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
   title: "AI Search Measurement Methodology | Sequoia GEO",
+  other: { "dcterms.modified": "2026-08-30" },
   description:
     "How Sequoia GEO distinguishes AI mentions, recommendations, citations, referrals, inquiries, qualified leads, and jobs booked.",
   alternates: {

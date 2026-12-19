@@ -168,7 +168,7 @@ export default function AboutAaron() {
             </div>
           </div>
           <p className="text-center text-sm text-gray-500">
-            Balanced Comfort, Fresno CA &bull; 130+ employees at peak &bull; 4x Inc 5000 (2021 to 2024) &bull; CSLB License #1027318 (C36 Plumbing, B General Building)
+            Balanced Comfort, Fresno CA &bull; 133 employees at peak &bull; 4x Inc 5000 (2021 to 2024) &bull; CSLB License #1027318 (C36 Plumbing, B General Building)
           </p>
 
           {/* Industry connections */}

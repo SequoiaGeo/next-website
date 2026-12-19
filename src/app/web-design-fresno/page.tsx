@@ -110,10 +110,10 @@ export default function WebDesignFresnoPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              href="/contact"
+              href="/ai-search-assessment"
               className="bg-[#2D6A4F] text-white px-8 py-4 rounded-lg font-semibold hover:bg-[#1B4332] transition-colors"
             >
-              Get a Free Website Audit
+              Get My Free AI Search Snapshot
             </Link>
             <Link
               href="/case-studies"
@@ -384,16 +384,16 @@ export default function WebDesignFresnoPage() {
       <section className="bg-[#0D2318] py-20 px-6">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold text-white mb-4">
-            Get a Free Website Audit for Your Fresno Business
+            Which Fresno companies appear in AI answers?
           </h2>
-          <p className="text-gray-400 mb-8">
-            We will review your current site and tell you exactly what is holding back your rankings and conversions. If a rebuild makes sense, we will show you what that looks like. No pressure, no generic advice.
+          <p className="text-gray-300 mb-8">
+            Start with a free AI Search Snapshot. Aaron checks 10 to 20 questions and sends three priorities by email within two business days.
           </p>
           <Link
-            href="/contact"
+            href="/ai-search-assessment"
             className="inline-block bg-white text-[#0D2318] px-10 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
           >
-            Book a Free Website Review
+            Get My Free AI Search Snapshot
           </Link>
         </div>
       </section>
@@ -401,9 +401,9 @@ export default function WebDesignFresnoPage() {
       {/* Booking Calendar */}
       <section className="py-16 px-6 bg-[#FAF7F2]">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-2xl font-bold text-[#1A1A1A] mb-4">Schedule Your Free Website Review</h2>
+          <h2 className="text-2xl font-bold text-[#1A1A1A] mb-4">Schedule a conversation with Aaron</h2>
           <p className="text-gray-600 mb-8">
-            30 minutes to review your site, talk through your goals, and see if we are the right fit.
+            Pick a time to discuss your goals and the work you need.
           </p>
           <BookingCalendar />
         </div>

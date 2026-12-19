@@ -359,7 +359,7 @@ export default function ChatGptAdsPage() {
               </p>
               <p>
                 Before this, I spent 13 years running Balanced Comfort Heating &amp; Air, growing
-                it to 130+ employees and four consecutive Inc. 5000 appearances. I bought
+                it to 133 employees and four consecutive Inc. 5000 appearances. I bought
                 advertising as an owner spending my own margin, not as an account manager spending
                 someone else&rsquo;s. That is the lens I bring to a brand-new channel: skeptical,
                 measured, and early.

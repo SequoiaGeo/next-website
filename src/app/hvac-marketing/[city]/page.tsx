@@ -18,7 +18,7 @@ export async function generateMetadata({
   if (!data) return {};
   return {
     title: `HVAC Marketing Agency ${data.city}, ${data.stateAbbr} | Sequoia GEO`,
-    description: `Sequoia GEO helps HVAC and home service contractors grow in ${data.city}, ${data.state}. Google Ads, LSA management, and local SEO built for the ${data.city} market. Free audit before the first call.`,
+    description: `Sequoia GEO helps HVAC and home service contractors grow in ${data.city}, ${data.state}. Google Ads, LSA management, and local SEO built for the ${data.city} market. Free AI Search Snapshot.`,
     alternates: {
       canonical: `https://www.sequoiageo.com/hvac-marketing/${slug}`,
     },
@@ -112,7 +112,7 @@ export default async function CityPage({
               <span className="text-[#3A9E6A]">{data.city}, {data.stateAbbr}</span>
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]/80">
-              Google Ads, Local Service Ads, and local SEO built for HVAC and plumbing contractors in the {data.city} market. Operator-founded. No annual contracts. Free audit before the first call.
+              Find out who AI recommends in {data.city}. Start with a free AI Search Snapshot. Monthly search work starts at $1,799 for one location and one trade.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
@@ -215,7 +215,7 @@ export default async function CityPage({
               </h2>
               <div className="space-y-4 text-[15px] text-gray-600 leading-relaxed">
                 <p>
-                  Sequoia GEO was founded by Aaron Husak, who built Balanced Comfort HVAC from a solo operation to $17M+ in annual revenue and four consecutive Inc. 5000 rankings (2021 through 2024). The marketing systems built during that growth period are what Sequoia GEO brings to contractor clients today.
+                  Sequoia GEO was founded by Aaron Husak, who built Balanced Comfort HVAC from a solo operation to 133 employees and earned four consecutive Inc. 5000 rankings (2021 through 2024). The marketing systems built during that growth period are what Sequoia GEO brings to contractor clients today.
                 </p>
                 <p>
                   What that means for {data.city} contractors: you are working with someone who has managed real HVAC marketing budgets with real P&L accountability, not a generalist agency that took on HVAC clients because the category is large.
@@ -227,10 +227,10 @@ export default async function CityPage({
             </div>
             <div className="space-y-3">
               {[
-                { label: "No annual contracts", desc: "3-month initial term. Month to month after." },
-                { label: "Free audit before the first call", desc: "We review your current setup before we pitch anything." },
+                { label: "No annual contracts", desc: "Monthly search plans start with 90 days, then continue month to month." },
+                { label: "Free AI Search Snapshot", desc: "See who appears for your trade and city within two business days." },
                 { label: "Operator perspective", desc: "Built on real HVAC business growth, not just ad management." },
-                { label: "10-client cap", desc: "Senior-level attention on every account, every week." },
+                { label: "Owner-led review", desc: "Aaron personally reviews the findings." },
                 { label: "Attribution you can verify", desc: "We track from ad click to booked job, not just lead count." },
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-3 p-4 rounded-lg bg-[#F5FAF7] border border-[#C8EDD2]">

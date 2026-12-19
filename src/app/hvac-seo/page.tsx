@@ -1,3 +1,4 @@
+import PageUpdate from "@/components/PageUpdate";
 import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -8,9 +9,10 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
+  other: { "dcterms.modified": "2026-12-19" },
   title: "HVAC SEO Services for Repair and Installation | Sequoia GEO",
   description:
-    "HVAC SEO from an operator who ran a home services company for 13 years and grew it to 130+ employees. Rankings tied to qualified calls and jobs booked.",
+    "HVAC SEO from an operator who ran a home services company for 13 years and grew it to 133 employees. Rankings tied to qualified calls and jobs booked.",
   alternates: {
     canonical: "https://www.sequoiageo.com/hvac-seo",
   },
@@ -57,6 +59,7 @@ const faqs = [
 export default function HvacSeoPage() {
   return (
     <>
+      <PageUpdate path="/hvac-seo" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -71,13 +74,14 @@ export default function HvacSeoPage() {
       />
       <FaqJsonLd faqs={faqs} />
       {/* Hero */}
-      <section className="relative overflow-hidden bg-[#fafaf8] py-20 sm:py-28">
+      <section className="relative overflow-hidden bg-[#fafaf8] py-10 sm:py-14">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#3A9E6A]/30 bg-white px-5 py-2 text-sm font-medium text-[#1A5C3A] shadow-sm mb-6">
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               HVAC Marketing
             </div>
+            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 19, 2026</p>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               HVAC SEO Built by Someone Who{" "}
               <span className="text-[#1A5C3A]">Ran an HVAC Company</span>
@@ -191,8 +195,7 @@ export default function HvacSeoPage() {
                   13 Years in the HVAC Business
                 </h2>
                 <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  Balanced Comfort Heating &amp; Air grew from a startup to 130+ employees and
-                  $17M+ in annual revenue before the exit. We made the Inc 5000 four years running: 2021, 2022, 2023, 2024.
+                  I ran Balanced Comfort for 13 years. Our team grew to 133 employees, and the company made the Inc. 5000 each year from 2021 through 2024.
                 </p>
                 <p className="mt-4 text-base leading-relaxed text-gray-600">
                   I didn&rsquo;t just market the company. I dispatched technicians. I listened to call
@@ -200,9 +203,7 @@ export default function HvacSeoPage() {
                   to run aggressive AC campaigns and when to start pre-season furnace tune-up pushes.
                 </p>
                 <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  I also signed the checks. Our annual ad spend ran in the low seven figures against
-                  that $17M+ in revenue. Do the division and it lands in the 6 to 10 percent of
-                  revenue band, which is still how I frame budgets today. The full breakdown is in{" "}
+                  I reviewed the advertising budget against open installation slots and the work our service team could handle. I explain the numbers I used in{" "}
                   <Link href="/how-much-should-hvac-companies-spend-on-marketing" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">
                     how much HVAC companies should spend on marketing
                   </Link>.
@@ -222,7 +223,7 @@ export default function HvacSeoPage() {
               <div className="grid grid-cols-2 gap-4">
                 {[
                   { stat: "13 years", label: "Running an HVAC company" },
-                  { stat: "130+", label: "Employees at peak" },
+                  { stat: "133", label: "Employees at peak" },
                   { stat: "4x", label: "Inc 5000 (2021 to 2024)" },
                   { stat: "C-20", label: "CA HVAC license held" },
                 ].map((item) => (
@@ -290,33 +291,12 @@ export default function HvacSeoPage() {
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <div className="text-center mb-10">
             <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
-              Running Local Services Ads? The Ground Is Moving.
+              Where should your team check Local Services Ads?
             </h2>
-            <p className="mt-4 text-lg text-[#C8EDD2]/80">
-              Google is folding LSA into Google Ads. Verified against Google&rsquo;s own
-              documentation in July 2026, then re-checked on our accounts in August.
-            </p>
           </div>
-          <div className="space-y-4 text-base leading-relaxed text-[#C8EDD2]/80">
-            <p>
-              A phased migration begins August 2026 for select US home-services advertisers. LSA
-              becomes a Performance Max pay-per-lead campaign type inside Google Ads, and the old
-              LSA dashboard becomes inaccessible once an account migrates. Lead history carries
-              over. Campaign-level performance metrics and cost history do not.
-            </p>
-            <p>
-              That last part is the trap. If you have years of charged-lead pricing in your LSA
-              dashboard, it disappears at migration unless someone exports it first. Google emails
-              account admins 14 days before their migration date, plus a 7-day reminder. Miss those
-              two emails and the data is gone.
-            </p>
-            <p>
-              We completed full pre-migration exports for three client accounts in July 2026, every
-              month of charged-lead history preserved before the dashboards close. As of August 2,
-              no migration notice had landed on any account we manage, which means the window to
-              export is still open. If nobody is watching your LSA account for that email, that is
-              worth fixing this month.
-            </p>
+          <div className="space-y-4 text-base leading-relaxed text-[#C8EDD2]/90">
+            <p>In July 2026 we exported historical charged-lead costs for three client accounts ahead of Google’s migration. That was a point-in-time check. Your timing depends on the notices in your own account.</p>
+            <p>Ask your administrator to confirm which dashboard holds your current campaigns. Save monthly costs and lead records with the dates they cover, then reconcile them against dispatch records before judging a change in booking rate.</p>
           </div>
         </div>
       </section>

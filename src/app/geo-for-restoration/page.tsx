@@ -86,7 +86,7 @@ export default function GeoForRestorationPage() {
                 "name": "Who runs GEO for restoration companies at Sequoia GEO?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Founder Aaron Husak spent 13 years running a home services company to more than 130 employees and four Inc 5000 appearances. For restoration, that operator experience keeps the work focused on urgent intent, accurate service information, qualified inquiries, and dispatched work without treating an AI mention as a business result.",
+                  "text": "Founder Aaron Husak spent 13 years running a home services company to 133 employees and four Inc 5000 appearances. For restoration, that operator experience keeps the work focused on urgent intent, accurate service information, qualified inquiries, and dispatched work without treating an AI mention as a business result.",
                 },
               },
             ],
@@ -302,7 +302,7 @@ export default function GeoForRestorationPage() {
                   began working in home services in 2006 and spent 13 years as an owner and operator.
                 </p>
                 <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  Aaron Husak grew a home services company to more than 130 employees and four Inc 5000
+                  Aaron Husak grew a home services company to 133 employees and four Inc 5000
                   appearances before launching this agency. He understands emergency response, insurance
                   work, and why visibility must be kept separate from qualified inquiries and dispatched
                   work. That lens keeps the work centered on verified corrections and accountable
@@ -314,7 +314,7 @@ export default function GeoForRestorationPage() {
                   { stat: "GEO", label: "Core discipline, not a bolt-on" },
                   { stat: "13 yrs", label: "Home services operator" },
                   { stat: "4x", label: "Inc 5000 (2021 to 2024)" },
-                  { stat: "130+", label: "Team built from scratch" },
+                  { stat: "133", label: "Team built from scratch" },
                 ].map((item) => (
                   <div key={item.label} className="rounded-xl bg-[#C8EDD2] p-5 text-center">
                     <div className="text-2xl font-extrabold text-[#0D2318]">{item.stat}</div>

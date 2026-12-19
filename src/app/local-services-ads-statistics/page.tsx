@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import type { Metadata } from "next";
 import CalculatorBanner from "@/components/CalculatorBanner";
 import InlineLeadForm from "@/components/InlineLeadForm";
@@ -476,14 +476,14 @@ export default function LsaStatisticsPage() {
             Running LSA without active dispute management?
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#C8EDD2]/80">
-            Most contractors pay for 45% of leads they never should have been charged for. We audit your LSA account before the first call, no pitch, just numbers.
+            Compare charged leads against the calls your office answered and the appointments you booked. Ask Aaron how to review the gaps.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
               href="/contact"
               className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
             >
-              Book a Free LSA Audit
+              Discuss Local Services Ads
             </Link>
             <Link
               href="/lsa-guide"

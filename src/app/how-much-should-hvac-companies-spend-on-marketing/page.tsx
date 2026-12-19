@@ -67,7 +67,7 @@ export default function HvacMarketingBudgetPage() {
           <p className="mt-6 text-xl leading-relaxed text-gray-700">
             Budget 6 to 10 percent of gross revenue. That band is not from a survey. I ran
             Balanced Comfort, a Fresno home services company, for 13 years. We built it past
-            $17 million in annual revenue with more than 130 employees, and our annual ad
+            $17 million in annual revenue with 133 employees, and our annual ad
             spend ran in the low seven figures. Low seven figures against $17 million lands
             in the 6 to 10 percent band. That spend rate carried the company onto the Inc
             5000 list four years straight, 2021 through 2024.

@@ -1,3 +1,5 @@
+import PageUpdate from "@/components/PageUpdate";
+import { studies } from "@/components/HomepageCaseStudies";
 import AFCSResultsCard from "@/components/AFCSResultsCard";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -5,6 +7,7 @@ import YouTubeFacade from "@/components/YouTubeFacade";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
+  other: { "dcterms.modified": "2026-12-19" },
   title: "Marketing and AI Search Case Studies | Sequoia GEO",
   description:
     "Review Sequoia GEO's founder operating history, client implementation records, and evidence-labeled AI Search diagnostic work.",
@@ -23,6 +26,7 @@ const balancedComfortStats = [
 export default function CaseStudiesPage() {
   return (
     <>
+      <PageUpdate path="/case-studies" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -33,10 +37,13 @@ export default function CaseStudiesPage() {
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="section-overline mb-4">The Sequoia Proof Library</p>
+            <p className="section-overline mb-4">The Sequoia Proof Library · Updated December 19, 2026</p>
             <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
-              Establish what is true. Correct what is broken. Verify the result.
+              What changed for our clients?
             </h1>
+            <nav aria-label="Browse evidence" className="mt-6 flex flex-wrap justify-center gap-4 font-semibold text-[#f0cb79] underline">
+              <Link href="/research/car-and-air">AI visibility</Link><a href="#local-demand">Local demand</a><a href="#search-clicks">Website traffic</a><a href="#client-records">Founder history</a><a href="#diagnostics">Audit examples</a>
+            </nav>
             <Link className="my-6 block rounded-xl bg-[#faf9f4] p-6 text-left text-[#0d3023]" href="/research/car-and-air"><strong className="text-xl">Car and Air Atlanta · December 2026</strong><span className="my-2 block">Gemini visibility rose from 19.4% to 29.6% while ChatGPT fell from 11.5% to 9.7% across 28 matched questions.</span><span className="font-bold underline">Read the dated comparison</span></Link>
             <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]/80">
               Founder operating history, client implementation records, and diagnostic field
@@ -107,6 +114,19 @@ export default function CaseStudiesPage() {
         </div>
       </section>
 
+      <section id="search-clicks" className="scroll-mt-24 bg-[#edf4ed] px-5 py-12 text-[#0d2318]">
+        <div className="mx-auto max-w-5xl">
+          <h2 className="font-serif text-3xl font-bold">Website traffic from Google Search</h2>
+          <p className="my-4">Google Search Console, verified October 16, 2026. Each comparison uses two 30-day periods. Seasonality and other changes can affect clicks. These counts do not measure AI referrals, inquiries or booked jobs.</p>
+          <div className="grid gap-5 md:grid-cols-2">
+            {studies.slice(0,2).map(study=><article key={study.name} className="rounded-xl bg-white p-6">
+              <h3 className="text-xl font-bold">{study.name}</h3>
+              <p className="my-3">{study.work}</p><p className="font-semibold">{study.result}</p>
+              <p className="mt-3 text-[#325744]">{study.evidence}</p>
+            </article>)}
+          </div>
+        </div>
+      </section>
       {/* Client video testimonials */}
       <section className="bg-[#1a1a1a] py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -128,10 +148,12 @@ export default function CaseStudiesPage() {
                   />
                 </div>
               </div>
+              <blockquote className="mt-5 text-lg leading-7">“It’s been a really great experience working with Aaron because he has been in the trades.”</blockquote>
+              <p className="mt-2 text-sm text-[#c8edd2]">Client video · May 2026</p>
               <footer className="mt-6 border-t border-white/10 pt-5 text-center">
                 <p className="text-sm font-semibold text-white">Michael Bissett</p>
-                <p className="text-xs text-gray-500">Owner, KABAM Plumbing Services</p>
-                <p className="text-xs text-gray-500">Sun City Center, FL</p>
+                <p className="text-sm text-gray-300">Owner, KABAM Plumbing Services</p>
+                <p className="text-sm text-gray-300">Sun City Center, FL</p>
               </footer>
             </div>
           </div>
@@ -201,6 +223,7 @@ export default function CaseStudiesPage() {
             </div>
 
             <AFCSResultsCard />
+            <h2 id="local-demand" className="mt-12 scroll-mt-24 font-serif text-3xl font-bold text-[#0d2318]">Local demand and business profiles</h2>
             {/* KABAM case study card */}
             <div className="mt-10 overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
               <div className="bg-[#0D2318] px-8 py-10 sm:px-12">
@@ -211,16 +234,13 @@ export default function CaseStudiesPage() {
                   KABAM Plumbing Services
                 </h2>
                 <p className="mt-3 text-base leading-relaxed text-[#C8EDD2]/80">
-                  An independent, owner-operated plumber in Sun City Center, Florida, holding a
-                  perfect 5.0 across 154 Google reviews in a market full of private equity
-                  brands. A managed profile, a rebuilt website, and numbers watched closely
-                  enough to answer &ldquo;are calls down?&rdquo; with data.
+                  KABAM’s Google Business Profile showed a 5.0 rating across 154 reviews on July 8, 2026. The case study follows the website rebuild and shows how we counted taps on the call button.
                 </p>
               </div>
               <div className="border-b border-gray-100 bg-[#fafaf8] px-8 py-6 sm:px-12">
                 <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
                   {[
-                    { value: "5.0", label: "Across 154 reviews" },
+                    { value: "5.0", label: "154 reviews · July 8, 2026" },
                     { value: "116", label: "Profile call-button clicks, 6 months" },
                     { value: "18.8K", label: "Search impressions, climbing" },
                     { value: "100%", label: "Rankings kept through rebuild" },
@@ -269,18 +289,15 @@ export default function CaseStudiesPage() {
                   Luma Exteriors
                 </h2>
                 <p className="mt-3 text-base leading-relaxed text-[#C8EDD2]/80">
-                  A premium exteriors company in Austin, Texas that went from 9 Google reviews
-                  to 28 at a straight 5.0 and took the top 3 of the map pack across 88 to 96
-                  percent of its service area. Review velocity, posting cadence, and Local
-                  Services Ads leads watched like they cost money, because they do.
+                  Luma’s Google Business Profile showed 28 reviews at 5.0 on July 8, 2026. Profile interactions compare June with May 2026. Map coverage comes from an 88-point scan with a May 28, 2026 baseline and varies by search term.
                 </p>
               </div>
               <div className="border-b border-gray-100 bg-[#fafaf8] px-8 py-6 sm:px-12">
                 <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
                   {[
                     { value: "9 → 28", label: "Reviews, all 5.0" },
-                    { value: "88-96%", label: "Territory in map pack top 3" },
-                    { value: "+39%", label: "June interactions vs May" },
+                    { value: "88-96%", label: "Top three · 88-point local grid" },
+                    { value: "+39%", label: "June vs May 2026 · Google profile" },
                     { value: "~49", label: "Directories in sync" },
                   ].map((item) => (
                     <div
@@ -385,7 +402,7 @@ export default function CaseStudiesPage() {
         </div>
       </section>
 
-      {/* Full-picture audit method */}
+      <h2 id="diagnostics" className="mx-auto max-w-4xl scroll-mt-24 px-5 pt-10 font-serif text-3xl font-bold">Diagnostic field notes</h2>
       <section className="bg-white py-20 sm:py-28">
         <div className="mx-auto max-w-5xl px-6 lg:px-8">
 
@@ -510,7 +527,7 @@ export default function CaseStudiesPage() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
               </svg>
             </Link>
-            <p className="text-sm text-gray-500">Five questions and three priorities by email within two business days.</p>
+            <p className="text-sm text-gray-500">10 to 20 questions and three priorities by email within two business days.</p>
           </div>
 
         </div>
@@ -726,7 +743,7 @@ export default function CaseStudiesPage() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
               </svg>
             </Link>
-            <p className="text-sm text-gray-500">Five questions and three priorities by email within two business days.</p>
+            <p className="text-sm text-gray-500">10 to 20 questions and three priorities by email within two business days.</p>
           </div>
 
         </div>

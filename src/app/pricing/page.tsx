@@ -1,3 +1,4 @@
+import PageUpdate from "@/components/PageUpdate";
 import Link from "next/link";
 import SearchPlans from "@/components/SearchPlans";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -6,6 +7,7 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 import AiSearchTrustPanel from "@/components/AiSearchTrustPanel";
 
 export const metadata = {
+  other: { "dcterms.modified": "2026-12-19" },
   title: "AI Search Pricing for Home Services | Sequoia GEO",
   description: "Compare Foundation at $1,799, Core from $4,500 and AI Search Growth at $6,950 per month for up to three locations and two trades.",
   alternates: {canonical:"https://www.sequoiageo.com/pricing"},
@@ -16,7 +18,7 @@ const faqs = [
   {question:"What would three locations and two trades cost?",answer:"AI Search Growth costs $6,950 per month for one brand and website. That covers up to three locations, three Google Business Profiles and two trades across all three markets. There is no extra fee for the second trade or included profiles. Ad spend and approved third-party software are separate."},
   {question:"How is Growth different from adding a location to Core?",answer:"An additional Core location gets its own monthly allocation of work. Growth shares one monthly allowance across all included locations and trades. For example, we can put five of eight pages toward HVAC in one market and three toward plumbing in another. You get reporting for each location."},
   {question:"Can I keep my current agency?",answer:"Yes. You can take the free Snapshot or the $750 written review to your team. If we also implement changes, we agree who owns each task before starting."},
-  {question:"What do you need from me?",answer:"For the free review, tell us your trade, service area and business. For monthly work we agree on access to your site, Google Business Profile and relevant call and booking records. Never send passwords through the form."},
+  {question:"What do you need from me?",answer:"For the free Snapshot, share your name, email, trade and service area. Your business name, website and phone are optional. For monthly work we agree on access to your site, Google Business Profile and relevant call and booking records. Never send passwords through the form."},
   {question:"What does the monthly report show?",answer:"See what changed, where competitors appeared and which sources were cited. We separate phone taps from inquiries and identify booked jobs when your records support the match."},
   {question:"Can Core cover two locations?",answer:"Yes. Core starts at $4,500 a month for one location. A second location costs $1,950 a month, bringing the starting total to $6,450 per month plus ad spend and approved software."},
   {question:"Does Core include Google Ads?",answer:"Core includes Local Services Ads management for one location. Google Ads search campaign management starts at $1,500 per month extra. You pay the platforms directly for ad spend."},
@@ -43,16 +45,19 @@ const catalog = {
 export default function PricingPage(){
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(catalog)}}/>
-    <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:"Pricing",url:"https://www.sequoiageo.com/pricing"}]} />
+    <PageUpdate path="/pricing" />
+      <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:"Pricing",url:"https://www.sequoiageo.com/pricing"}]} />
     <FaqJsonLd faqs={faqs}/>
     <section className="bg-[#0D2318] px-5 py-16 text-white">
       <div className="mx-auto max-w-6xl">
+        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 19, 2026</p>
         <h1 className="max-w-4xl font-serif text-4xl font-bold sm:text-6xl">AI search pricing for home service companies</h1>
         <p className="mt-5 max-w-3xl text-lg">Designed for home service teams running 10 to 30 trucks. Fleet size is a guide. Your locations, trades and workload determine the scope. Existing clients keep their signed terms.</p>
         <p className="my-6 max-w-3xl text-xl">See who gets recommended in your service area for free. A written Owner Review costs $750 once. Monthly implementation starts at $1,799.</p>
         <p className="mb-5 text-lg"><Link className="font-bold underline underline-offset-4" href="#growth">Managing multiple locations? Explore Growth at $6,950 a month.</Link></p>
         <Link className="inline-block rounded-lg bg-[#C8EDD2] px-5 py-4 font-bold text-[#0D2318]" href="/ai-search-assessment">Get My Free AI Search Snapshot</Link>
         <Link className="inline-block p-4 font-semibold underline" href="#comparison">Compare deliverables</Link>
+        <p className="mt-5 text-[#c8edd2]"><Link className="underline" href="/research/sample-snapshot">Preview the free Snapshot</Link> · <Link className="underline" href="/research/car-and-air">Compare two 14-day samples for Car and Air</Link></p>
       </div>
     </section>
     <SearchPlans detail/>
@@ -73,7 +78,7 @@ export default function PricingPage(){
           <p className="mt-3">We confirm the budget and campaign scope in writing. You pay ad spend directly to Google.</p>
         </article>
       </div>
-      <p><strong>Example monthly fees.</strong> Two Core locations start at $6,450. One Core location with Google Ads management starts at $6,000. Growth covers up to three locations and two trades for $6,950. Add your ad spend and any approved software to the plan fee.</p>
+      <p>Monthly monitoring covers ChatGPT, Gemini and Google AI Overviews. The one-time Owner Review also checks Perplexity.</p>
       <p>Ask for a written quote for locations, trades or profiles beyond your plan limits, or for Meta campaigns. </p>
       <p><strong>Core and Growth include revenue matching for one CRM.</strong> We match inquiries to booked jobs and invoices when the records share an identifier. We flag records we cannot match. Custom integrations and historical cleanup are quoted separately.</p>
       <p>Automated review replies have no monthly cap across included profiles. Sensitive or disputed reviews go to you for approval.</p>

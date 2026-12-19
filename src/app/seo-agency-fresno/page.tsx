@@ -57,7 +57,7 @@ export default function SeoAgencyFresnoPage() {
                 "name": "What makes Sequoia GEO different from other SEO companies in Fresno?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Most Fresno SEO companies report on impressions and keyword positions. Sequoia GEO was built around revenue attribution: connecting search visibility to actual customers. Aaron Husak spent 13 years building a Fresno company to more than 130 employees and four consecutive Inc 5000 appearances before launching this agency. That means every recommendation is filtered through a business owner's lens, not an agency's lens. We also keep a small client roster on purpose, so the work gets real attention instead of a junior account manager running a template.",
+                  "text": "Most Fresno SEO companies report on impressions and keyword positions. Sequoia GEO was built around revenue attribution: connecting search visibility to actual customers. Aaron Husak spent 13 years building a Fresno company to 133 employees and four consecutive Inc 5000 appearances before launching this agency. That means every recommendation is filtered through a business owner's lens, not an agency's lens. We also keep a small client roster on purpose, so the work gets real attention instead of a junior account manager running a template.",
                 },
               },
               {
@@ -113,7 +113,7 @@ export default function SeoAgencyFresnoPage() {
               Sequoia GEO is a Fresno SEO and digital marketing agency. We help local businesses
               rank higher on Google, show up in the Map Pack, get recommended in AI search, and
               turn that visibility into paying customers. Founded by Aaron Husak, who built a Fresno
-              company to 4x Inc 5000 and 130+ employees using the same playbook we run for clients.
+              company to 4x Inc 5000 and 133 employees using the same playbook we run for clients.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-gray-500">
               Most Fresno SEO companies send you a monthly PDF of rankings and traffic. We connect
@@ -300,7 +300,7 @@ export default function SeoAgencyFresnoPage() {
                 },
                 {
                   q: "What makes Sequoia GEO different from other SEO companies in Fresno?",
-                  a: "Most Fresno SEO companies report impressions and keyword positions. Sequoia GEO was built around revenue attribution. Aaron Husak spent 13 years building a Fresno company to 130+ employees and four Inc 5000 appearances before launching this agency, so every recommendation comes through a business owner's lens. We also keep a small client roster on purpose, so the work gets senior attention.",
+                  a: "Most Fresno SEO companies report impressions and keyword positions. Sequoia GEO was built around revenue attribution. Aaron Husak spent 13 years building a Fresno company to 133 employees and four Inc 5000 appearances before launching this agency, so every recommendation comes through a business owner's lens. We also keep a small client roster on purpose, so the work gets senior attention.",
                 },
                 {
                   q: "How much does SEO cost for a Fresno business?",

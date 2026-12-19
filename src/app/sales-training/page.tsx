@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import type { Metadata } from "next";
 import SalesTrainingFeedback from "@/components/SalesTrainingFeedback";
 
@@ -456,7 +456,7 @@ export default function SalesTrainingPage() {
                   Built by Someone Who Knows What a Missed Call Costs
                 </h2>
                 <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  I built Balanced Comfort from startup to 130+ employees and $17M+ in annual revenue.
+                  I built Balanced Comfort from startup to 133 employees.
                   During that time I listened to thousands of call recordings, ran CSR training sessions,
                   and watched booking rates shift by 20+ points based entirely on how the phone was
                   answered. Sales management at that scale means you see exactly what happens when a
@@ -474,9 +474,9 @@ export default function SalesTrainingPage() {
               <div className="grid grid-cols-2 gap-4">
                 {[
                   { stat: "13 yrs", label: "Running a home service company" },
-                  { stat: "$17M+", label: "Annual revenue at exit" },
+                  { stat: "13 years", label: "Running Balanced Comfort" },
                   { stat: "4x", label: "Inc 5000 (2021 to 2024)" },
-                  { stat: "130+", label: "Employees at peak" },
+                  { stat: "133", label: "Employees at peak" },
                 ].map((item) => (
                   <div key={item.label} className="rounded-xl bg-[#C8EDD2] p-5 text-center">
                     <div className="text-2xl font-extrabold text-[#0D2318]">{item.stat}</div>

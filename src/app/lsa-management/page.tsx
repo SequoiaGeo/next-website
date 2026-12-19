@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import type { Metadata } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import ServiceJsonLd from "@/components/ServiceJsonLd";
@@ -260,7 +260,7 @@ export default function LsaManagementPage() {
             </h2>
             <div className="space-y-4 text-lg text-gray-700 leading-relaxed">
               <p>
-                Before Sequoia GEO, I ran Balanced Comfort Heating &amp; Air for over a decade and grew it to 130+
+                Before Sequoia GEO, I ran Balanced Comfort Heating &amp; Air for over a decade and grew it to 133
                 employees and four consecutive Inc. 5000 appearances. I managed Google LSAs as a
                 business owner, not as an agency account manager. Building relationships with the right lead channels while tracking each one to jobs booked is what that experience taught me.
               </p>

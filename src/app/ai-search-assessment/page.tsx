@@ -1,3 +1,4 @@
+import PageUpdate from "@/components/PageUpdate";
 import Link from "next/link";
 import type { Metadata } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -8,6 +9,7 @@ import SnapshotExample from "@/components/SnapshotExample";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
 
 export const metadata: Metadata = {
+  other: { "dcterms.modified": "2026-12-19" },
   title: "Free AI Search Snapshot | Sequoia GEO",
   description:
     "See what ChatGPT, Google AI, Gemini, and other AI search products can verify about your business. Request a hand-reviewed AI Search Snapshot.",
@@ -82,7 +84,8 @@ const faqs = [
 
 export default function AiSearchAssessmentPage() {
   return (
-    <main className="min-h-screen bg-[#fafaf8]">
+    <div className="min-h-screen bg-[#fafaf8]">
+      <PageUpdate path="/ai-search-assessment" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -94,7 +97,7 @@ export default function AiSearchAssessmentPage() {
       <section id="assessment-form" className="scroll-mt-20 bg-[#0D2318] py-14 sm:py-20">
         <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-2 lg:items-start lg:px-8">
           <div>
-            <p className="section-overline mb-4 text-[#3A9E6A]">Free AI Search Snapshot</p>
+            <p className="section-overline mb-4 text-[#3A9E6A]">Free AI Search Snapshot · Updated December 19, 2026</p>
             <h1 className="font-serif text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl">
               Who does AI recommend in your service area?
             </h1>
@@ -107,7 +110,8 @@ export default function AiSearchAssessmentPage() {
               later inquiry came from an observed answer.
             </p>
             <div className="mt-6 rounded-xl border border-white/15 bg-white/5 p-5 text-base leading-relaxed text-gray-200">
-              <p><strong className="text-white">What you receive:</strong> Aaron reviews 10 to 20 local homeowner questions and emails you who appeared, the sources cited and three priorities. Use it with your team or existing provider, or discuss a paid engagement with Sequoia.</p>
+              <p><strong className="text-white">What you receive:</strong> Aaron reviews 10 to 20 local homeowner questions and emails you who appeared, the sources cited and three priorities. We specialize in home service companies running 10 to 30 trucks. Fleet size is a guide, not a requirement for a Snapshot.</p>
+              <p className="mt-3">Delivery by email within two business days. <Link className="font-bold text-white underline" href="/research/car-and-air">See how results changed for Car and Air</Link>.</p>
               <p className="mt-3">Requesting the snapshot does not book a meeting. If deeper verification requires account access, we explain what is needed first.</p>
               <details className="mt-4"><summary className="cursor-pointer font-bold text-white">Delivery and follow-up</summary><div className="mt-3"><SnapshotNextSteps /></div></details>
               <Link href="/ai-search-methodology" className="mt-4 inline-flex font-bold text-white underline underline-offset-4">See how we assess and measure</Link>
@@ -272,6 +276,6 @@ export default function AiSearchAssessmentPage() {
           </a>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
