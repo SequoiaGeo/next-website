@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
+import PolicyContact from "@/components/PolicyContact";
+import PageUpdate from "@/components/PageUpdate";
 
 export const metadata: Metadata = {
+  other: { "dcterms.modified": "2026-12-20" },
+  alternates: { canonical: "https://www.sequoiageo.com/refund-policy" },
   title: "Refund Policy | Sequoia GEO",
   description:
     "Sequoia GEO's refund policy for digital marketing services including GEO, SEO, PPC, and web design engagements.",
@@ -9,12 +13,13 @@ export const metadata: Metadata = {
 export default function RefundPolicy() {
   return (
     <section className="py-20 px-4">
+      <PageUpdate path="/refund-policy" modified="2026-12-20" />
       <div className="max-w-3xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold text-[#0D2318] mb-4">
           Refund Policy
         </h1>
         <p className="text-sm text-gray-500 mb-12">
-          Last Updated: March 17, 2026
+          Last updated December 20, 2026
         </p>
 
         <div className="prose prose-lg max-w-none space-y-10 text-gray-700">
@@ -30,13 +35,15 @@ export default function RefundPolicy() {
               Monthly Service Agreements
             </h2>
             <p>
-              Our ongoing marketing services (SEO, GEO, PPC management, etc.)
-              are billed on a monthly basis. Because these services involve
-              continuous work, strategy development, and resource allocation:
+              Your signed service agreement governs your initial commitment,
+              notice period and any early exit option. For current plans, see
+              the <a className="font-semibold underline" href="/pricing#guarantee">early exit terms and work guarantee</a>.
+              The following month-to-month cancellation terms apply unless
+              your agreement specifies otherwise.
             </p>
             <ul className="list-disc pl-6 space-y-2 mt-3">
               <li>
-                Clients may cancel their monthly service at any time with 30
+                Clients may cancel month-to-month service with 30
                 days&apos; written notice.
               </li>
               <li>
@@ -136,19 +143,7 @@ export default function RefundPolicy() {
             <p>
               For refund requests or billing questions, please contact us:
             </p>
-            <div className="mt-4 p-6 bg-[#0D2318]/5 rounded-lg">
-              <p className="font-semibold text-[#0D2318]">Sequoia GEO</p>
-              <p>Fresno, CA</p>
-              <p>
-                Email:{" "}
-                <a
-                  href="mailto:Aaron@sequoiageo.com"
-                  className="text-[#3A9E6A] hover:underline"
-                >
-                  Aaron@sequoiageo.com
-                </a>
-              </p>
-            </div>
+            <PolicyContact />
           </div>
         </div>
       </div>

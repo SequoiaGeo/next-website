@@ -3,6 +3,7 @@ import { guides } from "@/data/agency-guides";
 export const primaryPages = [
   { path: "/", file: "home" },
   { path: "/pricing", file: "pricing" },
+  { path: "/terms-conditions", file: "terms-conditions" },
   { path: "/ai-search-for-home-services", file: "ai-search-for-home-services" },
   { path: "/ai-search-assessment", file: "ai-search-assessment" },
   { path: "/ai-search-methodology", file: "ai-search-methodology" },

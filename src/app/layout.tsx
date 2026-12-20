@@ -56,6 +56,7 @@ const organizationSchema = {
   "@type": "Organization",
   "@id": "https://www.sequoiageo.com/#organization",
   name: "Sequoia GEO",
+  legalName: "Sequoia GEO LLC",
   url: "https://www.sequoiageo.com",
   logo: "https://www.sequoiageo.com/logo.png",
   image: "https://www.sequoiageo.com/og-image.png",

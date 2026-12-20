@@ -24,6 +24,20 @@ async function check(path) {
   assert(alt,'Missing Markdown Link '+path);
   const direct=await request(alt[1],'*/*');
   assert.equal(direct.body===md.body,true,path);
+  if (['/pricing', '/terms-conditions'].includes(path)) {
+    const copy = md.body.replace(/\s+/g, ' ');
+    for (const term of ['domain', 'website', 'Google Business Profile', 'Google Ads', 'Local Services Ads',
+      'Search Console', 'analytics', 'call-tracking account', 'manager or delegated access', 'paid in full']) {
+      assert.ok(copy.includes(term), path+' ownership missing '+term);
+    }
+    assert.ok(html.body.includes('id="account-ownership"'), path+' ownership permalink');
+    if (path === '/terms-conditions') {
+      for (const term of ['Sequoia GEO LLC', 'Fresno County, California', '9617 East Olive Avenue, Sanger, CA 93657', 'tel:+15595213122', 'mailto:Aaron@sequoiageo.com']) {
+        assert.ok(copy.includes(term), 'Terms missing '+term);
+      }
+      assert.doesNotMatch(copy, /Fresno, CA\b/);
+    }
+  }
   if(path==='/pricing'){
     for(const price of ['$1,799','$4,500','$6,950','$750','$1,950']) assert(md.body.includes(price),price);
     assert.match(md.body,/^\| Each month .+\n\| --- \| --- \| --- \| --- \|\n\| Coverage/m);

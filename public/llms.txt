@@ -7,6 +7,7 @@ Base URL: https://www.sequoiageo.com/
 The linked pages describe services and evidence. A tracked AI mention is not a website visit, qualified inquiry or booked job. Engagement scope and measurement depend on the client's accounts and available records.
 
 ## Company and services
+- [Client account ownership](https://www.sequoiageo.com/pricing#account-ownership) and [Sequoia GEO LLC terms](https://www.sequoiageo.com/terms-conditions#account-ownership). Clients keep their domain, website, profiles, advertising, analytics, Search Console and call-tracking accounts. Ownership of client-specific deliverables transfers upon full payment of the applicable invoice, subject to the signed agreement.
 - [Snapshot example](https://www.sequoiageo.com/research/sample-snapshot): Five real questions from San Antonio.
 - [Car and Air study](https://www.sequoiageo.com/research/car-and-air): Matched November and December 2026 questions, including the ChatGPT decline. These are brand mentions, not bookings.
 - [Free AI Search Snapshot](https://www.sequoiageo.com/ai-search-assessment#assessment-form): In WebMCP browsers, request_ai_search_snapshot opens an editable request. Wait for visitor review and submission. Only an accepted get_snapshot_request_status response confirms capture.
@@ -40,6 +41,7 @@ The linked pages describe services and evidence. A tracked AI mention is not a w
 ## Service and company Markdown
 
 - [Homepage](https://www.sequoiageo.com/content/pages/home.md): AI search for contractors.
+- [Account access and terms](https://www.sequoiageo.com/content/pages/terms-conditions.md)
 - [Pricing](https://www.sequoiageo.com/content/pages/pricing.md): Compare plan coverage, monthly deliverables and terms.
 - [Methodology](https://www.sequoiageo.com/content/pages/ai-search-methodology.md): How recommendations and citations are measured.
 - [AI search research](https://www.sequoiageo.com/content/pages/chatgpt-home-service-agencies.md): Sample questions, results and limitations.

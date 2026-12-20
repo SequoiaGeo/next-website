@@ -7,13 +7,17 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 import AiSearchTrustPanel from "@/components/AiSearchTrustPanel";
 
 export const metadata = {
-  other: { "dcterms.modified": "2026-12-19" },
+  other: { "dcterms.modified": "2026-12-20" },
   title: "AI Search Pricing for Home Services | Sequoia GEO",
   description: "Compare Foundation at $1,799, Core from $4,500 and AI Search Growth at $6,950 per month for up to three locations and two trades.",
   alternates: {canonical:"https://www.sequoiageo.com/pricing"},
 };
 
 const workGuarantee = "If we miss a named deliverable within our control, notify us within 15 days after the monthly report. We will complete it without an extra charge, agree on a comparable substitute or credit the portion of the fee attributable to work we cannot complete. We cannot guarantee rankings, AI recommendations, citations, calls, leads or booked jobs.";
+const ownership = {
+  question: "Who owns my website and accounts if I leave?",
+  answer: "You keep your domain, website, Google Business Profile, Google Ads and Local Services Ads accounts, Search Console, analytics, call-tracking account and your data. You grant Sequoia GEO manager or delegated access where available. Our access ends when the engagement ends. Published pages stay on your site. Ownership of work we create transfers when the applicable invoice is paid in full, subject to your signed agreement.",
+};
 const faqs = [
   {question:"What would three locations and two trades cost?",answer:"AI Search Growth costs $6,950 per month for one brand and website. That covers up to three locations, three Google Business Profiles and two trades across all three markets. There is no extra fee for the second trade or included profiles. Ad spend and approved third-party software are separate."},
   {question:"How is Growth different from adding a location to Core?",answer:"An additional Core location gets its own monthly allocation of work. Growth shares one monthly allowance across all included locations and trades. For example, we can put five of eight pages toward HVAC in one market and three toward plumbing in another. You get reporting for each location."},
@@ -45,22 +49,33 @@ const catalog = {
 export default function PricingPage(){
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(catalog)}}/>
-    <PageUpdate path="/pricing" />
+    <PageUpdate path="/pricing" modified="2026-12-20" />
       <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:"Pricing",url:"https://www.sequoiageo.com/pricing"}]} />
-    <FaqJsonLd faqs={faqs}/>
+    <FaqJsonLd faqs={[ownership, ...faqs]}/>
     <section className="bg-[#0D2318] px-5 py-16 text-white">
       <div className="mx-auto max-w-6xl">
-        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 19, 2026</p>
+        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 20, 2026</p>
         <h1 className="max-w-4xl font-serif text-4xl font-bold sm:text-6xl">AI search pricing for home service companies</h1>
         <p className="mt-5 max-w-3xl text-lg">Designed for home service teams running 10 to 30 trucks. Fleet size is a guide. Your locations, trades and workload determine the scope. Existing clients keep their signed terms.</p>
         <p className="my-6 max-w-3xl text-xl">See who gets recommended in your service area for free. A written Owner Review costs $750 once. Monthly implementation starts at $1,799.</p>
         <p className="mb-5 text-lg"><Link className="font-bold underline underline-offset-4" href="#growth">Managing multiple locations? Explore Growth at $6,950 a month.</Link></p>
         <Link className="inline-block rounded-lg bg-[#C8EDD2] px-5 py-4 font-bold text-[#0D2318]" href="/ai-search-assessment">Get My Free AI Search Snapshot</Link>
         <Link className="inline-block p-4 font-semibold underline" href="#comparison">Compare deliverables</Link>
+        <Link className="inline-block p-4 font-semibold underline" href="#account-ownership">What do I keep if I leave?</Link>
         <p className="mt-5 text-[#c8edd2]"><Link className="underline" href="/research/sample-snapshot">Preview the free Snapshot</Link> · <Link className="underline" href="/research/car-and-air">Compare two 14-day samples for Car and Air</Link></p>
       </div>
     </section>
     <SearchPlans detail/>
+    <section id="account-ownership" aria-labelledby="ownership-question" className="scroll-mt-28 bg-[#f8f5ed] px-5 py-10 text-[#0D2318]">
+      <div className="mx-auto max-w-5xl border-l-4 border-[#ba8838] pl-5 sm:pl-8">
+        <h2 id="ownership-question" className="font-serif text-2xl font-bold sm:text-3xl">{ownership.question}</h2>
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed">{ownership.answer}</p>
+        <p className="mt-3 max-w-3xl text-lg leading-relaxed">
+          You pay ad platforms and your call-tracking provider directly.{" "}
+          <Link className="font-semibold underline underline-offset-4" href="/terms-conditions#account-ownership">Read the account and ownership terms</Link>.
+        </p>
+      </div>
+    </section>
     <PlanComparison/>
     <section className="mx-auto max-w-5xl space-y-5 px-5 pt-14 text-lg leading-relaxed text-[#0D2318]" id="add-ons">
       <h2 className="font-serif text-3xl font-bold">What changes your monthly cost?</h2>

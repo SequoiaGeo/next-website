@@ -10,6 +10,7 @@ import Proof from "@/app/proof-system/page";
 
 import Page0 from "@/app/page";
 import Page1 from "@/app/pricing/page";
+import Terms from "@/app/terms-conditions/page";
 import Page2 from "@/app/ai-search-for-home-services/page";
 import Page3 from "@/app/ai-search-assessment/page";
 import Page4 from "@/app/ai-search-methodology/page";
@@ -30,6 +31,7 @@ export const dynamicParams = false;
 const pages: Record<string, () => React.ReactNode> = {
   "home": Page0,
   "pricing": Page1,
+  "terms-conditions": Terms,
   "ai-search-for-home-services": Page2,
   "ai-search-assessment": Page3,
   "ai-search-methodology": Page4,
