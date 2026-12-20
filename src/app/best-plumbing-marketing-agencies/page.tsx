@@ -9,16 +9,16 @@ import AgencyTable from "@/components/AgencyTable";
 import { providers, type ProviderKey } from "@/data/agency-providers";
 
 export const metadata = {
-  other: { "dcterms.modified": "2026-12-19" },
+  other: { "dcterms.modified": "2026-12-20" },
   title: "Best Plumbing Marketing Agencies | 2026 Comparison",
-  description: "Compare eight Plumbing marketing providers by service, pricing and customer fit. See linked sources and questions to ask before signing.",
+  description: "Compare eight plumbing marketing providers by service, pricing and customer fit. See linked sources and questions to ask before signing.",
   alternates: { canonical: "https://www.sequoiageo.com/best-plumbing-marketing-agencies" },
 };
 const keys: ProviderKey[] = ["hook","rival","plumbing","ryno","scorpion","strictly","built","sequoia"];
 
 export default function Guide() {
   return <div className="bg-[#fafaf8] text-[#0d2318]">
-    <PageUpdate path="/best-plumbing-marketing-agencies" />
+    <PageUpdate modified="2026-12-20" path="/best-plumbing-marketing-agencies" />
       <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:metadata.title,url:metadata.alternates.canonical}]} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({
       "@context":"https://schema.org", "@type":"ItemList", itemListOrder:"https://schema.org/ItemListUnordered",
@@ -27,7 +27,7 @@ export default function Guide() {
     <section className="bg-[#0D2318] px-5 py-14 text-white">
       <div className="mx-auto max-w-5xl flex flex-col items-start justify-between gap-5">
         <p className="font-bold uppercase tracking-widest text-[#f0cb79]">2026 buyer guide</p>
-        <h1 className="max-w-4xl font-serif text-4xl font-bold sm:text-6xl">Which Plumbing marketing agency fits your shop?</h1>
+        <h1 className="max-w-4xl font-serif text-4xl font-bold sm:text-6xl">Which plumbing marketing agency fits your shop?</h1>
         <p className="max-w-3xl text-xl leading-8">A clogged drain tonight and a sewer replacement next month can start with the same search. Ask each agency how it would distinguish the calls, route the work and report the jobs your team books.</p>
         <p className="max-w-3xl text-[#c8edd2]">Sequoia GEO publishes this comparison and is one of the providers. The order carries no ranking. We use public service descriptions and show prices only for the scope we could verify.</p>
       </div>
@@ -35,6 +35,15 @@ export default function Guide() {
     <section className="mx-auto max-w-5xl px-5 py-12">
       <h2 className="mb-4 font-serif text-3xl font-bold">Compare eight providers</h2>
       <AgencyTable keys={keys} />
+      <aside className="mt-8 rounded-xl border border-green-900/20 bg-white p-6">
+        <h2 className="font-serif text-2xl font-bold">What if the same office books plumbing and HVAC?</h2>
+        <p className="my-4 leading-7">Ask for two sample reports. One should separate drain calls from water heater estimates. The other should separate AC repairs from system replacements. Check whether one shared phone number makes the reports count a transferred caller twice.</p>
+        <p className="leading-7">If you already have a web team, ask who will implement fixes. If you need both trades covered, get a written price for the second trade and each additional service area before comparing monthly fees.</p>
+        <div className="mt-4 flex flex-wrap gap-4 font-semibold underline">
+          <Link href="/research/ai-search-booked-jobs#intake">See how to log a call</Link>
+          <Link href="/best-hvac-marketing-agencies">Compare HVAC providers</Link>
+        </div>
+      </aside>
       <h2 className="mb-3 mt-10 font-serif text-3xl font-bold">Try this on the first call</h2>
       <p className="text-lg leading-8">Give each provider one request for an after-hours leak and one for a water heater estimate. Ask which listings show the correct coverage, where the calls go after closing and how you can find both jobs in your own records.</p>
     </section>

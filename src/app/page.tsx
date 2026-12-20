@@ -144,7 +144,7 @@ export default function Home() {
 
       <OperatorStory />
       <p className="mx-auto max-w-5xl px-5 py-4 text-sm text-[#24593b]">Sequoia GEO · Updated December 19, 2026</p>
-      <section id="snapshot" className="bg-white py-16 sm:py-20">
+      <section id="snapshot-details" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <p className="mb-4 text-base font-semibold text-[#1A5C3A]">Free AI Search Snapshot</p>
           <h2 className="text-3xl font-extrabold tracking-tight text-[#0D2318] sm:text-4xl">Help customers find and evaluate your business.</h2>

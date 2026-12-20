@@ -1,3 +1,4 @@
+import ArticleContents from "@/components/ArticleContents";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -123,7 +124,9 @@ export default async function BlogPostPage({
       <section className="bg-white py-12 sm:py-16">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <div className="text-gray-700 leading-relaxed [&_h2]:text-2xl [&_h2]:font-extrabold [&_h2]:text-[#1a1a1a] [&_h2]:mt-10 [&_h2]:mb-4 [&_h3]:text-xl [&_h3]:font-bold [&_h3]:text-[#1a1a1a] [&_h3]:mt-8 [&_h3]:mb-3 [&_p]:mb-5 [&_p]:leading-relaxed [&_ul]:my-4 [&_ul]:space-y-2 [&_ul]:pl-6 [&_ul>li]:relative [&_ul>li]:before:content-['\2013'] [&_ul>li]:before:absolute [&_ul>li]:before:-left-4 [&_ul>li]:before:text-[#3A9E6A] [&_ol]:my-4 [&_ol]:space-y-2 [&_ol]:pl-6 [&_ol]:list-decimal [&_strong]:font-bold [&_strong]:text-[#1a1a1a]">
-            {post.content}
+            {["contractor-marketing-services-local-seo", "ai-red-flags-contractor-marketing"].includes(slug)
+              ? <ArticleContents content={post.content} />
+              : post.content}
           </div>
         </div>
       </section>

@@ -1,3 +1,4 @@
+import JobSourceCheck from "@/components/JobSourceCheck";
 import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
 import BookingCalendar from "@/components/BookingCalendar";
@@ -183,7 +184,7 @@ export default function GeoForPlumbersPage() {
         <h2 className="text-3xl font-bold">How we check local plumbing recommendations</h2>
         <p className="my-4">We add your city to questions like these and record which businesses and sources appear. These examples show the checks we make before drawing conclusions.</p>
         <table className="w-full table-fixed text-left text-base">
-          <thead className="bg-[#0D2318] text-white"><tr><th className="p-3">Homeowner question</th><th className="p-3">What we verify</th></tr></thead>
+          <thead className="bg-[#0D2318] text-white"><tr><th scope="col" className="p-3">Homeowner question</th><th scope="col" className="p-3">What we verify</th></tr></thead>
           <tbody>{[["Who can stop a leak tonight?", "Emergency coverage, service radius and the after-hours phone route."], ["Who replaces gas water heaters nearby?", "Installation scope, local project examples and estimate availability."]].map(([q,v])=><tr key={q} className="border-b border-gray-300 align-top"><th scope="row" className="p-3">{q}</th><td className="p-3">{v}</td></tr>)}</tbody>
         </table>
         <div className="mt-5 flex flex-wrap gap-5 font-semibold underline underline-offset-4">
@@ -191,6 +192,7 @@ export default function GeoForPlumbersPage() {
           <Link href="/pricing">Check the scope and pricing</Link>
           <Link href="/case-studies/kabam-plumbing">Read the KABAM case study</Link>
         </div>
+          <JobSourceCheck trade="plumbing" />
       </section>
       <TradeAiSearchNav currentHref="/geo-for-plumbers" />
       <section className="bg-white py-20">
