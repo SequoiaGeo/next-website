@@ -11,7 +11,7 @@ const serviceLinks = [
     group: "AI Search for Home Services",
     items: [
       { label: "AI SEO / Search Visibility", href: "/geo-agency" },
-      { label: "AI Search Assessment", href: "/ai-search-assessment" },
+      { label: "Free AI Search Snapshot", href: "/ai-search-assessment" },
       { label: "AI SEO by Market", href: "/geo-agency#markets" },
     ],
   },
@@ -272,7 +272,7 @@ export default function Navigation() {
             onClick={() => trackCtaIntent("header_desktop", "intake")}
             className="forest-button forest-nav-button"
           >
-            Free AI Snapshot
+            Free AI Search Snapshot
           </Link>
         </div>
 
@@ -441,7 +441,7 @@ export default function Navigation() {
               }}
               className="forest-button w-full"
             >
-              Free AI Snapshot
+              Free AI Search Snapshot
             </Link>
           </div>
         </div>

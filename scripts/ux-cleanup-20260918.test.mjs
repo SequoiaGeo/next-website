@@ -19,8 +19,9 @@ test('mobile header exposes phone contact and omits the Ask link', () => {
 });
 test('hero and video preserve the headline, form and opt-in playback', () => {
   const hero = read('components/Hero.tsx');
-  assert.match(hero, /Get Recommended/);
-  assert.match(hero, /<WebsiteAssessmentForm/);
+  assert.match(hero, /AI Search Marketing for HVAC and Plumbing Companies/);
+  assert.match(hero, /href="\/ai-search-assessment"/);
+  assert.match(read("app/ai-search-assessment/page.tsx"), /<InlineLeadForm/);
   assert.match(read('components/FounderIntroVideo.tsx'), /autoplay=0/);
   assert.match(read('components/FounderIntroVideo.tsx'), /items-end justify-center/);
 });

@@ -184,7 +184,7 @@ export default function GitHubReposForHomeServiceBusinessesPage() {
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center">
-            <p className="section-overline mb-4">Resources for home service operators</p>
+            <p className="section-overline on-dark mb-4">Resources for home service operators</p>
             <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-6xl">
               Top 10 GitHub Repositories for Home Service Businesses
             </h1>
@@ -353,7 +353,7 @@ export default function GitHubReposForHomeServiceBusinessesPage() {
 
       <section className="bg-[#0D2318] py-20">
         <div className="mx-auto max-w-3xl px-6 text-center">
-          <p className="section-overline mb-4">Build the right system</p>
+          <p className="section-overline on-dark mb-4">Build the right system</p>
           <h2 className="font-serif text-3xl font-extrabold text-white sm:text-4xl">
             Need help deciding what belongs in your marketing stack?
           </h2>

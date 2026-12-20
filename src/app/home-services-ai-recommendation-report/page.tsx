@@ -57,7 +57,7 @@ export default function HomeServicesAiRecommendationReportPage() {
           <span className="inline-flex rounded-full border border-amber-300/30 bg-amber-300/10 px-4 py-2 text-sm font-bold text-amber-200">
             Research protocol registered, results not yet published
           </span>
-          <p className="section-overline mb-4 mt-8 text-[#3A9E6A]">Home Services Research</p>
+          <p className="section-overline on-dark mb-4 mt-8 text-[#3A9E6A]">Home Services Research</p>
           <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
             Home Services AI Recommendation Report
           </h1>
@@ -137,7 +137,7 @@ export default function HomeServicesAiRecommendationReportPage() {
       <section className="bg-[#0D2318] py-20 sm:py-24">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="section-overline mb-4 text-[#3A9E6A]">How Answers Will Be Coded</p>
+            <p className="section-overline on-dark mb-4 text-[#3A9E6A]">How Answers Will Be Coded</p>
             <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
               Mention, recommendation, citation, and absence remain separate.
             </h2>

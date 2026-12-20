@@ -9,7 +9,7 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-19" },
+  other: { "dcterms.modified": "2026-12-20" },
   title: "Plumbing SEO Services, Owner-Led | Sequoia GEO",
   description:
     "Plumbing SEO focused on local visibility, qualified calls, and jobs booked. Review your priorities with Aaron Husak, a former plumbing operator, in a 15-minute call.",
@@ -81,7 +81,7 @@ export default function PlumbingSeoPage() {
         description={"SEO for plumbing companies, run by a home services operator rather than an account manager, measured against booked jobs."}
         url={"https://www.sequoiageo.com/plumbing-seo"}
       />
-      <PageUpdate path="/plumbing-seo" />
+      <PageUpdate path="/plumbing-seo" modified="2026-12-20" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -97,7 +97,7 @@ export default function PlumbingSeoPage() {
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               Plumbing SEO Services
             </div>
-            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 19, 2026</p>
+            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 20, 2026</p>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               Plumbing SEO Services Built to Generate{" "}
               <span className="text-[#1A5C3A]">Calls and Jobs Booked</span>
@@ -115,7 +115,7 @@ export default function PlumbingSeoPage() {
                 href="/contact#book" data-analytics-source="plumbing_seo_hero_review"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
-                Book a 15-Minute Owner-to-Owner Review
+                Book a 15-minute call
                 <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
@@ -518,7 +518,7 @@ export default function PlumbingSeoPage() {
             </p>
           </div>
           <Link href="/contact#book" data-analytics-source="plumbing_seo_review_review" className="shrink-0 inline-flex items-center gap-2 rounded-lg border border-[#1A5C3A] px-6 py-3 text-sm font-semibold text-[#1A5C3A] hover:bg-[#1A5C3A] hover:text-white transition-colors">
-            Book a 15-Minute Owner-to-Owner Review
+            Book a 15-minute call
           </Link>
         </div>
       </section>
@@ -536,7 +536,7 @@ export default function PlumbingSeoPage() {
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link href="/contact#book" data-analytics-source="plumbing_seo_footer_review" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">
-              Book a 15-Minute Owner-to-Owner Review
+              Book a 15-minute call
             </Link>
             <a href="tel:5595213122" className="text-base font-medium text-[#C8EDD2] hover:text-white transition-colors">(559) 521-3122</a>
           </div>

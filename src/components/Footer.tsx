@@ -3,7 +3,7 @@ import Image from "next/image";
 
 const services = [
   { label: "AI SEO / Search Visibility", href: "/geo-agency" },
-  { label: "AI Search Assessment", href: "/ai-search-assessment" },
+  { label: "Free AI Search Snapshot", href: "/ai-search-assessment" },
   { label: "AI SEO for HVAC", href: "/ai-seo-for-hvac" },
   { label: "AI SEO for Plumbers", href: "/geo-for-plumbers" },
   { label: "AI SEO for Roofers", href: "/ai-seo-for-roofers" },

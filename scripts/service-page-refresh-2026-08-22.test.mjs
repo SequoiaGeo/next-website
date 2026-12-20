@@ -23,7 +23,7 @@ function heroWordCount(page) {
 
 test("plumbing refresh contains the registered search and conversion elements", () => {
   for (const phrase of [
-    "Plumbing SEO Services Managed by a Former Plumbing Operator",
+    "Plumbing SEO Services, Owner-Led", "a former plumbing operator",
     "Plumbing SEO Services Built to Generate",
     "Calls and Jobs Booked",
     "How Sequoia GEO Runs Plumbing SEO",

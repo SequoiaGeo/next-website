@@ -78,7 +78,7 @@ export default function BalancedComfortCaseStudy() {
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="section-overline mb-4">Founder&rsquo;s Story</p>
+            <p className="section-overline on-dark mb-4">Founder&rsquo;s Story</p>
             <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
               Balanced Comfort Heating &amp; Air
             </h1>
@@ -325,7 +325,7 @@ export default function BalancedComfortCaseStudy() {
               href="/contact"
               className="inline-flex items-center justify-center rounded-lg bg-[#3A9E6A] px-8 py-4 text-base font-semibold text-[#0D2318] transition hover:bg-[#6FCF97]"
             >
-              Book a Free Strategy Call
+              Book a 15-minute call with Aaron
             </Link>
           </div>
         </div>

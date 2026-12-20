@@ -4,11 +4,12 @@ import { readFileSync, existsSync } from 'node:fs';
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 
-test('homepage uses the approved introduction after the form in mobile document order', () => {
+test('founder proof and a direct Snapshot link appear without autoplay in the hero', () => {
   const hero = read('src/components/Hero.tsx');
-  assert.ok(hero.indexOf('<WebsiteAssessmentForm />') < hero.indexOf('<FounderIntroVideo />'));
-  assert.match(hero, /lg:grid-cols-/);
-  assert.match(hero, /AI recommendations are earned, not guaranteed/);
+  assert.match(hero, /13 years running Balanced Comfort/);
+  assert.match(hero, /home_hero_snapshot/);
+  assert.doesNotMatch(hero, /<iframe|<video|<FounderIntroVideo/);
+  assert.match(read("src/app/ai-search-assessment/page.tsx"), /No agency can guarantee/);
 });
 
 test('introduction loads a local poster and defers the privacy-enhanced player until requested', () => {

@@ -68,7 +68,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
 
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-5xl px-6 text-center lg:px-8">
-          <p className="section-overline mb-4 text-[#3A9E6A]">Independent Verification Encouraged</p>
+          <p className="section-overline on-dark mb-4 text-[#3A9E6A]">Independent Verification Encouraged</p>
           <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
             AI SEO agencies for home services: ten providers to compare
           </h1>
@@ -121,7 +121,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-2">
             <div>
-              <p className="section-overline mb-4 text-[#3A9E6A]">Red Flags</p>
+              <p className="section-overline on-dark mb-4 text-[#3A9E6A]">Red Flags</p>
               <h2 className="text-3xl font-extrabold text-white">Claims that deserve another question</h2>
               <ul className="mt-8 space-y-4 text-sm leading-relaxed text-[#C8EDD2]/75">
                 <li>Guaranteed recommendations, permanent AI rankings, or guaranteed citation volume</li>
@@ -133,7 +133,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
               </ul>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-8">
-              <p className="section-overline mb-4 text-[#3A9E6A]">Sequoia&rsquo;s Standard</p>
+              <p className="section-overline on-dark mb-4 text-[#3A9E6A]">Sequoia&rsquo;s Standard</p>
               <h2 className="text-2xl font-extrabold text-white">Verify the problem before selling the correction.</h2>
               <p className="mt-5 text-sm leading-relaxed text-[#C8EDD2]/75">
                 The AI Search Snapshot is free. The optional $750 Owner Review includes a written plan. Check the work and its limits in our <Link href="/case-studies" className="underline">client case studies</Link>.

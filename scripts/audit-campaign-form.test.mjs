@@ -52,13 +52,17 @@ test("the shared form sends company while keeping the field opt in", () => {
   assert.match(formComponent, /autoComplete="organization"/);
 });
 
-test("only the two assessment pages opt into the campaign qualification field", async () => {
+test("only designated intake pages collect company details", async () => {
   const inlineFormPages = [];
 
   for (const filename of await pageFiles(appRoot)) {
     const source = await readFile(filename, "utf8");
     if (!source.includes("InlineLeadForm")) continue;
     inlineFormPages.push(path.relative(appRoot, filename));
+    if (["page.tsx", path.join("auto-detailing-marketing","page.tsx"), path.join("best-plumbing-marketing-agencies","page.tsx")].includes(path.relative(appRoot, filename))) {
+      assert.match(source, /collectCompany/);
+      continue;
+    }
     if (
       path.normalize(filename) === path.join(appRoot, "audit", "page.tsx") ||
       path.normalize(filename) === path.join(appRoot, "ai-search-assessment", "page.tsx")
@@ -66,7 +70,7 @@ test("only the two assessment pages opt into the campaign qualification field", 
     assert.doesNotMatch(source, /collectCompany|companyRequired/, filename);
   }
 
-  // The homepage now routes to the existing assessment instead of rendering a duplicate form.
-  assert.equal(inlineFormPages.length, 16);
-  assert.ok(!inlineFormPages.includes("page.tsx"));
+  assert.equal(inlineFormPages.length, 17);
+  assert.ok(inlineFormPages.includes("page.tsx"));
+  assert.match(await readFile(path.join(appRoot,"page.tsx"),"utf8"), /source="homepage_top"/);
 });

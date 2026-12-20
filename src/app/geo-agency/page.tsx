@@ -151,7 +151,7 @@ export default function GeoAgencyPage() {
       <section className="bg-[#0D2318] py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-5xl">
-            <p className="section-overline mb-4">Observed in Sequoia&rsquo;s own accounts</p>
+            <p className="section-overline on-dark mb-4">Observed in Sequoia&rsquo;s own accounts</p>
             <h2 className="max-w-3xl text-3xl font-extrabold text-white sm:text-4xl">
               What the visibility reports show, and what they do not prove
             </h2>
@@ -358,7 +358,7 @@ export default function GeoAgencyPage() {
           <div className="mx-auto max-w-5xl rounded-2xl border border-white/10 bg-white/5 p-8 sm:p-12">
             <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
               <div>
-                <p className="section-overline mb-4">Operator led</p>
+                <p className="section-overline on-dark mb-4">Operator led</p>
                 <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
                   You work with Aaron, not an account manager
                 </h2>

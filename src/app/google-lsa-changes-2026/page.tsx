@@ -60,7 +60,7 @@ export default function GoogleLsaChanges2026Page() {
       {/* Hero: the direct answer */}
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-3xl px-6 lg:px-8">
-          <p className="section-overline mb-4 text-[#3A9E6A]">LSA Migration</p>
+          <p className="section-overline on-dark mb-4 text-[#3A9E6A]">LSA Migration</p>
           <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl leading-tight">
             What Is Happening to Google LSA in 2026?
           </h1>

@@ -7,7 +7,7 @@ import YouTubeFacade from "@/components/YouTubeFacade";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-19" },
+  other: { "dcterms.modified": "2026-12-20" },
   title: "Marketing and AI Search Case Studies | Sequoia GEO",
   description:
     "Review Sequoia GEO's founder operating history, client implementation records, and evidence-labeled AI Search diagnostic work.",
@@ -26,7 +26,7 @@ const balancedComfortStats = [
 export default function CaseStudiesPage() {
   return (
     <>
-      <PageUpdate path="/case-studies" />
+      <PageUpdate path="/case-studies" modified="2026-12-20" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -37,7 +37,7 @@ export default function CaseStudiesPage() {
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="section-overline mb-4">The Sequoia Proof Library · Updated December 19, 2026</p>
+            <p className="section-overline on-dark mb-4">The Sequoia Proof Library · Updated December 20, 2026</p>
             <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
               What changed for our clients?
             </h1>
@@ -789,7 +789,7 @@ export default function CaseStudiesPage() {
               href="/contact"
               className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
             >
-              Book a Free Strategy Call
+              Book a 15-minute call with Aaron
             </Link>
           </div>
         </div>

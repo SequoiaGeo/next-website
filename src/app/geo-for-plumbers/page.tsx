@@ -144,7 +144,7 @@ export default function GeoForPlumbersPage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-12">
             <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
-              AI-Assisted Search Creates Another Place Customers Can Ask Who to Call
+              Who does AI recommend for a burst pipe in your city?
             </h2>
             <p className="mt-4 text-lg text-[#C8EDD2]/80">
               A generated answer may mention a company, cite its page, or recommend it. Those are

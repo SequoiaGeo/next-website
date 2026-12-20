@@ -507,6 +507,66 @@
       [
         "More client work",
         "/case-studies"
+      ],
+      [
+        "Compare ChatGPT and Gemini across the same 28 questions",
+        "/research/ai-platform-overlap"
+      ]
+    ]
+  },
+  {
+    "slug": "ai-platform-overlap",
+    "title": "Do ChatGPT and Gemini name the same local business?",
+    "summary": "A Marietta shop appeared in 13 of 14 Gemini answers about professional ceramic coating and zero of 14 ChatGPT answers to the same question. We checked how often the two platforms agreed across 28 questions.",
+    "section": "Where Car and Air Atlanta appeared",
+    "intro": "We counted a question once per platform if the shop was named at least once in 14 answers. Across both platforms combined, the shop surfaced for 15 of 28 questions in each period. That steady total hid a shift in where people could find it.",
+    "headers": [
+      "Shop named on",
+      "Nov 6 to 19, 2026",
+      "Dec 4 to 17, 2026"
+    ],
+    "rows": [
+      [
+        "Both platforms",
+        "7 questions",
+        "7 questions"
+      ],
+      [
+        "ChatGPT only",
+        "4 questions",
+        "2 questions"
+      ],
+      [
+        "Gemini only",
+        "4 questions",
+        "6 questions"
+      ],
+      [
+        "Neither platform",
+        "13 questions",
+        "13 questions"
+      ]
+    ],
+    "follow": "How often did the shop come up?",
+    "body": [
+      "Look at the question “Who offers professional ceramic coating in Marietta, Georgia?” In November, ChatGPT named the shop once and Gemini named it 11 times. In December those counts moved to zero and 13. A single search on either platform could give the owner a very different impression.",
+      "Change the job and the picture changes again. For “Which auto detailing shops in Marietta specialize in luxury vehicles?” ChatGPT went from six mentions in 14 answers to 13 in 14. Across the full panel, ChatGPT still fell from 45 to 38 answers naming the shop out of 392 per period. Gemini rose from 76 to 116 out of 392.",
+      "If you run a service business, pick a job you want more of. Ask about that job and city without naming yourself. Save the exact wording, date, answer and linked sources. Repeat on a second platform over several days. Where a competitor consistently appears, check which sources support their service and location, then check your own public information for gaps.",
+      "Method and limits. Car and Air Atlanta is a Sequoia GEO client. We reanalyzed the same PEEC panel as our client report, using two platforms with complete coverage. We excluded two company-specific prompts. The 28 remaining US questions × 14 answers × two platforms × two periods give 1,568 observations. Each answer counts at most once per shop. Repeated answers may be related. A mention can be incidental, and the table does not require a match on the same day.",
+      "This measures one shop in one market. It cannot establish that our work caused a change, that a homeowner saw the answer or that the business booked a job. For that last question, match a real inquiry to a booking record."
+    ],
+    "links": [
+      [
+        "Download all 28 questions and counts (CSV)",
+        "/research/ai-platform-overlap.csv"
+      ],
+      [
+        "Read the original Car and Air case study",
+        "/research/car-and-air"
+      ],
+      [
+        "See how we measure AI search visibility",
+        "/ai-search-methodology"
       ]
     ]
   }

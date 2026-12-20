@@ -9,7 +9,7 @@ import SnapshotExample from "@/components/SnapshotExample";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-19" },
+  other: { "dcterms.modified": "2026-12-20" },
   title: "Free AI Search Snapshot | Sequoia GEO",
   description:
     "See what ChatGPT, Google AI, Gemini, and other AI search products can verify about your business. Request a hand-reviewed AI Search Snapshot.",
@@ -22,15 +22,15 @@ const reviewAreas = [
     body: "We compare the name, location, services, credentials, and ownership story across your website and public sources. Contradictions stay visible until they can be resolved.",
   },
   {
-    title: "Retrieval and citations",
+    title: "Pages AI can find and cite",
     body: "We inspect whether useful pages can be crawled, retrieved, and cited. A citation is recorded separately from a business mention or recommendation.",
   },
   {
-    title: "Recommendation questions",
+    title: "What homeowners ask",
     body: "We define the commercial questions a customer could ask, then document what appears without presenting one favorable answer as a permanent rank.",
   },
   {
-    title: "Independent corroboration",
+    title: "Other sites that back you up",
     body: "We identify the official records, profiles, reviews, associations, and editorial sources that support or conflict with what the business says about itself.",
   },
   {
@@ -38,7 +38,7 @@ const reviewAreas = [
     body: "We review service clarity, first-hand expertise, internal links, technical access, and whether visible structured data agrees with the page.",
   },
   {
-    title: "Measurement path",
+    title: "From a mention to a job",
     body: "We separate visibility from outcomes so mentions, citations, visits, inquiries, qualified leads, and jobs are not blended into one impressive-looking number.",
   },
 ];
@@ -66,9 +66,9 @@ const faqs = [
       "No. AI answers can vary by product, session, location, wording, and time. Sequoia documents observable answers, strengthens the public evidence supporting the business, and measures each stage separately. No agency can guarantee a durable recommendation from an independent AI system.",
   },
   {
-    question: "Is an AI Search assessment the same as an SEO audit?",
+    question: "Is an AI Search Snapshot the same as an SEO audit?",
     answer:
-      "They overlap, but the question is different. A general SEO audit examines search visibility and website performance. The AI Search assessment focuses on whether the business can be identified, retrieved, supported by public evidence, cited, and recommended across AI-assisted search experiences.",
+      "They overlap, but the question is different. A general SEO audit examines search visibility and website performance. The AI Search Snapshot focuses on whether the business can be identified, retrieved, supported by public evidence, cited, and recommended across AI-assisted search experiences.",
   },
   {
     question: "Do I need to provide account access?",
@@ -76,7 +76,7 @@ const faqs = [
       "Not for the public snapshot. If the evidence points to an account-level issue, we identify the exact system and access needed before deeper verification begins.",
   },
   {
-    question: "What happens after the assessment?",
+    question: "What happens after the Snapshot?",
     answer:
       "You receive the findings and a prioritized correction path. You may implement the work internally, ask an existing provider to handle it, or discuss a paid Sequoia engagement for verification and execution.",
   },
@@ -85,7 +85,7 @@ const faqs = [
 export default function AiSearchAssessmentPage() {
   return (
     <div className="min-h-screen bg-[#fafaf8]">
-      <PageUpdate path="/ai-search-assessment" />
+      <PageUpdate path="/ai-search-assessment" modified="2026-12-20" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -94,59 +94,23 @@ export default function AiSearchAssessmentPage() {
       />
       <FaqJsonLd faqs={faqs} />
 
-      <section id="assessment-form" className="scroll-mt-20 bg-[#0D2318] py-14 sm:py-20">
-        <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-2 lg:items-start lg:px-8">
+      <section className="bg-[#0D2318] py-7 sm:py-12">
+        <div className="mx-auto grid max-w-7xl gap-5 px-4 sm:px-6 lg:gap-12 lg:grid-cols-2 lg:items-start lg:px-8">
           <div>
-            <p className="section-overline mb-4 text-[#3A9E6A]">Free AI Search Snapshot · Updated December 19, 2026</p>
-            <h1 className="font-serif text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl">
+            <p className="section-overline on-dark mb-4 text-[#3A9E6A]">Free AI Search Snapshot</p>
+            <h1 className="font-serif text-3xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-5xl">
               Who does AI recommend in your service area?
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#C8EDD2]/80">
-              We document where your business appears, how consistently it appears, which sources
-              support the answer, and what the evidence can actually prove.
+            <p className="mt-4 max-w-xl text-lg leading-relaxed text-white">
+              I’ll check 10 to 20 homeowner questions in your market and email you the results within two business days. No meeting or account access required.
             </p>
-            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#C8EDD2]/65">
-              This is a dated, controlled sample, not a universal rank, and it does not assume that a
-              later inquiry came from an observed answer.
-            </p>
-            <div className="mt-6 rounded-xl border border-white/15 bg-white/5 p-5 text-base leading-relaxed text-gray-200">
-              <p><strong className="text-white">What you receive:</strong> Aaron reviews 10 to 20 local homeowner questions and emails you who appeared, the sources cited and three priorities. We specialize in home service companies running 10 to 30 trucks. Fleet size is a guide, not a requirement for a Snapshot.</p>
-              <p className="mt-3">Delivery by email within two business days. <Link className="font-bold text-white underline" href="/research/car-and-air">See how results changed for Car and Air</Link>.</p>
-              <p className="mt-3">Requesting the snapshot does not book a meeting. If deeper verification requires account access, we explain what is needed first.</p>
-              <details className="mt-4"><summary className="cursor-pointer font-bold text-white">Delivery and follow-up</summary><div className="mt-3"><SnapshotNextSteps /></div></details>
-              <Link href="/ai-search-methodology" className="mt-4 inline-flex font-bold text-white underline underline-offset-4">See how we assess and measure</Link>
-              <p className="mt-2 text-sm">A dated diagnostic, not evidence of increased recommendations or leads.</p>
-            </div>
-            <div className="mt-8 grid gap-3 sm:grid-cols-3">
-              {[
-                ["Public first", "No account access to begin"],
-                ["Hand reviewed", "Not an automated score"],
-                ["Evidence labeled", "No recommendation guarantee"],
-              ].map(([title, body]) => (
-                <div key={title} className="rounded-xl border border-white/10 bg-white/5 p-4">
-                  <p className="font-bold text-white">{title}</p>
-                  <p className="mt-1 text-sm text-[#C8EDD2]/65">{body}</p>
-                </div>
-              ))}
-            </div>
-            <p className="mt-7 text-sm leading-relaxed text-[#C8EDD2]/65">
-              Need the broader marketing scorecard instead?{" "}
-              <Link className="font-semibold text-white underline underline-offset-4" href="/audit">
-                Review the general marketing audit
-              </Link>
-              .
-            </p>
+            <a href="#assessment-form" className="mt-4 inline-flex min-h-11 items-center font-semibold text-[#C8EDD2] underline underline-offset-4 lg:hidden">Go to the request form</a>
           </div>
-
-          <div className="[&>section]:bg-transparent [&>section]:py-0 [&>section>div]:max-w-none [&>section>div]:px-0">
-            <details className="mb-5 rounded-xl bg-white p-4 text-[#0D2318]">
-              <summary className="cursor-pointer font-bold">Preview the assessment before you request it</summary>
-              <SnapshotExample />
-            </details>
+          <div id="assessment-form" className="scroll-mt-28 [&>section]:bg-transparent [&>section]:py-0 [&>section>div]:max-w-none [&>section>div]:px-0">
             <InlineLeadForm
               source="ai_search_assessment_page"
               heading="Request your AI Search Snapshot"
-              subtext="Tell me which business to review. I’ll check what homeowners can find using public information."
+              subtext=""
               buttonText="Get My Free AI Search Snapshot"
               collectCompany
               companyLabel="Business name"
@@ -156,6 +120,17 @@ export default function AiSearchAssessmentPage() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-4xl space-y-4 px-5 py-10 text-[#0D2318]">
+        <h2 className="font-serif text-3xl font-bold">What lands in your inbox</h2>
+        <p>We document where your business appears, how consistently it appears, which sources support the answer, and what the evidence can actually prove.</p>
+        <details><summary className="cursor-pointer py-3 font-bold">See a sample and its limits</summary>
+          <SnapshotExample />
+          <p className="mt-4">This is a dated, controlled sample, not a universal rank, and it does not assume that a later inquiry came from an observed answer.</p>
+          <Link className="mt-3 inline-block font-bold underline" href="/research/car-and-air">See how results changed for Car and Air</Link>
+        </details>
+        <details><summary className="cursor-pointer py-3 font-bold">Delivery and follow-up</summary><SnapshotNextSteps /></details>
+        <Link href="/audit" className="inline-block font-semibold underline">Looking for a broader marketing audit?</Link>
+      </section>
       <AiSearchTrustPanel />
 
 
@@ -164,7 +139,7 @@ export default function AiSearchAssessmentPage() {
           <div className="max-w-3xl">
             <p className="section-overline mb-4">What We Examine</p>
             <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-4xl">
-              Six surfaces behind an AI-generated answer
+              What I look for when I check your market
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-gray-600">
               AI visibility is not controlled by one tag or one page. The assessment documents the
@@ -186,7 +161,7 @@ export default function AiSearchAssessmentPage() {
       <section className="bg-[#0D2318] py-20 sm:py-24">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="section-overline mb-4 text-[#3A9E6A]">Measurement Standard</p>
+            <p className="section-overline on-dark mb-4 text-[#3A9E6A]">Measurement Standard</p>
             <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
               Visibility and business outcomes are different stages.
             </h2>
@@ -252,7 +227,7 @@ export default function AiSearchAssessmentPage() {
       <section className="bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <p className="section-overline mb-4 text-center">Questions</p>
-          <h2 className="text-center text-3xl font-extrabold text-[#0D2318]">Before you request the assessment</h2>
+          <h2 className="text-center text-3xl font-extrabold text-[#0D2318]">Before you request your Snapshot</h2>
           <div className="mt-10 space-y-4">
             {faqs.map((faq) => (
               <details key={faq.question} className="rounded-xl border border-gray-200 bg-[#fafaf8] p-6">
@@ -266,12 +241,12 @@ export default function AiSearchAssessmentPage() {
 
       <section className="bg-[#1A5C3A] py-16">
         <div className="mx-auto max-w-4xl px-6 text-center lg:px-8">
-          <h2 className="font-serif text-3xl font-extrabold text-white">Start with what can be verified.</h2>
+          <h2 className="font-serif text-3xl font-extrabold text-white">Find out who gets named in your city.</h2>
           <p className="mx-auto mt-4 max-w-2xl text-[#C8EDD2]/80">
             Request the public snapshot first. If the findings support deeper work, we decide what
             evidence and access are needed next.
           </p>
-          <a href="/ai-search-assessment" className="mt-7 inline-flex rounded-lg bg-white px-7 py-3.5 font-semibold text-[#1A5C3A]">
+          <a href="#assessment-form" className="mt-7 inline-flex rounded-lg bg-white px-7 py-3.5 font-semibold text-[#1A5C3A]">
             Get My Free AI Search Snapshot
           </a>
         </div>

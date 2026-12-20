@@ -9,7 +9,7 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-19" },
+  other: { "dcterms.modified": "2026-12-20" },
   title: "HVAC SEO Services for Repair and Installation | Sequoia GEO",
   description:
     "HVAC SEO from an operator who ran a home services company for 13 years and grew it to 133 employees. Rankings tied to qualified calls and jobs booked.",
@@ -59,7 +59,7 @@ const faqs = [
 export default function HvacSeoPage() {
   return (
     <>
-      <PageUpdate path="/hvac-seo" />
+      <PageUpdate path="/hvac-seo" modified="2026-12-20" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -81,7 +81,7 @@ export default function HvacSeoPage() {
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               HVAC Marketing
             </div>
-            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 19, 2026</p>
+            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 20, 2026</p>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               HVAC SEO Built by Someone Who{" "}
               <span className="text-[#1A5C3A]">Ran an HVAC Company</span>
@@ -107,7 +107,7 @@ export default function HvacSeoPage() {
                 href="/contact#book" data-analytics-source="hvac_seo_hero_review"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
-                Book a 15-Minute Review
+                Book a 15-minute call
                 <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
@@ -127,7 +127,7 @@ export default function HvacSeoPage() {
           <p className="mt-4 text-lg leading-relaxed text-gray-700">Since we began rebuilding and optimizing Amazing Air Solutions&rsquo; website, Google organic clicks increased from 40 in our first 30 days working together to 60 in the comparison period, as recorded in Google Search Console.</p>
           <p className="mt-3 leading-relaxed text-gray-700">Our work included repairing mobile navigation, correcting the booking integration, and restoring paths to relevant service pages.</p>
           <p className="mt-3 text-sm leading-relaxed text-gray-600">April 10 to May 9 compared with September 14 to October 13, 2026. These are website clicks from Google Search, not inquiries or booked jobs. Impressions declined over the same periods; seasonality and other factors can affect results.</p>
-          <Link href="/#amazing-air-proof-heading" className="mt-5 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4 hover:text-[#0D2318]">See Amazing Air&rsquo;s work and results</Link>
+          <Link href="/#client-case-studies" className="mt-5 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4 hover:text-[#0D2318]">See Amazing Air&rsquo;s work and results</Link>
         </div>
       </section>
       <section aria-labelledby="hvac-service-scope" className="bg-white py-16 sm:py-20">
@@ -527,7 +527,7 @@ export default function HvacSeoPage() {
               href="/contact#book" data-analytics-source="hvac_seo_footer_review"
               className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
             >
-              Book a 15-Minute Review
+              Book a 15-minute call
             </Link>
             <a href="tel:5595213122" className="text-base font-medium text-[#C8EDD2] hover:text-white transition-colors">
               (559) 521-3122

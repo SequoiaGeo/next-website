@@ -48,7 +48,7 @@ export default function HowItWorksPage() {
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <div className="section-overline mb-6">How It Works</div>
+            <div className="section-overline on-dark mb-6">How It Works</div>
             <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
               Baseline first. Corrections next. Measurement through day 90.
             </h1>
@@ -190,7 +190,7 @@ export default function HowItWorksPage() {
               href="/contact"
               className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#0D2318] transition hover:bg-[#C8EDD2]"
             >
-              Book a Free Strategy Call
+              Book a 15-minute call with Aaron
             </Link>
             <a
               href="tel:5595213122"

@@ -13,7 +13,7 @@ import SnapshotExample from "@/components/SnapshotExample";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-19" },
+  other: { "dcterms.modified": "2026-12-20" },
   title: "AI Search Marketing for HVAC and Plumbing | Sequoia GEO",
   description: "See which contractors appear when homeowners ask AI who to call. Request a local AI search review from former HVAC owner Aaron Husak.",
   alternates: { canonical: "https://www.sequoiageo.com/" },
@@ -50,7 +50,7 @@ export default function Home() {
 
   return (
     <div className="forest-home">
-      <PageUpdate path="/" />
+      <PageUpdate path="/" modified="2026-12-20" />
       <Hero />
       <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
         <h2 className="font-serif text-3xl font-bold">Work with an AI search expert who ran an HVAC company</h2>
@@ -94,7 +94,7 @@ export default function Home() {
             ].map(([title, body]) => <li key={title}><h3 className="text-xl font-bold text-[#C8EDD2]">{title}</h3><p className="mt-3 text-base leading-relaxed text-gray-200">{body}</p></li>)}
           </ol>
           <div className="mt-8 flex flex-wrap items-center gap-4 sm:gap-6">
-            <Link href="/contact#book" data-analytics-source="home_steps_review" className="forest-button">Book a 15-Minute Review <span aria-hidden="true">&#8599;</span></Link>
+            <Link href="/contact#book" data-analytics-source="home_steps_review" className="forest-button">Book a 15-minute call <span aria-hidden="true">&#8599;</span></Link>
             <a href="tel:5595213122" className="inline-flex min-h-11 items-center text-lg font-semibold text-white underline underline-offset-4">(559) 521-3122</a>
           </div>
         </div>
@@ -143,7 +143,7 @@ export default function Home() {
       </section>
 
       <OperatorStory />
-      <p className="mx-auto max-w-5xl px-5 py-4 text-sm text-[#24593b]">Sequoia GEO · Updated December 19, 2026</p>
+      <p className="mx-auto max-w-5xl px-5 py-4 text-sm text-[#24593b]">Sequoia GEO · Updated December 20, 2026</p>
       <section id="snapshot-details" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <p className="mb-4 text-base font-semibold text-[#1A5C3A]">Free AI Search Snapshot</p>
@@ -183,7 +183,7 @@ export default function Home() {
           <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Which jobs do you want homeowners to find you for?</h2>
           <p className="mt-5 text-lg leading-relaxed text-gray-600">Choose one service and one city. Talk it through with Aaron or request a snapshot by email.</p>
           <div className="mt-8 flex flex-col items-center justify-center gap-5 sm:flex-row">
-            <Link href="/contact#book" data-analytics-source="home_footer_review" className={primaryButton}>Book a 15-Minute Review</Link>
+            <Link href="/contact#book" data-analytics-source="home_footer_review" className={primaryButton}>Book a 15-minute call</Link>
             <Link href="/ai-search-assessment" className="inline-flex min-h-12 items-center font-bold text-[#1A5C3A] underline underline-offset-4">Get My Free AI Search Snapshot</Link>
           </div>
         </div>

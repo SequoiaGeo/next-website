@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Hook Agency",
+    "domain": "hookagency.com",
+    "q1": 6,
+    "q2": 3,
+    "m1": 30,
+    "m2": 30
+  },
+  {
+    "name": "RYNO",
+    "domain": "rynoss.com",
+    "q1": 8,
+    "q2": 2,
+    "m1": 30,
+    "m2": 29
+  },
+  {
+    "name": "Scorpion",
+    "domain": "scorpion.co",
+    "q1": 0,
+    "q2": 1,
+    "m1": 25,
+    "m2": 29
+  },
+  {
+    "name": "CI Web Group",
+    "domain": "ciwebgroup.com",
+    "q1": 3,
+    "q2": 2,
+    "m1": 24,
+    "m2": 25
+  },
+  {
+    "name": "WebFX",
+    "domain": "webfx.com",
+    "q1": 3,
+    "q2": 7,
+    "m1": 23,
+    "m2": 25
+  },
+  {
+    "name": "Footbridge Media",
+    "domain": "footbridgemedia.com",
+    "q1": 1,
+    "q2": 0,
+    "m1": 30,
+    "m2": 0
+  },
+  {
+    "name": "Plumbing Webmasters",
+    "domain": "plumbingwebmasters.com",
+    "q1": 5,
+    "q2": 0,
+    "m1": 25,
+    "m2": 0
+  },
+  {
+    "name": "InfuseAI",
+    "domain": "infuseai.agency",
+    "q1": 24,
+    "q2": 21,
+    "m1": 19,
+    "m2": 4
+  },
+  {
+    "name": "HVAC Foundry",
+    "domain": "hvacfound.com",
+    "q1": 0,
+    "q2": 0,
+    "m1": 18,
+    "m2": 0
+  },
+  {
+    "name": "DAH Solutions",
+    "domain": "dahsolutionsllc.com",
+    "q1": 9,
+    "q2": 2,
+    "m1": 12,
+    "m2": 5
+  },
+  {
+    "name": "First Page Sage",
+    "domain": "firstpagesage.com",
+    "q1": 1,
+    "q2": 2,
+    "m1": 11,
+    "m2": 2
+  },
+  {
+    "name": "Comrade",
+    "domain": "comradeweb.com",
+    "q1": 1,
+    "q2": 0,
+    "m1": 9,
+    "m2": 0
+  },
+  {
+    "name": "Thrive Internet Marketing",
+    "domain": "thriveagency.com",
+    "q1": 0,
+    "q2": 0,
+    "m1": 3,
+    "m2": 0
+  },
+  {
+    "name": "Sequoia GEO",
+    "domain": "sequoiageo.com",
+    "q1": 1,
+    "q2": 0,
+    "m1": 1,
+    "m2": 0
+  },
+  {
+    "name": "Wudel",
+    "domain": "wudelconsulting.com",
+    "q1": 15,
+    "q2": 14,
+    "m1": 0,
+    "m2": 0
+  },
+  {
+    "name": "Blue Corona",
+    "domain": "bluecorona.com",
+    "q1": 0,
+    "q2": 0,
+    "m1": 0,
+    "m2": 0
+  },
+  {
+    "name": "iPullRank",
+    "domain": "ipullrank.com",
+    "q1": 0,
+    "q2": 0,
+    "m1": 0,
+    "m2": 0
+  },
+  {
+    "name": "Searchbloom",
+    "domain": "searchbloom.com",
+    "q1": 0,
+    "q2": 0,
+    "m1": 0,
+    "m2": 0
+  }
+]
