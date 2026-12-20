@@ -1,19 +1,23 @@
 import Link from "next/link";
 export const metadata = {
-  other: { "dcterms.modified": "2026-12-19" },
+  other: { "dcterms.modified": "2026-12-20" },
   title: "Which home service agencies did ChatGPT name in 60 answers?",
   description: "A US sample of two agency searches repeated over 30 days. Compare brand mentions with website citations and download the counts.",
   alternates: { canonical: "https://www.sequoiageo.com/research/chatgpt-home-service-agencies" },
 };
-import { counts } from "@/data/agency-study";
+import agencies from "@/data/agency-citations.json";
 export default function Study(){
   return <article className="mx-auto max-w-4xl px-5 py-16 text-lg leading-relaxed text-[#0D2318]">
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({
       "@context":"https://schema.org", "@type":"Report", headline:metadata.title,
-      datePublished:"2026-12-16", dateModified:"2026-12-19", mainEntityOfPage:metadata.alternates.canonical,
+      datePublished:"2026-12-16", dateModified:"2026-12-20", mainEntityOfPage:metadata.alternates.canonical,
+      temporalCoverage:"2026-11-16/2026-12-15", spatialCoverage:"United States",
+      hasPart:{"@type":"Dataset", name:"Agency names and domain citations across 60 ChatGPT answers", description:metadata.description,
+        url:metadata.alternates.canonical+"#agency-counts", creator:{"@id":"https://www.sequoiageo.com/#organization"},
+        distribution:{"@type":"DataDownload",encodingFormat:"text/csv",contentUrl:"https://www.sequoiageo.com/research/agency-citations.csv"}},
       author:{"@id":"https://www.sequoiageo.com/#organization"}, publisher:{"@id":"https://www.sequoiageo.com/#organization"}
     })}}/>
-    <p className="font-bold text-[#1A5C3A]">Sequoia GEO research · Published December 16, 2026 · Updated December 19, 2026</p>
+    <p className="font-bold text-[#1A5C3A]">By the Sequoia GEO research team · Published December 16, 2026 · Updated December 20, 2026</p>
     <h1 className="my-6 text-4xl font-bold tracking-tight sm:text-6xl">Which home service agencies did ChatGPT name in 60 answers?</h1>
     <p>Imagine asking for a plumber and seeing three names and a link to a directory. The directory earned a citation. The plumbers made the list. Which result would you want your marketing report to count?</p>
     <p className="my-6 rounded-2xl bg-[#0D2318] p-6 text-xl text-white">Hook Agency appeared in all 60 answers. Only nine cited its website. InfuseAI appeared by name in 23 answers, while 45 cited its website. Our own agency, Sequoia GEO, appeared once.</p>
@@ -22,17 +26,41 @@ export default function Study(){
       <li>Which agencies offer AI search visibility services for HVAC and plumbing companies?</li>
       <li>Who helps home service companies get found in ChatGPT and Google AI answers?</li>
     </ol>
-    <table className="my-8 w-full table-fixed text-left text-base">
-      <caption className="pb-3 text-left">Number of answers naming each selected agency, out of 30 per question</caption>
-      <thead className="bg-[#0D2318] text-white"><tr><th scope="col" className="w-[46%] p-2">Agency</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Total</th></tr></thead>
-      <tbody>{counts.map(([name,a,b])=><tr key={name} className="border-b border-gray-200 even:bg-[#eff6f0]"><th scope="row" className="p-2 [overflow-wrap:anywhere]">{name}</th><td>{a}</td><td>{b}</td><td>{a+b}</td></tr>)}</tbody>
-    </table>
-    <a download href="/research/chatgpt-agency-sample.csv" className="font-bold underline">Download the aggregate counts (CSV)</a>
+    <h2 id="agency-counts" className="mt-10 scroll-mt-28 text-2xl font-bold">Who got named and who got cited?</h2>
+    <p className="my-4">A name in the answer and a link to the agency’s site are separate signals. Wudel is a good example. Its domain was cited in 29 answers, yet its name never appeared in the text we counted.</p>
+    <p className="mb-4 text-base">Each Q1 or Q2 column is out of 30. Each total is out of 60. Scroll sideways on a small screen to see both measures.</p>
+    <div tabIndex={0} role="region" aria-label="Agency and citation results" className="overflow-x-auto rounded-xl border border-[#cad8d0] focus-visible:outline-2">
+      <table className="w-full min-w-[650px] text-left text-base tabular-nums">
+        <caption className="p-3 text-left font-semibold">US ChatGPT answers, November 16 to December 15, 2026</caption>
+        <thead className="bg-[#0D2318] text-white"><tr>
+          <th className="sticky left-0 bg-[#0D2318] p-3" scope="col">Agency and domain</th>
+          {["Q1 named","Q2 named","Total named","Q1 cited","Q2 cited","Total cited"].map(label=><th key={label} scope="col" className="p-2">{label}</th>)}
+        </tr></thead>
+        <tbody>{agencies.map(({name,domain,m1,m2,q1,q2})=><tr key={name} className="border-t border-gray-200 bg-white even:bg-[#eff6f0]">
+          <th scope="row" className="sticky left-0 w-44 max-w-[11rem] bg-inherit p-3 [overflow-wrap:anywhere]">{name}<span className="block text-sm font-normal">{domain}</span></th>
+          <td className="p-2">{m1}</td><td className="p-2">{m2}</td><td className="p-2 font-bold text-[#14543c]">{m1+m2}</td>
+          <td className="p-2">{q1}</td><td className="p-2">{q2}</td><td className="p-2 font-bold text-[#874400]">{q1+q2}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <p className="mt-4 text-base">Named counts answers containing the agency name. Cited counts answers where PEEC marked the domain as a source, even if the name was absent. Multiple citations of one domain in the same answer count once. A retrieved page alone earns no citation. One answer can count for several agencies.</p>
+    <div className="mt-5 flex flex-wrap gap-5 text-base font-bold underline">
+      <a download href="/research/agency-citations.csv">Download the full table (CSV)</a>
+      <a href="/research/agency-citations.svg">Open the comparison chart (SVG)</a>
+      <a download href="/research/chatgpt-agency-sample.csv">Original mention counts (CSV)</a>
+    </div>
+    <h2 className="mt-10 text-2xl font-bold">Which other websites did ChatGPT use?</h2>
+    <p className="mt-4">Of 60 answers, 56 cited a source. We found 127 distinct domains in the two source reports, of which 32 received at least one citation. Outside the 18 domains above, hvacseo.io appeared as a source in 22 answers, agencyranked.com in nine and twentyonesolutions.com in six. Ask to see the actual page linked before assuming that a citation benefits any one company.</p>
+    <aside className="my-6 rounded-xl bg-[#eff6f0] p-5 text-base">
+      <h2 className="font-bold">Cite this study</h2>
+      <p>Sequoia GEO research team. “Which home service agencies did ChatGPT name in 60 answers?” December 16, 2026. Updated December 20, 2026. Two US questions tracked daily in PEEC, November 16 to December 15, 2026.</p>
+      <a className="break-all underline" href={metadata.alternates.canonical}>{metadata.alternates.canonical}</a>
+    </aside>
     <h2 className="mt-10 text-2xl font-bold">What would change the answer?</h2>
     <p className="mt-4">Plumbing Webmasters appeared in 25 answers to the trade question and none to the broader question. The two questions differ in several ways, so we cannot isolate one cause. For an HVAC company, test a repair question and a replacement question separately before making decisions about either service.</p>
     <h2 className="mt-10 text-2xl font-bold">Method and limitations</h2>
-    <p className="my-4">We used PEEC’s US ChatGPT monitor from November 16 through December 15, 2026. We selected these questions and names after collecting the data. We counted each name once per answer regardless of case, removed URL strings and allowed optional spacing in InfuseAI and Sequoia GEO. Short names such as RYNO count as whole words. A citation counts once per domain per answer, even when multiple pages appear.</p>
-    <p>These observations describe two repeated agency searches. They cannot establish buyer demand, endorsement, quality, homeowner behavior or jobs booked. Sequoia GEO sells these services. We included our own result for transparency.</p>
+    <p className="my-4">We used PEEC’s US ChatGPT monitor from November 16 through December 15, 2026. We selected these questions and names after collecting the data. Both questions ask for providers, one for two specific trades and one for the wider industry. We included selected competitors and ourselves, including names with zero appearances. This is a comparison sample, not a census. Each question ran once a day at US country level. Results in a particular city can differ. We counted each name once per answer regardless of case, removed URL strings and allowed optional spacing in InfuseAI and Sequoia GEO. Short names such as RYNO count as whole words. A citation counts once per domain per answer, even when multiple pages appear.</p>
+    <p>A mention alone does not establish a recommendation. These observations describe two repeated agency searches. They cannot establish buyer demand, endorsement, quality, homeowner behavior or jobs booked. Sequoia GEO sells these services. We included our own result for transparency.</p>
     <h2 className="mt-8 text-2xl font-bold">How to evaluate a provider</h2>
     <p className="mt-3">Ask the agency to repeat the same questions across two dates. Our <Link className="underline" href="/research/car-and-air">Car and Air study</Link> shows why a gain on one platform can hide a decline on another.</p>
     <div className="mt-6 flex flex-wrap gap-6 font-bold underline"><Link href="/ai-search-methodology">Check the measurement method</Link><Link href="/pricing">Compare scope and monthly fees</Link><Link href="/best-ai-seo-agencies-home-services">Compare agency services</Link><Link href="/ai-search-assessment">Request a free AI search snapshot</Link></div>

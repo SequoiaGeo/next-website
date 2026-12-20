@@ -60,6 +60,15 @@ export default function SearchPlans({ detail = false }: {detail?: boolean}) {
   return <section id="pricing-plans" className="bg-[#fafaf8] px-5 py-14 text-[#0D2318]">
     <div className="mx-auto max-w-6xl">
       <h2 className="font-serif text-3xl font-bold sm:text-4xl">What would you like us to handle?</h2>
+      {detail && <nav aria-label="Choose a plan by need" className="mt-5 flex flex-wrap gap-3 text-base font-semibold">
+        {[
+          ["snapshot","See who gets named"],
+          ["owner-review","Get a written plan"],
+          ["foundation","Improve local visibility"],
+          ["core","Manage marketing for one location"],
+          ["growth","Cover up to three locations"],
+        ].map(([id,label])=><a key={id} className="rounded-lg border border-[#1A5C3A] bg-white px-4 py-3 underline underline-offset-4 hover:bg-[#e7f4e9]" href={"#"+id}>{label}</a>)}
+      </nav>}
       <p className="my-5 max-w-3xl text-lg">Our expertise fits home service teams running 10 to 30 trucks. The paid review is optional.</p>
       <div className={detail ? "grid gap-6 lg:grid-cols-2" : "grid gap-4 sm:grid-cols-2 lg:grid-cols-4"}>
         {offers.map(o => <article key={o.id} id={o.id} className={"flex min-w-0 scroll-mt-32 flex-col rounded-2xl border p-6 " + (o.id === "growth" ? "col-span-full border-[#1A5C3A] bg-[#e7f4e9] sm:p-8" : o.id === "foundation" ? "border-[#1A5C3A] bg-[#e7f4e9]" : "border-gray-200 bg-white")}>

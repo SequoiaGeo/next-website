@@ -145,7 +145,7 @@ export default function AiSearchMethodologyPage() {
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center">
-            <p className="section-overline mb-4">Public methodology, version 1.4</p>
+            <p className="section-overline on-dark mb-4">Public methodology, version 1.4</p>
             <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-6xl">
               How Sequoia GEO measures AI search without turning visibility into a lead
             </h1>

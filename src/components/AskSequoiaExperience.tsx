@@ -7,7 +7,7 @@ export default function AskSequoiaExperience() {
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-5xl px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="section-overline mb-4">Approved public facts</p>
+            <p className="section-overline on-dark mb-4">Approved public facts</p>
             <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-6xl">
               Ask Sequoia
             </h1>

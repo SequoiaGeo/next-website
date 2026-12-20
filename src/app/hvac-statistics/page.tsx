@@ -9,7 +9,7 @@ const description = "Compare U.S. HVAC employment, wages, new construction and h
 const bls = "https://www.bls.gov/ooh/installation-maintenance-and-repair/Heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm";
 const housing = "https://eyeonhousing.org/2026/12/hvac-in-new-construction-in-2025/";
 const rmi = "https://rmi.org/resources/tracking-the-heat-pump-water-heater-market-in-the-united-states/";
-const booking = "Book a 15-Minute Owner-to-Owner Review";
+const booking = "Book a 15-minute call";
 const summary = [
   ["440,900", "HVAC and refrigeration jobs", "BLS, 2025", bls],
   ["$61,010", "Median annual pay", "BLS, May 2025", bls],

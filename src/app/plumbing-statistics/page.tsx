@@ -48,7 +48,7 @@ export default function PlumbingStatisticsPage() {
       {/* Hero */}
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-4xl px-6 lg:px-8 text-center">
-          <p className="section-overline mb-4">Research & Data</p>
+          <p className="section-overline on-dark mb-4">Research & Data</p>
           <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl leading-tight">
             Plumbing Industry Statistics 2026
           </h1>
@@ -301,7 +301,7 @@ export default function PlumbingStatisticsPage() {
               href="/contact"
               className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
             >
-              Book a Free Strategy Call
+              Book a 15-minute call with Aaron
             </Link>
           </div>
         </div>

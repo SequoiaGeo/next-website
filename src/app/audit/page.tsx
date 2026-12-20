@@ -73,7 +73,7 @@ export default function AuditPage() {
       <section id="audit-form" className="scroll-mt-20 bg-[#0D2318] py-14 sm:py-20">
         <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-2 lg:items-start lg:px-8">
           <div>
-            <p className="section-overline mb-4 text-[#3A9E6A]">Free Marketing Scorecard</p>
+            <p className="section-overline on-dark mb-4 text-[#3A9E6A]">Free Marketing Scorecard</p>
             <h1 className="font-serif text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl">
               See what your public marketing says before sharing account access.
             </h1>
@@ -165,7 +165,7 @@ export default function AuditPage() {
       <section className="bg-[#0D2318] py-20 sm:py-24">
         <div className="mx-auto grid max-w-6xl gap-10 px-6 lg:grid-cols-2 lg:px-8">
           <div>
-            <p className="section-overline mb-4 text-[#3A9E6A]">Evidence Boundary</p>
+            <p className="section-overline on-dark mb-4 text-[#3A9E6A]">Evidence Boundary</p>
             <h2 className="text-3xl font-extrabold text-white">What the free review can establish</h2>
             <ul className="mt-7 space-y-3 text-sm leading-relaxed text-[#C8EDD2]/75">
               <li>What customers and search systems can currently reach</li>
@@ -176,7 +176,7 @@ export default function AuditPage() {
             </ul>
           </div>
           <div className="rounded-2xl border border-white/10 bg-white/5 p-8">
-            <p className="section-overline mb-4 text-[#3A9E6A]">What Requires More Evidence</p>
+            <p className="section-overline on-dark mb-4 text-[#3A9E6A]">What Requires More Evidence</p>
             <h2 className="text-2xl font-extrabold text-white">Account and operating conclusions</h2>
             <ul className="mt-7 space-y-3 text-sm leading-relaxed text-[#C8EDD2]/75">
               <li>Advertising configuration and spend efficiency</li>

@@ -55,7 +55,7 @@ export default function MediaPage() {
     <>
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-4xl px-6 text-center lg:px-8">
-          <div className="section-overline mb-6">Media and Writing</div>
+          <div className="section-overline on-dark mb-6">Media and Writing</div>
           <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
             Conversations and trade writing grounded in operator experience.
           </h1>

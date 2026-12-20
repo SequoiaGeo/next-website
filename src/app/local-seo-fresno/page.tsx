@@ -140,7 +140,7 @@ export default function LocalSeoFresnoPage() {
                 href="#book" data-analytics-source="fresno_hero_review"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
-                Book a 15-Minute Review
+                Book a 15-minute call
                 <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
@@ -352,7 +352,7 @@ export default function LocalSeoFresnoPage() {
                 href="#book" data-analytics-source="fresno_footer_review"
                 className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#0D2318] shadow-lg transition hover:bg-[#C8EDD2]"
               >
-                Book a 15-Minute Review
+                Book a 15-minute call
                 <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>

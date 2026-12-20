@@ -93,7 +93,7 @@ export default function ProofSystemPage() {
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center">
-            <p className="section-overline mb-4">Public evidence standard, version 1.0</p>
+            <p className="section-overline on-dark mb-4">Public evidence standard, version 1.0</p>
             <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-6xl">
               The Sequoia Proof System
             </h1>
@@ -194,7 +194,7 @@ export default function ProofSystemPage() {
       <section className="bg-[#0D2318] py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-5xl">
-            <p className="section-overline mb-4">The outcome ladder</p>
+            <p className="section-overline on-dark mb-4">The outcome ladder</p>
             <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
               Each stage answers a different question
             </h2>

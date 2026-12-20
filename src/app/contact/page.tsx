@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Contact | Request a Marketing Baseline Review | Sequoia GEO",
   description:
-    "Find out what your marketing is actually producing. Request a 15-minute baseline review with Aaron Husak, built around leads, jobs booked, and the handoffs between them.",
+    "Find out what your marketing is actually producing. Request a 15-minute call with Aaron Husak, built around leads, jobs booked, and the handoffs between them.",
   alternates: {
     canonical: "https://www.sequoiageo.com/contact",
   },
@@ -80,7 +80,7 @@ export default function ContactPage() {
         <div className="mx-auto max-w-3xl px-6 lg:px-8">
           <div className="mb-6 text-center">
             <h2 className="text-2xl font-bold text-[#1a1a1a]">Choose a time for your call</h2>
-            <p className="mt-2 text-sm text-gray-600">Your 15-minute owner-to-owner review is with Aaron Husak. No account access is needed.</p>
+            <p className="mt-2 text-sm text-gray-600">Your 15-minute call is with Aaron Husak. No account access is needed.</p>
           </div>
           <BookingCalendar />
         </div>

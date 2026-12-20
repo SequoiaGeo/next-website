@@ -14,7 +14,9 @@ const visibleHtml = (file) => read(file)
 
 test("homepage leads with a free Snapshot and visible paid options", () => {
   const hero = read("src/components/Hero.tsx");
-  assert.ok(hero.includes("Free Snapshot · $750 Owner Review · Monthly work from $1,799"));
+  assert.match(hero, /href="\/ai-search-assessment"[^>]*>Get My Free AI Search Snapshot/);
+  assert.match(hero, /href="\/pricing"[^>]*>\$750 Owner Review · Monthly work from \$1,799/);
+  assert.ok(hero.indexOf("home_hero_snapshot") < hero.indexOf("forest-hero-evidence"));
   assert.ok(read("src/app/page.tsx").includes("<SearchPlans />"));
 });
 

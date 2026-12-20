@@ -3,23 +3,23 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 
 const read = (file) => readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
-test('hero retains the assessment component and makes recommendation limits visible', () => {
+test('hero links to the live Snapshot form and explains the operator background', () => {
   const hero = read('src/components/Hero.tsx');
-  assert.match(hero, /Get Recommended/);
-  assert.match(hero, /<WebsiteAssessmentForm \/>/);
-  assert.match(hero, /AI recommendations are earned, not guaranteed/);
-  assert.match(hero, /Built by a home-service owner\./);
-  assert.doesNotMatch(hero, /For home-service owners/);
-  assert.match(read('src/components/Navigation.tsx'), /Marketing Your Home Service Business/);
-  assert.doesNotMatch(hero, /\$2,500|YouTubeFacade/);
+  assert.match(hero, /Get My Free AI Search Snapshot/);
+  assert.match(hero, /former HVAC owner/);
+  assert.doesNotMatch(hero, /\$2,500|YouTubeFacade|<WebsiteAssessmentForm/);
+  const assessment = read("src/app/ai-search-assessment/page.tsx");
+  assert.match(assessment, /id="assessment-form"[\s\S]*?<InlineLeadForm/);
+  assert.match(assessment, /No agency can guarantee/);
+  assert.match(read('src/components/Navigation.tsx'), /Free AI Search Snapshot/);
 });
-test('operator story appears below client proof and above the assessment explanation', () => {
+test('operator story follows proof and links to the founder background', () => {
   const home = read('src/app/page.tsx');
-  assert.ok(home.indexOf('id="proof"') < home.indexOf('<OperatorStory />'));
-  assert.ok(home.indexOf('<OperatorStory />') < home.indexOf('id="snapshot"'));
-  const story = read('src/components/OperatorStory.tsx');
-  assert.match(story, /before founding Sequoia GEO/);
-  assert.match(story, /An AI mention is never presented as a booked job/);
+  const proof = home.indexOf('id="proof"');
+  const story = home.indexOf('<OperatorStory />');
+  assert.ok(proof >= 0 && proof < story && story < home.indexOf('<SnapshotNextSteps'));
+  assert.match(read('src/components/OperatorStory.tsx'), /Aaron Husak, Founder of Sequoia GEO/);
+  assert.match(read('src/components/OperatorStory.tsx'), /href="\/about-sequoia-geo"/);
 });
 test('photos exist and the office caption does not invent a historical photo date', () => {
   for (const name of ['aaron-crawlspace.jpg', 'aaron-first-office.jpg']) {

@@ -109,7 +109,7 @@ export default function ContractorsGuideAISearchPage() {
 
       <section className="bg-[#0D2318]">
         <div className="mx-auto max-w-4xl px-6 py-16 sm:py-24 lg:px-8">
-          <p className="section-overline mb-4 text-[#3A9E6A]">2026 field guide</p>
+          <p className="section-overline on-dark mb-4 text-[#3A9E6A]">2026 field guide</p>
           <h1 className="text-4xl font-extrabold leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-6xl">
             AI search for contractors, without the hype
           </h1>
@@ -302,7 +302,7 @@ export default function ContractorsGuideAISearchPage() {
 
       <section className="bg-[#0D2318]">
         <div className="mx-auto max-w-4xl px-6 py-16 text-center sm:py-20 lg:px-8">
-          <p className="section-overline mb-4 text-[#3A9E6A]">See the evidence</p>
+          <p className="section-overline on-dark mb-4 text-[#3A9E6A]">See the evidence</p>
           <h2 className="text-3xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-4xl">
             Find out what AI assistants can verify about your business
           </h2>

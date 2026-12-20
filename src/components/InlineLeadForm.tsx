@@ -52,6 +52,7 @@ export default function InlineLeadForm({
   });
 
   const sectionRef = useRef<HTMLElement>(null);
+  const submitting = useRef(false);
   const formStartedRef = useRef(false);
   const formViewedRef = useRef(false);
 
@@ -82,6 +83,8 @@ export default function InlineLeadForm({
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const market = new FormData(e.currentTarget);
+    if (submitting.current) return;
+    submitting.current = true;
     setLoading(true);
     setError(null);
     try {
@@ -101,7 +104,10 @@ export default function InlineLeadForm({
       if (!res.ok) throw new Error("Submission failed");
       const result = (await res.json().catch(() => ({}))) as Record<string, unknown>;
       if (!form.website) {
-        trackCapturedLead(result, {
+        if (result.success !== true || result.captured !== true) {
+          throw new Error("Capture was not confirmed");
+        }
+        const tracked = trackCapturedLead(result, {
           source,
           cta_contract: "intake",
           ...(form.discoverySource
@@ -111,12 +117,15 @@ export default function InlineLeadForm({
             ? { reported_ai_assistant: form.reportedAiAssistant }
             : {}),
         });
+        // A diagnostic subset of accepted leads. Never add this count to generate_lead.
+        if (snapshot && tracked) trackEvent("snapshot_request_accepted", { source, cta_contract: "intake" });
       }
       setSubmitted(true);
     } catch {
       trackEvent("form_error", { source, cta_contract: "intake" });
       setError("Something went wrong. Please call (559) 521-3122 or email Aaron@sequoiageo.com directly.");
     } finally {
+      submitting.current = false;
       setLoading(false);
     }
   };
@@ -158,9 +167,11 @@ export default function InlineLeadForm({
               <h2 className="text-2xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-3xl">
                 {heading}
               </h2>
-              <p className="mt-2 text-sm leading-relaxed text-gray-600">{subtext}</p>
+              {subtext && <p className="mt-2 text-base leading-relaxed text-gray-600">{subtext}</p>}
 
-              {snapshot && <div className="mt-4 rounded-xl bg-[#ecf5ee] p-4 text-base text-[#0D2318]">We check 10 to 20 local homeowner questions. Within two business days, we’ll email you the companies named, the sources cited and three priorities. <a href="/research/sample-snapshot" className="font-bold underline">Preview five sample questions and results</a></div>}
+              {source === "ai_search_assessment_page" ? (
+                <p className="mt-3 text-base text-[#0D2318]">See who appeared, the sites cited and three priorities. <a href="/research/sample-snapshot" className="font-bold underline">View a sample Snapshot</a></p>
+              ) : snapshot && <div className="mt-4 rounded-xl bg-[#ecf5ee] p-4 text-base text-[#0D2318]">We check 10 to 20 local homeowner questions. Within two business days, we’ll email you the companies named, the sources cited and three priorities. <a href="/research/sample-snapshot" className="font-bold underline">Preview five sample questions and results</a></div>}
               <form onSubmit={handleSubmit} onFocusCapture={trackFormStart} className="mt-6 space-y-4">
                 {/* Honeypot: hidden from real users; bots that fill it get dropped server-side. */}
                 <div

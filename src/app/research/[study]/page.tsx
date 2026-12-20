@@ -13,14 +13,14 @@ function report(p:Props){
 }
 export function generateMetadata(p:Props){
  const r=report(p);
- return {other:{"dcterms.modified":r.slug==="car-and-air"?"2026-12-19":"2026-12-18"},title:{absolute:r.title+" | Sequoia GEO"},description:r.summary,alternates:{canonical:"https://www.sequoiageo.com/research/"+r.slug}};
+ return {other:{"dcterms.modified":["car-and-air","ai-platform-overlap"].includes(r.slug)?"2026-12-20":"2026-12-18"},title:{absolute:r.title+" | Sequoia GEO"},description:r.summary,alternates:{canonical:"https://www.sequoiageo.com/research/"+r.slug}};
 }
 export default function Study(p:Props){
  const r=report(p);
  return <article className="bg-[#faf9f4] text-[#0d2318]">
  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
-   "@context":"https://schema.org", "@type":"Report", headline:r.title, datePublished:"2026-12-18",
-   dateModified:r.slug==="car-and-air"?"2026-12-19":"2026-12-18", mainEntityOfPage:"https://www.sequoiageo.com/research/"+r.slug,
+   "@context":"https://schema.org", "@type":"Report", headline:r.title, datePublished:r.slug==="ai-platform-overlap"?"2026-12-20":"2026-12-18",
+   dateModified:["car-and-air","ai-platform-overlap"].includes(r.slug)?"2026-12-20":"2026-12-18", mainEntityOfPage:"https://www.sequoiageo.com/research/"+r.slug,
    author:{"@id":"https://www.sequoiageo.com/#organization"}, publisher:{"@id":"https://www.sequoiageo.com/#organization"}
  })}} />
  <header className="bg-[#0d3023] px-5 py-12 text-white sm:py-20">
@@ -28,7 +28,7 @@ export default function Study(p:Props){
  <Link className="text-sm font-bold uppercase tracking-widest text-[#f0cb79]" href="/research">Sequoia GEO / Field notes</Link>
  <h1 className="mt-6 font-serif text-4xl font-bold leading-tight sm:text-6xl">{r.title}</h1>
  <p className="mt-6 max-w-3xl text-xl leading-relaxed text-[#e0f2e8]">{r.summary}</p>
- <p className="mt-6">Sequoia GEO research team · <time dateTime="2026-12-18">December 18, 2026</time>{r.slug==="car-and-air" && " · Updated December 19, 2026"}</p>
+ <p className="mt-6">Sequoia GEO research team · {r.slug==="ai-platform-overlap"?<time dateTime="2026-12-20">December 20, 2026</time>:<time dateTime="2026-12-18">December 18, 2026</time>}{r.slug==="car-and-air" && " · Updated December 20, 2026"}</p>
  </div></header>
  <div className="mx-auto max-w-5xl px-5 py-12">
  <div className="mx-auto max-w-3xl"><h2 className="font-serif text-3xl font-bold">{r.section}</h2><p className="mt-4 text-lg leading-8">{r.intro}</p></div>

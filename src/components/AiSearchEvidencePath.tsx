@@ -4,7 +4,7 @@ export default function AiSearchEvidencePath() {
   return (
     <section className="bg-[#0D2318] py-16" data-ai-search-evidence-treatment="method-case-assessment">
       <div className="mx-auto max-w-4xl px-6 lg:px-8">
-        <p className="section-overline mb-3 text-[#82D2A0]">Evaluating AI search support?</p>
+        <p className="section-overline on-dark mb-3 text-[#82D2A0]">Evaluating AI search support?</p>
         <h2 className="max-w-3xl text-3xl font-extrabold text-white sm:text-4xl">
           See the method, the proof standards, and the first assessment step
         </h2>

@@ -41,7 +41,7 @@ export default function FirstThirtyDays() {
 
           {/* Left: sticky pitch */}
           <div className="lg:sticky lg:top-28 lg:self-start">
-            <p className="section-overline mb-4 text-[#3A9E6A]">The Offer</p>
+            <p className="section-overline on-dark mb-4 text-[#3A9E6A]">The Offer</p>
             <h2 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl leading-[1.08]">
               What happens in the first 30 days.{" "}
               <span className="text-[#3A9E6A]">Evidence before expansion.</span>

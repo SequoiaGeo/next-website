@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1270" viewBox="0 0 980 1270" role="img" aria-labelledby="title desc">
+<title id="title">Who gets named and whose site gets cited?</title>
+<desc id="desc">A comparison across 60 US ChatGPT answers. Hook Agency was named 60 times, its domain cited in nine answers. InfuseAI was named in 23 and cited in 45.</desc>
+<rect width="980" height="1270" fill="#faf8f1"/><g font-family="Arial, sans-serif" fill="#123628" font-size="19">
+<text x="30" y="46" font-size="30" font-weight="bold">Who gets named and whose site gets cited?</text>
+<text x="30" y="82">60 US ChatGPT answers  /  November 16 to December 15, 2026</text>
+<rect x="30" y="108" width="24" height="14" fill="#14543c"/><text x="66" y="122">Agency named</text>
+<rect x="275" y="108" width="24" height="14" fill="#995210"/><text x="311" y="122">Domain cited</text>
+<text x="265" y="159" text-anchor="middle">0</text><path stroke="#c3cbc5" d="M265 168V1176"/>
+<text x="419.5" y="159" text-anchor="middle">15</text><path stroke="#c3cbc5" d="M419.5 168V1176"/>
+<text x="574" y="159" text-anchor="middle">30</text><path stroke="#c3cbc5" d="M574 168V1176"/>
+<text x="728.5" y="159" text-anchor="middle">45</text><path stroke="#c3cbc5" d="M728.5 168V1176"/>
+<text x="883" y="159" text-anchor="middle">60</text><path stroke="#c3cbc5" d="M883 168V1176"/>
+<g transform="translate(0 174)"><text x="30" y="27">Hook Agency</text><rect x="265" y="0" height="15" width="618" fill="#14543c"/><text x="891" y="15">60</text><rect x="265" y="22" height="15" width="92.7" fill="#995210"/><text x="365.7" y="37">9</text></g>
+<g transform="translate(0 230)"><text x="30" y="27">RYNO</text><rect x="265" y="0" height="15" width="607.7" fill="#14543c"/><text x="880.7" y="15">59</text><rect x="265" y="22" height="15" width="103" fill="#995210"/><text x="376" y="37">10</text></g>
+<g transform="translate(0 286)"><text x="30" y="27">Scorpion</text><rect x="265" y="0" height="15" width="556.2" fill="#14543c"/><text x="829.2" y="15">54</text><rect x="265" y="22" height="15" width="10.3" fill="#995210"/><text x="283.3" y="37">1</text></g>
+<g transform="translate(0 342)"><text x="30" y="27">CI Web Group</text><rect x="265" y="0" height="15" width="504.7" fill="#14543c"/><text x="777.7" y="15">49</text><rect x="265" y="22" height="15" width="51.5" fill="#995210"/><text x="324.5" y="37">5</text></g>
+<g transform="translate(0 398)"><text x="30" y="27">WebFX</text><rect x="265" y="0" height="15" width="494.4" fill="#14543c"/><text x="767.4" y="15">48</text><rect x="265" y="22" height="15" width="103" fill="#995210"/><text x="376" y="37">10</text></g>
+<g transform="translate(0 454)"><text x="30" y="27">Footbridge Media</text><rect x="265" y="0" height="15" width="309" fill="#14543c"/><text x="582" y="15">30</text><rect x="265" y="22" height="15" width="10.3" fill="#995210"/><text x="283.3" y="37">1</text></g>
+<g transform="translate(0 510)"><text x="30" y="27">Plumbing Webmasters</text><rect x="265" y="0" height="15" width="257.5" fill="#14543c"/><text x="530.5" y="15">25</text><rect x="265" y="22" height="15" width="51.5" fill="#995210"/><text x="324.5" y="37">5</text></g>
+<g transform="translate(0 566)"><text x="30" y="27">InfuseAI</text><rect x="265" y="0" height="15" width="236.9" fill="#14543c"/><text x="509.9" y="15">23</text><rect x="265" y="22" height="15" width="463.5" fill="#995210"/><text x="736.5" y="37">45</text></g>
+<g transform="translate(0 622)"><text x="30" y="27">HVAC Foundry</text><rect x="265" y="0" height="15" width="185.4" fill="#14543c"/><text x="458.4" y="15">18</text><rect x="265" y="22" height="15" width="0" fill="#995210"/><text x="273" y="37">0</text></g>
+<g transform="translate(0 678)"><text x="30" y="27">DAH Solutions</text><rect x="265" y="0" height="15" width="175.1" fill="#14543c"/><text x="448.1" y="15">17</text><rect x="265" y="22" height="15" width="113.3" fill="#995210"/><text x="386.3" y="37">11</text></g>
+<g transform="translate(0 734)"><text x="30" y="27">First Page Sage</text><rect x="265" y="0" height="15" width="133.9" fill="#14543c"/><text x="406.9" y="15">13</text><rect x="265" y="22" height="15" width="30.9" fill="#995210"/><text x="303.9" y="37">3</text></g>
+<g transform="translate(0 790)"><text x="30" y="27">Comrade</text><rect x="265" y="0" height="15" width="92.7" fill="#14543c"/><text x="365.7" y="15">9</text><rect x="265" y="22" height="15" width="10.3" fill="#995210"/><text x="283.3" y="37">1</text></g>
+<g transform="translate(0 846)"><text x="30" y="27">Thrive Internet Marketing</text><rect x="265" y="0" height="15" width="30.9" fill="#14543c"/><text x="303.9" y="15">3</text><rect x="265" y="22" height="15" width="0" fill="#995210"/><text x="273" y="37">0</text></g>
+<g transform="translate(0 902)"><text x="30" y="27">Sequoia GEO</text><rect x="265" y="0" height="15" width="10.3" fill="#14543c"/><text x="283.3" y="15">1</text><rect x="265" y="22" height="15" width="10.3" fill="#995210"/><text x="283.3" y="37">1</text></g>
+<g transform="translate(0 958)"><text x="30" y="27">Wudel</text><rect x="265" y="0" height="15" width="0" fill="#14543c"/><text x="273" y="15">0</text><rect x="265" y="22" height="15" width="298.7" fill="#995210"/><text x="571.7" y="37">29</text></g>
+<g transform="translate(0 1014)"><text x="30" y="27">Blue Corona</text><rect x="265" y="0" height="15" width="0" fill="#14543c"/><text x="273" y="15">0</text><rect x="265" y="22" height="15" width="0" fill="#995210"/><text x="273" y="37">0</text></g>
+<g transform="translate(0 1070)"><text x="30" y="27">iPullRank</text><rect x="265" y="0" height="15" width="0" fill="#14543c"/><text x="273" y="15">0</text><rect x="265" y="22" height="15" width="0" fill="#995210"/><text x="273" y="37">0</text></g>
+<g transform="translate(0 1126)"><text x="30" y="27">Searchbloom</text><rect x="265" y="0" height="15" width="0" fill="#14543c"/><text x="273" y="15">0</text><rect x="265" y="22" height="15" width="0" fill="#995210"/><text x="273" y="37">0</text></g>
+<text x="30" y="1210">Sequoia GEO   /   PEEC   /   Two questions, 30 observations each. Selected agencies.</text><text x="30" y="1244">www.sequoiageo.com/research/chatgpt-home-service-agencies</text></g></svg>

@@ -47,7 +47,7 @@ export default function AiAndClientDataPolicyPage() {
       />
       <section className="bg-[#0D2318] py-20 sm:py-28">
         <div className="mx-auto max-w-4xl px-6 text-center lg:px-8">
-          <p className="section-overline mb-4">Published safeguards</p>
+          <p className="section-overline on-dark mb-4">Published safeguards</p>
           <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-6xl">AI and client data policy</h1>
           <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-[#C8EDD2]/80">
             The practical rules Sequoia GEO uses when AI tools, public research, client accounts,

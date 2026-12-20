@@ -7,7 +7,7 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   title: "HVAC Marketing Agency Led by a Former Owner | Sequoia GEO",
   description:
-    "HVAC marketing with an owner's perspective. Connect local SEO, ads, inquiry handling, and jobs booked. Book a 15-minute review with Aaron Husak.",
+    "HVAC marketing with an owner's perspective. Connect local SEO, ads, inquiry handling, and jobs booked. Book a 15-minute call with Aaron Husak.",
   alternates: {
     canonical: "https://www.sequoiageo.com/hvac-marketing",
   },
@@ -38,7 +38,7 @@ export default function HvacMarketingIndexPage() {
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link href="/contact#book" data-analytics-source="hvac_agency_hero_review" className="inline-flex min-h-12 items-center justify-center rounded-lg bg-white px-6 py-4 text-base font-semibold text-[#0D2318] hover:bg-[#C8EDD2]">
-              Book a 15-Minute Owner-to-Owner Review
+              Book a 15-minute call
             </Link>
             <a href="tel:5595213122" className="inline-flex min-h-12 items-center text-base font-semibold text-white underline underline-offset-4">Call Aaron</a>
           </div>
@@ -283,14 +283,14 @@ export default function HvacMarketingIndexPage() {
             What should your HVAC marketing focus on next?
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#C8EDD2]/80">
-            Bring your current priorities and questions. In a 15-minute owner-to-owner review, we discuss visibility, inquiry handling, and what needs a closer look before you commit to more marketing.
+            Bring your current priorities and questions. In a 15-minute call, we discuss visibility, inquiry handling, and what needs a closer look before you commit to more marketing.
           </p>
           <div className="mt-8">
             <Link
               href="/contact#book" data-analytics-source="hvac_agency_footer_review"
               className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
             >
-              Book a 15-Minute Owner-to-Owner Review
+              Book a 15-minute call
             </Link>
           </div>
         </div>
