@@ -33,6 +33,13 @@ export default function SitewideIntentTracker() {
       }
 
       if (link.origin !== window.location.origin) return;
+      if (link.pathname === "/research/homeowner-search-worksheet.csv" || link.pathname === "/research/agency-links-december-2026.csv") {
+        trackEvent("research_download_click", {
+          resource: link.pathname.endsWith("worksheet.csv") ? "homeowner_search_worksheet" : "agency_links_december_2026",
+          landing_path: window.location.pathname,
+        });
+        return;
+      }
       const ctaContract = link.hash === "#book"
         ? "schedule"
         : link.hash === "#contact" || (link.origin === window.location.origin && link.pathname === "/ai-search-assessment")

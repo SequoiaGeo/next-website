@@ -35,7 +35,7 @@ export function articleMarkdown(node: ReactNode, canonical: string): string {
     if (tag === "th" || tag === "td") return `${content.trim().replace(/\s+/g, " ").replace(/\|/g, "\\|")} | `;
     if (tag === "thead") {
       const first = Children.toArray(p.children).find(isValidElement);
-      const count = first && isValidElement(first) ? Children.count((first.props as { children?: ReactNode }).children) : 1;
+      const count = first && isValidElement(first) ? Children.toArray((first.props as { children?: ReactNode }).children).filter(isValidElement).length : 1;
       return `${content.trim()}\n| ${Array(count).fill("---").join(" | ")} |\n`;
     }
     if (tag === "tr") return `| ${content.trim()}\n`;

@@ -46,6 +46,9 @@ async function check(path) {
     assert.match(md.body,/^\| Provider and source .+\n\| --- \| --- \| --- \|\n\| /m,path);
     for(const term of ['Southern Voices','ACC Solutions','Answering365','¿Pueden venir el sábado?', 'ChatGPT me recomendó','No provider paid for inclusion','two business days']) assert.ok(md.body.includes(term),term);
     assert.ok(!md.body.includes('is one of the providers'));
+  } else if(['/agency-guides/hvac-ai-search','/agency-guides/plumbing-ai-search','/agency-guides/chatgpt-visibility'].includes(path)){
+    assert.match(md.body,/^\| Agency and source \| Monitoring and scope \| Monthly fee and term \| Ask them \|\n\| --- \| --- \| --- \| --- \|\n\| /m,path);
+    for(const term of ['$1,799/month','$3,750/month','25+ ChatGPT prompts','25 fixed homeowner questions','/pricing#foundation']) assert.ok(md.body.includes(term),path+' '+term);
   } else if(path.startsWith('/agency-guides/')) assert.match(md.body,/^\| Agency and source .+\n\| --- \| --- \| --- \|\n\| /m,path);
   return [path,md.headers.get('vary'),html.headers.get('vary')];
 }

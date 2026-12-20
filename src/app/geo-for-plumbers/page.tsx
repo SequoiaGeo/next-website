@@ -1,3 +1,4 @@
+import { foundation } from "@/data/ai-scope";
 import JobSourceCheck from "@/components/JobSourceCheck";
 import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
@@ -108,20 +109,15 @@ export default function GeoForPlumbersPage() {
               AI SEO for Plumbers: Help Homeowners{" "}
               <span className="text-[#1A5C3A]">Find and Choose Your Company</span>
             </h1>
-            <FieldExpert job="water heater installations" />
-            <p className="mt-6 text-xl leading-relaxed text-gray-600">
-              When a homeowner asks who can fix a leaking pipe, clear a blocked drain, or replace a
-              water heater, can AI search find accurate information about your company? Sequoia GEO
-              tests those questions, checks the sources behind the answers, and improves your
-              service pages and public business information. We track recommendations separately
-              from inquiries and booked jobs. No provider can guarantee an AI recommendation.
-            </p>
-            <p className="mt-4 text-lg leading-relaxed text-gray-500">
-              Built by Aaron Husak, who spent 13 years running a home services company to 4x Inc 5000.
-              The work is filtered through what helps a contractor evaluate qualified inquiries and jobs
-              booked, without treating visibility as a guaranteed outcome.
-            </p>
-            <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+            <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-700">Who can fix a leaking pipe, clear a blocked drain tonight or quote a tankless water heater installation? We test those searches, check your hours and follow the path to an estimate. No provider can guarantee an AI recommendation.</p>
+          <FieldExpert job="water heater installations" />
+          <div className="mx-auto max-w-3xl rounded-2xl border border-[#bed3c5] bg-white p-5 text-left text-[#0d3023] sm:p-7">
+            <h2 className="font-serif text-2xl font-bold">What does AI search visibility cost for plumbing?</h2>
+            <p className="my-3">Our <Link className="font-semibold underline" href={foundation.href}>Foundation plan</Link> costs {foundation.price} per month for one trade and location. Each month we check {foundation.monitoring}, work on two pages and publish four Google Business Profile posts.</p>
+            <p className="text-base">Comparing answer engine optimization (AEO) or generative engine optimization (GEO) services? {foundation.term} <Link className="underline" href="/pricing#guarantee">Read the terms</Link>.</p>
+            <div className="mt-4 flex flex-wrap gap-x-6 gap-y-3 font-semibold underline"><Link href="/podcast/las-vegas-plumbing-ai-search#field-test">Try the Las Vegas plumbing test</Link><Link href="/agency-guides/plumbing-ai-search">Compare plumbing agencies</Link></div>
+          </div>
+          <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
                 href="/ai-search-assessment"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
@@ -330,12 +326,10 @@ export default function GeoForPlumbersPage() {
             <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-center">
               <div>
                 <h2 className="text-2xl font-extrabold tracking-tight text-[#1a1a1a]">
-                  Run by a Home Services Operator, Not a Generalist Agency
+                  What a former HVAC owner checks first
                 </h2>
                 <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  Sequoia GEO was named around Generative Engine Optimization and now uses AI SEO as
-                  its primary public term. The practice is run by someone who
-                  began working in home services in 2006 and spent 13 years as an owner and operator.
+                  If a caller needs a plumber after hours, can your dispatcher book that job? We compare public hours and booking instructions with the work your crew actually takes.
                 </p>
                 <p className="mt-4 text-base leading-relaxed text-gray-600">
                   Aaron Husak grew a home services company to 133 employees and four Inc 5000

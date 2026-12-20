@@ -1,3 +1,4 @@
+import { foundation } from "@/data/ai-scope";
 import Link from "next/link";
 
 const offers = [
@@ -16,7 +17,7 @@ const offers = [
   {
     id: "foundation", name: "AI Search Foundation", price: "$1,799", cadence: "Per month. 90-day initial term.",
     fit: "You have one location and one trade. Your team handles calls and follow-up.",
-    scope: ["One market and service area. Setup is included. Each month we check 25 questions, work on two pages and publish four profile posts."],
+    scope: ["Setup is included. We check 25 questions each month and compare five local competitors.", foundation.monthly + " You get a one-page report and a 30-minute review with Aaron."],
     action: "Discuss Foundation with Aaron", href: "/contact#book",
   },
   {
@@ -47,6 +48,7 @@ export default function SearchPlans({ detail = false }: {detail?: boolean}) {
         ].map(([id,label])=><a key={id} className="rounded-lg border border-[#1A5C3A] bg-white px-4 py-3 underline underline-offset-4 hover:bg-[#e7f4e9]" href={"#"+id}>{label}</a>)}
       </nav>}
       <p className="my-5 max-w-3xl text-lg">We typically work with home service teams running 10 to 30 trucks. You can start any monthly plan directly.</p>
+      <p className="mb-6 max-w-3xl leading-relaxed">{detail ? "Comparing answer engine optimization (AEO) and generative engine optimization (GEO) proposals? Check the number of questions, the platforms and who makes the changes. " : ""}Foundation covers {foundation.monitoring} each month for one trade and location.</p>
       <div className={detail ? "grid gap-6 lg:grid-cols-2" : "grid gap-4 sm:grid-cols-2 lg:grid-cols-4"}>
         {offers.map(o => <article key={o.id} id={o.id} className={"flex min-w-0 scroll-mt-32 flex-col rounded-2xl border p-6 " + (o.id === "growth" ? "col-span-full border-[#1A5C3A] bg-[#e7f4e9] sm:p-8" : o.id === "foundation" ? "border-[#1A5C3A] bg-[#e7f4e9]" : "border-gray-200 bg-white")}>
           {o.id === "growth" && <p className="mb-2 text-sm font-bold uppercase tracking-widest text-[#24593b]">For multi-location shops</p>}
