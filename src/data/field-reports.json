@@ -495,8 +495,9 @@
     ],
     "follow": "What we learned",
     "body": [
-      "We separated questions such as “Who offers professional ceramic coating in Marietta, Georgia?” from searches already naming the business. The first tests discovery. The second gives the assistant the answer in the question.",
-      "Google returned different numbers of measured answers, so we compare percentages within each platform. A combined total would obscure the ChatGPT decline. Our next check is which competing businesses appeared on those lost questions and which sources the assistant cited.",
+      "We checked two kinds of Marietta searches. For “Which auto detailing shops in Marietta specialize in luxury vehicles?” ChatGPT named Car and Air in 6 of 14 answers in November and 13 of 14 in December. The shop gained ground for that question even as its overall ChatGPT count fell.",
+      "For “Who offers professional ceramic coating in Marietta, Georgia?” Gemini moved from 11 of 14 to 13 of 14. ChatGPT went from 1 of 14 to zero. The next check is whether the sources ChatGPT cites describe this shop’s coating service and location accurately.",
+      "For owners, this is a reason to choose the jobs you want before reviewing a visibility score. We excluded questions that already named the shop. Google returned different numbers of measured answers, so we compare rates within each platform.",
       "These observations measure visibility. They do not establish that a particular edit caused the change, or that a mention produced a lead or a booked job."
     ],
     "links": [

@@ -54,7 +54,7 @@ export default function Home() {
       <Hero />
       <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
         <h2 className="font-serif text-3xl font-bold">Work with an AI search expert who ran an HVAC company</h2>
-        <p className="mt-4 max-w-3xl text-lg leading-8">Aaron Husak spent 13 years running Balanced Comfort. His first question is which jobs your crews have room for. Then he checks who appears when homeowners ask for that work, what the sources say and whether calls turn into appointments.</p>
+        <p className="mt-4 max-w-3xl text-lg leading-8">Aaron Husak ran <a className="font-semibold underline" href="https://www.inc.com/profile/balanced-comfort">Balanced Comfort, a four-time Inc. 5000 company</a>, for 13 years. If your installation crew has an opening but your repair schedule is full, a report that combines both kinds of calls won’t tell you where to spend. We check who AI recommends for each job and what happens when a homeowner calls.</p>
         <p className="mt-4 max-w-3xl text-lg leading-8">For Car and Air in Atlanta, we checked the same 28 questions in November and December 2026. Gemini named the shop in 116 of 392 answers, up from 76. ChatGPT fell from 45 to 38 of 392. We show both because a single score would hide where the shop lost ground.</p>
         <div className="mt-5 flex flex-wrap gap-5 font-bold underline"><Link href="/research/car-and-air">See Car and Air’s results across three engines</Link><Link href="/research">Explore all research</Link></div>
       </section>
@@ -113,7 +113,7 @@ export default function Home() {
               <h3 className="text-xl font-bold text-[#0D2318]">Verify our work and our method</h3>
               <p className="mt-4 text-base leading-relaxed text-gray-700">We establish what is true, correct what is broken, and verify the result before claiming marketing success. Client feedback describes the working relationship. Case studies explain the work and what the evidence supports.</p>
               <div className="mt-5 flex flex-col items-start gap-3 text-base font-bold text-[#1A5C3A]">
-                <Link href="/case-studies" className="underline underline-offset-4">Browse client work</Link>
+                <Link href="/case-studies" className="underline underline-offset-4">Compare AI mentions, search clicks and reported calls</Link>
                 <Link href="/ai-search-methodology" className="underline underline-offset-4">Read the AI search measurement method</Link>
                 <Link href="/proof-system" className="underline underline-offset-4">See our proof standards</Link>
                 <a href="https://www.google.com/maps?cid=5823435747371480489" className="underline underline-offset-4">Read Sequoia GEO reviews on Google</a>
@@ -134,7 +134,7 @@ export default function Home() {
           <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">What would you like to check first?</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             {[
-              ["AI search assessment", "See who appears in local answers and which details may be missing or wrong.", "/ai-search-assessment"],
+              ["Free AI Search Snapshot", "See who appears in local answers and which details may be missing or wrong.", "/ai-search-assessment"],
               ["AI search services", "See how we check your website, business listings and the sources behind local answers.", "/geo-agency"],
               ["Agencies and pricing", "Compare providers and the questions to ask about their work before signing.", "/best-ai-seo-agencies-home-services"],
             ].map(([title, body, href]) => <article key={title} className="border-t border-[#0D2318]/20 pt-6"><h3 className="text-xl font-bold text-[#0D2318]">{title}</h3><p className="mt-3 leading-relaxed text-gray-700">{body}</p><Link href={href} className="mt-5 inline-flex min-h-11 items-center font-bold text-[#1A5C3A] underline">{title} details</Link></article>)}
@@ -158,7 +158,7 @@ export default function Home() {
           </div>
           <p className="mt-6 text-base text-gray-600">Hand reviewed by Aaron. Public information first. No account access needed to begin.</p>
           <details className="mt-5 rounded-xl border border-gray-200 p-5 text-gray-700"><summary className="cursor-pointer font-bold text-[#0D2318]">After you submit: delivery and follow-up</summary><div className="mt-4"><SnapshotNextSteps /></div></details>
-          <Link href="/ai-search-assessment" className={`${primaryButton} mt-6`}>Request My Free AI Search Snapshot</Link>
+          <Link href="/ai-search-assessment" className={`${primaryButton} mt-6`}>Get My Free AI Search Snapshot</Link>
         </div>
       </section>
 

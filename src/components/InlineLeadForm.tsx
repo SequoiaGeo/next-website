@@ -28,9 +28,9 @@ type Props = {
 
 export default function InlineLeadForm({
   source,
-  heading = "Request a marketing baseline review",
+  heading = "Ask Aaron about your marketing",
   subtext = "Share the context. Aaron reviews the marketing and booking path himself before he calls.",
-  buttonText = "Request the Baseline Review",
+  buttonText = "Request a call",
   collectCompany = false,
   companyLabel = "Business name",
   companyPlaceholder = "Your business",
@@ -38,7 +38,8 @@ export default function InlineLeadForm({
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const snapshot = source === "homepage_top" || source === "ai_search_assessment_page";
+  const tradeSnapshot = ["hvac_seo_page", "plumbing_seo_page", "roofing_seo_page"].includes(source);
+  const snapshot = tradeSnapshot || source === "homepage_top" || source === "ai_search_assessment_page";
   const [form, setForm] = useState({
     name: "",
     phone: "",
@@ -93,6 +94,7 @@ export default function InlineLeadForm({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...form,
+          ...(tradeSnapshot ? { requestType: "trade_snapshot" } : {}),
           businessWebsite: market.get("businessWebsite"),
           snapshotTrade: market.get("snapshotTrade"),
           snapshotServiceArea: market.get("snapshotServiceArea"),
@@ -142,9 +144,9 @@ export default function InlineLeadForm({
                 </svg>
               </div>
               <h3 className="mt-5 text-xl font-bold text-[#1a1a1a]">
-                Got it. I have your context.
+                {snapshot ? "We received your Snapshot request." : "We received your request."}
               </h3>
-              {source === "ai_search_assessment_page" ? <div className="mt-4 text-left text-gray-700"><SnapshotNextSteps /></div> : <p className="mt-2 text-sm text-gray-500">
+              {snapshot ? <div className="mt-4 text-left text-gray-700"><SnapshotNextSteps /></div> : <p className="mt-2 text-sm text-gray-500">
                 You will hear from me within one business day, usually much faster.
               </p>}
               <a
@@ -152,7 +154,7 @@ export default function InlineLeadForm({
                 onClick={() => trackCtaIntent(`${source}_success`, "schedule")}
                 className="mt-5 inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#0D2318]"
               >
-                Choose a Time
+                Book a 15-minute call with Aaron
                 <svg aria-hidden="true" className="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
@@ -254,7 +256,7 @@ export default function InlineLeadForm({
                   </div>
                 )}
 
-                {(source === "homepage_top" || source === "ai_search_assessment_page") && <MarketFields required />}
+                {snapshot && <MarketFields required />}
                 <DiscoverySourceFields
                   idPrefix={source}
                   value={form as DiscoveryEvidence}

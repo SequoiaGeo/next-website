@@ -86,48 +86,23 @@ export default function HvacSeoPage() {
               HVAC SEO Built by Someone Who{" "}
               <span className="text-[#1A5C3A]">Ran an HVAC Company</span>
             </h1>
-            <FieldExpert job="system replacements" />
-            <p className="mt-6 text-xl leading-relaxed text-gray-600">
-              Help homeowners find your HVAC business when they need a repair, replacement,
-              or maintenance visit. I improve your service pages, Google Business Profile,
-              and website search foundations, then track qualified inquiries and booked jobs
-              where the available records support that connection.
-            </p>
-            <p className="mt-4 text-lg leading-relaxed text-gray-500">
-              I spent 13 years building and operating Balanced Comfort, a home-service company.
-              You work directly with me to prioritize the services and areas you want to grow,
-              account for seasonal demand, and review what changed. See the market context in our{" "}
-              <Link href="/hvac-statistics" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">
-                HVAC industry statistics
-              </Link>{" "}
-              page.
-            </p>
-            <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-              <Link
-                href="/contact#book" data-analytics-source="hvac_seo_hero_review"
-                className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
-              >
-                Book a 15-minute call
-                <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                </svg>
-              </Link>
-              <a href="tel:5595213122" className="text-base font-medium text-[#1A5C3A] hover:text-[#0D2318] transition-colors">
-                (559) 521-3122
-              </a>
+            <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">A homeowner searches for emergency AC repair. Your install crew has an opening for a heat pump replacement. I’ll check both searches, show you who gets recommended in each and trace the path from a service page to a call your team can book.</p>
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-5">
+              <a href="#trade-snapshot" data-analytics-source="hvac_seo_snapshot" className="inline-flex min-h-12 items-center rounded-lg bg-[#0D3828] px-5 py-3 font-bold text-white">Get my free AI Search Snapshot</a>
+              <Link href="/contact#book" data-analytics-source="hvac_seo_hero_review" className="inline-flex min-h-11 items-center font-semibold underline">Book a 15-minute call</Link>
             </div>
+            <FieldExpert job="system replacements" />
           </div>
         </div>
       </section>
-
       <section aria-labelledby="hvac-client-result" className="bg-[#eef5ef] py-10 sm:py-12">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-wide text-[#1A5C3A]">Verified HVAC client result</p>
-          <h2 id="hvac-client-result" className="mt-3 text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Amazing Air: 50% more organic search clicks</h2>
-          <p className="mt-4 text-lg leading-relaxed text-gray-700">Since we began rebuilding and optimizing Amazing Air Solutions&rsquo; website, Google organic clicks increased from 40 in our first 30 days working together to 60 in the comparison period, as recorded in Google Search Console.</p>
+          <h2 id="hvac-client-result" className="mt-3 text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Amazing Air Solutions saw 50% more organic search clicks</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-700">Google Search Console recorded 40 clicks in the first period and 60 in the second for Amazing Air Solutions.</p>
           <p className="mt-3 leading-relaxed text-gray-700">Our work included repairing mobile navigation, correcting the booking integration, and restoring paths to relevant service pages.</p>
           <p className="mt-3 text-sm leading-relaxed text-gray-600">April 10 to May 9 compared with September 14 to October 13, 2026. These are website clicks from Google Search, not inquiries or booked jobs. Impressions declined over the same periods; seasonality and other factors can affect results.</p>
-          <Link href="/#client-case-studies" className="mt-5 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4 hover:text-[#0D2318]">See Amazing Air&rsquo;s work and results</Link>
+          <Link href="/case-studies/amazing-air-solutions" className="mt-5 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4 hover:text-[#0D2318]">See Amazing Air&rsquo;s work and results</Link>
         </div>
       </section>
       <section aria-labelledby="hvac-service-scope" className="bg-white py-16 sm:py-20">
@@ -146,99 +121,6 @@ export default function HvacSeoPage() {
 <p className="mt-5 leading-relaxed">For the AI-search part of the plan, read <Link href="/blog/get-business-mentioned-ai-search-contractors" className="font-semibold underline underline-offset-4">how contractors can improve their AI search sources</Link>.</p>
         </div>
       </section>
-
-      {/* The operator difference */}
-      <section className="bg-[#0D2318] py-20">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center">
-            <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
-              Which HVAC jobs do you need to fill?
-            </h2>
-            <p className="mt-4 text-lg text-[#C8EDD2]/80">
-              A repair call and a replacement estimate fill different schedules. Compare each service with the crew time you have available.
-              For paid search and call follow-up, see our{" "}
-              <Link href="/hvac-marketing" className="font-semibold text-white underline">HVAC marketing services</Link>.
-            </p>
-          </div>
-
-          <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-5 sm:grid-cols-2">
-            {[
-              { title: "Booking rate by season", body: "Summer emergency calls should book at a far higher rate than shoulder-season calls. If yours don't, the problem isn't your ads, it's your CSR script. I'll tell you that." },
-              { title: "Average ticket by lead source", body: "Not all leads are worth the same. I track which channels produce your most profitable jobs, not just your highest volume." },
-              { title: "Saturday phone handling", body: "The most common HVAC revenue leak: calls on Saturday going to voicemail or a CSR who can't quote. I catch this in week one." },
-              { title: "Seasonal campaign timing", body: "I've run HVAC ads through 13 California summers. I know when to scale, when to pull back, and which keywords convert in a heat emergency." },
-            ].map((item) => (
-              <div key={item.title} className="rounded-2xl border border-white/10 bg-white/5 p-6">
-                <h3 className="text-base font-bold text-[#3A9E6A]">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#C8EDD2]/70">{item.body}</p>
-              </div>
-            ))}
-          </div>
-
-          <p className="mx-auto mt-10 max-w-3xl text-center text-base leading-relaxed text-[#C8EDD2]/70">
-            The HVAC calendar is the strategy. Pre-season tune-up pushes before the first heat wave,
-            maintenance plans in the shoulder seasons, and ad budgets that scale into the peaks
-            instead of averaging across the year. A vendor who has never sat through a July dispatch
-            board sets the same budget in April as in August. That mistake shows up on your P&amp;L,
-            not in their report.
-          </p>
-        </div>
-      </section>
-
-      {/* Operator credentials */}
-      <section className="bg-[#fafaf8] py-20">
-        <div className="mx-auto max-w-5xl px-6 lg:px-8">
-          <div className="rounded-2xl border border-[#3A9E6A]/20 bg-white p-8 sm:p-12 shadow-sm">
-            <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:items-center">
-              <div>
-                <h2 className="text-2xl font-extrabold tracking-tight text-[#1a1a1a]">
-                  13 Years in the HVAC Business
-                </h2>
-                <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  I ran Balanced Comfort for 13 years. Our team grew to 133 employees, and the company made the Inc. 5000 each year from 2021 through 2024.
-                </p>
-                <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  I didn&rsquo;t just market the company. I dispatched technicians. I listened to call
-                  recordings. I sat in CSR trainings. I watched the seasons shift and knew exactly when
-                  to run aggressive AC campaigns and when to start pre-season furnace tune-up pushes.
-                </p>
-                <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  I reviewed the advertising budget against open installation slots and the work our service team could handle. I explain the numbers I used in{" "}
-                  <Link href="/how-much-should-hvac-companies-spend-on-marketing" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">
-                    how much HVAC companies should spend on marketing
-                  </Link>.
-                </p>
-                <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  I held California&rsquo;s C-20 HVAC license while running my own company. This isn&rsquo;t just marketing context:
-                  it&rsquo;s the reason I see things in your HVAC business that a typical
-                  marketing agency never will.
-                </p>
-                <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  When I audit an HVAC company now, I am not reading a template. I am looking for
-                  the leaks I lived through: the Saturday calls nobody answered, the CSR who quoted
-                  a diagnostic fee like an apology, the ad budget that stayed flat while the
-                  dispatch board overflowed. Marketing vendors count clicks. Operators count trucks.
-                </p>
-              </div>
-              <div className="grid grid-cols-2 gap-4">
-                {[
-                  { stat: "13 years", label: "Running an HVAC company" },
-                  { stat: "133", label: "Employees at peak" },
-                  { stat: "4x", label: "Inc 5000 (2021 to 2024)" },
-                  { stat: "C-20", label: "CA HVAC license held" },
-                ].map((item) => (
-                  <div key={item.label} className="rounded-xl bg-[#C8EDD2] p-5 text-center">
-                    <div className="text-2xl font-extrabold text-[#0D2318]">{item.stat}</div>
-                    <div className="mt-1 text-xs text-[#1A5C3A]">{item.label}</div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* First-hand lead cost data */}
       <section className="bg-white py-20">
         <div className="mx-auto max-w-5xl px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -300,138 +182,6 @@ export default function HvacSeoPage() {
           </div>
         </div>
       </section>
-
-      {/* Case study proof strip */}
-      <section className="bg-white pt-16">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8">
-          <div className="rounded-2xl border border-[#3A9E6A]/20 bg-[#fafaf8] p-7 sm:p-8">
-            <p className="text-xs font-bold uppercase tracking-widest text-[#1A5C3A] mb-3">
-              Proof, Not Promises
-            </p>
-            <p className="text-lg font-bold text-[#1a1a1a]">
-              Page one in the first month, measured from day one
-            </p>
-            <p className="mt-2 text-sm leading-relaxed text-gray-500">
-              The same local SEO process in action: a home services company with a dated,
-              unmeasured site rebuilt into a page-one presence within three weeks of launch, with
-              analytics, call tracking, and form tracking wired from the start.
-            </p>
-            <Link
-              href="/case-studies/firemans-chimney-sweep"
-              className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A5C3A] hover:text-[#0D2318] transition-colors"
-            >
-              Read the case study
-              <svg
-                className="h-3.5 w-3.5"
-                fill="none"
-                viewBox="0 0 24 24"
-                strokeWidth={2}
-                stroke="currentColor"
-                aria-hidden="true"
-              >
-                <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-              </svg>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* What I manage */}
-      <section className="bg-white py-20">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center mb-12">
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-4xl">
-              The Full Picture for HVAC Companies
-            </h2>
-            <p className="mt-4 text-lg text-gray-600">
-              These services can operate as one coordinated program. When your systems and data
-              support it, Sequoia connects source activity to qualified leads and jobs booked while
-              keeping uncertain attribution clearly labeled.
-            </p>
-          </div>
-
-          <div className="mx-auto max-w-4xl grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              "Google Ads management with lead and booked-job reconciliation",
-              "Local Services Ads setup & dispute management",
-              "Google Business Profile optimization",
-              "Map Pack ranking strategy",
-              "Seasonal keyword campaigns (AC repair, heating & cooling)",
-              "Emergency service ad scheduling",
-              "Review-system planning tied to completed service",
-              "HVAC website conversion optimization",
-              "AI search visibility (ChatGPT, Perplexity)",
-              "Marketing attribution and call tracking",
-              "Call-handling and booking-stage analysis",
-              "Vendor accountability (if you have existing agencies)",
-            ].map((item) => (
-              <div key={item} className="flex items-start gap-3 rounded-xl border border-gray-200 bg-[#fafaf8] px-4 py-3">
-                <svg className="mt-0.5 h-4 w-4 shrink-0 text-[#3A9E6A]" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-                </svg>
-                <span className="text-sm text-gray-700">{item}</span>
-              </div>
-            ))}
-          </div>
-          <p className="mx-auto mt-8 max-w-3xl text-center text-base text-gray-600">
-            Looking specifically at ChatGPT, Gemini, Google AI, and other answer systems? See our{" "}
-            <Link href="/ai-seo-for-hvac" className="font-semibold text-[#1A5C3A] hover:underline">
-              AI SEO for HVAC companies
-            </Link>{" "}
-            approach.
-          </p>
-        </div>
-      </section>
-
-      {/* What HVAC SEO involves */}
-      <section className="bg-[#fafaf8] py-20">
-        <div className="mx-auto max-w-5xl px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-4xl">
-              What HVAC SEO Actually Involves
-            </h2>
-            <p className="mt-4 text-lg text-gray-600">
-              Four areas of work, managed as one program and measured in phone calls.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-            {[
-              {
-                title: "Local SEO and Google Business Profile",
-                body: "The Map Pack can be an important source of emergency HVAC calls. Keep categories, services, hours, service areas, and public business information accurate. Compare review count, rating, recency, responses, and request completion, but do not treat review velocity as a published ranking formula. Google describes local ranking through relevance, distance, and prominence.",
-              },
-              {
-                title: "On-Page Service and Location Pages",
-                body: "A dedicated page for every major service and every city you serve, each mapped to what homeowners actually search: emergency queries, equipment terms, and problem phrases. One generic service-area page does not rank. Thin pages are how HVAC contractors lose high-value keywords to smaller competitors. Every page should answer the question the homeowner typed before it asks for the call.",
-              },
-              {
-                title: "Technical Performance",
-                body: "A homeowner with a dead AC is often searching from a phone. Mobile usability, crawl access, page speed, and clear service information affect whether the page is eligible, usable, and persuasive. Supported structured data can reduce ambiguity when it matches the visible page, but it does not decide rankings or AI recommendations.",
-              },
-              {
-                title: "Authority and Measurement",
-                body: "Backlinks from supplier directories, trade associations, and local media build the authority that holds rankings. And none of it counts without instrumentation: call tracking, Google Analytics, and Search Console wired in first, so the report shows calls and booked jobs by channel instead of traffic. Rankings without instrumentation is a story. Rankings with call tracking is a business case.",
-              },
-            ].map((item) => (
-              <div key={item.title} className="rounded-2xl border border-gray-200 bg-white p-7">
-                <div className="flex items-start gap-4">
-                  <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#C8EDD2]">
-                    <svg className="h-4 w-4 text-[#1A5C3A]" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="text-base font-bold text-[#1a1a1a]">{item.title}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-gray-600">{item.body}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* How the engagement runs */}
       <section className="bg-white py-20">
         <div className="mx-auto max-w-5xl px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -513,35 +263,26 @@ export default function HvacSeoPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="bg-[#1A5C3A] py-20">
-        <div className="mx-auto max-w-3xl px-6 text-center">
-          <h2 className="text-3xl font-extrabold text-white">
-            Ready to see what your HVAC marketing is actually producing?
-          </h2>
-          <p className="mt-4 text-lg text-[#C8EDD2]/80">
-            Start with a free AI Search Snapshot. Foundation costs $1,799 a month. Core starts at $4,500 a month and includes Local Services Ads management and call review.
-          </p>
-          <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-            <Link
-              href="/contact#book" data-analytics-source="hvac_seo_footer_review"
-              className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
-            >
-              Book a 15-minute call
-            </Link>
-            <a href="tel:5595213122" className="text-base font-medium text-[#C8EDD2] hover:text-white transition-colors">
-              (559) 521-3122
-            </a>
-          </div>
-        </div>
+      <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
+        <h2 className="font-serif text-3xl font-bold">Before you hire an agency</h2>
+        <ul className="mt-4 grid gap-2 font-semibold text-[#1A5C3A] underline sm:grid-cols-2">
+          <li><Link className="inline-flex min-h-11 items-center" href="/hvac-statistics">HVAC market data</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/ai-seo-for-hvac">How we test HVAC recommendations</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/hvac-marketing">HVAC marketing options</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/research/ai-search-booked-jobs">70 San Antonio AI answers and a booking worksheet</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/agency-guides/bilingual-hvac-answering-services">How to test booking in Spanish</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/pricing#comparison">Compare monthly plans from $1,799</Link></li>
+        </ul>
       </section>
-
-      {/* On-page capture: request the audit without leaving the page */}
-      <InlineLeadForm
-        source="hvac_seo_page"
-        heading="Request an HVAC marketing baseline review"
-        subtext="Tell us where to send it. We review your rankings, your ads, and your booking path before the call. No pitch deck."
-      />
+      <div id="trade-snapshot" className="scroll-mt-28">
+        <InlineLeadForm
+          source="hvac_seo_page"
+          heading="Request your free AI Search Snapshot"
+          subtext=""
+          collectCompany
+          buttonText="Get My Free AI Search Snapshot"
+        />
+      </div>
     </>
   );
 }

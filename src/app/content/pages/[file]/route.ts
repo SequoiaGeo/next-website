@@ -9,6 +9,14 @@ import About from "@/app/about-sequoia-geo/page";
 import Proof from "@/app/proof-system/page";
 
 import Page0 from "@/app/page";
+import ResearchStudy from "@/app/research/[study]/page";
+import AmazingAirSolutions from "@/app/case-studies/amazing-air-solutions/page";
+import KabamPlumbing from "@/app/case-studies/kabam-plumbing/page";
+import AiSearchBookedJobs from "@/app/research/ai-search-booked-jobs/page";
+import HvacSeo from "@/app/hvac-seo/page";
+import PlumbingSeo from "@/app/plumbing-seo/page";
+import RoofingSeo from "@/app/roofing-seo/page";
+import RestorationSeo from "@/app/restoration-seo/page";
 import Page1 from "@/app/pricing/page";
 import Terms from "@/app/terms-conditions/page";
 import Page2 from "@/app/ai-search-for-home-services/page";
@@ -30,6 +38,15 @@ export const dynamicParams = false;
 // Explicit public-page allowlist. Never expose drafts or arbitrary app modules.
 const pages: Record<string, () => React.ReactNode> = {
   "home": Page0,
+  "amazing-air-solutions": AmazingAirSolutions,
+  "kabam-plumbing": KabamPlumbing,
+  "car-and-air": () => ResearchStudy({ params: {study: "car-and-air"} }),
+  "ai-platform-overlap": () => ResearchStudy({ params: {study: "ai-platform-overlap"} }),
+  "ai-search-booked-jobs": AiSearchBookedJobs,
+  "hvac-seo": HvacSeo,
+  "plumbing-seo": PlumbingSeo,
+  "roofing-seo": RoofingSeo,
+  "restoration-seo": RestorationSeo,
   "pricing": Page1,
   "terms-conditions": Terms,
   "ai-search-for-home-services": Page2,

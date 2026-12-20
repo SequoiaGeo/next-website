@@ -39,7 +39,15 @@ const corroboration = [
   },
 ] as const;
 
-export default function AiSearchTrustPanel() {
+export default function AiSearchTrustPanel({ compact = false }: { compact?: boolean }) {
+  if (compact) return (
+    <nav aria-label="How we work" className="flex flex-wrap justify-center gap-6 bg-[#edf4ed] px-6 py-8 font-semibold text-[#164735] underline">
+      <Link href="/ai-search-methodology">Measurement method</Link>
+      <Link href="/case-studies">Client results</Link>
+      <Link href="/ai-and-client-data-policy">Client data policy</Link>
+      <Link href="/proof-system">Evidence standards</Link>
+    </nav>
+  );
   return (
     <section className="bg-white py-20 sm:py-24" aria-labelledby="ai-search-trust-heading">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">

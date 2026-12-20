@@ -55,5 +55,5 @@ export async function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/", "/pricing", "/terms-conditions", "/ai-search-for-home-services", "/ai-search-assessment", "/ai-search-methodology", "/ai-seo-for-hvac", "/geo-for-plumbers", "/ai-seo-for-roofers", "/case-studies", "/contact", "/best-ai-seo-agencies-home-services", "/research/chatgpt-home-service-agencies", "/fractional-cmo", "/services", "/geo-agency", "/websites", "/lsa-management", "/ai-automation", "/about-sequoia-geo", "/proof-system", "/agency-guides/:path*"],
+  matcher: ["/", "/pricing", "/terms-conditions", "/ai-search-for-home-services", "/ai-search-assessment", "/ai-search-methodology", "/ai-seo-for-hvac", "/geo-for-plumbers", "/ai-seo-for-roofers", "/case-studies", "/contact", "/best-ai-seo-agencies-home-services", "/research/chatgpt-home-service-agencies", "/fractional-cmo", "/services", "/geo-agency", "/websites", "/lsa-management", "/ai-automation", "/about-sequoia-geo", "/proof-system", "/case-studies/amazing-air-solutions", "/case-studies/kabam-plumbing", "/research/car-and-air", "/research/ai-platform-overlap", "/research/ai-search-booked-jobs", "/hvac-seo", "/plumbing-seo", "/roofing-seo", "/restoration-seo", "/agency-guides/:path*"],
 };

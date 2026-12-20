@@ -1,15 +1,17 @@
+import ServiceJsonLd from "@/components/ServiceJsonLd";
 import PageUpdate from "@/components/PageUpdate";
 import Link from "next/link";
 import FaqJsonLd from "@/components/FaqJsonLd";
 import TradeAiSearchNav from "@/components/TradeAiSearchNav";
 
 export const metadata = {
-  other: { "dcterms.modified": "2026-12-19" },
+  other: { "dcterms.modified": "2026-12-20" },
   title:"AI Search for Home Services | Sequoia GEO",
   description:"See how contractors can check who AI recommends for repairs and installations, correct public information and trace inquiries to appointments.",
   alternates:{canonical:"https://www.sequoiageo.com/ai-search-for-home-services"}
 };
 const faqs = [
+  {question: "Who at Sequoia GEO works with HVAC and plumbing companies?", answer: "Aaron Husak leads Sequoia GEO. He ran Balanced Comfort for 13 years. He reviews which jobs your crews want, who AI recommends for those jobs and how you can match inquiries to appointments."},
   {question: "How do I check whether AI recommends my business?", answer: "Choose one job and one city. Ask the same question on different days without naming your company. Save the date, the full answer, which contractors it recommends and the sites it cites. Check whether those sources describe your services and hours accurately."},
   {question: "Which platforms do you check?", answer: "Monthly monitoring covers ChatGPT, Gemini and Google AI Overviews. The optional one-time Owner Review also checks Perplexity."},
   {question: "Does appearing in an answer mean we got a customer?", answer: "No. Ask new callers how they found you before suggesting a source. Keep that answer alongside the contact channel. Match the inquiry to your appointment record before counting a booked job."},
@@ -23,17 +25,26 @@ const plans = [
 ];
 export default function HomeServiceSearch(){
   return <>
-    <PageUpdate path="/ai-search-for-home-services" />
+    <PageUpdate path="/ai-search-for-home-services" modified="2026-12-20" />
+    <ServiceJsonLd serviceType="AI search visibility for HVAC, plumbing and home service companies" description="Sequoia GEO checks local recommendations in ChatGPT, Gemini and Google AI Overviews, improves service pages and business listings, and compares answers with the same questions over time." url="https://www.sequoiageo.com/ai-search-for-home-services" />
       <section className="bg-[#0D2318] px-5 py-16 text-white">
       <div className="mx-auto max-w-5xl">
-        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 19, 2026</p>
+        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 20, 2026</p>
         <h1 className="font-serif text-4xl font-bold sm:text-6xl">AI search for home service companies</h1>
-        <p className="my-6 max-w-3xl text-xl">A homeowner needs an AC repair today. Another wants a second opinion on a replacement. Which one would fill a gap on your schedule? We start with the service and city you choose.</p>
+        <p className="my-6 max-w-3xl text-xl">Sequoia GEO helps HVAC and plumbing companies get found in ChatGPT, Gemini and Google AI Overviews. We test local questions, check the sources each answer cites, correct service pages and business listings, then repeat the searches.</p>
         <p className="mb-6 max-w-3xl text-lg text-[#c8edd2]">Best fit for shops running 10 to 30 trucks. Monthly work starts at $1,799. <Link className="underline" href="/research/car-and-air">See why Gemini and ChatGPT moved in opposite directions for Car and Air.</Link></p>
         <Link className="inline-block rounded-lg bg-[#C8EDD2] px-6 py-4 font-bold text-[#0D2318]" href="/ai-search-assessment">Get My Free AI Search Snapshot</Link>
       </div>
     </section>
     <article className="mx-auto max-w-4xl space-y-5 px-5 py-14 text-lg leading-relaxed text-[#0D2318]">
+      <h2 className="font-serif text-3xl font-bold">What can you verify before hiring us?</h2>
+      <p>Ask to see a homeowner’s question, the answer, the sources and what the team changed. Then ask what a customer actually did. These three records show why the distinction matters.</p>
+      <dl className="divide-y divide-[#bcd2c1] rounded-xl border border-[#bcd2c1] bg-[#f7faf6] px-5">
+        <div className="py-5"><dt className="font-bold">Which companies did AI name?</dt><dd>We ran the same 28 questions in two periods. Gemini named Car and Air more often, while ChatGPT named it less. <Link href="/research/car-and-air" className="font-semibold underline">Check all 28 questions and platform counts</Link>.</dd></div>
+        <div className="py-5"><dt className="font-bold">Did people visit the HVAC website?</dt><dd>Amazing Air Solutions received 40 and then 60 clicks from Google Search across two 30-day periods. <Link href="/case-studies/amazing-air-solutions" className="font-semibold underline">Compare clicks and impressions</Link>.</dd></div>
+        <div className="py-5"><dt className="font-bold">Did more people call the plumber?</dt><dd>KABAM’s owner reported higher weekly call volume. His Google profile measures taps. <Link href="/case-studies/kabam-plumbing" className="font-semibold underline">Hear the owner and see what the records support</Link>.</dd></div>
+      </dl>
+      <p>For a <Link className="underline" href="/ai-seo-for-hvac">heating and cooling company</Link>, we compare emergency repair with scheduled replacement. For a <Link className="underline" href="/geo-for-plumbers">plumbing shop</Link>, compare drain cleaning with water heater installation. A single score could hide the gap between them.</p>
       <h2 className="font-serif text-3xl font-bold">One city, two very different searches</h2>
       <p>Imagine a homeowner asking who can repair a leak tonight. We compare the businesses recommended with their published hours and emergency coverage. If an answer promises an overnight visit but dispatch takes messages until morning, we find the conflicting source and request a correction.</p>
       <p>For a water heater installation, we look for local projects, equipment experience and an estimate request that reaches the right team. An emergency call button alone won’t tell a homeowner how to compare installers.</p>

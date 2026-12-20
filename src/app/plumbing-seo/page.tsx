@@ -59,7 +59,7 @@ const faqs = [
   {
     question: "Can you verify one problem if I already have an agency?",
     answer:
-      "Yes. A scoped baseline review can verify a tracking, search visibility, or conversion problem before you decide whether a larger change is necessary. If the evidence supports your current provider, the finding will say that. If the problem requires implementation, you can decide whether Sequoia GEO should take the agency seat.",
+      "Yes. Start with a free AI Search Snapshot. For a written plan you can give your agency, the optional Owner Review costs $750.",
   },
   {
     question: "Are Local Services Ads worth it for plumbers?",
@@ -102,101 +102,15 @@ export default function PlumbingSeoPage() {
               Plumbing SEO Services Built to Generate{" "}
               <span className="text-[#1A5C3A]">Calls and Jobs Booked</span>
             </h1>
+            <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">When a drain backs up tonight, does AI suggest the same plumber it names for a planned sewer repair? We check the services and neighborhoods your crews cover, correct conflicting information and match inquiries to booked work when your records allow.</p>
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-5">
+              <a href="#trade-snapshot" data-analytics-source="plumbing_seo_snapshot" className="inline-flex min-h-12 items-center rounded-lg bg-[#0D3828] px-5 py-3 font-bold text-white">Get my free AI Search Snapshot</a>
+              <Link href="/contact#book" data-analytics-source="plumbing_seo_hero_review" className="inline-flex min-h-11 items-center font-semibold underline">Book a 15-minute call</Link>
+            </div>
             <FieldExpert job="sewer repairs" />
-            <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">
-              Plumbing SEO helps a plumbing company appear when local customers search for a
-              plumber, emergency service, drain cleaning, water heaters, sewer work, and other
-              bookable jobs. The work connects Google Business Profile, service and location
-              pages, technical SEO, reviews, authority, and call attribution so you can measure
-              qualified calls and jobs booked from organic search.
-            </p>
-            <div className="mt-8 flex flex-col items-center gap-4 sm:mt-10 sm:flex-row sm:justify-center">
-              <Link
-                href="/contact#book" data-analytics-source="plumbing_seo_hero_review"
-                className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
-              >
-                Book a 15-minute call
-                <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                </svg>
-              </Link>
-              <a href="tel:5595213122" className="text-base font-medium text-[#1A5C3A] hover:text-[#0D2318] transition-colors">
-                (559) 521-3122
-              </a>
-            </div>
-            <p className="mt-4 text-base leading-relaxed text-gray-600">
-              Discuss where homeowners find you, how inquiries reach your team, and which SEO priorities deserve attention. No account access needed for the first conversation.
-            </p>
-            <p className="mt-6 text-base leading-relaxed text-gray-600 sm:text-lg">
-              Aaron spent 13 years building and running Balanced Comfort, growing a team to 133 employees with four consecutive Inc. 5000 appearances. You work with someone who has managed the handoff from marketing to phones, scheduling, and crews.
-            </p>
-            <Link href="/case-studies/balanced-comfort" className="mt-3 inline-flex min-h-11 items-center text-base font-medium text-[#1A5C3A] underline underline-offset-4">Read Aaron&apos;s operating background</Link>
-            <p className="mt-6 text-base leading-relaxed text-gray-500 sm:text-lg">
-              Looking to become a plumber{" "}
-              <Link href="/geo-for-plumbers" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">
-                AI tools recommend
-              </Link>{" "}
-              too? That requires a related AI visibility discipline beyond traditional search.
-            </p>
           </div>
         </div>
       </section>
-
-      {/* Budget resources */}
-      <section className="bg-white py-16">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8">
-          <div className="text-center mb-10">
-            <h2 className="text-2xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-3xl">
-              Know the Numbers Before You Buy Anything
-            </h2>
-            <p className="mt-4 text-base leading-relaxed text-gray-600">
-              Lead sellers, ads, and SEO are channels, and every channel needs the same test:
-              which inquiries qualified, which jobs booked, and what should change next. These
-              resources explain how to judge the numbers before adding more spend.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-            <div className="rounded-2xl border border-gray-200 bg-[#fafaf8] p-7">
-              <h3 className="text-base font-bold text-[#1a1a1a]">
-                How Much Should Plumbers Spend on Marketing?
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-gray-600">
-                What I actually spent as an operator, and how to set a budget from capacity,
-                service mix, and measurable acquisition targets.
-              </p>
-              <Link
-                href="/how-much-should-plumbers-spend-on-marketing"
-                className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A5C3A] hover:text-[#0D2318] transition-colors"
-              >
-                Read the breakdown
-                <svg className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" aria-hidden="true">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                </svg>
-              </Link>
-            </div>
-            <div className="rounded-2xl border border-gray-200 bg-[#fafaf8] p-7">
-              <h3 className="text-base font-bold text-[#1a1a1a]">
-                How Much Do HVAC and Plumbing Leads Cost?
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-gray-600">
-                A breakdown of how charged leads differ from clicks, calls, qualified leads, and
-                jobs booked, with trade and market context.
-              </p>
-              <Link
-                href="/how-much-do-hvac-plumbing-leads-cost"
-                className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A5C3A] hover:text-[#0D2318] transition-colors"
-              >
-                See real lead costs
-                <svg className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" aria-hidden="true">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                </svg>
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Case study proof strip */}
       <section className="bg-white pb-4">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <div className="rounded-2xl border border-[#3A9E6A]/20 bg-[#fafaf8] p-7 sm:p-8">
@@ -231,112 +145,6 @@ export default function PlumbingSeoPage() {
           </div>
         </div>
       </section>
-
-      {/* Credentials */}
-      <section className="bg-[#fafaf8] py-20">
-        <div className="mx-auto max-w-5xl px-6 lg:px-8">
-          <div className="rounded-2xl border border-[#3A9E6A]/20 bg-white p-8 sm:p-12 shadow-sm">
-            <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-center">
-              <div>
-                <h2 className="text-2xl font-extrabold tracking-tight text-[#1a1a1a]">
-                  Plumbing SEO Managed by a Former Plumbing Operator
-                </h2>
-                <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  I spent 13 years operating a home services company that included plumbing and
-                  HVAC. I managed the handoff from the first phone call to dispatch. You work
-                  directly with me, not an account manager.
-                </p>
-                <p className="mt-4 text-base leading-relaxed text-gray-600">
-                  That means the strategy accounts for dispatchable service areas, service mix,
-                  call handling, technician capacity, and whether qualified calls become booked
-                  jobs. Those constraints shape the keyword plan and the reporting.
-                </p>
-              </div>
-              <div className="grid grid-cols-2 gap-4">
-                {[
-                  { stat: "133", label: "Employees at Balanced Comfort" },
-                  { stat: "13 yrs", label: "Home services operator" },
-                  { stat: "4x", label: "Inc 5000 (2021 to 2024)" },
-                  { stat: "1:1", label: "Work directly with Aaron" },
-                ].map((item) => (
-                  <div key={item.label} className="rounded-xl bg-[#C8EDD2] p-5 text-center">
-                    <div className="text-2xl font-extrabold text-[#0D2318]">{item.stat}</div>
-                    <div className="mt-1 text-xs text-[#1A5C3A]">{item.label}</div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Services */}
-      <section className="bg-white py-20">
-        <div className="mx-auto max-w-5xl px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-4xl">
-              Plumbing SEO Services, End to End
-            </h2>
-            <p className="mt-4 text-lg text-gray-600">
-              One program. Every channel connected to booked jobs, not lead counts.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-            {[
-              {
-                title: "Google Business Profile and the Map Pack",
-                body: "For many local plumbing searches, the profile is a major path to the call. I manage categories, service areas, services, photos from completed jobs, and a review request flow tied to job completion. The website and profile should reinforce the same business facts.",
-              },
-              {
-                title: "Service Pages Built Around Your Job Mix",
-                body: "Coverage for the jobs and locations you can fulfill: water heaters, drain cleaning, sewer lines, repipes, leak detection, and the markets your team serves. Each page should answer the customer's real question and provide a clear call or booking path, not repeat a city-name template.",
-              },
-              {
-                title: "Technical Health and Indexation",
-                body: "Sitemap errors, pages excluded from the index, slow mobile loads, duplicate URLs, and broken internal links can prevent useful pages from competing.",
-              },
-              {
-                title: "Authority, Reviews, and Accountability",
-                body: "Credible local and trade references, a repeatable review process, and call attribution that separates organic from paid and new customers from repeat callers. The monthly report centers qualified calls and jobs booked, with rankings used as supporting evidence.",
-              },
-            ].map((item) => (
-              <div key={item.title} className="rounded-2xl border border-gray-200 bg-[#fafaf8] p-7">
-                <h3 className="text-base font-bold text-[#1a1a1a]">{item.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-gray-600">{item.body}</p>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-10">
-            <p className="text-center text-xs font-bold uppercase tracking-widest text-[#1A5C3A] mb-4">
-              Also Under Management
-            </p>
-            <div className="mx-auto max-w-4xl grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {[
-                "Google Ads for emergency and scheduled plumbing",
-                "Local Services Ads management",
-                "Review generation tied to job completion",
-                "Website conversion optimization",
-                "Lead source ROI tracking across Angi, HomeAdvisor, and the rest",
-                "AI search visibility (ChatGPT, Perplexity)",
-                "Call tracking and booking rate analysis",
-                "CSR phone handling audits",
-                "Vendor accountability for existing agencies",
-              ].map((item) => (
-                <div key={item} className="flex items-start gap-3 rounded-xl border border-gray-200 bg-[#fafaf8] px-4 py-3">
-                  <svg className="mt-0.5 h-4 w-4 shrink-0 text-[#3A9E6A]" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-                  </svg>
-                  <span className="text-sm text-gray-700">{item}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Operating process */}
       <section className="bg-[#0D2318] py-20">
         <div className="mx-auto max-w-5xl px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -359,7 +167,7 @@ export default function PlumbingSeoPage() {
                 {
                   number: "03",
                   title: "Fix the Foundations",
-                  body: "Correct crawlability, entity consistency, core service pages, tracking, and conversion obstacles in priority order.",
+                  body: "Correct indexing issues, conflicting business details, core service pages, tracking, and conversion obstacles in priority order.",
                 },
                 {
                   number: "04",
@@ -381,55 +189,6 @@ export default function PlumbingSeoPage() {
           </div>
         </div>
       </section>
-
-      {/* Patterns */}
-      <section className="bg-[#fafaf8] py-20">
-        <div className="mx-auto max-w-5xl px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-4xl">
-              What Separates Plumbing Companies That Rank from Ones That Don&rsquo;t
-            </h2>
-            <p className="mt-4 text-lg text-gray-600">
-              The same patterns show up in every plumbing audit I run.
-            </p>
-          </div>
-
-          <div className="space-y-5">
-            {[
-              {
-                number: "01",
-                title: "Useful Location Coverage, Not Templates",
-                body: "A location page should help a customer understand service availability, local conditions, proof, and the next step. Repeating the same page with a city name swapped in does not create useful local coverage.",
-              },
-              {
-                number: "02",
-                title: "Recent, Genuine Reviews",
-                body: "A steady flow of recent customer feedback gives prospects current proof and keeps the reputation record from going stale. The request works best when it is built into the completed-job process.",
-              },
-              {
-                number: "03",
-                title: "Identical Listings Everywhere",
-                body: "Your business name, address, phone, services, and service area should agree across the website, Google Business Profile, and major third-party listings. Contradictions weaken customer trust and make the entity harder for search and AI systems to interpret.",
-              },
-              {
-                number: "04",
-                title: "Attribution Before Optimization",
-                body: "Tracking comes first: analytics, Search Console, and call attribution that isolate organic inquiries from paid traffic and new customers from repeat callers. Optimization begins after the business can distinguish a visit from a qualified lead.",
-              },
-            ].map((item) => (
-              <div key={item.number} className="flex gap-6 rounded-2xl border border-gray-200 bg-white p-7">
-                <div className="shrink-0 text-3xl font-extrabold text-[#3A9E6A]/40">{item.number}</div>
-                <div>
-                  <h3 className="text-base font-bold text-[#1a1a1a]">{item.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-gray-600">{item.body}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* LSA migration note */}
       <section className="bg-white py-12">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <div className="rounded-2xl border border-[#3A9E6A]/20 bg-[#fafaf8] p-7 sm:p-8">
@@ -488,7 +247,7 @@ export default function PlumbingSeoPage() {
               { label: "Roofing SEO", href: "/roofing-seo" },
               { label: "AI Search Visibility", href: "/geo-for-plumbers" },
               { label: "Best Plumbing SEO Keywords", href: "/blog/best-plumbing-seo-keywords" },
-              { label: "Marketing Baseline Review", href: "/audit" },
+              { label: "AI Search Snapshot", href: "/ai-search-assessment" },
               { label: "Plumber Website Design", href: "/websites#plumbing-websites" },
             ].map((link) => (
               <Link
@@ -506,49 +265,25 @@ export default function PlumbingSeoPage() {
         </div>
       </section>
 
-      {/* Scoped verification callout */}
-      <section className="bg-[#fafaf8] border-y border-gray-200 py-12">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div>
-            <p className="text-sm font-bold uppercase tracking-wider text-[#1A5C3A] mb-1">Already have an agency, but need one problem verified?</p>
-            <p className="text-base text-gray-700">
-              Bring one question about search visibility or missed bookings to the review.
-              If you need someone to coordinate your existing vendors, explore{" "}
-              <Link href="/fractional-cmo-for-plumbing-companies" className="font-semibold text-[#1A5C3A] underline">fractional CMO services for plumbing companies</Link>.
-            </p>
-          </div>
-          <Link href="/contact#book" data-analytics-source="plumbing_seo_review_review" className="shrink-0 inline-flex items-center gap-2 rounded-lg border border-[#1A5C3A] px-6 py-3 text-sm font-semibold text-[#1A5C3A] hover:bg-[#1A5C3A] hover:text-white transition-colors">
-            Book a 15-minute call
-          </Link>
-        </div>
+      <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
+        <h2 className="font-serif text-3xl font-bold">Before you hire an agency</h2>
+        <ul className="mt-4 grid gap-2 font-semibold text-[#1A5C3A] underline sm:grid-cols-2">
+          <li><Link className="inline-flex min-h-11 items-center" href="/geo-for-plumbers">AI search for plumbers</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/case-studies/balanced-comfort">Aaron’s operating experience</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/how-much-should-plumbers-spend-on-marketing">Plumbing marketing budgets</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/how-much-do-hvac-plumbing-leads-cost">What a plumbing lead costs</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/pricing#comparison">Compare monthly plans from $1,799</Link></li>
+        </ul>
       </section>
-
-      {/* CTA */}
-      <section className="bg-[#1A5C3A] py-20">
-        <div className="mx-auto max-w-3xl px-6 text-center">
-          <h2 className="text-3xl font-extrabold text-white">
-            See What Your Plumbing SEO Is Producing
-          </h2>
-          <p className="mt-4 text-lg text-[#C8EDD2]/80">
-            The Marketing Baseline Review connects search visibility, Google Business Profile,
-            calls, and the booking path to qualified leads and jobs booked. You work directly with
-            Aaron to verify the largest constraint before anything changes.
-          </p>
-          <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-            <Link href="/contact#book" data-analytics-source="plumbing_seo_footer_review" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">
-              Book a 15-minute call
-            </Link>
-            <a href="tel:5595213122" className="text-base font-medium text-[#C8EDD2] hover:text-white transition-colors">(559) 521-3122</a>
-          </div>
-        </div>
-      </section>
-
-      {/* On-page capture: request the audit without leaving the page */}
-      <InlineLeadForm
-        source="plumbing_seo_page"
-        heading="Request an owner-to-owner plumbing SEO review"
-        subtext="Tell Aaron about your business and the SEO question you want to work through. This requests a conversation; it does not reserve an appointment."
-      />
+      <div id="trade-snapshot" className="scroll-mt-28">
+        <InlineLeadForm
+          source="plumbing_seo_page"
+          heading="Request your free AI Search Snapshot"
+          subtext=""
+          collectCompany
+          buttonText="Get My Free AI Search Snapshot"
+        />
+      </div>
     </>
   );
 }

@@ -3,7 +3,7 @@ import BookingCalendar from "@/components/BookingCalendar";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact | Request a Marketing Baseline Review | Sequoia GEO",
+  title: "Book a 15-minute call with Aaron Husak | Sequoia GEO",
   description:
     "Find out what your marketing is actually producing. Request a 15-minute call with Aaron Husak, built around leads, jobs booked, and the handoffs between them.",
   alternates: {
