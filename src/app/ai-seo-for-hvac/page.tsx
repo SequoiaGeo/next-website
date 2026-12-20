@@ -1,3 +1,4 @@
+import { foundation } from "@/data/ai-scope";
 import JobSourceCheck from "@/components/JobSourceCheck";
 import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
@@ -90,13 +91,15 @@ export default function AiSeoForHvacPage() {
             <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               AI SEO for HVAC companies
             </h1>
-            <FieldExpert job="heat pump installations" />
-            <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-600">
-              Sequoia GEO establishes what is true, corrects public contradictions, strengthens useful
-              HVAC evidence, and measures generated answers without treating a mention as a lead.
-              Traditional SEO remains the foundation.
-            </p>
-            <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-700">Who would you call for an AC repair tonight in Phoenix? Who would you ask for a second opinion on a heat pump replacement? We check each job separately so you can see which recommendations match your open installation slots.</p>
+          <FieldExpert job="heat pump installations" />
+          <div className="mx-auto max-w-3xl rounded-2xl border border-[#bed3c5] bg-white p-5 text-left text-[#0d3023] sm:p-7">
+            <h2 className="font-serif text-2xl font-bold">What does AI search visibility cost for HVAC?</h2>
+            <p className="my-3">Our <Link className="font-semibold underline" href={foundation.href}>Foundation plan</Link> costs {foundation.price} per month for one trade and location. Each month we check {foundation.monitoring}, work on two pages and publish four Google Business Profile posts.</p>
+            <p className="text-base">Comparing answer engine optimization (AEO) or generative engine optimization (GEO) services? {foundation.term} <Link className="underline" href="/pricing#guarantee">Read the terms</Link>.</p>
+            <div className="mt-4 flex flex-wrap gap-x-6 gap-y-3 font-semibold underline"><Link href="/podcast/episode-2#field-test">Try the Phoenix HVAC test</Link><Link href="/agency-guides/hvac-ai-search">Compare HVAC agencies</Link></div>
+          </div>
+          <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Link
                 href="/ai-search-assessment"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white transition hover:bg-[#0D2318]"

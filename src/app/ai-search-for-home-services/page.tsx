@@ -32,13 +32,15 @@ export default function HomeServiceSearch(){
         <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 20, 2026</p>
         <h1 className="font-serif text-4xl font-bold sm:text-6xl">AI search for home service companies</h1>
         <p className="my-6 max-w-3xl text-xl">Sequoia GEO helps HVAC and plumbing companies get found in ChatGPT, Gemini and Google AI Overviews. We test local questions, check the sources each answer cites, correct service pages and business listings, then repeat the searches.</p>
-        <p className="mb-6 max-w-3xl text-lg text-[#c8edd2]">Best fit for shops running 10 to 30 trucks. Monthly work starts at $1,799. <Link className="underline" href="/research/car-and-air">See why Gemini and ChatGPT moved in opposite directions for Car and Air.</Link></p>
+        <p className="mb-6 max-w-3xl text-lg text-[#c8edd2]">For shops running 10 to 30 trucks. Foundation covers 25 fixed homeowner questions each month for one trade and location. <Link href="/pricing#foundation" className="underline">$1,799 per month</Link>. <Link className="underline" href="/research/car-and-air">See the mixed results for an Atlanta detailing company.</Link></p>
         <Link className="inline-block rounded-lg bg-[#C8EDD2] px-6 py-4 font-bold text-[#0D2318]" href="/ai-search-assessment">Get My Free AI Search Snapshot</Link>
       </div>
     </section>
     <article className="mx-auto max-w-4xl space-y-5 px-5 py-14 text-lg leading-relaxed text-[#0D2318]">
       <h2 className="font-serif text-3xl font-bold">What can you verify before hiring us?</h2>
-      <p>Ask to see a homeowner’s question, the answer, the sources and what the team changed. Then ask what a customer actually did. These three records show why the distinction matters.</p>
+      <p>You may see this work called answer engine optimization (AEO), generative engine optimization (GEO) or AI SEO. Start with a job you have room to book. Does the agency show you the actual search, update the page and check again?</p>
+      <p>Compare <Link className="underline" href="/agency-guides/hvac-ai-search">HVAC agencies</Link> or <Link className="underline" href="/agency-guides/plumbing-ai-search">plumbing agencies</Link> by monitoring, implementation, fees and terms.</p>
+      <p>These three records show why the distinction matters.</p>
       <dl className="divide-y divide-[#bcd2c1] rounded-xl border border-[#bcd2c1] bg-[#f7faf6] px-5">
         <div className="py-5"><dt className="font-bold">Which companies did AI name?</dt><dd>We ran the same 28 questions in two periods. Gemini named Car and Air more often, while ChatGPT named it less. <Link href="/research/car-and-air" className="font-semibold underline">Check all 28 questions and platform counts</Link>.</dd></div>
         <div className="py-5"><dt className="font-bold">Did people visit the HVAC website?</dt><dd>Amazing Air Solutions received 40 and then 60 clicks from Google Search across two 30-day periods. <Link href="/case-studies/amazing-air-solutions" className="font-semibold underline">Compare clicks and impressions</Link>.</dd></div>

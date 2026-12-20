@@ -21,6 +21,7 @@ export default function Study(){
     <h1 className="my-6 text-4xl font-bold tracking-tight sm:text-6xl">Which home service agencies did ChatGPT name in 60 answers?</h1>
     <p>Imagine asking for a plumber and seeing three names and a link to a directory. The directory earned a citation. The plumbers made the list. Which result would you want your marketing report to count?</p>
     <p className="my-6 rounded-2xl bg-[#0D2318] p-6 text-xl text-white">Hook Agency appeared in all 60 answers. Only nine cited its website. InfuseAI appeared by name in 23 answers, while 45 cited its website. Our own agency, Sequoia GEO, appeared once.</p>
+    <p className="mb-6"><a className="font-semibold underline" href="#december-update">See the follow-up on direct links through December 19</a></p>
     <h2 className="mb-4 text-2xl font-bold">Two questions, 30 days each</h2>
     <ol className="ml-6 list-decimal space-y-3">
       <li>Which agencies offer AI search visibility services for HVAC and plumbing companies?</li>
@@ -61,6 +62,20 @@ export default function Study(){
     <h2 className="mt-10 text-2xl font-bold">Method and limitations</h2>
     <p className="my-4">We used PEEC’s US ChatGPT monitor from November 16 through December 15, 2026. We selected these questions and names after collecting the data. Both questions ask for providers, one for two specific trades and one for the wider industry. We included selected competitors and ourselves, including names with zero appearances. This is a comparison sample, not a census. Each question ran once a day at US country level. Results in a particular city can differ. We counted each name once per answer regardless of case, removed URL strings and allowed optional spacing in InfuseAI and Sequoia GEO. Short names such as RYNO count as whole words. A citation counts once per domain per answer, even when multiple pages appear.</p>
     <p>A mention alone does not establish a recommendation. These observations describe two repeated agency searches. They cannot establish buyer demand, endorsement, quality, homeowner behavior or jobs booked. Sequoia GEO sells these services. We included our own result for transparency.</p>
+    <section id="december-update" className="mt-10 scroll-mt-28 rounded-2xl border border-[#b9d1c0] bg-[#f3f7f3] p-4 sm:p-7">
+      <h2 className="text-2xl font-bold">Did ChatGPT give the reader a link to the agency?</h2>
+      <p className="my-4">December 20 follow-up. We repeated the analysis for November 20 through December 19, 2026, adding a count of direct website links. This window shares 52 of 60 answers with the original. The difference between them is not a trend.</p>
+      <table className="w-full table-fixed text-left text-sm tabular-nums [overflow-wrap:anywhere] sm:text-base">
+        <caption className="mb-3 text-left font-semibold">US ChatGPT answers, same two questions, 60 answers in total</caption>
+        <thead><tr className="border-b border-[#a4b9a5]"><th scope="col" className="w-[31%]">Agency</th><th scope="col">Named</th><th scope="col">Linked</th><th scope="col">Cited</th></tr></thead>
+        <tbody><tr className="border-b border-[#a4b9a5]"><th className="py-3" scope="row">Hook Agency</th><td>57</td><td>44</td><td>9</td></tr>
+          <tr><th className="py-3" scope="row">Sequoia GEO</th><td>1</td><td>0</td><td>1</td></tr></tbody>
+      </table>
+      <p className="my-4">PEEC reports links written into the answer separately from source citations. An agency can be named in a list, linked directly and cited as a source in the same answer. Each column counts an agency once per answer. We can’t tell from these records whether a buyer clicked or called.</p>
+      <p>For a contractor, ask to see the answer a homeowner would read. Can they follow a link to the service they asked about? <Link className="underline" href="/podcast/las-vegas-plumbing-ai-search#field-test">Try it with a plumbing search</Link>.</p>
+      <a className="mt-4 inline-block font-semibold underline" download href="/research/agency-links-december-2026.csv">Download the 60 observations (CSV)</a>
+      <p className="mt-2 text-base">Broad means the home services question. Trades means the HVAC and plumbing question. A 1 means present and a 0 means absent.</p>
+    </section>
     <h2 className="mt-8 text-2xl font-bold">How to evaluate a provider</h2>
     <p className="mt-3">Ask the agency to repeat the same questions across two dates. Our <Link className="underline" href="/research/car-and-air">Car and Air study</Link> shows why a gain on one platform can hide a decline on another.</p>
     <div className="mt-6 flex flex-wrap gap-6 font-bold underline"><Link href="/ai-search-methodology">Check the measurement method</Link><Link href="/pricing">Compare scope and monthly fees</Link><Link href="/best-ai-seo-agencies-home-services">Compare agency services</Link><Link href="/ai-search-assessment">Request a free AI search snapshot</Link></div>

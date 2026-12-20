@@ -1,3 +1,4 @@
+import PodcastFieldTest from "@/components/PodcastFieldTest";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { podcastVideos, type PodcastVideo } from "@/data/podcast-videos";
@@ -66,8 +67,9 @@ export default function PodcastWatchPage({ video }: { video: PodcastVideo }) {
           {video.slug === "episode-5" && <a href="https://www.brandinglosangeles.com/" className="underline underline-offset-4">Benjamin&apos;s company: Branding Los Angeles</a>}
           {"article" in video && <Link href={`/blog/${video.article}`} className="underline underline-offset-4">Read the companion article</Link>}
           <Link href={video.service} className="underline underline-offset-4">Explore related services</Link>
-          <Link href="/ai-search-assessment" className="underline underline-offset-4">Request an AI search assessment</Link>
+          {video.slug !== "episode-2" && video.slug !== "las-vegas-plumbing-ai-search" && <Link href="/ai-search-assessment" data-analytics-source={`podcast_${video.slug}_snapshot`} className="underline underline-offset-4">Get a free AI Search Snapshot</Link>}
         </div>
+        <PodcastFieldTest slug={video.slug} videoId={video.videoId} />
         {(video.slug === "episode-5" || video.slug === "episode-7") && <aside className="mt-10 border-l-4 border-[#1A5C3A] bg-[#fafaf8] p-6" aria-labelledby="leadership-next-step">
           <h2 id="leadership-next-step" className="text-xl font-bold text-[#0D2318]">Put the discussion to work in your business</h2>
           <p className="mt-3 leading-relaxed text-gray-700">{video.slug === "episode-5" ? "If your reputation, messaging and customer follow-up are being handled by different people, someone needs to coordinate the priorities." : "If your providers report rankings and clicks but you need to decide what deserves the next investment, use a shared scorecard that separates visibility, inquiries and booked jobs."} Aaron&apos;s <Link href="/fractional-cmo" className="font-semibold text-[#1A5C3A] underline underline-offset-4">fractional CMO services for home-service companies</Link> connect those decisions across your team and providers. <Link href="/fractional-cmo#sample-scorecard" className="font-semibold text-[#1A5C3A] underline underline-offset-4">See the sample scorecard and 90-day plan.</Link></p>

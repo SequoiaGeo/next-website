@@ -36,25 +36,25 @@ export const guides: Guide[] = [
     ]
   },
   {
-    slug: "hvac-ai-search", title: "AI search agencies for HVAC contractors",
+    slug: "hvac-ai-search", reviewed: "2026-12-20", title: "AI search agencies for HVAC contractors",
     intro: "Your repair schedule is full. You have room for two installations next week. Which agency can tell you who shows up when a homeowner asks for a second opinion on a replacement?",
     test: "Give each agency the same ZIP code. Ask for one urgent repair search and one replacement search. Have them show you which names appear in both, which sources back the answers and where a homeowner can request an estimate.",
     decision: "If the two searches lead to the same generic page, ask how the agency would help a homeowner compare replacement options before booking. A higher repair ranking alone won’t fill the installation schedule.",
     rows: [
-      ["Sequoia GEO", "/ai-seo-for-hvac", "Compare emergency repair and installation searches. Our published HVAC checklist checks dispatch hours for one and installation examples for the other.", "Which job types would you prioritize if the installation crew has openings?"],
-      ["HVAC SEO", "https://hvacseo.io/research/hvac-ai-visibility-index/", "Its HVAC visibility index examines how recommendations differ across AI systems. Useful when a single screenshot is driving a decision.", "Can you run the comparison again for our service area and equipment mix?"],
-      ["Hook Agency", hook, "Publishes a monitoring scope that includes Google Maps and more than 25 ChatGPT prompts.", "How many prompts would cover replacement estimates in our actual towns?"]
+      ["Sequoia GEO", "/pricing#foundation", "Compare emergency AC repair with replacement estimates in the same town.", "Which searches would you monitor if I had two open installation slots next week?"],
+      ["HVAC SEO", "https://hvacseo.io/research/hvac-ai-visibility-index/", "Compare the results across systems before acting on a single screenshot.", "Can you run the comparison again for our service area and equipment mix?"],
+      ["Hook Agency", "https://hookagency.com/pricing/", "Ask to see separate results for AC repair and full system replacement.", "Can you separate emergency service from installation estimates in each town?"],
     ]
   },
   {
-    slug: "plumbing-ai-search", title: "AI search agencies for plumbing companies",
+    slug: "plumbing-ai-search", reviewed: "2026-12-20", title: "AI search agencies for plumbing companies",
     intro: "A burst pipe and a planned tankless water heater upgrade can both start with a search for a plumber. A homeowner needs very different information before making each call.",
     test: "Give the agency your dispatch hours and the towns where you install water heaters. Ask who is recommended for a leak tonight and who gets mentioned for a tankless estimate next month. Compare the service boundaries in the answers with your dispatch map.",
     decision: "Ask for the first listing or page they would correct, who will edit it and how they’ll check the change. If you pay for after-hours coverage, include the answering service in the test.",
     rows: [
       ["InfuseAI", infuse, "Describes checks across several AI products and links to plumbing-specific material. A fit for comparing the business facts those products can read.", "Which source would you correct first if an answer promises 24-hour service?"],
-      ["Sequoia GEO", "/geo-for-plumbers", "Our plumbing guide and Snapshot give owners a starting point for reviewing services and source discrepancies.", "Can you show where the answer sends an installation prospect and how we’ll identify a booked estimate?"],
-      ["Hook Agency", hook, "Offers search monitoring alongside a paid advertising program that includes call and form review.", "Which calls are covered by each scope, and how do you separate existing customers from new jobs?"]
+      ["Sequoia GEO", "/pricing#foundation", "Compare a burst pipe tonight with a planned tankless installation. Check hours, service areas and the route to an estimate.", "What would you correct if AI says we offer after-hours dispatch when we don’t?"],
+      ["Hook Agency", "https://hookagency.com/pricing/", "The local SEO package tracks search visibility. Call and form review is described separately under paid ads.", "Does your quoted scope cover organic calls and calls transferred to dispatch?"],
     ]
   },
   {
@@ -69,13 +69,13 @@ export const guides: Guide[] = [
     ]
   },
   {
-    slug: "chatgpt-visibility", title: "ChatGPT visibility agencies for home services",
+    slug: "chatgpt-visibility", reviewed: "2026-12-20", title: "ChatGPT visibility agencies for home services",
     intro: "A competitor’s article can be cited in an answer that recommends your business. A report that counts only links will miss the recommendation.",
     test: "Ask for the same unbranded question on three different dates. For each answer, separate companies named, companies actually recommended and pages cited. Ask to see the original answers, including any where your company was absent.",
     decision: "For a first review, request one example with all three columns. For ongoing work, require a stable question set and a record of any changes to geography or platform.",
     rows: [
-      ["Sequoia GEO", method, "We publish separate definitions for mentions, recommendations, citations and qualified inquiries. Start here if your reports combine those measures.", "Can you show a referral where you could verify the visit but could not establish the source of the call?"],
-      ["Hook Agency", hook, "Specifies a prompt count alongside local rankings and Google Business Profile monitoring.", "How are the prompts chosen, and can we export past answers?"],
+      ["Sequoia GEO", "/pricing#foundation", "Reports separate brand mentions, links and citations. Review the same questions across two periods.", "Can I see a question where our company appeared on one platform but disappeared from another?"],
+      ["Hook Agency", "https://hookagency.com/pricing/", "Compare what customers see in ChatGPT with the local results for the same query.", "Can you show a dated answer, its cited sources and whether a homeowner could click through?"],
       ["InfuseAI", infuse, "Describes testing across multiple assistants and reviewing crawler access.", "When two assistants disagree, how do you decide whether anything needs fixing?"]
     ]
   },
