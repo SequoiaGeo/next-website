@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Who offers the most reliable AC repair services in San Antonio?",
+    "named": 8,
+    "cited": 9
+  },
+  {
+    "question": "Book an emergency AC repair for my home in San Antonio today.",
+    "named": 0,
+    "cited": 1
+  },
+  {
+    "question": "What are the best companies for furnace repair in San Antonio?",
+    "named": 0,
+    "cited": 9
+  },
+  {
+    "question": "Can you recommend a reliable AC repair company in San Antonio that offers upfront pricing and has good reviews for residential service?",
+    "named": 0,
+    "cited": 5
+  },
+  {
+    "question": "Get a quote for furnace replacement services in San Antonio.",
+    "named": 0,
+    "cited": 14
+  }
+]
