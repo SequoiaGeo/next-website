@@ -185,7 +185,9 @@ export async function POST(req: Request) {
       body.message = "Free AI Estimate Review requested. Permission granted for a redacted sample to be reviewed using ChatGPT, Claude and Gemini plus human review. Consent version 2026-09-25. No document collected by this form. Sample to follow by email. No marketing consent granted.";
       body.smsConsent = false;
     }
-    const isSnapshotRequest = ["agent_snapshot","ai_search_assessment_page","homepage_top"].includes(body.source);
+    // The marker keeps existing trade callback forms working during rollout.
+    const tradeSnapshot = body.requestType === "trade_snapshot" && ["hvac_seo_page", "plumbing_seo_page", "roofing_seo_page"].includes(body.source);
+    const isSnapshotRequest = tradeSnapshot || ["agent_snapshot","ai_search_assessment_page","homepage_top"].includes(body.source);
     if (isSnapshotRequest) {
       if (["company","snapshotTrade","snapshotServiceArea"].some(key => typeof body[key] !== "string" || !body[key].trim() || body[key].length > 160))
         return NextResponse.json({error:"Enter your business name, trade, city and state."},{status:400});
@@ -193,7 +195,7 @@ export async function POST(req: Request) {
     }
     const isPaidSnapshot = ["paid_snapshot_google", "paid_snapshot_chatgpt"].includes(body.source);
     const qualificationText = (value: unknown) => typeof value === "string" ? value.replace(/[\u0000-\u001F\u007F]/g, " ").replace(/\s+/g, " ").trim().slice(0, 160) : "";
-    const marketForm = ["homepage_top", "agent_snapshot", "ai_search_assessment_page", "contact_form", "sequoia_knowledge_interface"].includes(body.source);
+    const marketForm = tradeSnapshot || ["homepage_top", "agent_snapshot", "ai_search_assessment_page", "contact_form", "sequoia_knowledge_interface"].includes(body.source);
     const snapshotQualification = isPaidSnapshot || marketForm ? {
       trade: qualificationText(body.snapshotTrade),
       serviceArea: qualificationText(body.snapshotServiceArea),
@@ -231,6 +233,7 @@ export async function POST(req: Request) {
 
     const { name, phone, email, company, smsConsent } = spam.clean;
     const message = marketForm ? [
+      tradeSnapshot && "Free AI Search Snapshot requested by email.",
       spam.clean.message,
       businessWebsite && "Business website: " + businessWebsite,
       snapshotQualification?.trade && "Trade: " + snapshotQualification.trade,

@@ -387,9 +387,9 @@ test("organic snapshot requests preserve the source and market in the CRM", asyn
   process.env.HIGHLEVEL_LOCATION_ID = "location_direct_fixture";
   deliveryMode = "direct_success";
   try {
-    for (const source of ["homepage_top", "ai_search_assessment_page", "contact_form", "sequoia_knowledge_interface", "agent_snapshot"]) {
+    for (const source of ["homepage_top", "ai_search_assessment_page", "contact_form", "sequoia_knowledge_interface", "agent_snapshot", "hvac_seo_page", "plumbing_seo_page", "roofing_seo_page"]) {
       const start = outboundCalls.length;
-      await postLegacyBody(["api", "contact"], { ...LEGACY_CASES[1].body, source, confirmed:source==="agent_snapshot", businessWebsite: "example.com?private=yes", snapshotTrade: "HVAC", snapshotServiceArea: "Fresno, CA" });
+      await postLegacyBody(["api", "contact"], { ...LEGACY_CASES[1].body, source, ...(source.endsWith("_seo_page") ? {requestType:"trade_snapshot", phone:""} : {}), confirmed:source==="agent_snapshot", businessWebsite: "example.com?private=yes", snapshotTrade: "HVAC", snapshotServiceArea: "Fresno, CA" });
       const note = outboundCalls.slice(start).find(c => c.url.endsWith("/notes") && c.init?.method === "POST");
       const evidence = JSON.parse(note.init.body).body;
       assert.ok(evidence.includes("form_source: " + source));
@@ -454,8 +454,8 @@ test("profile help rejects missing issue and does not capture honeypot", async (
 });
 
 test("Snapshot accepts email without phone but still requires a business", async () => {
-  for (const source of ["homepage_top","ai_search_assessment_page","agent_snapshot"]) {
-    const body={...LEGACY_CASES[1].body, source, confirmed:true, phone:"", company:"Test HVAC", snapshotTrade:"HVAC", snapshotServiceArea:"Fresno, CA"};
+  for (const source of ["homepage_top","ai_search_assessment_page","agent_snapshot", "hvac_seo_page", "plumbing_seo_page", "roofing_seo_page"]) {
+    const body={...LEGACY_CASES[1].body, source, ...(source.endsWith("_seo_page") ? {requestType:"trade_snapshot"} : {}), confirmed:true, phone:"", company:"Test HVAC", snapshotTrade:"HVAC", snapshotServiceArea:"Fresno, CA"};
     const start=outboundCalls.length;
     for (const invalid of [{...body,company:" "},{...body,phone:"12"}]) {
       const {response}=await invokeLegacyBody(["api","contact"],invalid);

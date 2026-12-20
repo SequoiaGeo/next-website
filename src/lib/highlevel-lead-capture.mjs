@@ -129,7 +129,7 @@ function evidenceNote(input, now) {
     lines.push("marketing_email_consent: not_granted");
   }
   if (input.businessWebsite) lines.push(`assessment_website: ${cleanText(input.businessWebsite, 500).replace(/[\r\n]+/g, " ")}`);
-  if (["paid_snapshot_google", "paid_snapshot_chatgpt", "agent_snapshot", "ai_search_assessment_page", "homepage_top", "contact_form", "sequoia_knowledge_interface"].includes(input.source)) {
+  if (["paid_snapshot_google", "paid_snapshot_chatgpt", "agent_snapshot", "ai_search_assessment_page", "homepage_top", "hvac_seo_page", "plumbing_seo_page", "roofing_seo_page", "contact_form", "sequoia_knowledge_interface"].includes(input.source)) {
     if (input.snapshotQualification?.trade) lines.push("snapshot_trade: " + cleanText(input.snapshotQualification.trade, 160).replace(/[\r\n]+/g, " "));
     if (input.snapshotQualification?.serviceArea) lines.push("snapshot_service_area: " + cleanText(input.snapshotQualification.serviceArea, 160).replace(/[\r\n]+/g, " "));
   }

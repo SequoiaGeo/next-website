@@ -59,6 +59,11 @@ test("only designated intake pages collect company details", async () => {
     const source = await readFile(filename, "utf8");
     if (!source.includes("InlineLeadForm")) continue;
     inlineFormPages.push(path.relative(appRoot, filename));
+    if (["hvac", "plumbing", "roofing"].some(trade => path.relative(appRoot, filename) === path.join(trade + "-seo","page.tsx"))) {
+      assert.match(source, /collectCompany/);
+      assert.match(source, /source="(hvac|plumbing|roofing)_seo_page"/);
+      continue;
+    }
     if (["page.tsx", path.join("auto-detailing-marketing","page.tsx"), path.join("best-plumbing-marketing-agencies","page.tsx")].includes(path.relative(appRoot, filename))) {
       assert.match(source, /collectCompany/);
       continue;

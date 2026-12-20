@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   other: { "dcterms.modified": "2026-12-20" },
   title: "Marketing and AI Search Case Studies | Sequoia GEO",
   description:
-    "Review Sequoia GEO's founder operating history, client implementation records, and evidence-labeled AI Search diagnostic work.",
+    "Compare AI mentions for Car and Air, organic clicks for Amazing Air Solutions and owner-reported call volume for KABAM Plumbing Services.",
   alternates: {
     canonical: "https://www.sequoiageo.com/case-studies",
   },
@@ -42,78 +42,27 @@ export default function CaseStudiesPage() {
               What changed for our clients?
             </h1>
             <nav aria-label="Browse evidence" className="mt-6 flex flex-wrap justify-center gap-4 font-semibold text-[#f0cb79] underline">
-              <Link href="/research/car-and-air">AI visibility</Link><a href="#local-demand">Local demand</a><a href="#search-clicks">Website traffic</a><a href="#client-records">Founder history</a><a href="#diagnostics">Audit examples</a>
+              <Link href="/research/car-and-air">AI visibility</Link><a href="#local-demand">Local demand</a><a href="#search-clicks">Website traffic</a><a href="#client-records">Founder operating history</a><a href="#diagnostics">Audit examples</a>
             </nav>
-            <Link className="my-6 block rounded-xl bg-[#faf9f4] p-6 text-left text-[#0d3023]" href="/research/car-and-air"><strong className="text-xl">Car and Air Atlanta · December 2026</strong><span className="my-2 block">Gemini visibility rose from 19.4% to 29.6% while ChatGPT fell from 11.5% to 9.7% across 28 matched questions.</span><span className="font-bold underline">Read the dated comparison</span></Link>
-            <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]/80">
-              Founder operating history, client implementation records, and diagnostic field
-              notes, each labeled to the level of evidence available. We report only what follows
-              from the record.
-            </p>
-            <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-              <Link href="/proof-system" className="rounded-lg bg-white px-6 py-3 font-semibold text-[#1A5C3A]">
-                Read the proof standard
-              </Link>
-              <Link href="/ai-search-assessment" className="rounded-lg border border-white/25 px-6 py-3 font-semibold text-white">
-                Request an AI Search assessment
-              </Link>
-            </div>
+            <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]">An AI answer, a website click and a phone call tell you different things. Start with the question you want answered.</p>
           </div>
-        </div>
-      </section>
-
-      <section className="bg-white py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid gap-6 lg:grid-cols-3">
+          <div aria-label="Client implementation records" role="group" className="mt-9 grid gap-5 lg:grid-cols-3">
             {[
-              {
-                label: "Founder operating history",
-                title: "Experience earned inside a home service company",
-                body: "This record explains the operating context Aaron brings to marketing decisions. It is labeled separately from work completed for Sequoia clients.",
-                href: "/case-studies/balanced-comfort",
-                cta: "Read the founder story",
-              },
-              {
-                label: "Client implementation records",
-                title: "Work completed, evidence checked, limits preserved",
-                body: "These pages document websites, search foundations, local identity, measurement, lead accountability, and operating improvements without forcing every engagement into a revenue claim.",
-                href: "#client-records",
-                cta: "Review implementation records",
-              },
-              {
-                label: "AI Search methodology",
-                title: "How we measure AI search visibility",
-                body: "Review how we distinguish mentions, citations, recommendations, visits, inquiries, and jobs booked, with the limits of each measure made clear.",
-                href: "/ai-search-methodology",
-                cta: "Read the methodology",
-              },
-            ].map((item) => (
-              <article key={item.label} className="rounded-2xl border border-gray-200 bg-[#fafaf8] p-7">
-                <p className="text-xs font-bold uppercase tracking-widest text-[#1A5C3A]">{item.label}</p>
-                <h2 className="mt-4 text-xl font-extrabold text-[#0D2318]">{item.title}</h2>
-                <p className="mt-3 text-sm leading-relaxed text-gray-600">{item.body}</p>
-                <Link href={item.href} className="mt-5 inline-flex font-semibold text-[#1A5C3A] underline underline-offset-4">
-                  {item.cta}
-                </Link>
-              </article>
-            ))}
+              ["AI answers", "Car and Air Atlanta", "Did the shop appear more often?", "Across 28 questions, Gemini mentions rose from 76 to 116 out of 392 answers. ChatGPT fell from 45 to 38 out of 392.", "Nov 6 to 19 and Dec 4 to 17, 2026 · PEEC", "/research/car-and-air"],
+              ["Google Search clicks", "Amazing Air Solutions", "Did more people click through?", "Clicks rose from 40 to 60 while impressions fell. Compare what changed on a San Antonio HVAC site with what the search report actually measured.", "Two 30-day periods in 2026 · Search Console", "/case-studies/amazing-air-solutions"],
+              ["Owner interview", "KABAM Plumbing Services", "Did the phone ring more often?", "Mike estimated 10 to 12 weekly calls before and 15 to 20 later. See why the 116 taps on his Google profile tell a different part of the story.", "May 2026 · Owner estimates and profile data", "/case-studies/kabam-plumbing"],
+            ].map(([type,name,question,answer,date,href])=><article key={href} className="flex flex-col rounded-2xl bg-[#faf9f4] p-6 text-[#0d3023]">
+              <p className="font-semibold text-[#226343]">{type}</p>
+              <h2 className="mt-3 font-serif text-3xl font-bold">{name}</h2>
+              <h3 className="mt-5 text-lg font-bold">{question}</h3>
+              <p className="mb-4 mt-2 leading-7">{answer}</p>
+              <p className="mt-auto text-base text-[#47584d]">{date}</p>
+              <Link className="mt-3 inline-flex min-h-11 items-center font-bold underline" href={href}>Read the {name} case study</Link>
+            </article>)}
           </div>
-          <div className="mt-6 rounded-2xl border border-[#3A9E6A]/25 bg-[#C8EDD2]/25 p-7 sm:flex sm:items-center sm:justify-between sm:gap-8">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-widest text-[#1A5C3A]">Original Research In Development</p>
-              <h2 className="mt-2 text-xl font-extrabold text-[#0D2318]">Home Services AI Recommendation Report pilot</h2>
-              <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#0D2318]/70">
-                The protocol is registered. Results have not been published. The pre-publication page
-                explains the sample, coding rules, limitations, and remaining decision gate.
-              </p>
-            </div>
-            <Link href="/home-services-ai-recommendation-report" className="mt-5 inline-flex shrink-0 rounded-lg bg-[#1A5C3A] px-6 py-3 font-semibold text-white sm:mt-0">
-              Review the pilot method
-            </Link>
-          </div>
+          <p className="mx-auto mt-7 max-w-3xl text-center text-base leading-7 text-white">These records do not identify how many jobs came from AI. <Link className="underline" href="/research/ai-search-booked-jobs">Use the call worksheet to check your own bookings.</Link></p>
         </div>
       </section>
-
       <section id="search-clicks" className="scroll-mt-24 bg-[#edf4ed] px-5 py-12 text-[#0d2318]">
         <div className="mx-auto max-w-5xl">
           <h2 className="font-serif text-3xl font-bold">Website traffic from Google Search</h2>
@@ -402,7 +351,16 @@ export default function CaseStudiesPage() {
         </div>
       </section>
 
-      <h2 id="diagnostics" className="mx-auto max-w-4xl scroll-mt-24 px-5 pt-10 font-serif text-3xl font-bold">Diagnostic field notes</h2>
+      <section id="diagnostics" className="mx-auto max-w-5xl scroll-mt-28 px-6 py-12 text-[#0D2318]">
+        <h2 className="font-serif text-3xl font-bold">How to check the evidence</h2>
+        <div className="mt-5 grid gap-5 font-bold underline sm:grid-cols-2">
+          <Link href="/ai-search-methodology">AI Search methodology</Link>
+          <Link href="/proof-system">What each source can establish</Link>
+          <Link href="/home-services-ai-recommendation-report">Home service recommendation study</Link>
+          <Link href="/research/sample-snapshot">Five San Antonio searches with sources</Link>
+        </div>
+      </section>
+      <h2 className="mx-auto max-w-4xl scroll-mt-24 px-5 pt-10 font-serif text-3xl font-bold">Diagnostic field notes</h2>
       <section className="bg-white py-20 sm:py-28">
         <div className="mx-auto max-w-5xl px-6 lg:px-8">
 
@@ -778,18 +736,17 @@ export default function CaseStudiesPage() {
       <section className="bg-[#1A5C3A] py-16">
         <div className="mx-auto max-w-3xl px-6 text-center">
           <h2 className="font-serif text-2xl font-extrabold text-white sm:text-3xl">
-            Want results like these for your company?
+            Which jobs should we check in your market?
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#C8EDD2]/80">
-            Every engagement starts with understanding your numbers. Let&rsquo;s find where
-            your marketing is leaking revenue.
+            We’ll email the companies named, sources and three priorities within two business days.
           </p>
           <div className="mt-8">
             <Link
-              href="/contact"
+              href="/ai-search-assessment"
               className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]"
             >
-              Book a 15-minute call with Aaron
+              Get my free AI Search Snapshot
             </Link>
           </div>
         </div>

@@ -15,7 +15,7 @@ export default function MarketingAgentsPage() {
       <h1 className="max-w-4xl text-4xl font-extrabold tracking-tight text-[#0D2318] sm:text-6xl">Build around the work.<br />Keep your team in control.</h1>
       <p className="mt-6 max-w-3xl text-lg leading-relaxed text-gray-700">You bring the process, business knowledge, and priorities. We build and manage an agent that uses them to handle an agreed marketing task, with clear rules for when your team steps in.</p>
       <Link href="/contact#book" className="mt-8 inline-flex min-h-12 items-center rounded-lg bg-[#1A5C3A] px-6 py-3 font-bold text-white hover:bg-[#0D2318]">Plan My First Agent</Link>
-      <p className="mt-4 text-sm text-gray-600">Start with a 15-minute Marketing Baseline Review with Aaron.</p>
+      <p className="mt-4 text-sm text-gray-600">Start with a 15-minute call with Aaron.</p>
     </div></section>
     <section className="py-16"><div className="mx-auto max-w-6xl px-6 lg:px-8">
       <h2 className="text-3xl font-extrabold text-[#0D2318]">Choose the first job.</h2>

@@ -6,4 +6,4 @@ export default function FieldExpert({job}:{job:string}){return <aside className=
 <p className="my-2 text-base leading-7">Aaron Husak ran Balanced Comfort for 13 years. When your team has room for {job}, he checks who gets recommended for that work and how your office tracks the resulting calls.</p>
 <p className="text-base">Best fit for 10 to 30 trucks · <Link className="underline" href="/pricing">Monthly work from $1,799</Link></p>
 <Link className="mt-3 inline-block font-bold text-[#f0cb79] underline" href="/research/sample-snapshot">See five real questions</Link>
-<div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-base underline"><Link href="/ai-search-for-home-services">How AI search works</Link><Link href="/ai-search-assessment">Get a free Snapshot</Link><Link href="/research/car-and-air">View the December study</Link></div></div></aside>}
+<div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-base underline"><Link href="/ai-search-for-home-services">How AI search works</Link><Link href="/ai-search-assessment">Get my free AI Search Snapshot</Link><Link href="/research/car-and-air">See measured results</Link></div></div></aside>}

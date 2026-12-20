@@ -4,7 +4,7 @@ const steps = [
   {
     month: "Month 1",
     number: "01",
-    title: "The Marketing Baseline Review",
+    title: "Agree on what to measure",
     description:
       "I audit everything: your <strong>marketing spend</strong> and <strong>ROI by channel</strong>, your <strong>phone handling</strong>, your <strong>booking rate</strong>, your <strong>review velocity</strong>, your <strong>website conversion paths</strong>, your competitive position, and where <strong>revenue is leaking</strong>. You get a complete playbook, not a pitch deck.",
     icon: (

@@ -1,3 +1,4 @@
+import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
 import type { Metadata } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -7,6 +8,7 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
+  other: { "dcterms.modified": "2026-12-20" },
   title: "Roofing SEO Services Managed by a Home Services Operator",
   description:
     "Roofing SEO built around local visibility, attributable calls, and jobs booked. Aaron Husak's home-services career began in 2006 and includes 13 years as an owner and operator.",
@@ -96,32 +98,15 @@ export default function RoofingSeoPage() {
               Roofing SEO Services Built to Generate{" "}
               <span className="text-[#1A5C3A]">Calls and Jobs Booked</span>
             </h1>
-            <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">
-              Roofing SEO helps a roofing company appear when homeowners search for roof repair,
-              replacement, storm damage, and local contractors. The work combines Google Business
-              Profile optimization, service and location pages, technical SEO, reviews, authority
-              building, and attribution. Sequoia GEO measures whether organic visibility produces
-              qualified calls and jobs booked, not whether a ranking report looks busy.
-            </p>
-            <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-              <Link
-                href="/contact#book"
-                className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
-              >
-                Choose a Time With Aaron
-                <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                </svg>
-              </Link>
-              <a href="tel:5595213122" className="text-base font-medium text-[#1A5C3A] hover:text-[#0D2318] transition-colors">
-                (559) 521-3122
-              </a>
+            <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">A leak after a storm calls for a different crew and schedule than a full reroof. We check whether Google and AI answers describe both services accurately, show your real coverage area and let homeowners take the right next step for their project.</p>
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-5">
+              <a href="#trade-snapshot" data-analytics-source="roofing_seo_snapshot" className="inline-flex min-h-12 items-center rounded-lg bg-[#0D3828] px-5 py-3 font-bold text-white">Get my free AI Search Snapshot</a>
+              <Link href="/contact#book" data-analytics-source="roofing_seo_hero_review" className="inline-flex min-h-11 items-center font-semibold underline">Book a 15-minute call</Link>
             </div>
+            <FieldExpert job="roof replacements" />
           </div>
         </div>
       </section>
-
-      {/* Case study proof strip */}
       <section className="bg-white pt-16 pb-16">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <div className="rounded-2xl border border-[#3A9E6A]/20 bg-[#fafaf8] p-7 sm:p-8">
@@ -157,104 +142,6 @@ export default function RoofingSeoPage() {
           </div>
         </div>
       </section>
-
-      {/* What a Roofing SEO Engagement Covers */}
-      <section className="bg-[#fafaf8] py-20">
-        <div className="mx-auto max-w-5xl px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-4xl">
-              What a Roofing SEO Engagement Covers
-            </h2>
-            <p className="mt-4 text-lg text-gray-600">
-              Six areas of work. Each one exists because it moves a number a roofing owner actually
-              cares about.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              {
-                title: "Local SEO and Google Business Profile",
-                body: (
-                  <>
-                    The Google Business Profile and website should present the same services,
-                    service area, contact information, and proof. The work includes categories,
-                    services, reviews, photos, and consistent third-party listings, with profile
-                    activity measured separately from completed calls and jobs booked.
-                  </>
-                ),
-              },
-              {
-                title: "Service Pages That Match How Homeowners Search",
-                body: (
-                  <>
-                    Roof replacement, roof repair, storm damage, and emergency tarping are different
-                    searches from different buyers. Coverage should match the roofing services and
-                    locations the company can actually fulfill, answer the customer&rsquo;s real
-                    question, and provide a clear call or booking path without repeating a thin
-                    city-name template.
-                  </>
-                ),
-              },
-              {
-                title: "Technical Health",
-                body: (
-                  <>
-                    Slow mobile pages, crawl errors, duplicate content, and broken schema quietly
-                    cap every other effort. I audit and fix the technical layer first, because
-                    content on a broken site is money spent twice.
-                  </>
-                ),
-              },
-              {
-                title: "Content Built Around the Roofing Buyer",
-                body: (
-                  <>
-                    Roofing demand comes in four flavors: aging-roof research, replacement shopping,
-                    storm emergencies, and insurance claims. The content plan maps pages to each
-                    stage before the season, with first-hand service details and useful answers
-                    instead of generic production copy. I published the full
-                    framework in the{" "}
-                    <Link
-                      href="/blog/roofing-seo-complete-guide-to-ranking"
-                      className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]"
-                    >
-                      complete roofing SEO guide
-                    </Link>
-                    .
-                  </>
-                ),
-              },
-              {
-                title: "Authority and Reputation",
-                body: (
-                  <>
-                    Legitimate local links, manufacturer certification pages, accurate listings, and
-                    independent coverage help buyers and search systems verify the business. A compliant
-                    review-request process keeps feedback current without scripting what customers should say.
-                  </>
-                ),
-              },
-              {
-                title: "Tracking to Leads and Jobs Booked",
-                body: (
-                  <>
-                    Search Console, call attribution, accepted forms, completed bookings, and the
-                    CRM are reconciled so the report separates visibility from qualified inquiries
-                    and jobs booked. Rankings remain diagnostic evidence, not the final outcome.
-                  </>
-                ),
-              },
-            ].map((item) => (
-              <div key={item.title} className="rounded-2xl border border-gray-200 bg-white p-7">
-                <h3 className="text-base font-bold text-[#1A5C3A] mb-3">{item.title}</h3>
-                <p className="text-sm leading-relaxed text-gray-600">{item.body}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Operating process */}
       <section className="bg-[#0D2318] py-20">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-12">
@@ -272,7 +159,7 @@ export default function RoofingSeoPage() {
               {
                 number: "02",
                 title: "Fix the Foundations",
-                body: "Correct crawlability, entity consistency, service coverage, tracking, and conversion obstacles in priority order.",
+                body: "Correct indexing issues, conflicting business details, service coverage, tracking, and conversion obstacles in priority order.",
               },
               {
                 number: "03",
@@ -337,101 +224,6 @@ export default function RoofingSeoPage() {
           </Link>
         </div>
       </section>
-
-      {/* How to Choose a Roofing SEO Company */}
-      <section className="bg-[#fafaf8] py-20">
-        <div className="mx-auto max-w-5xl px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-4xl">
-              How to Choose a Roofing SEO Company
-            </h2>
-            <p className="mt-4 text-lg text-gray-600">
-              Most roofing contractors have been burned at least once by an SEO company that
-              promised rankings and delivered reports. Here is what to check before you sign
-              anything, with any company, including this one.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-            {[
-              {
-                title: "Proof from the trades",
-                body: (
-                  <>
-                    An agency that also serves law firms and e-commerce brands is not wrong to
-                    exist, but roofing seasonality, storm spikes, and insurance workflows are blind
-                    spots you will pay to have them learn. Ask for home services proof with real
-                    numbers, not ranking screenshots. Mine is published: the{" "}
-                    <Link
-                      href="/case-studies/luma-exteriors"
-                      className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]"
-                    >
-                      Luma Exteriors case study
-                    </Link>
-                    , with the methodology and the caveats in writing.
-                  </>
-                ),
-              },
-              {
-                title: "Reporting that reaches qualified leads",
-                body: (
-                  <>
-                    Any company can show a ranking chart. Ask whether their reporting connects
-                    search visibility to booked inspections and closed jobs. If the answer involves
-                    only impressions, keep asking. Visibility metrics explain what changed. They do
-                    not replace qualification and jobs-booked reporting.
-                  </>
-                ),
-              },
-              {
-                title: "You own everything",
-                body: (
-                  <>
-                    Your Business Profile, your Search Console property, your website, your ad
-                    accounts. All of it should live in accounts you control, with the agency added
-                    as a manager. Ask any company what happens to your content and rankings if you
-                    leave. My answer: everything stays with you, because it was yours the whole
-                    time.
-                  </>
-                ),
-              },
-              {
-                title: "A baseline review before a contract",
-                body: (
-                  <>
-                    A company confident in its work will look at your market, your site, and your
-                    current numbers before asking you to commit. If the sales process starts with a
-                    contract instead of an audit, the program will start with invoices instead of a
-                    plan.
-                  </>
-                ),
-              },
-            ].map((item) => (
-              <div key={item.title} className="rounded-2xl border border-gray-200 bg-white p-7">
-                <h3 className="text-base font-bold text-[#1a1a1a] mb-3">{item.title}</h3>
-                <p className="text-sm leading-relaxed text-gray-600">{item.body}</p>
-              </div>
-            ))}
-          </div>
-          <div className="mt-10 rounded-2xl border border-[#3A9E6A]/30 bg-white p-7 sm:p-8">
-            <p className="text-base leading-relaxed text-gray-700">
-              I published a comparison of roofing marketing agencies and included the criteria,
-              evidence limits, and fit considerations in the page. If you are shopping, use it to
-              compare operating model, category experience, proof, and ownership before choosing a
-              provider.
-            </p>
-            <Link
-              href="/best-roofing-marketing-agencies"
-              className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A5C3A] hover:text-[#0D2318] transition-colors"
-            >
-              Best Roofing Marketing Agencies, Ranked
-              <svg className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-              </svg>
-            </Link>
-          </div>
-        </div>
-      </section>
-
       <TradeSearchCoverage trade="roofing" />
 
       {/* Roofing SEO FAQ */}
@@ -471,7 +263,7 @@ export default function RoofingSeoPage() {
               { label: "Restoration SEO", href: "/restoration-seo" },
               { label: "Plumbing SEO", href: "/plumbing-seo" },
               { label: "Local Services Ads", href: "/lsa-management" },
-              { label: "Marketing Baseline Review", href: "/audit" },
+              { label: "AI Search Snapshot", href: "/ai-search-assessment" },
             ].map((link) => (
               <Link
                 key={link.href}
@@ -487,58 +279,28 @@ export default function RoofingSeoPage() {
           </div>
         </div>
       </section>
-
-      {/* Scoped verification callout */}
-      <section className="bg-[#fafaf8] border-y border-gray-200 py-12">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div>
-            <p className="text-sm font-bold uppercase tracking-wider text-[#1A5C3A] mb-1">Already have an agency, but need one problem verified?</p>
-            <p className="text-base text-gray-700">
-              Use the baseline review to verify a tracking, search visibility, or conversion issue
-              before deciding what changes and who should own the work.
-            </p>
-          </div>
-          <Link
-            href="/contact#book"
-            className="shrink-0 inline-flex items-center gap-2 rounded-lg border border-[#1A5C3A] px-6 py-3 text-sm font-semibold text-[#1A5C3A] hover:bg-[#1A5C3A] hover:text-white transition-colors"
-          >
-            Choose a Time With Aaron
-            <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-            </svg>
-          </Link>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="bg-[#1A5C3A] py-20">
-        <div className="mx-auto max-w-3xl px-6 text-center">
-          <h2 className="text-3xl font-extrabold text-white">
-            See What Your Roofing SEO Is Producing
-          </h2>
-          <p className="mt-4 text-lg text-[#C8EDD2]/80">
-            The Marketing Baseline Review connects search visibility, Google Business Profile,
-            calls, and the booking path to qualified leads and jobs booked. You work directly with
-            Aaron to verify the largest constraint before anything changes.
-          </p>
-          <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-            <Link href="/contact#book" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">
-              Choose a Time With Aaron
-            </Link>
-            <a href="tel:5595213122" className="text-base font-medium text-[#C8EDD2] hover:text-white transition-colors">(559) 521-3122</a>
-          </div>
-        </div>
-      </section>
-
       {/* Free tool: see what the numbers mean for YOUR business */}
       <CalculatorBanner />
 
-      {/* On-page capture: request the audit without leaving the page */}
-      <InlineLeadForm
-        source="roofing_seo_page"
-        heading="Request a roofing SEO baseline review"
-        subtext="Tell us where to send it. We review your search visibility, Google Business Profile, and booking path before the call. No pitch deck."
-      />
+
+      <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
+        <h2 className="font-serif text-3xl font-bold">Before you hire an agency</h2>
+        <ul className="mt-4 grid gap-2 font-semibold text-[#1A5C3A] underline sm:grid-cols-2">
+          <li><Link className="inline-flex min-h-11 items-center" href="/blog/roofing-seo-complete-guide-to-ranking">Roofing SEO guide</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/best-roofing-marketing-agencies">Compare roofing agencies</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/case-studies/luma-exteriors">Local map results for Luma</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/pricing#comparison">Compare monthly plans from $1,799</Link></li>
+        </ul>
+      </section>
+      <div id="trade-snapshot" className="scroll-mt-28">
+        <InlineLeadForm
+          source="roofing_seo_page"
+          heading="Request your free AI Search Snapshot"
+          subtext=""
+          collectCompany
+          buttonText="Get My Free AI Search Snapshot"
+        />
+      </div>
     </>
   );
 }

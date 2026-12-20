@@ -1,6 +1,7 @@
 export const studies = [
   {
     name: "A Fireman’s Chimney Sweep (AFCS)",
+    href: "/case-studies/firemans-chimney-sweep",
     service: "Website rebuild and SEO",
     headline: "365% more organic Google clicks",
     work: "Rebuilt the website around its chimney services and service areas, mapped legacy URLs, and improved mobile contact paths.",
@@ -10,6 +11,7 @@ export const studies = [
   },
   {
     name: "Amazing Air Solutions",
+    href: "/case-studies/amazing-air-solutions",
     service: "Website rebuild and search improvements",
     headline: "50% more organic Google clicks",
     work: "We rebuilt the Amazing Air Solutions website, fixed the mobile navigation and booking integration, and redirected old links to the relevant pages.",
@@ -19,6 +21,7 @@ export const studies = [
   },
   {
     name: "KABAM Plumbing Services",
+    href: "/case-studies/kabam-plumbing",
     service: "Website rebuild and local service content",
     headline: "More weekly calls and a growing team",
     work: "Rebuilt the website around KABAM’s plumbing services and the communities it serves, and corrected duplicate form tracking.",
@@ -48,17 +51,18 @@ export default function HomepageCaseStudies() {
               <div className="mt-5 border-t border-[#173629]/15 pt-4">
                 <p className="text-sm leading-relaxed text-[#46574c]">{study.evidence}</p>
               </div>
+            <a className="mt-4 inline-flex min-h-11 items-center font-bold underline" href={study.href}>Read the {study.name} case study</a>
             </article>
           ))}
         </div>
         <p className="mt-6 max-w-4xl text-sm leading-relaxed text-[#46574c]">Search clicks, phone calls, and booked jobs are different measures. These examples describe the work and the evidence available for each client; they do not establish that Sequoia alone caused the observed changes or predict another client’s results.</p>
         <div className="mt-8 flex flex-wrap items-center justify-between gap-6 rounded-lg bg-[#11271f] p-6 text-white sm:p-8">
           <div className="max-w-xl">
-            <h3 className="font-serif text-2xl font-bold sm:text-3xl">Let&rsquo;s talk about your marketing.</h3>
-            <p className="mt-3 text-base leading-relaxed text-[#C8EDD2]">Tell Aaron about your business and the next priority you want help with.</p>
+            <h3 className="font-serif text-2xl font-bold sm:text-3xl">Who gets recommended for your next job?</h3>
+            <p className="mt-3 text-base leading-relaxed text-[#C8EDD2]">Choose a service and a city for your free AI Search Snapshot.</p>
           </div>
           <div className="flex flex-wrap items-center gap-4 sm:gap-6">
-            <a href="#inquiry" className="forest-button">Talk with Aaron <span aria-hidden="true">&#8595;</span></a>
+            <a href="#inquiry" className="forest-button">Get my free Snapshot <span aria-hidden="true">&#8595;</span></a>
             <a href="tel:5595213122" className="inline-flex min-h-11 items-center text-lg font-semibold text-white underline underline-offset-4">(559) 521-3122</a>
           </div>
         </div>
