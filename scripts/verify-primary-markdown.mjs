@@ -42,7 +42,11 @@ async function check(path) {
     for(const price of ['$1,799','$4,500','$6,950','$750','$1,950']) assert(md.body.includes(price),price);
     assert.match(md.body,/^\| Each month .+\n\| --- \| --- \| --- \| --- \|\n\| Coverage/m);
   }
-  if(path.startsWith('/agency-guides/')) assert.match(md.body,/^\| Agency and source .+\n\| --- \| --- \| --- \|\n\| /m,path);
+  if(path === '/agency-guides/bilingual-hvac-answering-services') {
+    assert.match(md.body,/^\| Provider and source .+\n\| --- \| --- \| --- \|\n\| /m,path);
+    for(const term of ['Southern Voices','ACC Solutions','Answering365','¿Pueden venir el sábado?', 'ChatGPT me recomendó','No provider paid for inclusion','two business days']) assert.ok(md.body.includes(term),term);
+    assert.ok(!md.body.includes('is one of the providers'));
+  } else if(path.startsWith('/agency-guides/')) assert.match(md.body,/^\| Agency and source .+\n\| --- \| --- \| --- \|\n\| /m,path);
   return [path,md.headers.get('vary'),html.headers.get('vary')];
 }
 for(let i=0;i<paths.length;i+=5){

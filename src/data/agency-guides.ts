@@ -1,5 +1,5 @@
 export type Guide = {
-  slug: string; reviewed?: string; title: string; intro: string; test: string; decision: string;
+  slug: string; reviewed?: string; description?: string; title: string; intro: string; test: string; decision: string;
   rows: [string, string, string, string][];
 };
 const hook = "https://hookagency.com/general-marketing-lp/";
@@ -98,6 +98,35 @@ export const guides: Guide[] = [
       ["Hook Agency", hook, "Its paid advertising offer describes listening to calls, reading forms and reporting booked jobs.", "Does that review include organic calls and calls transferred through an answering service?"],
       ["Scorpion", "https://www.scorpion.co/home-services/marketing-solutions/leads-ai/", "Leads AI covers lead scoring and identifying which leads generate bookings.", "Can my team correct a classification and see the change in the next report?"],
       ["Sequoia GEO", method, "Our measurement guide defines the stages from an AI mention through a booked job. Matching inquiries to appointments depends on access to your records.", "Which parts of the match can you verify with the systems we already use?"]
+    ]
+  },
+  {
+    "slug": "bilingual-hvac-answering-services",
+    "reviewed": "2026-12-20",
+    "title": "Which HVAC answering services can book a call in Spanish?",
+    "intro": "Southern Voices explicitly describes booking HVAC calls in Spanish. ACC Solutions and Answering365 each describe both Spanish support and scheduling. I’d ask all three to show me a confirmed appointment in the dispatch calendar before routing a single customer to them.",
+    "description": "Compare three bilingual HVAC answering services on scheduling, urgent calls and proof of booking. Includes a Spanish test call and an owner scorecard.",
+    "test": "A homeowner asks in Spanish who can replace an aging air conditioner. Your company gets mentioned. The homeowner calls at 7 p.m. Your answering service marks the call “handled.” What does the dispatcher see the next morning?",
+    "decision": "That depends on whether an agent scheduled the estimate, sent a message or promised a callback. The difference matters when you decide how much to spend finding the next homeowner.",
+    "rows": [
+      [
+        "Southern Voices",
+        "https://southernvoices.com/industries/hvac/",
+        "Describes 24/7 English and Spanish HVAC booking, escalation using shop rules and direct scheduler access or a custom software connection.",
+        "Give the agent a replacement estimate and a routine tune-up. Can they assign the right appointment length and crew for each?"
+      ],
+      [
+        "ACC Solutions",
+        "https://accsolutions.com/industries/home-services/hvac/",
+        "Lists English and Spanish service, direct booking for service and estimates, and escalation of urgent HVAC calls to the on-call technician.",
+        "Ask a Spanish-speaking agent to book a Saturday estimate in a ZIP code where you only run weekday estimates. Verify the alternative they offer."
+      ],
+      [
+        "Answering365",
+        "https://answering365.com/hvac-answering-services/",
+        "Describes bilingual agents, 24-hour answering, scheduling in your calendar or field software, and dispatch according to your rules.",
+        "Use a scenario that meets your shop’s urgent-call policy. Have the first on-call contact miss the test alert. Who follows up and where is it logged?"
+      ]
     ]
   }
 ];
