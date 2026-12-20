@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
+import PolicyContact from "@/components/PolicyContact";
+import PageUpdate from "@/components/PageUpdate";
 
 export const metadata: Metadata = {
+  other: { "dcterms.modified": "2026-12-20" },
   alternates: { canonical: "https://www.sequoiageo.com/terms-conditions" },
   title: "Terms & Conditions | Sequoia GEO",
   description:
@@ -10,19 +13,20 @@ export const metadata: Metadata = {
 export default function TermsConditions() {
   return (
     <section className="py-20 px-4">
+      <PageUpdate path="/terms-conditions" modified="2026-12-20" />
       <div className="max-w-3xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold text-[#0D2318] mb-4">
           Terms &amp; Conditions
         </h1>
         <p className="text-sm text-gray-500 mb-12">
-          Last Updated: March 17, 2026
+          Last updated December 20, 2026
         </p>
 
         <div className="prose prose-lg max-w-none space-y-10 text-gray-700">
           <p>
             These Terms and Conditions (&quot;Terms&quot;) govern your use of
             the Sequoia GEO website and the marketing services provided by
-            Sequoia GEO (&quot;Company,&quot; &quot;we,&quot; &quot;us,&quot; or
+            Sequoia GEO LLC (&quot;Company,&quot; &quot;we,&quot; &quot;us,&quot; or
             &quot;our&quot;). By accessing our website or engaging our services,
             you agree to be bound by these Terms.
           </p>
@@ -89,7 +93,27 @@ export default function TermsConditions() {
             </p>
           </div>
 
-          <div>
+          <div id="account-ownership" className="scroll-mt-28">
+            <h2 className="text-2xl font-bold text-[#0D2318] mb-4">
+              Account ownership and access
+            </h2>
+            <p>
+              You retain ownership and control of your domain, website, Google
+              Business Profile, Google Ads and Local Services Ads accounts,
+              Search Console, analytics, call-tracking account and the data you
+              provide. Where the platform allows, you grant Sequoia GEO manager
+              or delegated access for the agreed work.
+            </p>
+            <p className="mt-3">
+              When the engagement ends, our access ends. You keep your accounts,
+              data and website, including the pages already published on it.
+              The payment conditions below apply to ownership of deliverables
+              we create. They do not affect your ownership of or access to
+              your accounts.
+            </p>
+          </div>
+
+          <div id="intellectual-property" className="scroll-mt-28">
             <h2 className="text-2xl font-bold text-[#0D2318] mb-4">
               Intellectual Property
             </h2>
@@ -202,21 +226,9 @@ export default function TermsConditions() {
               Contact Information
             </h2>
             <p>
-              If you have questions about these Terms, please contact us:
+              Contact us with questions about these Terms.
             </p>
-            <div className="mt-4 p-6 bg-[#0D2318]/5 rounded-lg">
-              <p className="font-semibold text-[#0D2318]">Sequoia GEO</p>
-              <p>Fresno, CA</p>
-              <p>
-                Email:{" "}
-                <a
-                  href="mailto:Aaron@sequoiageo.com"
-                  className="text-[#3A9E6A] hover:underline"
-                >
-                  Aaron@sequoiageo.com
-                </a>
-              </p>
-            </div>
+            <PolicyContact />
           </div>
         </div>
       </div>

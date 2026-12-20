@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
+import PolicyContact from "@/components/PolicyContact";
+import PageUpdate from "@/components/PageUpdate";
 
 export const metadata: Metadata = {
+  other: { "dcterms.modified": "2026-12-20" },
   alternates: { canonical: "https://www.sequoiageo.com/privacy-policy" },
   title: "Privacy Policy | Sequoia GEO",
   description:
@@ -10,12 +13,13 @@ export const metadata: Metadata = {
 export default function PrivacyPolicy() {
   return (
     <section className="py-20 px-4">
+      <PageUpdate path="/privacy-policy" modified="2026-12-20" />
       <div className="max-w-3xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold text-[#0D2318] mb-4">
           Privacy Policy
         </h1>
         <p className="text-sm text-gray-500 mb-12">
-          Last Updated: October 30, 2026
+          Policy updated October 30, 2026. Contact details updated December 20, 2026.
         </p>
 
         <div className="prose prose-lg max-w-none space-y-10 text-gray-700">
@@ -223,19 +227,7 @@ export default function PrivacyPolicy() {
               If you have questions or concerns about this Privacy Policy or our
               data practices, please contact us:
             </p>
-            <div className="mt-4 p-6 bg-[#0D2318]/5 rounded-lg">
-              <p className="font-semibold text-[#0D2318]">Sequoia GEO</p>
-              <p>Fresno, CA</p>
-              <p>
-                Email:{" "}
-                <a
-                  href="mailto:Aaron@sequoiageo.com"
-                  className="text-[#3A9E6A] hover:underline"
-                >
-                  Aaron@sequoiageo.com
-                </a>
-              </p>
-            </div>
+            <PolicyContact />
           </div>
         </div>
       </div>

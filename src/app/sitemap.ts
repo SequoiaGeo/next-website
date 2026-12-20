@@ -104,7 +104,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/how-much-should-plumbers-spend-on-marketing`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/how-much-do-hvac-plumbing-leads-cost`, lastModified: "2026-08-03", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/how-much-does-seo-cost-for-contractors`, lastModified: "2026-08-03", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/pricing`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/terms-conditions`, lastModified: "2026-12-20", changeFrequency: "yearly", priority: 0.3 },
+    { url: `${BASE_URL}/privacy-policy`, lastModified: "2026-12-20", changeFrequency: "yearly", priority: 0.3 },
+    { url: `${BASE_URL}/refund-policy`, lastModified: "2026-12-20", changeFrequency: "yearly", priority: 0.3 },
+    { url: `${BASE_URL}/pricing`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/google-lsa-changes-2026`, lastModified: "2026-08-03", changeFrequency: "weekly", priority: 0.8 },
 
     // Statistics pages
