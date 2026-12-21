@@ -3,11 +3,11 @@ import BookingCalendar from "@/components/BookingCalendar";
 import type { Metadata } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import TradeAiSearchNav from "@/components/TradeAiSearchNav";
-
+import { foundation } from "@/data/ai-scope";
 export const metadata: Metadata = {
-  title: "AI SEO for Restoration Companies | AI Search Visibility",
+  title: "GEO for Restoration Companies | Water & Fire Damage",
   description:
-    "AI SEO for restoration companies from a founder whose home-services career began in 2006 and includes 13 years as an owner and operator. Measure each evidence stage separately.",
+    "See who AI recommends for water extraction, fire cleanup and reconstruction. Check dispatch coverage and get a free local Snapshot within two business days.",
   alternates: {
     canonical: "https://www.sequoiageo.com/geo-for-restoration",
   },
@@ -38,7 +38,7 @@ export default function GeoForRestorationPage() {
             },
             "areaServed": { "@type": "Country", "name": "United States" },
             "description":
-            "Evidence-first AI SEO for water, fire, and mold restoration companies, built on crawlability, accurate public business information, first-hand evidence, independent corroboration, and staged measurement.",
+            "Sequoia GEO checks recommendations for water damage restoration, fire cleanup and reconstruction against a contractor’s services, hours and dispatch coverage.",
           }),
         }}
       />
@@ -103,22 +103,18 @@ export default function GeoForRestorationPage() {
               AI SEO · Restoration Companies
             </div>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
-              AI SEO for Restoration: Build a Verifiable{" "}
-              <span className="text-[#1A5C3A]">Emergency Search Foundation</span>
+              GEO for restoration companies{" "}
+              <span className="text-[#1A5C3A]">from water extraction to rebuilding</span>
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-gray-600">
-              Sequoia GEO establishes what is true, corrects conflicting public information, strengthens
-              first-hand restoration evidence, and measures how the business appears across conventional
-              and AI-assisted search. GEO and AEO are industry labels. AI SEO is the broader work.
+              Who helps restoration companies show up in AI search? Sequoia GEO checks which firms ChatGPT, Gemini and Google AI Overviews name for water damage, fire cleanup and reconstruction in your service area. We correct service pages and listings that give homeowners conflicting answers.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-gray-500">
-              Built by Aaron Husak, who spent 13 years running a home services company to 4x Inc 5000.
-              The work is filtered through what helps a restoration operator evaluate qualified inquiries
-              and dispatched work, without treating visibility as a guaranteed outcome.
+              Tell us which calls you want your crew to take. We’ll email your free AI Search Snapshot with the names that appeared, sources we found and three priorities within two business days.
             </p>
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
-                href="/ai-search-assessment"
+                href="/ai-search-assessment" data-analytics-source="restoration_geo_snapshot"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
                 Get My Free AI Search Snapshot
@@ -134,49 +130,38 @@ export default function GeoForRestorationPage() {
         </div>
       </section>
 
-      <TradeAiSearchNav currentHref="/geo-for-restoration" />
-
-      {/* Why it matters */}
       <section className="bg-[#0D2318] py-20">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-12">
             <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
-              Restoration Is Urgent. AI-Assisted Search Adds Another Decision Surface.
+              Would you send the same crew to all three jobs?
             </h2>
             <p className="mt-4 text-lg text-[#C8EDD2]/80">
-              A generated answer may mention a company, cite its page, or recommend it during an urgent
-              situation. Those are different observations, and none proves that an inquiry, claim, or job followed.
+              Try these questions with your city in a fresh chat. For each answer, open the cited page and check whether the contractor can take that particular call.
             </p>
           </div>
-          <div className="mx-auto max-w-4xl grid grid-cols-1 gap-5 sm:grid-cols-2">
+          <div className="mx-auto grid max-w-5xl gap-5 lg:grid-cols-3">
             {[
-              {
-                title: "Generated answers are selective",
-                body: "A generated answer may surface only a small provider set. Record what appears, what is cited, and whether the observation repeats before drawing a conclusion.",
-              },
-              {
-                title: "Emergency intent changes the question",
-                body: "Water, fire, and mold questions can carry different urgency, geography, insurance, and service requirements. The observation panel should preserve those differences.",
-              },
-              {
-                title: "Your reviews and 24/7 signals feed the answer",
-                body: "AI products can draw from websites, business profiles, reviews, directories, and other public sources. Conflicts across those sources create avoidable ambiguity.",
-              },
-              {
-                title: "The baseline comes before the intervention",
-                body: "Freeze the commercial questions, products, geography, and observation rules before changing the website or public profiles.",
-              },
-            ].map((item) => (
-              <div key={item.title} className="rounded-2xl border border-white/10 bg-white/5 p-6">
-                <h3 className="text-base font-bold text-[#3A9E6A]">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#C8EDD2]/70">{item.body}</p>
+              ["Water extraction", "Who can remove standing water in my neighborhood tonight?", "Does the page say a crew can be dispatched after hours, or only that someone answers the phone? Check the exact town and the after-hours number."],
+              ["Fire and smoke cleanup", "Who handles smoke odor and contents cleaning after a kitchen fire?", "Check whether the firm handles both services. Look for a documented job with a description of the work and who handled the contents."],
+              ["Reconstruction", "Who can rebuild a bathroom after the mitigation crew has finished?", "Check whether the company takes on repairs, coordinates a separate builder or stops after drying. Follow the path to a written estimate."],
+            ].map(([service,question,check]) => (
+              <div key={service} className="rounded-2xl border border-white/20 bg-white/5 p-6">
+                <h3 className="font-semibold text-[#f0cb79]">{service}</h3>
+                <p className="my-4 font-serif text-2xl text-white">{question}</p>
+                <p className="leading-7 text-[#e4efe5]">{check}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
-
-      {/* What GEO for restoration covers */}
+<section className="mx-auto max-w-4xl space-y-4 px-6 pt-12 text-lg leading-8 text-[#0d3023]">
+  <h2 className="font-serif text-3xl font-bold">What does restoration AI SEO cost?</h2>
+  <p><Link className="font-semibold underline" href={foundation.href}>AI Search Foundation</Link> costs {foundation.price} a month for one location and one trade. Each month we check {foundation.monitoring}, compare five competitors, work on two pages and publish four Google Business Profile posts.</p>
+  <p>{foundation.term} <Link href="/pricing#guarantee" className="underline">Check notice and payment terms</Link>.</p>
+  <p>In the monthly review, ask which services earned a recommendation, which pages supported it and which callers mentioned AI. Keep actual dispatches separate. <Link href="/research/ai-search-booked-jobs#intake" className="font-semibold underline">Use these two questions at intake</Link>.</p>
+</section>
+<TradeAiSearchNav currentHref="/geo-for-restoration" />
       <section className="bg-white py-20">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
@@ -192,7 +177,7 @@ export default function GeoForRestorationPage() {
             {[
               {
                 title: "AI visibility check",
-                body: "We query ChatGPT, Perplexity, Gemini, and Google AI Overviews with emergency questions your customers ask, and see whether your company is named and how you compare to local competitors.",
+                body: "Repeat the same local questions and save the answer date, companies named, direct links and sources. Mark a missing answer separately.",
               },
               {
                 title: "Entity and structured-data consistency",
@@ -200,19 +185,19 @@ export default function GeoForRestorationPage() {
               },
               {
                 title: "Citation and reputation signals",
-                body: "We clean up and build your presence across the directories, review platforms, and local sources AI tools treat as credible, so the signals reinforce instead of contradict.",
+                body: "Check the directories that appear in answers for errors in the phone number, service territory or scope. Identify which corrections require a publisher’s approval.",
               },
               {
-                title: "Content built to be cited",
-                body: "We create restoration content designed to be referenced by AI, covering water, fire, smoke, and mold scenarios specific to your services and service area.",
+                title: "Evidence from the job",
+                body: "Show what the crew did, where the job took place and where the handoff to another trade happened. Use approved examples without identifying the homeowner.",
               },
               {
                 title: "Google Business Profile depth",
-                body: "Your GBP is a primary source AI tools pull from. We optimize categories, services, 24/7 availability, reviews, and posts so it feeds the right signal into AI answers.",
+                body: "Compare the profile’s hours, service areas, phone number and listed services with the website and what the office can dispatch.",
               },
               {
                 title: "Monitoring and reporting",
-                body: "We track your AI mentions over time, not just keyword rankings, so you can see whether the work is moving you into the answers that matter.",
+                body: "Review the same questions each month. Compare after-hours mitigation and planned estimates separately so a change in one service does not hide a decline in another.",
               },
             ].map((item) => (
               <div key={item.title} className="rounded-2xl border border-gray-200 bg-[#fafaf8] p-7">
@@ -239,7 +224,7 @@ export default function GeoForRestorationPage() {
               GEO vs. Traditional Restoration SEO
             </h2>
             <p className="mt-4 text-lg text-gray-600">
-              They are not the same work, and you want both. Here is the difference.
+              Google results and AI answers can use the same service page. Here is what we measure in each place.
             </p>
           </div>
           <div className="mx-auto max-w-4xl grid grid-cols-1 gap-6 sm:grid-cols-2">

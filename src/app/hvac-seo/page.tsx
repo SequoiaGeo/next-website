@@ -95,6 +95,15 @@ export default function HvacSeoPage() {
           </div>
         </div>
       </section>
+      <section id="hvac-cost" className="mx-auto max-w-4xl scroll-mt-28 space-y-4 px-6 py-10 text-lg leading-8 text-[#0d3023]">
+        <h2 className="font-serif text-3xl font-bold">How much does HVAC SEO cost?</h2>
+        <p>At Sequoia GEO, AI Search Foundation costs $1,799 per month for one trade and location. We check 25 homeowner questions, work on two pages and publish four Google Business Profile posts each month. Core starts at $4,500 per month and adds Local Services Ads management. Ad spend is separate.</p>
+        <p>If you have room for more system replacements, ask for the number of replacement estimates that made it onto the calendar. Keep routine maintenance and emergency repair calls separate.</p>
+        <div className="flex flex-wrap gap-x-6 gap-y-3 font-semibold underline">
+          <Link href="/how-much-does-seo-cost-for-contractors#hvac">Compare the first 90 days of HVAC costs</Link>
+          <Link href="/research/ai-search-booked-jobs#servicetitan">Trace a call to a booked job</Link>
+        </div>
+      </section>
       <section aria-labelledby="hvac-client-result" className="bg-[#eef5ef] py-10 sm:py-12">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-wide text-[#1A5C3A]">Verified HVAC client result</p>

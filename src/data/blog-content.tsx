@@ -1648,22 +1648,24 @@ export const posts: Record<string, Post> = {
       "A complete local SEO framework for plumbing companies, from Google Business Profile optimization and review velocity to service page structure, citation building, and measuring what actually drives booked jobs.",
     date: "September 2025",
     dateISO: "2025-09-15",
-    readTime: "12 min read",
+    modifiedDate: "December 20, 2026",
+    modifiedDateISO: "2026-12-20",
+    readTime: "13 min read",
     category: "Local SEO",
     content: (
       <div className="prose prose-lg max-w-none">
         <p>
-          Plumbing companies have a natural SEO advantage that most trades don&rsquo;t: urgency.
-          A homeowner with a broken water heater or a backed-up main line is highly motivated to book
-          quickly. They&rsquo;re not comparison shopping for 30 days. They call the first credible
-          plumber they find. Local SEO helps your business compete for those searches, while the website and phone response determine whether an inquiry can move forward.
+          A homeowner with a blocked drain needs to know who can come tonight. Someone planning a tankless installation wants to compare estimates. Your Google profile, service pages and office should give each of them a clear next step.
         </p>
         <p>
           I ran a home services company that included plumbing for 13 years and held California&rsquo;s
           C-36 Plumbing license as its operator. This guide is what I would have built around 10 years
           ago if I&rsquo;d understood it then. Here&rsquo;s the complete framework.
         </p>
-
+<h2 id="plumbing-ai-search" className="scroll-mt-28">How do local SEO and GEO work together for plumbers?</h2>
+<p>Start with the job, city and timing. In Los Angeles, try “Who can clear a drain tonight?” with the city added, then ask for a tankless installation estimate. Compare each answer with the hours, covered neighborhoods and booking path on the linked pages. <Link href="/geo-for-plumbers#los-angeles">See the two Los Angeles plumbing examples</Link>.</p>
+<h3>How much does plumbing SEO cost?</h3>
+<p>Sequoia GEO’s Foundation plan is $1,799 per month for one trade and one location. For a company with multiple branches, check whether the fee covers each profile and how page updates are divided. <Link href="/how-much-does-seo-cost-for-contractors#plumbing">Compare monthly and three-month fees</Link> or <Link href="/best-plumbing-marketing-agencies">review eight plumbing providers</Link>.</p>
         <h2>The Three Pillars of Plumbing Local SEO</h2>
         <p>
           Local SEO for plumbers depends on several connected systems. These three provide a practical
@@ -5114,4 +5116,3 @@ export const posts: Record<string, Post> = {
     ),
   },
 };
-

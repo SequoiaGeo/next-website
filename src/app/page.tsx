@@ -73,11 +73,13 @@ export default function Home() {
           ["AI SEO for HVAC", "/ai-seo-for-hvac"],
           ["AI SEO for plumbers", "/geo-for-plumbers"],
           ["AI SEO for roofers", "/ai-seo-for-roofers"],
+          ["GEO for restoration companies", "/geo-for-restoration"],
           ["Compare AI search agencies", "/best-ai-seo-agencies-home-services"],
           ["HVAC marketing", "/hvac-marketing"],
           ["HVAC SEO", "/hvac-seo"],
           ["Plumbing SEO", "/plumbing-seo"],
           ["Fresno local SEO", "/local-seo-fresno"],
+          ["Contractor SEO in Fresno", "/seo-agency-fresno"],
           ["Fractional CMO services", "/fractional-cmo"],
         ].map(([label, href]) => (
           <Link key={href} href={href} className="inline-flex min-h-11 items-center underline underline-offset-4">{label}</Link>

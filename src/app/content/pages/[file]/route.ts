@@ -13,6 +13,10 @@ import ResearchStudy from "@/app/research/[study]/page";
 import AmazingAirSolutions from "@/app/case-studies/amazing-air-solutions/page";
 import KabamPlumbing from "@/app/case-studies/kabam-plumbing/page";
 import AiSearchBookedJobs from "@/app/research/ai-search-booked-jobs/page";
+import FresnoContractor from "@/app/seo-agency-fresno/page";
+import RestorationAi from "@/app/geo-for-restoration/page";
+import PlumbingAgencies from "@/app/best-plumbing-marketing-agencies/page";
+import ContractorPricing from "@/app/how-much-does-seo-cost-for-contractors/page";
 import HvacSeo from "@/app/hvac-seo/page";
 import PlumbingSeo from "@/app/plumbing-seo/page";
 import RoofingSeo from "@/app/roofing-seo/page";
@@ -43,6 +47,10 @@ const pages: Record<string, () => React.ReactNode> = {
   "car-and-air": () => ResearchStudy({ params: {study: "car-and-air"} }),
   "ai-platform-overlap": () => ResearchStudy({ params: {study: "ai-platform-overlap"} }),
   "ai-search-booked-jobs": AiSearchBookedJobs,
+  "seo-agency-fresno": FresnoContractor,
+  "geo-for-restoration": RestorationAi,
+  "best-plumbing-marketing-agencies": PlumbingAgencies,
+  "how-much-does-seo-cost-for-contractors": ContractorPricing,
   "hvac-seo": HvacSeo,
   "plumbing-seo": PlumbingSeo,
   "roofing-seo": RoofingSeo,

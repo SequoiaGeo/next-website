@@ -111,6 +111,15 @@ export default function PlumbingSeoPage() {
           </div>
         </div>
       </section>
+      <section id="plumbing-cost" className="mx-auto max-w-4xl scroll-mt-28 space-y-4 px-6 py-10 text-lg leading-8 text-[#0d3023]">
+        <h2 className="font-serif text-3xl font-bold">How much does plumbing SEO cost?</h2>
+        <p>At Sequoia GEO, AI Search Foundation costs $1,799 per month for one trade and location. We check 25 homeowner questions, work on two pages and publish four Google Business Profile posts each month. Core starts at $4,500 per month and adds Local Services Ads management. Ad spend is separate.</p>
+        <p>For a plumbing and drain service, compare urgent stoppages with sewer estimates. Ask how often a second call about the same job gets counted twice.</p>
+        <div className="flex flex-wrap gap-x-6 gap-y-3 font-semibold underline">
+          <Link href="/how-much-does-seo-cost-for-contractors#plumbing">Compare plumbing costs across branches</Link>
+          <Link href="/research/ai-search-booked-jobs#servicetitan">Trace a call to a booked job</Link>
+        </div>
+      </section>
       <section className="bg-white pb-4">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <div className="rounded-2xl border border-[#3A9E6A]/20 bg-[#fafaf8] p-7 sm:p-8">

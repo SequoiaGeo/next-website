@@ -10,8 +10,8 @@ import { providers, type ProviderKey } from "@/data/agency-providers";
 
 export const metadata = {
   other: { "dcterms.modified": "2026-12-20" },
-  title: "Best Plumbing Marketing Agencies | 2026 Comparison",
-  description: "Compare eight plumbing marketing providers by service, pricing and customer fit. See linked sources and questions to ask before signing.",
+  title: "Best SEO Company for Plumbers? Compare 8 Agencies",
+  description: "Compare plumbing marketing and SEO agencies by monthly fees, service coverage and the evidence they can show for drain calls and installation estimates.",
   alternates: { canonical: "https://www.sequoiageo.com/best-plumbing-marketing-agencies" },
 };
 const keys: ProviderKey[] = ["hook","rival","plumbing","ryno","scorpion","strictly","built","sequoia"];
@@ -33,6 +33,12 @@ export default function Guide() {
       </div>
     </section>
     <section className="mx-auto max-w-5xl px-5 py-12">
+      <h2 className="mb-3 font-serif text-3xl font-bold">How do you choose the best SEO company for plumbers?</h2>
+      <p className="mb-4 text-lg leading-8">Start with a job you can take this week. Ask each agency to show which page brings in that work, how a customer reaches dispatch and how many distinct inquiries became booked visits. A report that combines drain cleaning, repipes and existing-customer callbacks can hide an empty installation schedule.</p>
+      <div className="mb-8 flex flex-wrap gap-x-6 gap-y-3 font-semibold underline">
+        <Link href="/how-much-does-seo-cost-for-contractors#plumbing">Compare plumbing SEO costs</Link>
+        <Link href="/research/ai-search-booked-jobs#servicetitan">Check booking evidence in ServiceTitan</Link>
+      </div>
       <h2 className="mb-4 font-serif text-3xl font-bold">Compare eight providers</h2>
       <AgencyTable keys={keys} />
       <aside className="mt-8 rounded-xl border border-green-900/20 bg-white p-6">

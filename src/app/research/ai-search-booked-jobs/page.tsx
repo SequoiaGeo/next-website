@@ -2,7 +2,7 @@ import Link from "next/link";
 import panel from "@/data/hvac-call-study.json";
 
 const title = "Did AI search help book the job?";
-const description = "We checked 70 ChatGPT answers about San Antonio HVAC services. See how wording changed the shortlist and get a call log to track AI-assisted bookings.";
+const description = "See how 70 ChatGPT answers varied, how to log AI discovery in ServiceTitan and how to compare qualified HVAC and plumbing inquiries with booked jobs.";
 const url = "https://www.sequoiageo.com/research/ai-search-booked-jobs";
 export const metadata = {
   title: "How to track AI search leads and booked jobs in HVAC and plumbing",
@@ -32,7 +32,7 @@ export default function BookingStudy() {
         <p className="max-w-3xl text-xl leading-8">A homeowner asks ChatGPT for a contractor, looks up the name on Google Maps and taps Call. Your phone report says Google. What would you ask the caller?</p>
         <p className="mt-5 text-base text-[#cee5d6]">Sequoia GEO research team · <time dateTime="2026-12-20">December 20, 2026</time></p>
         <nav aria-label="Field guide sections" className="mt-7 flex flex-wrap gap-x-6 gap-y-3 font-semibold text-[#f0cb79] underline underline-offset-4">
-          <a href="#questions">70 answers</a><a href="#intake">Two questions for dispatch</a><a href="#log">Booking worksheet</a><a href="#method">Method</a>
+          <a href="#questions">70 answers</a><a href="#intake">Two questions for dispatch</a><a href="#servicetitan">ServiceTitan setup</a><a href="#log">Booking worksheet</a><a href="#method">Method</a>
         </nav>
       </div>
     </header>
@@ -79,7 +79,21 @@ export default function BookingStudy() {
         </table>
         <p className="mt-5">Both callers used AI. Only the first credits it with finding the shop. The second booked an estimate. Count the installation only if it is later booked, and check the job record before marking it complete.</p>
       </section>
-
+<section id="servicetitan" className="scroll-mt-28 space-y-5">
+  <h2 className={heading}>How to track ChatGPT leads in ServiceTitan</h2>
+  <p>A homeowner asks ChatGPT for plumbers, looks one up on Google Maps and calls the tracking number. The number tells you how the call arrived. Only the caller can tell you what put the company on their list.</p>
+  <ol className="list-decimal space-y-4 pl-6 marker:font-bold">
+    <li><strong>Keep the original campaign.</strong> Check which campaign the phone number or dynamic number insertion assigned. Changing it manually can overwrite the original assignment. Record the homeowner’s account separately.</li>
+    <li><strong>Add an optional job field.</strong> With the right permissions, open Settings, then Operations, then Custom Fields. Select Add, choose the job record and create a dropdown called “First heard about us.” Use your usual sources, plus ChatGPT, Gemini, another AI tool, other and unknown. Start with one job type and leave it optional.</li>
+    <li><strong>Ask before suggesting an answer.</strong> If the homeowner used AI only to compare quotes, keep the original discovery source and record the comparison in a separate note. For an inquiry that never becomes a job, keep an entry in the intake log below. A job report alone misses those calls.</li>
+    <li><strong>Check the outcome.</strong> In a compatible job report, use Edit Columns to include your custom field. Match the intake reference to the job and check its status. Keep an estimate, a booked installation and a completed job distinct. Flag cancellations and merge callbacks about the same request.</li>
+  </ol>
+  <aside className="rounded-xl border border-green-900/20 bg-white p-5">
+    <h3 className="mb-2 font-serif text-2xl font-bold">How do I check my agency’s AI search report?</h3>
+    <p>Choose one service and ask for a dated question, the answer, the linked source and a change your agency made. Then compare that month’s intake log with the schedule. If three people said ChatGPT helped and two booked, ask whether AI first introduced the company or helped them compare options. Keep unknown answers in the report.</p>
+  </aside>
+  <p className="text-base leading-7">Check your account permissions and settings against ServiceTitan’s guides to <a className={link} href="https://help.servicetitan.com/docs/use-custom-fields">custom fields and reports</a> and <a className={link} href="https://help.servicetitan.com/residential-s-r/docs/marketing-pro-ads-smart-attribution-1">Smart Attribution</a>. The example is a proposed workflow. It does not measure the results of the San Antonio search study.</p>
+</section>
       <section id="log" className="rounded-2xl bg-[#e4efe5] p-6 sm:p-9">
         <h2 className={heading}>Run a one-week check at your shop</h2>
         <p>Take every new service inquiry for seven days. Give repeat contacts about the same request one reference. Check that reference against your schedule at week’s end and revisit pending estimates the following week.</p>
