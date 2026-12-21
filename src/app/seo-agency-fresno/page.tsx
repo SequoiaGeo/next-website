@@ -85,7 +85,7 @@ export default function SeoAgencyFresnoPage() {
             </div>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               Contractor SEO in Fresno for{" "}
-              <span className="text-[#1A5C3A]">Google Maps and AI search</span>
+              <span className="font-serif text-[#1A5C3A]">Google Maps and AI search</span>
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-gray-600">
               A Fresno homeowner with no cooling needs a repair today. A homeowner with a replacement quote wants a second opinion. Which one can find your shop?

@@ -104,7 +104,7 @@ export default function GeoForRestorationPage() {
             </div>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               GEO for restoration companies{" "}
-              <span className="text-[#1A5C3A]">from water extraction to rebuilding</span>
+              <span className="font-serif text-[#1A5C3A]">from water extraction to rebuilding</span>
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-gray-600">
               Who helps restoration companies show up in AI search? Sequoia GEO checks which firms ChatGPT, Gemini and Google AI Overviews name for water damage, fire cleanup and reconstruction in your service area. We correct service pages and listings that give homeowners conflicting answers.

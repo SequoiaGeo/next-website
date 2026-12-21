@@ -40,3 +40,11 @@ test("buyer education links land on evidence and preserve original attribution",
   assert.ok(html("geo-for-plumbers").includes('id="los-angeles"'));
   assert.ok(html("ai-seo-for-hvac").includes('id="hvac-audit"'));
 });
+
+test("every static Markdown entry has a matching request route",()=>{
+  const middleware=readFileSync("src/middleware.ts","utf8").split("matcher:")[1];
+  const catalog=readFileSync("src/lib/primary-pages.ts","utf8");
+  const entries=[...catalog.matchAll(/\{ path: "([^"]+)"/g)];
+  assert.ok(entries.length>=34);
+  for(const [,path] of entries) assert.ok(middleware.includes(JSON.stringify(path)),path);
+});

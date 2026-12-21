@@ -96,12 +96,12 @@ export default function ContractorSeoCostPage() {
               {[1,3].map(n=><td key={n} className="p-2 sm:p-4">{plan==="Core"?"From ":""}${(Number(fee)*n).toLocaleString("en-US")}</td>)}
             </tr>)}</tbody>
         </table>
-        <p className="text-base">The initial term is 90 days. For the early exit option, give written notice on or before day 30. Fees continue through the notice period. <Link className="font-semibold underline" href="/pricing#guarantee">Read the full terms</Link>.</p>
+        <p className="text-base">The initial term is 90 days. For the early exit option, give written notice on or before day 30. Fees continue for the 30-day notice period. <Link className="font-semibold underline" href="/pricing#guarantee">Read the full terms</Link>.</p>
         <h3 id="hvac" className="scroll-mt-28 font-serif text-2xl font-bold">How much does HVAC SEO cost for a single shop?</h3>
         <p>Consider a shop with a full repair schedule and room for installation estimates. If your office already manages ads, Foundation can focus on replacement questions, improve two pages a month and publish four Google Business Profile posts. Ask to see replacement estimates separately from repair calls.</p>
         <p>Core starts at $2,701 more per month. It covers 50 homeowner questions, four pages and review of up to 20 tracked calls per month, plus Local Services Ads management. Check who manages your ads now before paying a second provider for that work. <Link href="/hvac-seo#hvac-cost" className="font-semibold underline">See the HVAC example</Link>.</p>
         <h3 id="plumbing" className="scroll-mt-28 font-serif text-2xl font-bold">What does plumbing SEO cost across several branches?</h3>
-        <p>One plumbing shop can start with the same $1,799 Foundation plan. A plumbing and HVAC company operating three locations under one brand and website can use Growth at $6,950 monthly for all three. Its 100 questions, eight pages and up to 40 tracked call reviews are shared across the business each month.</p>
+        <p>One plumbing shop can start with the same $1,799 Foundation plan. A plumbing and HVAC company operating three locations under one brand and website can use Growth at $6,950 monthly for all three. Core and Growth include matching inquiries to booked jobs and invoices for one compatible CRM when records share an identifier. Its 100 questions, eight pages and up to 40 tracked call reviews are shared across the business each month.</p>
         <p>Ask how the work will be divided. One branch might need emergency drain calls while another needs tankless installation estimates. <Link href="/pricing" className="font-semibold underline">Compare plan limits</Link> or <Link className="font-semibold underline" href="/plumbing-seo#plumbing-cost">see the single-shop example</Link>.</p>
       </section>
       <section className="bg-white py-20">
