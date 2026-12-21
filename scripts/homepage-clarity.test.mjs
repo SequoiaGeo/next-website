@@ -24,7 +24,7 @@ test('knowledge endpoint preserves its kill switch and homepage states customer 
   assert.match(endpoint, /SEQUOIA_KNOWLEDGE_KILL_SWITCH === "true"/);
   assert.match(endpoint, /if \(!featureEnabled \|\| killSwitch\).*404/);
   assert.match(home, /<Hero\s*\/>/);
-  assert.match(read("src/components/Hero.tsx"), /10 to 30 trucks/);
+  assert.match(read("src/components/Hero.tsx"), /3 to 30 trucks/);
   assert.match(home, /\/ai-search-methodology/);
   assert.match(home, /\/ai-search-assessment/);
   assert.doesNotMatch(home, /<FullPicture|<Problem|<FirstThirtyDays|<Services\s*\/>/);

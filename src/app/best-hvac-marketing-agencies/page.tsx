@@ -7,7 +7,7 @@ import AgencyTable from "@/components/AgencyTable";
 import { providers, type ProviderKey } from "@/data/agency-providers";
 
 export const metadata = {
-  other: { "dcterms.modified": "2026-12-19" },
+  other: { "dcterms.modified": "2026-12-21" },
   title: "Best HVAC Marketing Agencies | 2026 Comparison",
   description: "Compare eight HVAC marketing providers by service, pricing and customer fit. See linked sources and questions to ask before signing.",
   alternates: { canonical: "https://www.sequoiageo.com/best-hvac-marketing-agencies" },
@@ -16,7 +16,7 @@ const keys: ProviderKey[] = ["hook","ryno","scorpion","rival","lemon","commerce"
 
 export default function Guide() {
   return <div className="bg-[#fafaf8] text-[#0d2318]">
-    <PageUpdate path="/best-hvac-marketing-agencies" />
+    <PageUpdate modified="2026-12-21" path="/best-hvac-marketing-agencies" />
       <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:metadata.title,url:metadata.alternates.canonical}]} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({
       "@context":"https://schema.org", "@type":"ItemList", itemListOrder:"https://schema.org/ItemListUnordered",

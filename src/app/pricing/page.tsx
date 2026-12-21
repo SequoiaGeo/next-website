@@ -8,9 +8,9 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 
 
 export const metadata = {
-  other: { "dcterms.modified": "2026-12-20" },
+  other: { "dcterms.modified": "2026-12-21" },
   title: "AI Search Pricing for Home Services | Sequoia GEO",
-  description: "Compare Foundation at $1,799, Core from $4,500 and AI Search Growth at $6,950 per month for up to three locations and two trades.",
+  description: "Compare AI Search Foundation at $1,799 a month with Core from $4,500. See monthly work, second location costs, notice terms and the work guarantee.",
   alternates: {canonical:"https://www.sequoiageo.com/pricing"},
 };
 
@@ -20,8 +20,8 @@ const ownership = {
   answer: "You keep your domain, website, Google Business Profile, Google Ads and Local Services Ads accounts, Search Console, analytics, call-tracking account and your data. You grant Sequoia GEO manager or delegated access where available. Our access ends when the engagement ends. Published pages stay on your site. Ownership of work we create transfers when the applicable invoice is paid in full, subject to your signed agreement.",
 };
 const faqs = [
-  {question:"What would three locations and two trades cost?",answer:"$6,950 per month for Growth. One brand and website can cover up to three profiles and two trades across three markets. Ad spend and approved software are separate."},
-  {question:"How is Growth different from adding a location to Core?",answer:"Core adds a separate allowance per location. Growth shares one. You could allocate five pages to HVAC in one market and three to plumbing in another. Each location gets a report."},
+  {question:"What would three locations and two trades cost?",answer:"We provide a written quote based on the markets, trades and profiles you want us to cover. Core starts at $4,500 per month for one location and one trade. A second location adds $1,950 per month. Ad spend and approved software are separate."},
+  {question:"Can I choose Foundation if I have more than one location?",answer:"Yes. Choose one location, one Google Business Profile and one trade for us to work on. Your fleet size does not limit which plan you can buy."},
   {question:"Can I keep my current agency?",answer:"Yes. You can take the free Snapshot or the $750 written review to your team. If we also implement changes, we agree who owns each task before starting."},
   {question:"What do you need from me?",answer:"For the free Snapshot, share your name, email, business name, trade, city and state. Your website and phone are optional. For monthly work we agree on access to your site, Google Business Profile and relevant call and booking records. Never send passwords through the form."},
   {question:"What does the monthly report show?",answer:"See what changed, where competitors appeared and which sources were cited. We separate phone taps from inquiries and identify booked jobs when your records support the match."},
@@ -37,7 +37,6 @@ const catalog = {
     { name: "Owner Review", price: 750, unit: "one time" },
     { name: "AI Search Foundation", price: 1799, unit: "month" },
     { name: "Core marketing execution", price: 4500, unit: "month" },
-    { name: "AI Search Growth", price: 6950, unit: "month" },
     { name: "Additional Core location", price: 1950, unit: "month" },
     { name: "Google Ads management with Core", price: 1500, unit: "month" },
     { name: "Fractional CMO leadership", price: 7000, unit: "month" },
@@ -50,16 +49,16 @@ const catalog = {
 export default function PricingPage(){
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(catalog)}}/>
-    <PageUpdate path="/pricing" modified="2026-12-20" />
+    <PageUpdate path="/pricing" modified="2026-12-21" />
       <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:"Pricing",url:"https://www.sequoiageo.com/pricing"}]} />
     <FaqJsonLd faqs={[ownership, ...faqs]}/>
     <section className="bg-[#0D2318] px-5 py-16 text-white">
       <div className="mx-auto max-w-6xl">
-        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 20, 2026</p>
+        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 21, 2026</p>
         <h1 className="max-w-4xl font-serif text-4xl font-bold sm:text-6xl">AI search pricing for home service companies</h1>
         <p className="mt-5 max-w-3xl text-lg">For HVAC, plumbing and other home service companies. Existing clients keep their signed terms.</p>
         <p className="my-6 max-w-3xl text-xl">Start free with a Snapshot. Get a written plan for $750 once, or have us put it to work from $1,799 a month.</p>
-        <p className="mb-5 text-lg"><Link className="font-bold underline underline-offset-4" href="#growth">Managing multiple locations? Explore Growth at $6,950 a month.</Link></p>
+        <p className="mb-5 text-lg"><Link className="font-bold underline underline-offset-4" href="#add-ons">Managing multiple locations? See what a second Core location adds.</Link></p>
         <Link className="inline-block rounded-lg bg-[#C8EDD2] px-5 py-4 font-bold text-[#0D2318]" href="/ai-search-assessment">Get My Free AI Search Snapshot</Link>
         <Link className="inline-block p-4 font-semibold underline" href="#comparison">Compare deliverables</Link>
         <Link className="inline-block p-4 font-semibold underline" href="#account-ownership">What do I keep if I leave?</Link>
@@ -78,8 +77,9 @@ export default function PricingPage(){
       </div>
     </section>
     <PlanComparison/>
-    <section className="mx-auto max-w-5xl space-y-5 px-5 pt-14 text-lg leading-relaxed text-[#0D2318]" id="add-ons">
-      <h2 className="font-serif text-3xl font-bold">What changes your monthly cost?</h2>
+    <section className="mx-auto max-w-5xl scroll-mt-28 space-y-5 px-5 pt-14 text-lg leading-relaxed text-[#0D2318]" id="add-ons">
+      {/* Keep existing bookmarks pointing to the multi-location options. */}
+      <h2 id="growth" className="scroll-mt-32 font-serif text-3xl font-bold">What changes your monthly cost?</h2>
       <div className="grid gap-5 md:grid-cols-2">
         <article className="rounded-2xl bg-[#edf4ed] p-6">
           <h3 className="text-xl font-bold">Another Core location</h3>
@@ -95,8 +95,8 @@ export default function PricingPage(){
         </article>
       </div>
       <p>Monthly monitoring covers ChatGPT, Gemini and Google AI Overviews. The Owner Review adds Perplexity.</p>
-      <p>Ask for a written quote for locations, trades or profiles beyond your plan limits, or for Meta campaigns. </p>
-      <p><strong>Core and Growth include revenue matching for one compatible CRM.</strong> We match inquiries to booked jobs and invoices when the records share an identifier. We flag records we cannot match. Custom integrations and historical cleanup are quoted separately.</p>
+      <p>Ask for a written quote for three or more locations, additional trades or profiles beyond plan limits, or Meta campaigns.</p>
+      <p><strong>Core includes revenue matching for one compatible CRM.</strong> We match inquiries to booked jobs and invoices when the records share an identifier. We flag records we cannot match. Custom integrations and historical cleanup are quoted separately.</p>
       <p>Automated review replies have no monthly cap across included profiles. Sensitive or disputed reviews go to you for approval.</p>
     </section>
     <section className="mx-auto max-w-5xl space-y-6 px-5 py-14 text-lg leading-relaxed text-[#0D2318]">
@@ -105,8 +105,8 @@ export default function PricingPage(){
       <p><strong>Leadership and Core together start at $11,500 per month.</strong> You get both scopes with a shared scorecard. Each keeps its initial term. You can buy either separately.</p>
       <div id="guarantee" className="scroll-mt-28 space-y-4 rounded-2xl border border-[#bed2c3] p-6">
         <h2 className="font-serif text-3xl font-bold">30-day early exit and work guarantee</h2>
-        <p>For Foundation, Core, Growth or leadership, you can give written notice on or before day 30 to end the service early. Fees continue for the 30-day notice period. For example, notice on day 30 means fees through day 60. We continue work during notice unless you request a pause in writing.</p>
-        <p>We do not refund completed work. You keep your accounts, website, data and paid-for final work. If you stay beyond the early exit window, your initial term applies. Foundation, Core and Growth each start with 90 days. Leadership starts with six months. Each continues month to month afterward. For Growth, the <Link className="underline" href="/refund-policy">standard month-to-month cancellation policy</Link> requires 30 days’ written notice unless your signed agreement says otherwise. For Core and leadership, you can give 30 days of written notice during the initial term to end at or after its completion.</p>
+        <p>For Foundation, Core or leadership, you can give written notice on or before day 30 to end the service early. Fees continue for the 30-day notice period. For example, notice on day 30 means fees through day 60. We continue work during notice unless you request a pause in writing.</p>
+        <p>We do not refund completed work. You keep your accounts, website, data and paid-for final work. If you stay beyond the early exit window, your initial term applies. Foundation and Core each start with 90 days. Leadership starts with six months. Each continues month to month afterward. For Core and leadership, you can give 30 days of written notice during the initial term to end at or after its completion.</p>
         <h3 className="font-bold">What happens if we miss agreed work?</h3>
         <p>{workGuarantee}</p>
         <p>We document delays due to missing access, publisher decisions or platform restrictions and explain the next step. These decisions are outside our control.</p>

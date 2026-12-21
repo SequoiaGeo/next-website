@@ -9,7 +9,7 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-20" },
+  other: { "dcterms.modified": "2026-12-21" },
   title: "Plumbing SEO Services, Owner-Led | Sequoia GEO",
   description:
     "Plumbing SEO focused on local visibility, qualified calls, and jobs booked. Review your priorities with Aaron Husak, a former plumbing operator, in a 15-minute call.",
@@ -81,7 +81,7 @@ export default function PlumbingSeoPage() {
         description={"SEO for plumbing companies, run by a home services operator rather than an account manager, measured against booked jobs."}
         url={"https://www.sequoiageo.com/plumbing-seo"}
       />
-      <PageUpdate path="/plumbing-seo" modified="2026-12-20" />
+      <PageUpdate path="/plumbing-seo" modified="2026-12-21" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -97,7 +97,7 @@ export default function PlumbingSeoPage() {
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               Plumbing SEO Services
             </div>
-            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 20, 2026</p>
+            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 21, 2026</p>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               Plumbing SEO Services Built to Generate{" "}
               <span className="text-[#1A5C3A]">Calls and Jobs Booked</span>

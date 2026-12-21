@@ -19,7 +19,7 @@ export default function Hero() {
           <li>13 years running Balanced Comfort</li>
           <li>Grew the team to 133 employees</li>
           <li>Four consecutive Inc. 5000 appearances</li>
-          <li>Best fit for teams running 10 to 30 trucks</li>
+          <li>Typically serving teams with 3 to 30 trucks</li>
         </ul>
         <p className="mt-4 text-base leading-relaxed text-white">Selected for <a href="https://www.contractingbusiness.com/columns/article/21277790/introducing-contracting-business-influencer-team" className="font-semibold underline underline-offset-4">Contracting Business&rsquo;s 2024 Team of Influencers</a>.</p>
         <p className="forest-hero-trades">HVAC <span aria-hidden="true">&middot;</span> Plumbing <span aria-hidden="true">&middot;</span> Roofing <span aria-hidden="true">&middot;</span> Restoration <span aria-hidden="true">&middot;</span> Electrical <span aria-hidden="true">&middot;</span> Home Services</p>

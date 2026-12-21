@@ -275,18 +275,7 @@
       "name": "Core marketing execution",
       "amountUsd": 4500,
       "billing": "per_month_starting_price",
-      "conditions": "One location including Local Services Ads management, weekly charged lead review up to 40 per month, 50 monthly questions, four pages and up to 20 call reviews per month. Second Core location $1,950 monthly. Google Ads management from $1,500 additional monthly. Revenue matching included for one compatible CRM with accessible job and invoice records. Custom integrations and historical cleanup quoted separately. Uncapped automated review replies. Give 30 days of written notice to end service at or after the initial term. You can give notice during the term. First 30 days allow early exit with 30 days written notice and fees due through notice. A 90-day initial term, then month to month. Media and approved software are additional.",
-      "notAQuote": true,
-      "sourceIds": [
-        "pricing"
-      ]
-    },
-    {
-      "id": "ai_search_growth",
-      "name": "AI Search Growth",
-      "amountUsd": 6950,
-      "billing": "per_month",
-      "conditions": "One brand and website, up to three locations, three profiles and two trades. Includes Local Services Ads management, location reports and uncapped automated review replies. Revenue matching included for one compatible CRM with accessible job and invoice records. Custom integrations and historical cleanup quoted separately. Shared monthly totals across locations. Ad spend, approved software and custom integrations are separate. 90-day initial term with the 30-day early exit and work guarantee.",
+      "conditions": "One location including Local Services Ads management, weekly charged lead review up to 40 per month, 50 monthly questions, four pages and up to 20 call reviews per month. Second Core location $1,950 monthly. Three or more locations or additional trades require a written quote. All plans are open to any fleet size. Google Ads management from $1,500 additional monthly. Revenue matching included for one compatible CRM with accessible job and invoice records. Custom integrations and historical cleanup quoted separately. Uncapped automated review replies. Give 30 days of written notice to end service at or after the initial term. You can give notice during the term. First 30 days allow early exit with 30 days written notice and fees due through notice. A 90-day initial term, then month to month. Media and approved software are additional.",
       "notAQuote": true,
       "sourceIds": [
         "pricing"

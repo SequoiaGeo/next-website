@@ -6,7 +6,7 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import FaqJsonLd from "@/components/FaqJsonLd";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-19" },
+  other: { "dcterms.modified": "2026-12-21" },
   title: "AI SEO Agencies for Home Services | 2026 Guide",
   description:
     "Compare ten AI SEO and GEO agencies using public services, home-services fit, measurement approach, operating model, and buyer questions.",
@@ -54,7 +54,7 @@ const faqs = [
 export default function BestAiSeoAgenciesHomeServicesPage() {
   return (
     <div className="min-h-screen bg-[#fafaf8]">
-      <PageUpdate path="/best-ai-seo-agencies-home-services" />
+      <PageUpdate modified="2026-12-21" path="/best-ai-seo-agencies-home-services" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },

@@ -13,7 +13,7 @@ import SnapshotExample from "@/components/SnapshotExample";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-20" },
+  other: { "dcterms.modified": "2026-12-21" },
   title: "AI Search Marketing for HVAC and Plumbing | Sequoia GEO",
   description: "See which contractors appear when homeowners ask AI who to call. Request a local AI search review from former HVAC owner Aaron Husak.",
   alternates: { canonical: "https://www.sequoiageo.com/" },
@@ -40,7 +40,7 @@ const snapshotItems = [
 const questions = [
   ["Who do you work with?", "We focus on home-service businesses, including HVAC, plumbing, roofing, and restoration companies. Aaron spent 13 years building and operating Balanced Comfort."],
   ["What is GEO?", "Generative engine optimization (GEO) helps AI search tools understand which jobs you do and where. Owners also hear the term answer engine optimization (AEO). We check the answers homeowners see, fix inaccurate service details and repeat the same searches each month."],
-  ["Do you also handle SEO and other marketing?", "Yes. Foundation costs $1,799 per month. Core execution starts at $4,500 per month. Core includes Local Services Ads management for one location and monthly call review. AI Search Growth costs $6,950 per month for up to three locations and two trades. Google Ads campaigns and Meta management cost extra. Fractional CMO leadership is available separately from $7,000 per month. Your agreement defines channels, output and responsibilities. Ad spend and approved software are additional."],
+  ["Do you also handle SEO and other marketing?", "Yes. Foundation covers local and AI search for one trade at one location. Core adds Local Services Ads management and a review of calls and booked jobs. We also offer fractional CMO leadership separately. See our pricing page for scope and fees."],
   ["How do we start?", "Request an emailed AI Search Snapshot or book a 15-minute conversation about your market. We review the evidence and agree on a scope before paid work begins."],
   ["Can you build AI agents for our team?", "AI agents support research, content, analysis and production within the agreed marketing program, with Aaron directing and reviewing the work. Workflows inside your own business are scoped separately with access and approvals defined before launch."],
 ];
@@ -50,7 +50,7 @@ export default function Home() {
 
   return (
     <div className="forest-home">
-      <PageUpdate path="/" modified="2026-12-20" />
+      <PageUpdate path="/" modified="2026-12-21" />
       <Hero />
       <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
         <h2 className="font-serif text-3xl font-bold">Work with an AI search expert who ran an HVAC company</h2>
@@ -145,7 +145,7 @@ export default function Home() {
       </section>
 
       <OperatorStory />
-      <p className="mx-auto max-w-5xl px-5 py-4 text-sm text-[#24593b]">Sequoia GEO · Updated December 20, 2026</p>
+      <p className="mx-auto max-w-5xl px-5 py-4 text-sm text-[#24593b]">Sequoia GEO · Updated December 21, 2026</p>
       <section id="snapshot-details" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <p className="mb-4 text-base font-semibold text-[#1A5C3A]">Free AI Search Snapshot</p>

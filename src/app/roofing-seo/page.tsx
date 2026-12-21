@@ -8,7 +8,7 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-20" },
+  other: { "dcterms.modified": "2026-12-21" },
   title: "Roofing SEO Services Managed by a Home Services Operator",
   description:
     "Roofing SEO built around local visibility, attributable calls, and jobs booked. Aaron Husak's home-services career began in 2006 and includes 13 years as an owner and operator.",

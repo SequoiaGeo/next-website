@@ -152,7 +152,6 @@ test("published Sequoia starting prices stay aligned", () => {
     ["Owner Review", 750, "One time"],
     ["AI Search Foundation", 1799, "90-day initial term"],
     ["Core marketing execution", 4500, "90-day initial term"],
-    ["AI Search Growth", 6950, "90-day initial term"],
     ["Fractional CMO leadership", 7000, "Six-month initial term"],
     ["Leadership and Core", 11500, "Each keeps its initial term"],
   ]) {

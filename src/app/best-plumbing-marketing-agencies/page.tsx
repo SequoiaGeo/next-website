@@ -9,7 +9,7 @@ import AgencyTable from "@/components/AgencyTable";
 import { providers, type ProviderKey } from "@/data/agency-providers";
 
 export const metadata = {
-  other: { "dcterms.modified": "2026-12-20" },
+  other: { "dcterms.modified": "2026-12-21" },
   title: "Best SEO Company for Plumbers? Compare 8 Agencies",
   description: "Compare plumbing marketing and SEO agencies by monthly fees, service coverage and the evidence they can show for drain calls and installation estimates.",
   alternates: { canonical: "https://www.sequoiageo.com/best-plumbing-marketing-agencies" },
@@ -18,7 +18,7 @@ const keys: ProviderKey[] = ["hook","rival","plumbing","ryno","scorpion","strict
 
 export default function Guide() {
   return <div className="bg-[#fafaf8] text-[#0d2318]">
-    <PageUpdate modified="2026-12-20" path="/best-plumbing-marketing-agencies" />
+    <PageUpdate modified="2026-12-21" path="/best-plumbing-marketing-agencies" />
       <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:metadata.title,url:metadata.alternates.canonical}]} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({
       "@context":"https://schema.org", "@type":"ItemList", itemListOrder:"https://schema.org/ItemListUnordered",
