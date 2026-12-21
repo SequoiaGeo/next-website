@@ -1,11 +1,36 @@
 import Link from "next/link";
 import BookingCalendar from "@/components/BookingCalendar";
 import type { Metadata } from "next";
-
+const localQuestions = [
+  {
+    "q": "What does a Fresno SEO agency do for a contractor?",
+    "a": "We check which services people can find on Google, whether the hours and coverage match your dispatch area, and how a caller reaches the right team. Then we check what AI assistants can verify from those same sources."
+  },
+  {
+    "q": "What makes Sequoia GEO different?",
+    "a": "Aaron Husak ran Balanced Comfort for 13 years. If your repair schedule is full and you need installation work, he starts with replacement searches and the path to an estimate."
+  },
+  {
+    "q": "How much does SEO cost for a Fresno business?",
+    "a": "Our AI Search Foundation plan costs $1,799 a month for one trade and one location. Core starts at $4,500 a month and includes Local Services Ads management for one location. Advertising spend is separate."
+  },
+  {
+    "q": "How long does it take to rank in Fresno search results?",
+    "a": "We can verify a corrected page or phone link once it goes live. Google rankings and AI answers can take longer to change. We repeat the same searches and check qualified inquiries and booked jobs when records are available. No ranking or deadline is guaranteed."
+  },
+  {
+    "q": "Can you work with my existing marketing agency?",
+    "a": "Yes. The free Snapshot gives you three priorities. If you want a written plan for your current team, the one-time Owner Review costs $750. Agree up front who will make each change and who will verify it."
+  },
+  {
+    "q": "Where is Sequoia GEO based?",
+    "a": "We are based in Sanger, California, and work with contractors in Fresno and across the United States. Consultations are by appointment."
+  }
+];
 export const metadata: Metadata = {
-  title: "Fresno SEO Agency | Sequoia GEO: SEO & Digital Marketing in Fresno CA",
+  title: "Contractor SEO in Fresno | Google Maps & AI Search",
   description:
-    "Fresno SEO agency run by a 13-year local operator, not a remote account manager. SEO, Google Ads, and web design tied to real revenue, not vanity rankings. Free Fresno SEO assessment.",
+    "Fresno contractor SEO and AI search for HVAC and plumbing companies. See how homeowners find you on Google Maps and ChatGPT. Get a free AI Search Snapshot.",
   alternates: {
     canonical: "https://www.sequoiageo.com/seo-agency-fresno",
   },
@@ -22,7 +47,7 @@ export default function SeoAgencyFresnoPage() {
             "@type": "LocalBusiness",
             "name": "Sequoia GEO",
             "description":
-              "Fresno SEO and digital marketing agency helping local businesses rank on Google, get recommended in AI search, and turn search visibility into paying customers.",
+              "Fresno contractor SEO and AI search for HVAC and plumbing companies. See how homeowners find you on Google Maps and ChatGPT. Get a free AI Search Snapshot.",
             "url": "https://www.sequoiageo.com",
             "telephone": "+15595213122",
             "address": {
@@ -43,56 +68,9 @@ export default function SeoAgencyFresnoPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "What does a Fresno SEO agency actually do?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "A Fresno SEO agency helps your business show up when local customers search Google for what you offer. That covers optimizing your Google Business Profile so you appear in the Map Pack, building and correcting business citations across directories, improving your website content to match how people actually search, earning links from credible Fresno-area sources, and tracking which search traffic turns into phone calls and customers. Sequoia GEO adds revenue attribution to all of it, so you see what the work produces in customers, not just rankings on a report.",
-                },
-              },
-              {
-                "@type": "Question",
-                "name": "What makes Sequoia GEO different from other SEO companies in Fresno?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Most Fresno SEO companies report on impressions and keyword positions. Sequoia GEO was built around revenue attribution: connecting search visibility to actual customers. Aaron Husak spent 13 years building a Fresno company to 133 employees and four consecutive Inc 5000 appearances before launching this agency. That means every recommendation is filtered through a business owner's lens, not an agency's lens. We also keep a small client roster on purpose, so the work gets real attention instead of a junior account manager running a template.",
-                },
-              },
-              {
-                "@type": "Question",
-                "name": "How much does SEO cost for a Fresno business?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "SEO pricing for Fresno businesses depends on how competitive your industry is, the current state of your website, and the scope of work. A one-time audit and correction project costs less than an ongoing monthly program. Most Fresno businesses that are serious about organic growth invest in ongoing work because rankings require continuous maintenance. The right starting point is a conversation about where you stand today and what it would take to close the gap with your top competitors.",
-                },
-              },
-              {
-                "@type": "Question",
-                "name": "How long does it take to rank in Fresno search results?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Google Business Profile and citation work usually produces measurable changes within 60 to 90 days. Organic rankings for competitive terms take longer, typically 4 to 8 months depending on your industry and how much work your site needs. Because Fresno is not a top-10 metro, local search here responds faster than in Los Angeles or San Francisco, so businesses that start now build a compounding lead.",
-                },
-              },
-              {
-                "@type": "Question",
-                "name": "Does Sequoia GEO only do SEO, or full digital marketing for Fresno businesses?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Both. SEO is the core discipline, but a complete Fresno strategy usually combines local SEO, Google Ads, and a website built to convert. Sequoia GEO handles all three, plus fractional CMO leadership for businesses that want senior marketing direction without a full-time hire. The pieces are coordinated so paid and organic reinforce each other instead of competing for the same budget.",
-                },
-              },
-              {
-                "@type": "Question",
-                "name": "Where is Sequoia GEO based?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Sequoia GEO is headquartered in Sanger, California and serves Fresno and the Central Valley. Aaron Husak built and ran a Fresno-based home services company here for 13 years before starting Sequoia GEO. This is not a remote agency guessing at the market. We know Fresno's neighborhoods, seasonality, and competitive landscape from years of operating a local business in it.",
-                },
-              },
-            ],
+            "mainEntity": localQuestions.map(({q,a}) => ({
+              "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a }
+            })),
           }),
         }}
       />
@@ -103,29 +81,24 @@ export default function SeoAgencyFresnoPage() {
           <div className="mx-auto max-w-3xl text-center">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#3A9E6A]/30 bg-white px-5 py-2 text-sm font-medium text-[#1A5C3A] shadow-sm mb-6">
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
-              SEO &amp; Digital Marketing · Fresno, CA
+              Fresno, California · HVAC and plumbing
             </div>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
-              A Fresno SEO Agency Run by an{" "}
-              <span className="text-[#1A5C3A]">Operator, Not an Account Manager</span>
+              Contractor SEO in Fresno for{" "}
+              <span className="font-serif text-[#1A5C3A]">Google Maps and AI search</span>
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-gray-600">
-              Sequoia GEO is a Fresno SEO and digital marketing agency. We help local businesses
-              rank higher on Google, show up in the Map Pack, get recommended in AI search, and
-              turn that visibility into paying customers. Founded by Aaron Husak, who built a Fresno
-              company to 4x Inc 5000 and 133 employees using the same playbook we run for clients.
+              A Fresno homeowner with no cooling needs a repair today. A homeowner with a replacement quote wants a second opinion. Which one can find your shop?
             </p>
             <p className="mt-4 text-lg leading-relaxed text-gray-500">
-              Most Fresno SEO companies send you a monthly PDF of rankings and traffic. We connect
-              every optimization decision to actual outcomes: phone calls, form submissions, and
-              customers. If we cannot show how the work produces revenue, we are not doing our job.
+              Aaron Husak ran Balanced Comfort in Fresno for 13 years. He checks how your business appears in Google, ChatGPT and Gemini for the jobs your crews want. Get three priorities by email within two business days.
             </p>
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
-                href="/contact"
+                href="/ai-search-assessment" data-analytics-source="fresno_contractor_snapshot"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
-                Get a Free Fresno SEO Assessment
+                Get My Free AI Search Snapshot
                 <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
@@ -143,36 +116,21 @@ export default function SeoAgencyFresnoPage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
-              Built in Fresno. Focused on Revenue.
+              What can a homeowner verify before calling?
             </h2>
             <p className="mt-4 text-lg text-[#C8EDD2]/80">
-              Aaron Husak spent 13 years growing a Fresno business from one truck to a regional
-              operation. He brings that operator experience to every client engagement, not agency
-              theory.
+              Two Fresno web searches on December 20, 2026 surfaced different kinds of evidence. These examples show what each page makes clear. They are not AI rankings or endorsements.
             </p>
           </div>
-          <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-5 sm:grid-cols-2">
+          <div className="mx-auto mt-10 grid max-w-4xl gap-5 sm:grid-cols-2">
             {[
-              {
-                title: "4x Inc 5000 (2021 to 2024)",
-                body: "Aaron grew Balanced Comfort in Fresno to four consecutive Inc 5000 appearances. The same marketing infrastructure that drove that growth is what we build for clients.",
-              },
-              {
-                title: "Fresno market knowledge",
-                body: "We are not a remote agency guessing at your market. We know Fresno's neighborhoods, seasonality, and competitive landscape from years of running a business here.",
-              },
-              {
-                title: "Revenue tracking, not just rankings",
-                body: "Every engagement includes call tracking and conversion attribution, so you know exactly what your marketing investment produces in phone calls and customers.",
-              },
-              {
-                title: "A small client roster by design",
-                body: "We work with a limited number of Fresno businesses at a time. Your work gets senior attention, not a junior account manager running a template playbook.",
-              },
+              {title: "Who can repair my AC in Fresno today?", body: "Vessel AC & Heating describes same-day service on its Fresno repair page. Check whether a caller can reach dispatch and confirm an opening before assuming a technician is available.", url: "https://vesselairheating.com/ac-repair-fresno/", label: "See the repair page"},
+              {title: "Who can review my AC replacement quote?", body: "Roo’s invites homeowners to upload an existing quote for a second opinion. Someone comparing systems can see which document to send and what the technician will review.", url: "https://roosheatingandair.com/2nd-opinion", label: "See the quote review page"},
             ].map((item) => (
               <div key={item.title} className="rounded-2xl border border-white/10 bg-white/5 p-6">
-                <h3 className="text-base font-bold text-[#3A9E6A]">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#C8EDD2]/70">{item.body}</p>
+                <h3 className="text-xl font-bold text-[#f0cb79]">{item.title}</h3>
+                <p className="mt-3 leading-7 text-white">{item.body}</p>
+                <a href={item.url} className="mt-4 inline-block font-semibold text-[#c8edd2] underline">{item.label}</a>
               </div>
             ))}
           </div>
@@ -194,13 +152,13 @@ export default function SeoAgencyFresnoPage() {
           <div className="mx-auto mt-14 grid max-w-5xl grid-cols-1 gap-8 sm:grid-cols-2">
             {[
               {
-                title: "Local SEO &amp; Google Business Profile",
+                title: "Local SEO and Google Business Profile",
                 body: "Map Pack visibility, citation building, on-page optimization, and the local signals that decide which businesses Google shows in Fresno.",
                 href: "/local-seo-fresno",
                 cta: "Fresno local SEO",
               },
               {
-                title: "Google Ads &amp; PPC Management",
+                title: "Google Ads management",
                 body: "Paid search that captures demand now, with budget controls and conversion tracking so you are not paying for clicks that never book.",
                 href: "/google-ads-fresno",
                 cta: "Fresno Google Ads",
@@ -212,10 +170,10 @@ export default function SeoAgencyFresnoPage() {
                 cta: "Fresno web design",
               },
               {
-                title: "Fractional CMO Leadership",
-                body: "Senior marketing direction without a full-time hire. Strategy, accountability, and a coordinated plan across every channel you run.",
-                href: "/fractional-cmo",
-                cta: "Fractional CMO",
+                title: "AI search for home services",
+                body: "Compare the contractors recommended for repairs with those recommended for planned work and see which sources the answers cite.",
+                href: "/ai-search-for-home-services",
+                cta: "Explore AI search",
               },
             ].map((item) => (
               <div key={item.cta} className="flex flex-col rounded-2xl border border-gray-200 bg-[#fafaf8] p-7">
@@ -243,45 +201,12 @@ export default function SeoAgencyFresnoPage() {
       </section>
 
       {/* Why hire a Fresno SEO agency */}
-      <section className="bg-[#fafaf8] py-20">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl">
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-4xl text-center">
-              Why Fresno Businesses Hire an SEO Agency
-            </h2>
-            <div className="mt-12 space-y-8">
-              {[
-                {
-                  number: "01",
-                  heading: "Your competitors started months or years ago",
-                  body: "The Fresno businesses at the top of Google for your industry have been building that visibility for a long time. Every month you wait is another month they extend the lead. SEO is a compounding asset, and the head start matters.",
-                },
-                {
-                  number: "02",
-                  heading: "Paid ads stop the moment you stop paying",
-                  body: "Google Ads produce traffic while you spend. SEO builds rankings that keep working after the work is done. The strongest Fresno businesses use paid to capture demand now while building organic to reduce paid dependency over 12 to 24 months.",
-                },
-                {
-                  number: "03",
-                  heading: "AI search is changing how customers find you",
-                  body: "More people are asking ChatGPT, Gemini, and Google's AI Overviews who to call before they ever see a list of links. A Fresno business that is not built to be referenced in those answers is losing customers it never sees in its analytics.",
-                },
-                {
-                  number: "04",
-                  heading: "Rankings without revenue tracking are vanity",
-                  body: "Ranking first for a keyword that never produces a call is not a win. We build attribution from the start so every decision is judged against actual customer acquisition, not search position alone.",
-                },
-              ].map((item) => (
-                <div key={item.number} className="flex gap-6">
-                  <div className="flex-shrink-0 text-4xl font-black text-[#C8EDD2]">{item.number}</div>
-                  <div>
-                    <h3 className="text-base font-bold text-[#1a1a1a]">{item.heading}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-gray-600">{item.body}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
+      <section className="bg-[#fafaf8] px-6 py-12">
+        <div className="mx-auto max-w-3xl space-y-4 text-lg leading-8 text-[#0d3023]">
+          <h2 className="font-serif text-3xl font-bold">What does AI SEO look like in Fresno?</h2>
+          <p>Pick a job your team wants to book in the next two weeks. Ask the same question in a fresh chat on three dates. Record who gets named, whose page gets linked and which sources support the answer. If the wrong branch or hours appear, check the source before editing your site.</p>
+          <p>For one trade and location, <Link className="font-semibold underline" href="/pricing#foundation">AI Search Foundation costs $1,799 per month</Link>. We check 25 fixed homeowner questions on ChatGPT, Gemini and Google AI Overviews, work on two pages and publish four Google Business Profile posts each month.</p>
+          <Link className="inline-block font-semibold underline" href="/research/ai-search-booked-jobs#servicetitan">See how to check whether a call became a booked job</Link>
         </div>
       </section>
 
@@ -293,28 +218,7 @@ export default function SeoAgencyFresnoPage() {
               Fresno SEO Agency: Common Questions
             </h2>
             <div className="space-y-8">
-              {[
-                {
-                  q: "What does a Fresno SEO agency actually do?",
-                  a: "A Fresno SEO agency helps your business show up when local customers search Google for what you offer. That covers Google Business Profile optimization for Map Pack visibility, citation building, on-page content that matches search intent, links from credible Fresno-area sources, and tracking which traffic converts into customers. Sequoia GEO adds revenue attribution to all of it, so you see customers, not just rankings.",
-                },
-                {
-                  q: "What makes Sequoia GEO different from other SEO companies in Fresno?",
-                  a: "Most Fresno SEO companies report impressions and keyword positions. Sequoia GEO was built around revenue attribution. Aaron Husak spent 13 years building a Fresno company to 133 employees and four Inc 5000 appearances before launching this agency, so every recommendation comes through a business owner's lens. We also keep a small client roster on purpose, so the work gets senior attention.",
-                },
-                {
-                  q: "How much does SEO cost for a Fresno business?",
-                  a: "It depends on how competitive your industry is, the state of your website, and the scope of work. A one-time audit and correction project costs less than an ongoing monthly program. Most Fresno businesses serious about organic growth invest in ongoing work because rankings need continuous maintenance. The starting point is a conversation about where you stand and what it takes to close the gap with your top competitors.",
-                },
-                {
-                  q: "How long does it take to rank in Fresno search results?",
-                  a: "Google Business Profile and citation work usually shows measurable change within 60 to 90 days. Organic rankings for competitive terms take 4 to 8 months depending on your industry and how much work your site needs. Because Fresno is not a top-10 metro, local search here responds faster than in larger California markets.",
-                },
-                {
-                  q: "Do you only do SEO, or full digital marketing?",
-                  a: "Both. SEO is the core discipline, but a complete Fresno strategy usually combines local SEO, Google Ads, and a website built to convert, with fractional CMO leadership available for businesses that want senior direction without a full-time hire. The channels are coordinated so paid and organic reinforce each other.",
-                },
-              ].map((item) => (
+              {localQuestions.map((item) => (
                 <div key={item.q} className="border-b border-gray-200 pb-8">
                   <h3 className="text-base font-bold text-[#1a1a1a] mb-3">{item.q}</h3>
                   <p className="text-sm leading-relaxed text-gray-600">{item.a}</p>
@@ -343,7 +247,7 @@ export default function SeoAgencyFresnoPage() {
             </p>
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
-                href="/contact"
+                href="#fresno-call"
                 className="inline-flex items-center justify-center rounded-lg bg-[#3A9E6A] px-8 py-4 text-base font-semibold text-white shadow-lg transition hover:bg-[#2d7a52]"
               >
                 Book a 15-minute call with Aaron
@@ -363,7 +267,7 @@ export default function SeoAgencyFresnoPage() {
       <section className="bg-[#fafaf8] py-16">
         <div className="mx-auto max-w-3xl px-6 lg:px-8">
           <div className="text-center mb-8">
-            <h2 className="text-2xl font-extrabold text-[#1a1a1a]">Schedule Your Free Fresno SEO Call</h2>
+            <h2 id="fresno-call" className="scroll-mt-28 text-2xl font-extrabold text-[#1a1a1a]">Schedule Your Free Fresno SEO Call</h2>
             <p className="mt-2 text-gray-600">Pick a time that works for you. 15 minutes. No pitch deck.</p>
           </div>
           <BookingCalendar />

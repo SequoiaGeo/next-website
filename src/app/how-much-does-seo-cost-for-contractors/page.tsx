@@ -5,14 +5,14 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 import InlineLeadForm from "@/components/InlineLeadForm";
 
 export const metadata: Metadata = {
-  title: "How Much Does SEO Cost for Contractors?",
+  title: "How Much Does SEO Cost for Contractors? HVAC & Plumbing",
   description:
     "Compare AI Search Foundation at $1,799 a month with Core from $4,500 including Local Services Ads management. See scope, terms and when to wait.",
   alternates: {
     canonical: "https://www.sequoiageo.com/how-much-does-seo-cost-for-contractors",
   },
   openGraph: {
-    title: "How Much Does SEO Cost for Contractors?",
+    title: "How Much Does SEO Cost for Contractors? HVAC & Plumbing",
     description:
       "Compare AI Search Foundation at $1,799 a month with Core from $4,500 including Local Services Ads management. See scope, terms and when to wait.",
     url: "https://www.sequoiageo.com/how-much-does-seo-cost-for-contractors",
@@ -65,10 +65,7 @@ export default function ContractorSeoCostPage() {
             How Much Does SEO Cost for Contractors?
           </h1>
           <p className="mt-6 text-xl leading-relaxed text-gray-700">
-            AI Search Foundation costs $1,799 a month. Core starts at $4,500 a month including Local Services Ads management for one location. <Link className="underline" href="/pricing#comparison">Compare both plans and terms</Link>. Ad spend, when we run ads at all, is separate: it stays in
-            accounts you own and Google bills you directly. I publish the price because I
-            spent 13 years running a home services company, got pitched by every marketing
-            vendor in the book, and learned exactly what a hidden number signals.
+            Sequoia GEO’s AI Search Foundation costs $1,799 a month for one trade and one location. Core starts at $4,500 a month and includes Local Services Ads management for one location. The prices below are our fees, not industry averages. Ad spend is billed separately.
           </p>
           <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
             <Link
@@ -87,7 +84,26 @@ export default function ContractorSeoCostPage() {
         </div>
       </section>
 
-      {/* What the fee buys */}
+      <section id="trade-costs" className="mx-auto max-w-4xl scroll-mt-28 space-y-5 px-5 py-12 text-lg leading-8 text-[#0d3023]">
+        <h2 className="font-serif text-3xl font-bold">What will the first 90 days cost?</h2>
+        <p>These examples assume three full monthly payments. They exclude ad spend, optional projects and any early exit. Setup is included in Foundation.</p>
+        <table className="w-full table-fixed text-left text-base leading-6 [overflow-wrap:anywhere]">
+          <caption className="pb-3 text-left font-semibold">Sequoia GEO service fees in US dollars</caption>
+          <thead className="bg-[#0d3023] text-white"><tr>{["Plan","Monthly","3 months"].map(t=><th key={t} scope="col" className="p-2 sm:p-4">{t}</th>)}</tr></thead>
+          <tbody>{[["Foundation",1799],["Core",4500],["Growth",6950]].map(([plan,fee])=>
+            <tr key={plan} className="border-b border-green-900/20">
+              <th className="p-2 sm:p-4" scope="row">{plan}</th>
+              {[1,3].map(n=><td key={n} className="p-2 sm:p-4">{plan==="Core"?"From ":""}${(Number(fee)*n).toLocaleString("en-US")}</td>)}
+            </tr>)}</tbody>
+        </table>
+        <p className="text-base">The initial term is 90 days. For the early exit option, give written notice on or before day 30. Fees continue for the 30-day notice period. <Link className="font-semibold underline" href="/pricing#guarantee">Read the full terms</Link>.</p>
+        <h3 id="hvac" className="scroll-mt-28 font-serif text-2xl font-bold">How much does HVAC SEO cost for a single shop?</h3>
+        <p>Consider a shop with a full repair schedule and room for installation estimates. If your office already manages ads, Foundation can focus on replacement questions, improve two pages a month and publish four Google Business Profile posts. Ask to see replacement estimates separately from repair calls.</p>
+        <p>Core starts at $2,701 more per month. It covers 50 homeowner questions, four pages and review of up to 20 tracked calls per month, plus Local Services Ads management. Check who manages your ads now before paying a second provider for that work. <Link href="/hvac-seo#hvac-cost" className="font-semibold underline">See the HVAC example</Link>.</p>
+        <h3 id="plumbing" className="scroll-mt-28 font-serif text-2xl font-bold">What does plumbing SEO cost across several branches?</h3>
+        <p>One plumbing shop can start with the same $1,799 Foundation plan. A plumbing and HVAC company operating three locations under one brand and website can use Growth at $6,950 monthly for all three. Core and Growth include matching inquiries to booked jobs and invoices for one compatible CRM when records share an identifier. Its 100 questions, eight pages and up to 40 tracked call reviews are shared across the business each month.</p>
+        <p>Ask how the work will be divided. One branch might need emergency drain calls while another needs tankless installation estimates. <Link href="/pricing" className="font-semibold underline">Compare plan limits</Link> or <Link className="font-semibold underline" href="/plumbing-seo#plumbing-cost">see the single-shop example</Link>.</p>
+      </section>
       <section className="bg-white py-20">
         <div className="mx-auto max-w-5xl px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -141,33 +157,12 @@ export default function ContractorSeoCostPage() {
         </div>
       </section>
 
-      {/* Why lower-priced retainers stall */}
-      <section className="bg-[#fafaf8] py-20">
-        <div className="mx-auto max-w-3xl px-6 lg:px-8">
-          <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a]">
-            Why Lower-Priced Retainers Stall
-          </h2>
-          <div className="mt-6 space-y-5">
-            <p className="text-base leading-relaxed text-gray-600">
-              A retainer priced at a fraction of this buys hours at a fraction of this. The
-              work goes offshore, goes templated, or goes undone, and all three show up the
-              same way: a monthly report full of activity and a phone that rings no more
-              than it did last quarter. By the time the pattern is obvious, a year of
-              compounding is gone, and that year is the actual price of the low retainer.
-            </p>
-            <p className="text-base leading-relaxed text-gray-600">
-              The expensive part of SEO was never the tooling. It is a senior person who
-              knows your trade thinking hard about your market, every week, with enough
-              room in their client list to act on what they find. Nobody sells that at
-              commodity rates, because nobody can. What gets sold at commodity rates is the
-              appearance of it.
-            </p>
-            <p className="text-base leading-relaxed text-gray-600">
-              I also do not discount the fee. When cash is tight, we phase the ad spend
-              instead and keep the work whole, because a program that starts by shrinking
-              the work has already decided how it ends.
-            </p>
-          </div>
+      <section className="bg-[#fafaf8] px-6 py-12">
+        <div className="mx-auto max-w-3xl space-y-4 text-lg leading-8 text-[#0d3023]">
+          <h2 className="font-serif text-3xl font-bold">Can I hire an AI search expert and keep my agency?</h2>
+          <p>Yes. Start with a free Snapshot. If you want your team to do the work, the $750 Owner Review gives them a written plan. Start Foundation within 30 days and the review is credited toward month one, leaving $1,049 due for that month.</p>
+          <p>Before changing vendors, ask your current agency to show the last change it made, the local question it targeted and which inquiries became appointments. If the evidence is already there, you may only need a better report.</p>
+          <Link href="/research/ai-search-booked-jobs#servicetitan" className="font-semibold underline">See how to check booked jobs in ServiceTitan</Link>
         </div>
       </section>
 
@@ -210,7 +205,7 @@ export default function ContractorSeoCostPage() {
               },
               {
                 title: "The fee would strain cash",
-                body: "If $4,500 a month strains the business, wait. A stressed budget makes rushed calls, and a program cut off early helps nobody. Stabilize first, then buy the compounding.",
+                body: "If the monthly fee would force you to cut dispatch coverage or delay payroll, start with the free Snapshot and make the first correction in-house.",
               },
             ].map((item) => (
               <div key={item.title} className="rounded-2xl border border-gray-200 bg-[#fafaf8] p-7">

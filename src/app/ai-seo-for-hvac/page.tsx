@@ -118,7 +118,10 @@ export default function AiSeoForHvacPage() {
       </section>
 
       <section className="mx-auto max-w-4xl px-5 py-10 text-[#0D2318]">
-        <h2 className="text-3xl font-bold">How we check local HVAC recommendations</h2>
+        <h2 id="hvac-audit" className="scroll-mt-28 text-3xl font-bold">What should an HVAC SEO audit tell you?</h2>
+        <p className="mt-4 text-lg leading-8">Pick one job, such as a heat pump replacement. Ask for the exact local search, the page a homeowner lands on, the sources an AI answer cites and the route to request an estimate. Then check whether the office booked it. A search screenshot can only answer part of that question.</p>
+        <p className="my-4 leading-7">The free Snapshot checks 10 to 20 local questions and gives you three priorities by email within two business days. For a written plan your existing agency can implement, the Owner Review is $750. <Link href="/research/sample-snapshot" className="font-semibold underline">See a five-question sample</Link> or <Link href="/how-much-does-seo-cost-for-contractors#hvac" className="font-semibold underline">compare ongoing fees</Link>.</p>
+        <h3 className="mt-8 text-2xl font-bold">How we check local HVAC recommendations</h3>
         <p className="my-4">We add your city to questions like these and record which businesses and sources appear. These examples show the checks we make before drawing conclusions.</p>
         <table className="w-full table-fixed text-left text-base">
           <thead className="bg-[#0D2318] text-white"><tr><th scope="col" className="p-3">Homeowner question</th><th scope="col" className="p-3">What we verify</th></tr></thead>

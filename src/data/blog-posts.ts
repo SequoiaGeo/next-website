@@ -33,7 +33,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
   { slug: "how-much-does-a-fractional-cmo-cost-pricing-models-what-you-get", dateISO: "2026-03-04" },
   { slug: "hvac-geo-ai-era", dateISO: "2025-11-18" },
   { slug: "plumber-geo-ai-search-optimization", dateISO: "2025-10-22" },
-  { slug: "local-seo-for-plumbers", dateISO: "2025-09-15" },
+  { slug: "local-seo-for-plumbers", dateISO: "2025-09-15", modifiedDateISO: "2026-12-20" },
   { slug: "best-plumbing-seo-keywords", dateISO: "2026-04-18" },
   { slug: "which-marketing-agency-specializes-in-contractors", dateISO: "2026-04-18" },
   { slug: "fractional-cmo-vs-agency-vs-marketing-manager", dateISO: "2026-04-18", modifiedDateISO: "2026-12-14" },

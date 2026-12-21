@@ -134,7 +134,21 @@ export default function GeoForPlumbersPage() {
           </div>
         </div>
       </section>
-
+<section className="mx-auto max-w-4xl space-y-4 px-6 py-10 text-lg leading-8 text-[#0d3023]">
+  <h2 id="los-angeles" className="scroll-mt-28 font-serif text-3xl font-bold">GEO for plumbers in Los Angeles</h2>
+  <p>Would the plumber you call for a backed-up drain tonight also make your shortlist for a tankless water heater? We looked at two public web results on December 20, 2026. These examples illustrate the evidence a customer can check. They do not establish who ChatGPT recommends.</p>
+  <dl className="grid gap-4 sm:grid-cols-2">
+    <div className="rounded-xl border border-green-900/20 bg-[#f4f8f3] p-5">
+      <dt className="font-bold">Who handles an emergency drain backup tonight?</dt>
+      <dd className="mt-2"><a href="https://www.coasttocoastplumbing.com/" className="font-semibold underline">Coast to Coast Plumbing</a> lists 24-hour emergency service and drain cleaning. Can a caller verify the neighborhood, the after-hours number and who can dispatch a crew?</dd>
+    </div>
+    <div className="rounded-xl border border-green-900/20 bg-[#f4f8f3] p-5">
+      <dt className="font-bold">Who installs tankless water heaters in Los Angeles?</dt>
+      <dd className="mt-2"><a href="https://www.gr-plumbing.com/plumbing-services/water-heaters/tankless-water-heater-installation" className="font-semibold underline">GR Plumbing</a> has a dedicated Los Angeles installation page. Check whether your own page explains the estimate process and how to request a site visit.</dd>
+    </div>
+  </dl>
+  <p>Try both questions in your service area. Save the names and sources on three dates, then compare booked drain calls with installation estimates separately. <Link href="/research/ai-search-booked-jobs#servicetitan" className="font-semibold underline">See how to record the source</Link>.</p>
+</section>
       {/* Why it matters */}
       <section className="bg-[#0D2318] py-20">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
