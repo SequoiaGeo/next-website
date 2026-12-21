@@ -8,7 +8,7 @@ const url = "https://www.sequoiageo.com/restoration-seo";
 const description = "Restoration SEO and AI search for water, fire and mold services. Check who gets recommended, where the call goes and whether a crew can respond.";
 export const metadata = {
   title: "Restoration SEO and AI Search for Water and Fire Damage | Sequoia GEO",
-  description, alternates: { canonical: url }, other: { "dcterms.modified": "2026-12-20" }
+  description, alternates: { canonical: url }, other: { "dcterms.modified": "2026-12-21" }
 };
 
 const searches = [
@@ -21,7 +21,7 @@ const faqs = [
   {question:"Can I advertise a 24-hour response?",answer:"State what actually happens overnight. A staffed phone, a callback from a technician and a crew arriving on site are different commitments. Check the wording against dispatch records before publishing it."},
   {question:"Do we need separate pages for mold, fire and water damage?",answer:"Separate them when the homeowner needs different help. Explain the services you perform, what the initial visit covers and how to reach the right person. List limits and referral arrangements accurately."},
   {question:"How do you handle insurance work?",answer:"Describe the documentation your team can provide. Avoid predicting what a carrier will cover. Record insurer and third-party administrator assignments separately from homeowners who chose you directly."},
-  {question:"What does restoration SEO cost?",answer:"AI Search Foundation is $1,799 a month for one location and trade. Core starts at $4,500 a month and includes Local Services Ads management. Growth costs $6,950 monthly for one brand and website covering up to three locations and two trades. Ad spend and approved software are separate."},
+  {question:"What does restoration SEO cost?",answer:"AI Search Foundation is $1,799 a month for one location and trade. Core starts at $4,500 a month and includes Local Services Ads management. A second Core location adds $1,950 a month. We quote larger scopes in writing. Ad spend and approved software are separate."},
 ];
 
 export default function RestorationSeoPage() {
@@ -31,7 +31,7 @@ export default function RestorationSeoPage() {
     <FaqJsonLd faqs={faqs} />
     <header className="bg-[#0d3023] px-5 py-14 text-white">
       <div className="mx-auto max-w-5xl">
-        <p className="font-semibold text-[#f0cb79]">Sequoia GEO · Restoration SEO · December 20, 2026</p>
+        <p className="font-semibold text-[#f0cb79]">Sequoia GEO · Restoration SEO · December 21, 2026</p>
         <h1 className="my-5 max-w-4xl font-serif text-4xl font-bold leading-tight sm:text-6xl">Who does AI recommend for water damage tonight?</h1>
         <p className="max-w-3xl text-xl leading-8">If a homeowner calls at 11 p.m., can your crew reach that address? We check who appears in Google and AI answers, which number the homeowner sees and whether the promise matches your dispatch coverage.</p>
         <div className="mt-6 flex flex-wrap items-center gap-5">

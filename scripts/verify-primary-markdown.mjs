@@ -38,9 +38,13 @@ async function check(path) {
       assert.doesNotMatch(copy, /Fresno, CA\b/);
     }
   }
+  for(const format of [md.body,html.body]){
+    assert.doesNotMatch(format,/10 (?:to|-) 30 trucks|AI Search Growth|\$6,950|\$20,850/i,path);
+  }
   if(path==='/pricing'){
-    for(const price of ['$1,799','$4,500','$6,950','$750','$1,950']) assert(md.body.includes(price),price);
-    assert.match(md.body,/^\| Each month .+\n\| --- \| --- \| --- \| --- \|\n\| Coverage/m);
+    for (const term of ['3 to 30 trucks','You can start any monthly plan directly','30-day early exit and work guarantee','three or more locations']) assert.ok(md.body.includes(term),term);
+    for(const price of ['$1,799','$4,500','$6,450','$750','$1,950']) assert(md.body.includes(price),price);
+    assert.match(md.body,/^\| Each month .+\n\| --- \| --- \| --- \|\n\| Coverage/m);
   }
   if(path === '/agency-guides/bilingual-hvac-answering-services') {
     assert.match(md.body,/^\| Provider and source .+\n\| --- \| --- \| --- \|\n\| /m,path);

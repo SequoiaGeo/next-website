@@ -90,7 +90,7 @@ export default function ContractorSeoCostPage() {
         <table className="w-full table-fixed text-left text-base leading-6 [overflow-wrap:anywhere]">
           <caption className="pb-3 text-left font-semibold">Sequoia GEO service fees in US dollars</caption>
           <thead className="bg-[#0d3023] text-white"><tr>{["Plan","Monthly","3 months"].map(t=><th key={t} scope="col" className="p-2 sm:p-4">{t}</th>)}</tr></thead>
-          <tbody>{[["Foundation",1799],["Core",4500],["Growth",6950]].map(([plan,fee])=>
+          <tbody>{[["Foundation",1799],["Core",4500]].map(([plan,fee])=>
             <tr key={plan} className="border-b border-green-900/20">
               <th className="p-2 sm:p-4" scope="row">{plan}</th>
               {[1,3].map(n=><td key={n} className="p-2 sm:p-4">{plan==="Core"?"From ":""}${(Number(fee)*n).toLocaleString("en-US")}</td>)}
@@ -101,7 +101,7 @@ export default function ContractorSeoCostPage() {
         <p>Consider a shop with a full repair schedule and room for installation estimates. If your office already manages ads, Foundation can focus on replacement questions, improve two pages a month and publish four Google Business Profile posts. Ask to see replacement estimates separately from repair calls.</p>
         <p>Core starts at $2,701 more per month. It covers 50 homeowner questions, four pages and review of up to 20 tracked calls per month, plus Local Services Ads management. Check who manages your ads now before paying a second provider for that work. <Link href="/hvac-seo#hvac-cost" className="font-semibold underline">See the HVAC example</Link>.</p>
         <h3 id="plumbing" className="scroll-mt-28 font-serif text-2xl font-bold">What does plumbing SEO cost across several branches?</h3>
-        <p>One plumbing shop can start with the same $1,799 Foundation plan. A plumbing and HVAC company operating three locations under one brand and website can use Growth at $6,950 monthly for all three. Core and Growth include matching inquiries to booked jobs and invoices for one compatible CRM when records share an identifier. Its 100 questions, eight pages and up to 40 tracked call reviews are shared across the business each month.</p>
+        <p>For one plumbing branch, Foundation costs $1,799 per month. Core starts at $4,500 with Local Services Ads management. A second Core location adds $1,950 per month, bringing the starting cost for two locations to $6,450 per month. For three or more locations or additional trades, we quote the work in writing based on the markets and profiles involved. Core includes matching inquiries to booked jobs and invoices in one compatible CRM when records share an identifier.</p>
         <p>Ask how the work will be divided. One branch might need emergency drain calls while another needs tankless installation estimates. <Link href="/pricing" className="font-semibold underline">Compare plan limits</Link> or <Link className="font-semibold underline" href="/plumbing-seo#plumbing-cost">see the single-shop example</Link>.</p>
       </section>
       <section className="bg-white py-20">

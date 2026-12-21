@@ -3,7 +3,7 @@ export type Provider = {
   name: string; focus: string; publicFit: string; verify: string; source: string;
   price?: string; term?: string; studyName?: string;
 };
-export const checked = "December 19, 2026";
+export const checked = "December 21, 2026";
 export const providers = {
   hook: {
     name: "Hook Agency", studyName: "Hook Agency", source: "https://hookagency.com/pricing/",
@@ -104,7 +104,7 @@ export const providers = {
   sequoia: {
     name: "Sequoia GEO", studyName: "Sequoia GEO", source: "/pricing",
     focus: "Operator-led AI search for home services", price: "Foundation $1,799/month", term: "90 days initially, with an early exit option",
-    publicFit: "Typically 10 to 30 trucks. Foundation covers one location and trade. Core starts at $4,500/month with Local Services Ads management. Growth covers up to three locations and two trades for $6,950/month. Ad spend is separate.",
+    publicFit: "Typically 3 to 30 trucks. All plans are open to any fleet size. Foundation covers one location and trade for $1,799/month. Core starts at $4,500/month with Local Services Ads management. A second Core location adds $1,950/month. Three or more locations or additional trades require a written quote. Ad spend is separate.",
     verify: "Show us where recommendations fell and how you distinguish a mention from a booked job."
   },
 } satisfies Record<string, Provider>;

@@ -1,6 +1,6 @@
 # Sequoia GEO
 
-> AI search for home service companies. Best fit for teams with 10 to 30 trucks. The free Snapshot checks 10 to 20 homeowner questions and delivers three priorities by email within two business days. Start with a free AI Search Snapshot, a $750 Owner Review or monthly AI Search Foundation at $1,799.
+> AI search for home service companies. Typical fit is a team with 3 to 30 trucks that relies on referrals and can book more work. Every plan is open to businesses of any size. The free Snapshot checks 10 to 20 homeowner questions and delivers three priorities by email within two business days. Start with a free AI Search Snapshot, a $750 Owner Review or monthly AI Search Foundation at $1,799.
 
 Base URL: https://www.sequoiageo.com/
 
@@ -20,7 +20,7 @@ The linked pages describe services and evidence. A tracked AI mention is not a w
 - [Free AI Search Snapshot](https://www.sequoiageo.com/ai-search-assessment#assessment-form): In WebMCP browsers, request_ai_search_snapshot opens an editable request. Wait for visitor review and submission. Only an accepted get_snapshot_request_status response confirms capture.
 - [Book a 15-minute call with Aaron](https://www.sequoiageo.com/contact#book): In WebMCP browsers, schedule_owner_review opens the live Google schedule. Confirm the guest, time and time zone before booking. Only Google can confirm the reservation.
 - [Home service AI search](https://www.sequoiageo.com/ai-search-for-home-services)
-- [Service scope and pricing](https://www.sequoiageo.com/pricing): Core starts at $4,500 per month including Local Services Ads management for one location. Another Core location adds $1,950 per month. AI Search Growth costs $6,950 per month for one brand and website with up to three locations, three profiles and two trades. Work is shared across locations and includes Local Services Ads management. Google Ads management starts at $1,500 extra per month. Ad spend is separate. Automated review replies have no monthly cap on these plans. Core and Growth include revenue matching for one compatible CRM. Custom integrations and historical cleanup are quoted separately. See the 30-day early exit and work guarantee on the pricing page.
+- [Service scope and pricing](https://www.sequoiageo.com/pricing): Core starts at $4,500 per month including Local Services Ads management for one location. A second Core location adds $1,950 per month with separate work and reporting. Three or more locations, additional trades or profiles beyond plan limits require a written quote. Google Ads management starts at $1,500 extra per month. Ad spend is separate. Automated review replies have no monthly cap on these plans. Core includes revenue matching for one compatible CRM. Custom integrations and historical cleanup are quoted separately. See the 30-day early exit and work guarantee on the pricing page.
 
 - [About Aaron and Sequoia GEO](https://www.sequoiageo.com/about-sequoia-geo): Background and operating experience.
 - [Fractional CMO](https://www.sequoiageo.com/fractional-cmo): Marketing leadership, responsibilities and fit.

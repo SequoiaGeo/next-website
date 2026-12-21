@@ -5,7 +5,7 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 import TradeAiSearchNav from "@/components/TradeAiSearchNav";
 
 export const metadata = {
-  other: { "dcterms.modified": "2026-12-20" },
+  other: { "dcterms.modified": "2026-12-21" },
   title:"AI Search for Home Services | Sequoia GEO",
   description:"See how contractors can check who AI recommends for repairs and installations, correct public information and trace inquiries to appointments.",
   alternates:{canonical:"https://www.sequoiageo.com/ai-search-for-home-services"}
@@ -21,18 +21,17 @@ const plans = [
   ["Owner Review", "$750 once", "Written assessment and a plan your team can use"],
   ["Foundation", "$1,799/month", "One location and trade, 25 questions and two pages each month"],
   ["Core", "From $4,500/month", "One location, 50 questions and Local Services Ads management"],
-  ["Growth", "$6,950/month", "Up to three locations and two trades sharing 100 questions"],
 ];
 export default function HomeServiceSearch(){
   return <>
-    <PageUpdate path="/ai-search-for-home-services" modified="2026-12-20" />
+    <PageUpdate path="/ai-search-for-home-services" modified="2026-12-21" />
     <ServiceJsonLd serviceType="AI search visibility for HVAC, plumbing and home service companies" description="Sequoia GEO checks local recommendations in ChatGPT, Gemini and Google AI Overviews, improves service pages and business listings, and compares answers with the same questions over time." url="https://www.sequoiageo.com/ai-search-for-home-services" />
       <section className="bg-[#0D2318] px-5 py-16 text-white">
       <div className="mx-auto max-w-5xl">
-        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 20, 2026</p>
+        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 21, 2026</p>
         <h1 className="font-serif text-4xl font-bold sm:text-6xl">AI search for home service companies</h1>
         <p className="my-6 max-w-3xl text-xl">Sequoia GEO helps HVAC and plumbing companies get found in ChatGPT, Gemini and Google AI Overviews. We test local questions, check the sources each answer cites, correct service pages and business listings, then repeat the searches.</p>
-        <p className="mb-6 max-w-3xl text-lg text-[#c8edd2]">For shops running 10 to 30 trucks. Foundation covers 25 fixed homeowner questions each month for one trade and location. <Link href="/pricing#foundation" className="underline">$1,799 per month</Link>. <Link className="underline" href="/research/car-and-air">See the mixed results for an Atlanta detailing company.</Link></p>
+        <p className="mb-6 max-w-3xl text-lg text-[#c8edd2]">If you rely on referrals and have room for more jobs, see who gets recommended when a homeowner has no one to ask. Foundation covers 25 fixed homeowner questions each month for one trade and location. <Link href="/pricing#foundation" className="underline">$1,799 per month</Link>. <Link className="underline" href="/research/car-and-air">See the mixed results for an Atlanta detailing company.</Link></p>
         <Link className="inline-block rounded-lg bg-[#C8EDD2] px-6 py-4 font-bold text-[#0D2318]" href="/ai-search-assessment">Get My Free AI Search Snapshot</Link>
       </div>
     </section>
@@ -62,7 +61,7 @@ export default function HomeServiceSearch(){
           <thead className="bg-[#0d2318] text-white"><tr><th scope="col" className="w-[45%] p-3 sm:w-1/3">Plan and fee</th><th scope="col" className="p-3">What you get</th></tr></thead>
           <tbody>{plans.map(([name,fee,scope])=><tr key={name} className="border-b border-[#d1dacd] bg-white align-top"><th className="p-3" scope="row">{name}<span className="block font-normal">{fee}</span></th><td className="p-3">{scope}</td></tr>)}</tbody>
         </table>
-        <p>Core and Growth include revenue matching for one compatible CRM. Ad spend is separate. <Link className="font-bold underline" href="/pricing">Compare all deliverables, terms and exclusions</Link>.</p>
+        <p>Core includes revenue matching for one compatible CRM. A second Core location adds $1,950 per month. Three or more locations or additional trades require a written quote. Ad spend is separate. <Link className="font-bold underline" href="/pricing">Compare all deliverables, terms and exclusions</Link>.</p>
       </div>
     </section>
     <section className="mx-auto max-w-4xl px-5 py-12 text-[#0d2318]">

@@ -23,7 +23,8 @@ test("full three-payment examples match current fees and include terms", () => {
   const costs=html("how-much-does-seo-cost-for-contractors");
   const table=costs.match(/<table[\s\S]*?<\/table>/)[0];
   const rows=Array.from(table.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g),m=>copy(m[1]));
-  for(const [i,fee] of [1799,4500,6950].entries()) {
+  assert.equal(rows.length, 3);
+  for(const [i,fee] of [1799,4500].entries()) {
     for(const months of [1,3]) assert.ok(rows[i+1].includes('$'+(months*fee).toLocaleString('en-US')));
   }
   for(const id of ['hvac','plumbing','trade-costs']) assert.ok(costs.includes('id="'+id+'"'));
