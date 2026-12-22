@@ -1,3 +1,4 @@
+import { officeSummary, openingHoursSpecification } from "@/lib/office-hours";
 import type { Metadata } from "next";
 import "./globals.css";
 import Navigation from "@/components/Navigation";
@@ -86,18 +87,18 @@ const organizationSchema = {
     postalCode: "93657",
     addressCountry: "US",
   },
+  location: {
+    "@type": "Place",
+    name: "Sequoia GEO office (Pacific time)",
+    openingHoursSpecification,
+  },
   telephone: "+1-559-521-3122",
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "General inquiries",
     telephone: "+1-559-521-3122",
-    description: "We answer calls 24/7. Consultations are by appointment.",
-    hoursAvailable: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      opens: "00:00",
-      closes: "23:59",
-    },
+    description: officeSummary,
+    hoursAvailable: openingHoursSpecification,
   },
   email: "aaron@sequoiageo.com",
   areaServed: {
