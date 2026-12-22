@@ -1,3 +1,4 @@
+import { officeSummary } from "@/lib/office-hours";
 import { posts } from "@/data/blog-content";
 import { articleMarkdown } from "@/lib/article-markdown";
 import { blogPostsMeta } from "@/data/blog-posts";
@@ -13,7 +14,8 @@ export function GET(_request: Request, { params }: { params: { file: string } })
   const post = publishedSlugs.has(slug) && Object.prototype.hasOwnProperty.call(posts, slug) ? posts[slug] : undefined;
   if (!post) return new Response("Not found", { status: 404 });
   const canonical = `https://www.sequoiageo.com/blog/${slug}`;
-  const body = `# ${post.title}\n\n${post.description}\n\nAuthor: [Aaron Husak](https://www.sequoiageo.com/about-sequoia-geo), Sequoia GEO\nPublished: ${post.dateISO}\nUpdated: ${post.modifiedDateISO ?? post.dateISO}\nSource: ${canonical}\n\n${articleMarkdown(post.content, canonical)}\n`;
+  const content = `# ${post.title}\n\n${post.description}\n\nAuthor: [Aaron Husak](https://www.sequoiageo.com/about-sequoia-geo), Sequoia GEO\nPublished: ${post.dateISO}\nUpdated: ${post.modifiedDateISO ?? post.dateISO}\nSource: ${canonical}\n\n${articleMarkdown(post.content, canonical)}\n`;
+  const body = content.includes(officeSummary) ? content : content + "\n## Sequoia GEO\n\n" + officeSummary + "\n";
   return new Response(body, { headers: {
     "Content-Type": "text/markdown; charset=utf-8",
     "Link": `<${canonical}>; rel="canonical", <https://www.sequoiageo.com/llms.txt>; rel="describedby"`,

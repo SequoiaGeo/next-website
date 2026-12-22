@@ -1,3 +1,4 @@
+import { officeSummary } from "@/lib/office-hours";
 import ContactForm from "@/components/ContactForm";
 import BookingCalendar from "@/components/BookingCalendar";
 import type { Metadata } from "next";
@@ -30,7 +31,7 @@ export default function ContactPage() {
               </a>
             </div>
             <p className="mt-4 text-base font-medium text-[#0D2318]">
-              We answer calls 24/7. Consultations with Aaron are by appointment.
+              {officeSummary}
             </p>
             <p className="mt-4 text-lg text-gray-600">
               Bring one service you want to grow and a recent inquiry. Aaron will help you identify what to check first, from how the customer found you to what happened after the call.

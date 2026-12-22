@@ -1,3 +1,4 @@
+import { officeSummary } from "@/lib/office-hours";
 import { articleMarkdown } from "@/lib/article-markdown";
 import FractionalCmo from "@/app/fractional-cmo/page";
 import Services from "@/app/services/page";
@@ -87,7 +88,8 @@ export function GET(_request: Request, { params }: { params: { file: string } })
   if (!entry) return new Response("Not found", { status:404 });
   const canonical = "https://www.sequoiageo.com" + entry.path;
   const Page = pages[slug as keyof typeof pages];
-  const body = `Source: ${canonical}\n\n${articleMarkdown(Page(), canonical).replaceAll("Open the interactive content on the article", "Open the interactive page")}\n`;
+  const content = `Source: ${canonical}\n\n${articleMarkdown(Page(), canonical).replaceAll("Open the interactive content on the article", "Open the interactive page")}\n`;
+  const body = content.includes(officeSummary) ? content : content + "\n## Sequoia GEO\n\n" + officeSummary + "\n";
   return new Response(body, { headers: {
     "Vary": "Accept",
     "Content-Type": "text/markdown; charset=utf-8",

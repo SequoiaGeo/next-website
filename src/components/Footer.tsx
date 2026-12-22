@@ -1,3 +1,4 @@
+import { officeLines, appointmentNote } from "@/lib/office-hours";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -173,12 +174,13 @@ export default function Footer() {
               ))}
             </ul>
             <div className="mt-6">
-              <p className="text-xs font-semibold uppercase tracking-wider text-accent-green mb-2">
-                Phone availability
-              </p>
-              <p className="text-sm text-pale-green/70">
-                We answer calls 24/7. Consultations are by appointment.
-              </p>
+              <h3 className="text-sm font-semibold uppercase tracking-wider text-accent-green mb-2">
+                Office hours (Pacific time)
+              </h3>
+              <ul className="space-y-1 text-sm leading-6 text-pale-green/90">
+                {officeLines.map(line => <li key={line}>{line}</li>)}
+              </ul>
+              <p className="mt-2 text-sm text-pale-green/80">{appointmentNote}</p>
             </div>
           </div>
 

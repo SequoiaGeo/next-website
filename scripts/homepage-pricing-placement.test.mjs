@@ -12,10 +12,12 @@ const visibleHtml = (file) => read(file)
   .replace(/<[^>]+>/g, " ")
   .replace(/\s+/g, " ");
 
-test("homepage leads with a free Snapshot and visible paid options", () => {
+test("homepage leads with a free Snapshot and keeps paid options in the plans section", () => {
   const hero = read("src/components/Hero.tsx");
   assert.match(hero, /href="\/ai-search-assessment"[^>]*>Get My Free AI Search Snapshot/);
-  assert.match(hero, /href="\/pricing"[^>]*>\$750 Owner Review · Monthly work from \$1,799/);
+  assert.doesNotMatch(hero, /Owner Review|\$[0-9]/);
+  assert.match(hero, /href="\/contact#book"/);
+  assert.match(hero, /3 to 30 trucks/);
   assert.ok(hero.indexOf("home_hero_snapshot") < hero.indexOf("forest-hero-evidence"));
   assert.ok(read("src/app/page.tsx").includes("<SearchPlans />"));
 });
