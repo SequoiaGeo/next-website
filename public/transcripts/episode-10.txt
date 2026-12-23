@@ -1,0 +1,294 @@
+How to Pick a Marketing Agency | Behdad "Bee" Jamshidi
+Source: Published Buzzsprout automatic transcript, lightly edited for names and transcription artifacts. The recording is the source of truth.
+
+[0:05] Welcome back to a chat with chat. I'm Aaron Husak, and today our guest host, ChatGPT, seems to be taking a leave of absence, some technical difficulties with chat, so we're not going to be joined with chat today, but instead we have Behdad Jamshidi, better known as Bee, founder of CJAM Marketing Connector.
+
+[0:30] B welcome to the show today. Thanks for having me, Aaron. Yeah, absolutely. So I've got a a little bit of your background here. I just want to read through this really quickly because it'll give our listeners some perspective on kind of where you come from and how you ended up here.
+
+[0:47] So CJAM, the marketing connector, was started after realizing that most companies don't know how to evaluate the value of a marketing agency or assess their own needs. Since every business is different, not only their needs, but where they are at in the growth process, one size does not fit all.
+
+[1:07] In the past seven years, B has met with and assessed over 1,191 marketing agencies. That is a tremendous amount of marketing agencies, and vetted them down to a lean 100 preferred partners across all marketing niches. After pairing hundreds of businesses with the right partners, he's found his skill set lies in the matchmaking process.
+
+[1:32] Marketing agency matchmaking. I should be clear about that. Featured in Market Watch, Bloomberg, National Post, and the Financial Post, B's unique background in marketing, engineering, consulting, leadership, sales, and strategy has allowed him to serve as the conduit between business owners and marketing teams they need.
+
+[1:51] Fantastic. Bee, tell us about how you start to vet marketing agencies.
+
+[1:58] Yeah, how I started or how I start to vet them. You know, I I believe I read that you've got a background in engineering and then you kind of made your way into uh the role that you play today.
+
+[2:12] So yeah, I I think it'd be very interesting to hear how you went from engineering and then now into really the marketing space where you're kind of vetting marketing agencies.
+
+[2:23] Yeah. Yeah. So originally as an engineer, I mean I was an engineer for almost 10 years. I still am in the brain, but maybe not for vocation. But I used to work for a company called TELUS, and a lot of my work was on the sales engineering side.
+
+[2:34] Like I used to build out networks within Canada for like telecom systems and that type of stuff. And then I did sales engineering where a lot of my work was working with mid-sized companies, 50 to 1000 type employer range, understanding what's going on from like a C-level perspective, VP perspective, IT perspective, and then figuring out how to move that business forward on the technology front.
+
+[2:53] And so I did that for seven or eight out of the 10 years that I worked at TELUS. And I got a really good understanding of business by doing that. Like I've talked to over 500 businesses on the TELUS side, just understanding their structures and how they did stuff.
+
+[3:05] On the marketing side, it was super random. I started building websites, Google Ads, and SEO. I was just a curious human. Got paid a couple grand on the weekends to do that work, but I really disliked doing 80-hour websites on the weekend.
+
+[3:15] It was not my jam and was not fun. And I really enjoyed being an engineer. And so I started passing some work off to marketing agencies and realizing that most marketing agencies didn't really understand business and most businesses didn't really understand marketing.
+
+[3:27] So there was always that gap in the middle. And I thought, like the foolish engineer at the time, that I could solve this problem by just finding 10 marketing partners and everything gets solved. Which is the reason why I've had to talk to 1,191 different marketing agencies, which you mentioned, because I was trying to find the best agencies so that I can connect them to my customers.
+
+[3:47] And then I started realizing there was a lot of it was just puzzle piecing, right? There's no one agency that can do absolutely everything. It's a combination of different partners and in-house resources that really allows you to effectively grow your marketing, especially when you're in that mid-market space, you know, doing anywhere from three to a hundred million dollars a year.
+
+[4:05] And yeah, and so as I started meeting agencies, I started realizing, oh, if the agencies can't do everything, they're typically good at one to three things. So my vetting started to go down to is this a top 5% agency?
+
+[4:16] Like, are they doing things outside of the box? Are they thinking outside? Are they the frontier of things? And then what are the one or three things that they're really, really good at? Right. And so a lot of my vetting, the structure that I do my vetting, there's a whole four-step method to doing it, but it's structured around trying to figure out that out of is this agency in the top 5%?
+
+[4:33] And what do they really, really do well? And how do I match them with the right client?
+
+[4:37] So are you typically looking or you've found a client that needs a marketing agency, or are you looking at marketing agencies first so that you're prepared for that next client?
+
+[4:50] I go client first. So the joy for me is understanding the business, um, understanding what the client needs. At this point, I've been doing this for eight years, so I've met a lot of different industries, and most of the time, you know, nine times out of ten, I already have agencies that would fit for what they need.
+
+[5:05] So in the beginning it was really tough because every time you would get a new business coming in, you go, I gotta go find the agencies that would fit what this business needs. But now at this point, I've been doing it for so long that it's a lot easier to do.
+
+[5:15] And I would much rather focus on the customer first, what they really need, and then help them through finding the right agency.
+
+[5:21] And what industries do you have a niche that you serve? What kind of businesses do you typically work with?
+
+[5:28] All types. I know people don't like the answer to that, but that's how I built up my network. So I have people that are in the e-com space, SaaS, um, service-based. I'm working with a compound pharmacy um business right now that to find them an FCMO, a law firm to find them an FCMO.
+
+[5:42] I've placed FCMOs in accounting businesses. I've also placed agencies for accounting businesses. So it's literally all over the place. But some of my favorite niches are, you know, the serial entrepreneurs that have, you know, four or five businesses, like successful four or five businesses.
+
+[5:57] There's a lot of serial entrepreneurs who are you know drowning by having that many. But those are some of my favorite clients, like because they need so many different things. And for some of those serial entrepreneurs, I placed like 13 different agencies and people within those companies to help them grow.
+
+[6:12] And so when you were at TELUS, it sounds like that kind of shaped what you were going to do after you left because you had the experience of evaluating or working with so many different businesses. Is that kind of how you you made that jump between doing the marketing yourself and then realizing that you know, not all these marketing agencies can do everything they say they can do.
+
+[6:38] Tell us a little bit more about that. Yeah, it's interesting. I didn't actually realize. So at TELUS, what we would typically do is we talk to a business, understand the business, and then go based on that, here's the services we can provide to support you.
+
+[6:50] And we also had a partner network that we could then bring in, depending on if they needed certain IT services or certain help desk services or whatever it is, right? I didn't realize at the time that as I was building my marketing business where I was creating this partner network, that I essentially had that same kind of model.
+
+[7:06] It's like, oh, I talked to businesses, understand what they need, and then I matched them with the right marketing people. But instead of uh, you know, TELUS controlling the partner network, I was controlling my own partner network on the marketing side.
+
+[7:16] I chose who I wanted to work with. And so that's kind of like how I was building it out. And it's, you know, three and a half, four years into building this business out, I was like, oh, this is very similar to what I do on my full-time job, but now I'm just doing it for marketing.
+
+[7:29] Like it didn't click in such a weird way. You know, my brain should have picked up on the pattern, but I guess my brain picked up on the pattern and I was subconsciously building this thing out because I was like, I could do the same, I could do the same thing in the marketing space.
+
+[7:41] Now you mentioned placing fractional CFOs as well as CMOs. Oh, CMOs. Okay, I misunderstood. So your focus primarily is on the CMO side. You don't work with any other fractional roles, is that correct?
+
+[7:54] I don't work with any other fractional roles, but I'm a connector, so I've met probably over 4,000 people in the last um eight years or so. So I have actually connected people to a lot of random things. They're like, Bee, do you know someone for this?
+
+[8:05] I'm like, yep, do you know someone for this? Yep. Um, it's just not uh like if I'm introducing someone to an accounting firm, for example, I haven't vetted the accounting firm. So the way that I tell my customers, like, I know people, I haven't vetted them, but I'm happy to make an introduction for you.
+
+[8:19] That kind of thing, versus on the FCMO side and the marketing agency side, these are people that I'm betting. I'm jumping on calls, asking them questions, doing reference checks, um, making sure that they are good people to introduce to my customers.
+
+[8:30] And the fractional CMO stuff came in because about three years into my business, I started realizing even when I have a really, really good marketing agency, if there's no strategic resource inside the company to be able to bridge the gap between the marketing, it would just fail.
+
+[8:45] And so I was like, oh, I want to make sure I'm setting my customers up for the best success. And so I started inputting fractional CMOs into companies when I knew they needed strategy or someone on the inside to be the bridge.
+
+[8:56] And then usually what happens is that FCMO will end up hiring like a marketing director that's doing all the day-to-day stuff, and then the FCMO becomes like a strategic advisor, and then I support them by providing the agencies or the consultants they need based on what marketing channels they're running.
+
+[9:10] And typically for and I know it's it's kind of a broad stroke, but what size should a business be? When's the right time to consider an FCMO?
+
+[9:23] So typically once you pass the three million dollar range, but I think it's closer to like the five. Um, and this is relative because listen, if you're selling you know couches, a five million dollar couch business is very different than a five million dollar business selling hats, for example, right?
+
+[9:38] It's also very different than uh, you know, five million dollar doing accounting services. It's very different. But typically, if your marketing function is mature enough that it's running kind of like a five million dollar business, you have product market fit, you have some solid profits.
+
+[9:52] At that point, when you're trying to scale and you're like, I can't get to that next level of scale because all I'm doing right now is getting referrals in, or we've thrown a bunch of things at you know, meta and Instagram and um you know paid ads and TikTok, but we're not really seeing the compounded growth anymore.
+
+[10:07] At that point is when you have to go, okay, we got to figure out our strategy. And when I'm talking about strategy, I'm talking like really brand messaging, who your target audience is, how you're gonna really take one message and amplify it, and then how do all the channels play together?
+
+[10:21] That's when you start bringing in FCMO to help bridge all of those gaps together.
+
+[10:25] Do you think there's a a lot of owners um that misunderstand the role of a marketing agency and often put them into expecting strategy from a company that that's really not their function?
+
+[10:41] Yeah. Yeah. I have so many posts written on this on my my LinkedIn and stuff. It's uh one of the biggest mistakes businesses make. Because as you know, with that question, most marketing agencies are built for execution, right?
+
+[10:54] Especially on the growth side of things. But if you hire like a branding agency, that you're hiring them for strategy. Like that's what they're there for, that's what they're known for as an agency. Their execution piece is actually strategy.
+
+[11:04] But if you're hiring like a Facebook ads agency or paid ads agency or an SEO agency, and you're expecting them to run your strategy for your marketing, they don't know how they have their channels run, right? Uh, anytime sometimes I'm looking for like a fractional CMO for a specific company, I sometimes get agency owners being like, oh, I also do fractional work on the side.
+
+[11:22] And I'm like, yeah, but probably not that well. And I say this in the most nicest way possible because what they know is the channels they know, right? If they know how to run Google Ads or SEO or whatever, it's great.
+
+[11:34] But do they know how to run a conference strategy? Do they know how to actually build a brand strategy from ground up and do customer research, like getting down to like getting into research group, asking the right specific questions to then get the data that you need to then run with a campaign moving forward?
+
+[11:48] Probably not, right? And so when I look at it broader, I'm looking for FCMOs that have done a whole bunch of different things and know a lot of different marketing channels, so that when they're sitting with a client, they're going, Oh, there's a bunch of different strategies we can use, but these ones won't work, but these ones potentially will.
+
+[12:05] And they know how to execute on those with the right execution team underneath them. So that's kind of how I think about it.
+
+[12:11] Yeah. Yeah. So, you know, the our show is focused on business owners mostly in the home service industry. And these businesses are gonna be anywhere between the just getting started to the $5 million to the $10 million range, and and and possibly up from there.
+
+[12:31] For those businesses who maybe haven't taken the jump into bringing on an FCMO, how do you recommend that they evaluate their marketing agency? What should they be looking for, or what questions should they be asking?
+
+[12:46] Yeah. So in the home service space, um, a lot of agencies love this space, uh, as you probably already know. Why? Because the home service providers are just doing what they do well, they get some reports, they don't really know what the reports do, and then they just continue on, right?
+
+[12:59] Because they don't have the time to go hire the right marketing person, or it just becomes an area where it's just a bit of uncertainty and fear that it's like, I don't really know this area, so I'm just gonna let this agency do what they're doing, and hopefully they know what they're doing.
+
+[13:10] Three, four, or five years pass, and you're like, I haven't really gotten any real results from this, right? Like, we've done some social media posts, we've done some paid ads, I don't know how well they're being done. You know, that's typically the energy in the home service space, especially if you're like the sub-three million dollar range in that space.
+
+[13:28] When you start talking to the home service space agencies, businesses that are like in the 20, 30, 40 million dollar space, you start seeing like, oh, they're actually doing some pretty intense marketing. Like they're thinking outside the box, they're going direct to door, they're getting barcode stamp, like they're thinking outside the box of like how do we even geo-target these people that we want to connect with, you know.
+
+[13:47] At that point, you're typically hiring like either an FCMO, full-time CMO, a marketing person internally to run these campaigns, and then you're hiring execution-based agencies based on what you need them to do. So, like, you hire a really good Google Ads one, or you hire a really good SEO one, and you make sure someone in-house is watching over that stuff to make sure they're doing a really good job.
+
+[14:08] Um, and not just, you know, creating a bunch of location-based pages and going, yeah, we've done a ton of SEO, you know, without doing all the other stuff.
+
+[14:15] Very common. Yeah, and I I think that because of AI, there's some of the functions that you mentioned in terms of strategy, or I mean, we're seeing a lot of questions in the groups now about AI performing SEO for their business.
+
+[14:30] How how are you encountering that? What what's what's been that like for you and your business?
+
+[14:37] Yeah, so I mean, I've talked to some of these AI-based SEO agencies and the stuff that they're building. They're kind of in like two camps. You got the people that are doing AI and using SEO as one of the channels that they're starting to do.
+
+[14:49] So they don't really understand SEO that deeply, but they know they can build AI to do a bunch of blogs and content, etc. etc. Those SEO agencies aren't going to do very well, uh the AI ones. And then you have the other agencies that really understand SEO and they're now using AI to just bring up more output, um, but not just output for the sake of output.
+
+[15:07] Um, it's very like targeted, right? It's like how do we make these posts better? How do we structure the research better? How do we get better KPIs? How do we even do outreach better? Because a lot of the stuff is like, how do we get links back to our specific blog?
+
+[15:19] Or how do we create content because now things are looking across YouTube or Reddit, Reddit a little bit less now, but um it's like how do we amplify where we show up on the web because some of AI is relevancy, and you become more relevant the more content you have out there that speaks to the stuff that you do and the more people mention you.
+
+[15:36] So I'm kind of seeing that. A lot of the SEO, uh the AI agencies on the marketing front will charge a small amount too, but they're having a lot of problems with retention. So someone will use them for three to six months, realize it's not really getting them the results that they want, and then they kind of move on.
+
+[15:51] And so those agencies are asking, well, how do we do more retention? And so they're trying to take more services and be more stickier by having more services underneath one roof rather than just doing one specific channel for the marketing.
+
+[16:03] Those are some of the trends that I'm currently seeing right now, and I'm always watching out for the agencies that are using AI very, very well and they're subject matter experts in the area. So it's not just like you know, 80% AI up front and then 20% human revision, it's more like 10% human input initially, get AI to do the next 80% or 80% of work, and then the last 10% is human revision again, just so that it's not just stuff that gets like if you do it the first method that I was talking about, you're gonna end up with the same kind
+
+[16:33] of stuff that every other human is gonna end up with, right? It's just you're gonna end up at a medium. But if you're inputting actual human knowledge in the beginning and giving a little bit of guidance, your stuff will actually be different, and the stuff that will actually reach out.
+
+[16:46] Curious on your thoughts on that. Yeah, no, that's that's really important. You know, I think there is an opportunity for companies to leverage AI. I I don't know that going in and telling it to just automatically improve my SEO is gonna bring the results that businesses want.
+
+[17:05] The the problem becomes a perception. So if an owner thinks that they can, then does that drive down the value of those services? And and I think that's kind of where we're at right now, where owners are seeing the opportunity, thinking that it's something that they can work with, and there's gonna be a boomerang effect, whether it's three or six months, like you mentioned, where customers are gonna come back and say, Well, that was an interesting experiment, it didn't go the way I wanted it to.
+
+[17:37] Uh let's get back on track, you know. Um and so I I think we're in a very interesting time right now where I think it's worth trying and experimenting and learning from that experience, but when you've got payroll to meet, and now you've decided you're gonna bet on something that's untested uh or unproven, uh it's uh yeah, there's some real concern there.
+
+[18:06] 100%. I I my view on where, like, if we're just talking about where AI is headed with a lot of companies, I think most people using it right now um don't realize in the next two or three years the brand is gonna be super diluted.
+
+[18:17] Like people are not gonna know what you actually stand for because everyone right now is building their websites with AI, they're doing their presentations at conferences with AI. I was just speaking at a conference uh about 10 days ago, and that out of the 10 people speaking, eight of them had AI-based slides.
+
+[18:31] And I was like, I don't know what your branding is. Your slides are terrible because AI doesn't actually know UX and how the eye, like people's eyes function. You have way too much information on your slides, and nothing you're saying is gonna stand out because I don't see how you stand out.
+
+[18:43] And so what ends up happening is branding becomes even more important in this world of AI because it's what differentiates you, it's what makes you stand out, it's what makes your voice, your colors, that type of stuff. And so it's kind of interesting, like even within my own team within C Jam, I'm like, guys, you can use AI, but at the end of the day, like the output has to be designed by a designer and it has to look way better than what AI would have done because I don't want to look like everyone else.
+
+[19:07] Yeah, there's still a graphic design element. I mean, leveraging AI to build something for you is great, but I mean, it's like you've got to go in and say, remove this, remove this, you know, pull all of this out, and this is kind of the you have to understand that language uh in order for it to produce something that's gonna be valuable, which kind of gets you back to the experience you should have had in the first place before you try to do it all yourself.
+
+[19:38] 100%. It's like you need to almost become an expert first before you can use AI at the level that you need to use it at for it to be useful, and so it's kind of interesting seeing in this world um everyone using AI to get stuff done and get stuff done faster, but it's like you actually haven't gone to the reps to find out what really, really works, and you're trying to get AI to do it, and AI just gives you mediocre results.
+
+[19:59] Any expert that looks at it would be like this is mediocre. But if you're not an expert in it, it looks great because you're like, I would have never been able to do this. It's like, yeah, true, but now everyone can do it at that level too.
+
+[20:09] So you have to up-level even more today than you had to do before.
+
+[20:14] Yeah, yeah. Why do you think, and I've asked this question to a couple of people now. Why do you think we're seeing these reports come out of businesses using AI but aren't seeing an increase or an improvement in productivity?
+
+[20:30] Is it related to what we were just talking about, or is there something else behind it?
+
+[20:35] I don't actually know. Is it making people more productive? I'm not sure. Like within my own team, I can only speak from my own experience. Like AI is allowing my growth marketer to do more than they used to, but some of the stuff is not at the level that I want it at.
+
+[20:48] And so we have to consistently iterate on it. Like, for example, like some social content. Uh, I was literally just talking with my team to say, yeah, it's great that we're using my transcripts from calls and taking stuff and building ideas, but I still want myself to come in and make it better.
+
+[21:02] Like, you know, even though it's my own words, it sounds way closer to what I would actually say because it's what I said. But just in the structure of like, how do we structure scripts? How do we structure stories?
+
+[21:10] I was like, I actually need to go take a course on this. Um and I was like, can you go find a course? I'm happy to pay one, two, three thousand dollars to just learn the fundamentals so that when we're instructing AI, we're actually speaking from a place where we understand what works at the fundamental level, like the rule level, right?
+
+[21:27] Um is that gonna make sense? So I don't know if that's tied to productivity, but it's like, yeah, you're more productive by creating average content that's not really gonna move the business forward. Versus like if you had been very focused and focused on getting specific things done and redundant at a high level, that would actually maybe move the business much more forward faster.
+
+[21:45] And I think what a lot of businesses miss is that even when I was an engineer, I had a lot of downtime. But that downtime gave me space to think strategically. And I think with AI now, we think people should continuously be outputting and outputting and But we don't realize that we have to actually spend a little bit of time to think strategically.
+
+[22:04] And to think strategically, we need space because it it involves creativity.
+
+[22:09] There was something I read not long ago about boredom and what it does to your brain and how your brain is actually processing things when you're bored. Obviously, you don't realize it because all you're thinking about it is I wish I had something to do, or you know, whatever the case may be.
+
+[22:27] But you know, with all of the interaction that we have now and kind of this continuous conversation that you can have with AI, you're losing some of what you're talking about to an extent. You know? At the same time, you know, I I've started talking to chat when I'm driving.
+
+[22:50] And so I'm having conversations with chat often when I'm driving. And I'm noticing while you know, I just said that you're not getting a lot of this boredom downtime. I I find myself daydreaming quite a bit now. I I'll have a you know a discussion or I'll I'll start the conversation, and either when it's thinking of a response or looking up information that I've asked about, or even after it started talking back to me, I find that I'm not paying any attention to what it's saying.
+
+[23:21] I don't know if that's I don't know if that's good or bad necessarily. But um yeah, I I don't know if kind of where that's going. It'll be interesting to see how that plays out.
+
+[23:34] Yeah, I'm wondering what aspect of you goes either this information it's about to give me is not really actually valuable, um, or for me there's a bit of distrust in it. It's like, yeah, it's gonna talk a bunch of stuff, but I'm not I'm not sure how accurate this actually is.
+
+[23:48] Yeah, I mean it maybe that I'm finding my thought about the subject that I'm asking about is more interesting than its response. And so I'm having to having to ask it multiple times, like, hey, just repeat, you know, repeat what you just said to me.
+
+[24:06] Yeah. Um and and trying to dial in it, or it's just that I'm not giving my the downtime to be focused. I I'm not sure.
+
+[24:15] Maybe you have just too much input. To be honest, there was a time for me in in kind of like my twenties where I was listening to every new podcast, I was trying to get all the information I could, I was reading every single book I could, and then I got to a point where I went, oh, interesting.
+
+[24:28] Like, I don't actually want all this information anymore. Like, I went from like part of it was like self-improvement. I went from being like self-improvement to self-discovery. And as soon as I started discovering who I was and the core of who I am, I was like, I didn't need the self-improvement stuff anymore.
+
+[24:43] It was more like I'd be able to figure things out as I need to figure them out. I don't listen to podcasts anymore. I read books that I enjoy reading, and they're typically around human understanding the human psyche and all that different kind of stuff because I think it's so interesting.
+
+[24:54] I think with AI, a lot of people are very uncertain in this world. Like they feel very uncertain and they're afraid of uncertainty. And so what AI allows you to do is to go, I don't know how to solve this problem.
+
+[25:05] I feel uncertain. There's a fear behind it. I'm just gonna ask AI, and AI's like, here's a five-point system of how to do the thing, and you're like, ah, okay, that's solved. And then that becomes a habit to get rid of uncertainty.
+
+[25:17] But the thing is, the answers it's giving you is actually not that good, and it probably can even take you down further of uncertainty because if you think of how we used to solve problems, let's say I had a problem with like a consultant or a lawyer thing.
+
+[25:30] I'd go talk to a lawyer, I'd go talk to other business owners, I'd go talk to the people in my network, I'd be building relationships, and through these relationships, I'm actually talking to an expert, right? And then I'm learning about the problem and I'm going, oh, cool, I actually fundamentally learned this.
+
+[25:43] It took me a month to learn it, but I'm never gonna forget this because I actually understand it from the ground up. Versus if I just ask AI now, one, I didn't build any relationships with any humans, right?
+
+[25:53] Uh, who are probably gonna be the ones that are gonna solve my problem if anything ever gets really hard. And two, like that process of like the critical thinking and the down space and letting the ideas melt, like that's being lost.
+
+[26:03] And that's actually one of the most fundamental ways that like we are creative, like we're creative in that way. Without that downtime, we're not making those connections. The default mode network in our brain isn't turning on, and so we're just gonna end up being coming these people that don't really know how to answer our own questions anymore or how to problem solve anymore, and people are already feeling that, right?
+
+[26:22] You hear it from people. I think it makes the type of training that you are seeking that you mentioned earlier, you know, out and paying for real knowledge that much more valuable, you know. Yeah, I I think it's only gonna do as well as what you're putting into it, and AI is has come very far in a very short period of time.
+
+[26:45] I mean six months ago to today is is complete night and day with its capabilities. And you know, the expectation is it's only gonna go and get better and and get better in in the future. And so what that looks like, it's hard to say, but for now, where we're at today, you know, having that expertise and and that knowledge is incredibly valuable.
+
+[27:10] It will be interesting to see if AI continues to make that expertise even more valuable in the future. And so, yeah, uh have to uh see how all of that unfolds, of course.
+
+[27:23] Yeah. Now let's get back to your agency. I'm curious, one, how how does a business typically find you or find out about you?
+
+[27:34] Yeah. Um, I built a brand uh over the last eight years. So I've talked to on hundreds of podcasts, I've gone to stages to speak, I've been to a lot of masterminds and a lot of business events, and I also run my own networking dinners.
+
+[27:46] So um I have an email newsletter, social media post five times a week for the last three years. So for me, it's just been the marketing function of just being out there, meeting people, and then staying top of mind.
+
+[27:58] And obviously, my customers who work with me will refer me business. And so a lot of my business has been built through that. Um, and I make pretty good money doing what I do, and I'm not the type of person that um cares to scale very much.
+
+[28:11] Like I just want to do good work for good people and have a good lifestyle business and enjoy the rest of life as well. Um, this business is very scalable, but it's not something that I really care about.
+
+[28:20] Uh scaling, I just want to do good work and do a good job. Um, and so people I think sense that energy typically. Like when they're talking and working with me, like I put a lot of effort into what I do and I want to make sure my customers are happy.
+
+[28:32] Okay. And so when a business first reach out reaches out to you, what does the process typically look like? Is it an assessment of their business, trying to understand kind of what their needs are? Tell me, walk us through that.
+
+[28:45] Yeah, so so back in the tell us days, we used to do deep dives in businesses. We spent about two hours going into businesses, reflecting, creating gap analysis, and then going back to them and presenting that work back to them.
+
+[28:56] Um, I essentially use that same model, but I'm just doing it for slightly smaller businesses. And so I'll jump on a call with a business owner, no charge to it, obviously. Um, and I'll spend about half an hour to an hour, sometimes a little bit more, to really understand the business, like where you're at, what you're trying to do, what internal resources do you have?
+
+[29:12] What have you like tried and failed in marketing and why did it fail? And and I'm always just trying to assess like what kind of founder am I dealing with, what kind of culture am I dealing with within the business?
+
+[29:22] Do they have the right expectations for what they're trying to do next? And if not, like if it is it even attainable what they want. Um, and if not, then I have to set the expectations right on the front end and then go based on your business and what you're trying to do, here's how I tell you to approach it.
+
+[29:35] And sometimes I might even tell a business like this is an internal role, like it's not something I can help with. Like, I highly recommend hiring this type of person. And I have recruiters that I know that will help them hire internal roles.
+
+[29:47] Um, if it's something I can help with, I go, based on what you told me, here's the couple agencies that I think you need to hire, and I can make recommendations three to five for each if you end up hiring me to do that work.
+
+[29:57] Um, and then if they're on the same page, that's when they hire me. It's a really small front-end fee to use me, and then I get paid referral fees by the agencies when the business closes, which is why I can charge so small on the front end.
+
+[30:09] Um, the agencies typically have like a sales percentage that they would give a salesperson, anyways. Uh, and so I built my model around taking advantage of that.
+
+[30:17] Okay. And so you're gonna you you have someone that comes in, introduces themselves to you, you do an evaluation of the business, and then from there you may end up saying, Hey, this isn't the right fit for for us, you know, here's some other options for you, or placing either a marketing agency, or if they're ready, um, are you typically recommending an agency first or a fractional CMO?
+
+[30:43] Or it just depends. It really depends. So if I if a business comes into me and it's like um they're missing the strategy, like I'm like, cool, like what channels are we running when they don't really know, or the channels they're running, it doesn't make a ton of sense to me.
+
+[30:56] Like there's no real solid like strategy, KPIs, measurement moving forward. I go, typically I'll start with a strip the strategic FCMO first. Um, if it's a company that comes to me, it's like they already have a CMO in place, they already have a strategy in place.
+
+[31:09] They're just like, I just need a better SEO partner and a paid ads partner. Cool. Or I need a social media partner, whatever it is, then I go, okay, great, I can work on that and I'll get you the agency for that specific thing.
+
+[31:19] Um, that's typically how my engagements will go. I'm doing the assessment on the front end to figure out what they truly need.
+
+[31:25] Now, for that $2 million business owner, what should they be looking at? What should they do, say, over the next 30 days, based on your experience? What's something that they could take away from this podcast and say, okay, I'm gonna go apply this or take a look at this in my business?
+
+[31:44] What would you recommend to them? I mean, most businesses don't really even know their own goals, you know, like they don't really know what they're trying to achieve and why they're trying to achieve it. Um, so sometimes I talk to a business and they'll say, Yeah, we want to get to 30 million, cool, how come?
+
+[31:57] Like just crickets, like there's nothing, nothing there. Um, so if you don't really know where you're headed and what you're trying to accomplish, like it's really hard to figure out what marketing makes the most sense for you. If you do know that, then you start looking at, okay, who are we as a business and what channels do we actually want to run?
+
+[32:13] Like, where are is our ICP and where is my interest in this channel that I want to run? Because sometimes people are like, well, YouTube's the channel to run. I'm like, great, do you like to make videos? No, I hate being in front of camera.
+
+[32:24] I'm like, that's probably not gonna be the channel that you're gonna grow your service-based business under. That's just not gonna work, right? But do you like written content? Cool. Maybe we start building out a book funnel, or we start doing blogs, or we start doing SEO, or we start just doing content on social on LinkedIn and Facebook, and are you is your audience there?
+
+[32:39] Uh, maybe they're on Reddit or Substack, whatever it is. You know what I'm saying? Um, you want to first tie the goals of the business and then the personality of the business together with what marketing channels will work, and then you move forward from there.
+
+[32:50] If you don't have the ability to do that, that's where you start hiring a fractional CMO to ask you those questions and really figure out what channels would make sense. Um, and then once you start building a strategy, measure the KPIs against it, but also don't jump ship early, right?
+
+[33:04] Like a lot of businesses will run a strategy for three to six months ago, doesn't work, cool bye. Um, but I know businesses that spent two to two and a half years trying to figure out email marketing, once they figured it out, they're like an eight-figure business just through email marketing, right?
+
+[33:21] Low eight-figure, obviously, but just showing you that it does take a lot of time to get offer in place, testing in place, you're getting more and more information. As you make little iterations on all of it, at some point the flywheel will hit and you'll be doing way better than you ever have in those channels.
+
+[33:36] And just being aware also that channels do change. So try to run two or three at a time so that in case you get hit on one, your business doesn't get annihilated and you're going, how do we start from scratch again?
+
+[33:47] That's great advice. Yeah, thank you, Bee. How would someone get in touch with you if they'd like to learn more about your services?
+
+[33:54] Uh, best two ways is one is on my website, so www.cjammarketing.com. Um, you can fill out the form there and connect with me. There's a whole bunch of resources there at the bottom that are free as well on how to find the right marketing agencies.
+
+[34:08] Or just find me on on LinkedIn, Behdad Jamshidi. Um, you find me there and shoot me a message, and I'm always happy to respond.
+
+[34:16] Awesome. Well, I appreciate you being on the show today. Uh great conversation about AI and and marketing and you know when the right time is to bring on a uh fractional CMO. And I really appreciate you joining us.
+
+[34:29] Great. Thanks for having me, Aaron.
