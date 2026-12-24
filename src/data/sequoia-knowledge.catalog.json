@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogVersion": "2026-12-16.1",
+  "catalogVersion": "2026-12-24.1",
   "status": "approved_for_public_use",
   "approvedOn": "2026-08-30",
   "reviewValidUntil": "2027-01-03",
-  "lastSourceReview": "December 16, 2026. Updated pricing, links and service scope. Earlier case study dates and permission status unchanged.",
+  "lastSourceReview": "December 24, 2026. Updated client evidence. Pricing review dated December 16, 2026.",
   "owner": "Sequoia GEO",
   "externalModelSpendLimitUsd": 0,
   "publicBoundary": "This interface reports approved public facts only. It does not claim to improve or control rankings, citations, or recommendations in ChatGPT, Gemini, or any other answer system.",
@@ -125,10 +125,10 @@
       "path": "/case-studies/kabam-plumbing",
       "sourceFile": "src/app/case-studies/kabam-plumbing/page.tsx",
       "sourceAnchors": [
-        "5.0",
+        "An estimated 15 to 20 calls per week",
         "116 Google Business Profile call-button clicks",
         "does not establish completed calls, unique callers",
-        "Review count and rating verified on the live Google Business Profile July 8, 2026.",
+        "37 clicks, then 36",
         "with their permission"
       ]
     },
@@ -141,7 +141,10 @@
         "June 5 to July 4",
         "September 14 to October 13",
         "Both periods follow launch.",
-        "Clicks are not unique customers"
+        "Clicks are not unique customers",
+        "About 24,500",
+        "129",
+        "89"
       ]
     },
     "website_pricing": {
@@ -151,6 +154,20 @@
       "sourceAnchors": [
         "Website setup starts at $2,500",
         "Custom website projects start at $7,500"
+      ]
+    },
+    "inquiry_cost": {
+      "label": "Cost per inquiry for a window and insulation contractor",
+      "path": "/case-studies/window-insulation-company",
+      "sourceFile": "src/app/case-studies/window-insulation-company/page.tsx",
+      "sourceAnchors": [
+        "$125.38",
+        "$76.04",
+        "$30,341.75",
+        "$7,452.06",
+        "242",
+        "98",
+        "excluding management fees"
       ]
     }
   },
@@ -429,10 +446,10 @@
       "id": "kabam_plumbing",
       "name": "KABAM Plumbing",
       "evidence": [
-        "The public case study reports a 5.0 Google rating across 154 reviews, verified on the live profile July 8, 2026.",
+        "In May 2026, the owner estimated 15 to 20 weekly calls across the shop, up from 10 to 12.",
         "The Business Profile performance panel reported 116 call-button clicks over the six months through May 2026.",
         "The page states that those clicks do not establish completed calls, unique callers, qualified leads, or jobs booked.",
-        "The public case study reports Search Console impressions moving from 16.9K to 18.8K in under a month, based on pulls dated May 31 and June 25, 2026."
+        "Google Search Console recorded 37 web clicks in the 28 days ending November 24 and 36 in the 28 days ending December 22, 2026."
       ],
       "approval": "The public case study states that client numbers are published with permission.",
       "sourceIds": [
@@ -443,14 +460,25 @@
       "id": "firemans_chimney_sweep",
       "name": "A Fireman's Chimney Sweep",
       "evidence": [
-        "Search Console recorded 26 organic web-search clicks from June 5 to July 4, 2026, and 121 from September 14 to October 13, 2026, a rounded 365 percent increase.",
-        "Both windows follow the June 5 website launch. This is not old-site versus new-site traffic, and seasonal demand may contribute.",
-        "The source reports 8,174 and 25,915 impressions, while identifying a one-day spike that makes the impression increase a poor standalone measure.",
-        "These are dated organic website clicks, not unique customers, qualified leads or booked jobs. Google Business Profile growth is not claimed. Verified October 16, 2026."
+        "Search Console recorded 129 and 89 organic clicks in successive 28-day periods ending November 24 and December 22, 2026, while impressions rose from about 7,480 to about 24,500.",
+        "An earlier post-launch comparison showed 26 to 121 clicks in two 30-day periods, June 5 to July 4 and September 14 to October 13, 2026. Seasonal demand can affect both comparisons.",
+        "Clicks are not unique customers, qualified leads or booked jobs."
       ],
       "approval": "Named publication approval is recorded in the retained client records. The public case-study page provides dated search evidence and limitations; it does not display the permission record.",
       "sourceIds": [
         "chimney_case"
+      ]
+    },
+    {
+      "id": "inquiry_cost",
+      "name": "Window and insulation contractor",
+      "evidence": [
+        "From February to March 2026, Google and Meta ad spend fell from $30,341.75 to $7,452.06. Verified inquiries fell from 242 to 98. Cost per inquiry fell 39% from $125.38 to $76.04.",
+        "This measures media spend per inquiry, excluding management fees. It does not measure cost per booked job."
+      ],
+      "approval": "Published anonymously.",
+      "sourceIds": [
+        "inquiry_cost"
       ]
     }
   ],

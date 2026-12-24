@@ -9,7 +9,7 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-21" },
+  other: { "dcterms.modified": "2026-12-24" },
   title: "HVAC SEO Services for Repair and Installation | Sequoia GEO",
   description:
     "HVAC SEO from an operator who ran a home services company for 13 years and grew it to 133 employees. Rankings tied to qualified calls and jobs booked.",
@@ -59,7 +59,7 @@ const faqs = [
 export default function HvacSeoPage() {
   return (
     <>
-      <PageUpdate path="/hvac-seo" modified="2026-12-21" />
+      <PageUpdate path="/hvac-seo" modified="2026-12-24" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -81,7 +81,7 @@ export default function HvacSeoPage() {
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               HVAC Marketing
             </div>
-            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 21, 2026</p>
+            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 24, 2026</p>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               HVAC SEO Built by Someone Who{" "}
               <span className="text-[#1A5C3A]">Ran an HVAC Company</span>
@@ -106,11 +106,9 @@ export default function HvacSeoPage() {
       </section>
       <section aria-labelledby="hvac-client-result" className="bg-[#eef5ef] py-10 sm:py-12">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-wide text-[#1A5C3A]">Verified HVAC client result</p>
-          <h2 id="hvac-client-result" className="mt-3 text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Amazing Air Solutions saw 50% more organic search clicks</h2>
-          <p className="mt-4 text-lg leading-relaxed text-gray-700">Google Search Console recorded 40 clicks in the first period and 60 in the second for Amazing Air Solutions.</p>
-          <p className="mt-3 leading-relaxed text-gray-700">Our work included repairing mobile navigation, correcting the booking integration, and restoring paths to relevant service pages.</p>
-          <p className="mt-3 text-sm leading-relaxed text-gray-600">April 10 to May 9 compared with September 14 to October 13, 2026. These are website clicks from Google Search, not inquiries or booked jobs. Impressions declined over the same periods; seasonality and other factors can affect results.</p>
+          <p className="text-sm font-semibold uppercase tracking-wide text-[#1A5C3A]">San Antonio HVAC · December 2026</p>
+          <h2 id="hvac-client-result" className="mt-3 text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Can the homeowner see the visit fee before calling?</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-700">At Amazing Air Solutions, a no-heat visit and a replacement estimate follow different paths. We built and tested four mobile options so customers can check the applicable fee, call or request service.</p>
           <Link href="/case-studies/amazing-air-solutions" className="mt-5 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4 hover:text-[#0D2318]">See Amazing Air&rsquo;s work and results</Link>
         </div>
       </section>

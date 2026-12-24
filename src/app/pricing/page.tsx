@@ -8,7 +8,7 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 
 
 export const metadata = {
-  other: { "dcterms.modified": "2026-12-21" },
+  other: { "dcterms.modified": "2026-12-24" },
   title: "AI Search Pricing for Home Services | Sequoia GEO",
   description: "Compare AI Search Foundation at $1,799 a month with Core from $4,500. See monthly work, second location costs, notice terms and the work guarantee.",
   alternates: {canonical:"https://www.sequoiageo.com/pricing"},
@@ -49,12 +49,12 @@ const catalog = {
 export default function PricingPage(){
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(catalog)}}/>
-    <PageUpdate path="/pricing" modified="2026-12-21" />
+    <PageUpdate path="/pricing" modified="2026-12-24" />
       <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:"Pricing",url:"https://www.sequoiageo.com/pricing"}]} />
     <FaqJsonLd faqs={[ownership, ...faqs]}/>
     <section className="bg-[#0D2318] px-5 py-16 text-white">
       <div className="mx-auto max-w-6xl">
-        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 21, 2026</p>
+        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 24, 2026</p>
         <h1 className="max-w-4xl font-serif text-4xl font-bold sm:text-6xl">AI search pricing for home service companies</h1>
         <p className="mt-5 max-w-3xl text-lg">For HVAC, plumbing and other home service companies. Existing clients keep their signed terms.</p>
         <p className="my-6 max-w-3xl text-xl">Start free with a Snapshot. Get a written plan for $750 once, or have us put it to work from $1,799 a month.</p>
@@ -62,10 +62,24 @@ export default function PricingPage(){
         <Link className="inline-block rounded-lg bg-[#C8EDD2] px-5 py-4 font-bold text-[#0D2318]" href="/ai-search-assessment">Get My Free AI Search Snapshot</Link>
         <Link className="inline-block p-4 font-semibold underline" href="#comparison">Compare deliverables</Link>
         <Link className="inline-block p-4 font-semibold underline" href="#account-ownership">What do I keep if I leave?</Link>
-        <p className="mt-5 text-[#c8edd2]"><Link className="underline" href="/research/sample-snapshot">Preview the free Snapshot</Link> · <Link className="underline" href="/research/car-and-air">Compare two 14-day samples for Car and Air</Link></p>
+        <p className="mt-5 text-[#c8edd2]"><Link className="underline" href="/research/sample-snapshot">Preview the free Snapshot</Link> · <Link className="underline" href="/research/car-and-air">See a client visibility study</Link></p>
       </div>
     </section>
     <SearchPlans detail/>
+    <aside className="mx-auto max-w-5xl px-5 pb-10 text-[#0d2318]">
+      <h2 className="font-serif text-2xl font-bold">See the work behind the monthly reports</h2>
+      <div className="mt-5 grid gap-5 sm:grid-cols-2">
+        <Link className="rounded-xl border border-[#bdd0c4] p-5" href="/research/car-and-air">
+          <strong className="block underline">AI visibility checks</strong>
+          <p className="mt-2">In December 2026, ChatGPT named one shop in 13 of 14 luxury detailing answers and zero of 14 ceramic coating answers. See the questions behind the difference.</p>
+        </Link>
+        <Link className="rounded-xl border border-[#bdd0c4] p-5" href="/case-studies/window-insulation-company">
+          <strong className="block underline">Paid campaign review</strong>
+          <p className="mt-2">One contractor’s cost per verified inquiry fell 39% from February to March 2026. See the budget and volume trade-off.</p>
+        </Link>
+      </div>
+      <p className="mt-3">These are examples of work across engagements. The comparison above defines what each plan includes.</p>
+    </aside>
     <section id="account-ownership" aria-labelledby="ownership-question" className="scroll-mt-28 bg-[#f8f5ed] px-5 py-10 text-[#0D2318]">
       <div className="mx-auto max-w-5xl border-l-4 border-[#ba8838] pl-5 sm:pl-8">
         <h2 id="ownership-question" className="font-serif text-2xl font-bold sm:text-3xl">{ownership.question}</h2>
@@ -90,7 +104,7 @@ export default function PricingPage(){
         <article className="rounded-2xl bg-[#edf4ed] p-6">
           <h3 className="text-xl font-bold">Google Ads with Core</h3>
           <p className="my-3 text-3xl font-bold">From $1,500/month</p>
-          <p>For one location, trade and account, we manage search campaigns, landing page alignment, call and conversion tracking, optimization and reporting.</p>
+          <p>Add this to Core ($4,500/month) for a combined fee starting at $6,000/month before ad spend. For one location, trade and account, we manage search campaigns, landing page alignment, call and conversion tracking, optimization and reporting.</p>
           <p className="mt-3">We confirm the budget and campaign scope in writing. You pay ad spend directly to Google.</p>
         </article>
       </div>

@@ -12,8 +12,9 @@ function report(p:Props){
  return r;
 }
 function studyModified(slug:string) {
+ if (slug === "car-and-air") return "2026-12-24";
  if (slug === "hvac-plumbing-ai-agencies") return "2026-12-21";
- return ["car-and-air","ai-platform-overlap"].includes(slug) ? "2026-12-20" : "2026-12-18";
+ return slug==="ai-platform-overlap" ? "2026-12-20" : "2026-12-18";
 }
 export function generateMetadata(p:Props){
  const r=report(p);
@@ -32,7 +33,7 @@ export default function Study(p:Props){
  <Link className="text-sm font-bold uppercase tracking-widest text-[#f0cb79]" href="/research">Sequoia GEO / Field notes</Link>
  <h1 className="mt-6 font-serif text-4xl font-bold leading-tight sm:text-6xl">{r.title}</h1>
  <p className="mt-6 max-w-3xl text-xl leading-relaxed text-[#e0f2e8]">{r.summary}</p>
- <p className="mt-6">Sequoia GEO research team · {r.slug==="ai-platform-overlap"?<time dateTime="2026-12-20">December 20, 2026</time>:<time dateTime="2026-12-18">December 18, 2026</time>}{r.slug==="car-and-air" && " · Updated December 20, 2026"}{r.slug==="hvac-plumbing-ai-agencies" && " · Updated December 21, 2026"}</p>
+ <p className="mt-6">Sequoia GEO research team · {r.slug==="ai-platform-overlap"?<time dateTime="2026-12-20">December 20, 2026</time>:<time dateTime="2026-12-18">December 18, 2026</time>}{r.slug==="car-and-air" && " · Updated December 24, 2026"}{r.slug==="hvac-plumbing-ai-agencies" && " · Updated December 21, 2026"}</p>
  </div></header>
  <div className="mx-auto max-w-5xl px-5 py-12">
  <div className="mx-auto max-w-3xl"><h2 className="font-serif text-3xl font-bold">{r.section}</h2><p className="mt-4 text-lg leading-8">{r.intro}</p></div>
@@ -44,6 +45,18 @@ export default function Study(p:Props){
  <div className="mx-auto max-w-3xl"><h2 className="font-serif text-3xl font-bold">{r.follow}</h2>
  {r.body.map(t=><p className="mt-5 text-lg leading-8" key={t}>{t}</p>)}
  {r.slug==="car-and-air" && <>
+   <section className="my-10 rounded-xl bg-[#e2efdd] p-5 sm:p-7">
+    <h2 className="font-serif text-2xl font-bold">Weekly check through December 23, 2026</h2>
+    <p className="my-3 leading-7">This smaller set tracks 16 unbranded Atlanta and Marietta questions about paint protection film, ceramic coating, detailing and paint correction. Compare the two weeks below with each other. The original study above used 28 questions.</p>
+    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Weekly results">
+     <table className="w-full text-left text-base"><caption className="pb-3 text-left font-semibold">Answers naming Car and Air out of answers observed</caption>
+       <thead><tr>{["Platform","Dec 10 to 16","Dec 17 to 23"].map(t=><th key={t} scope="col" className="p-2">{t}</th>)}</tr></thead>
+       <tbody>{[["ChatGPT","17/112","10/112"],["Gemini","53/112","57/112"],["Google AI Overviews","43/110","33/109"]].map(([platform,prior,current])=><tr className="border-t border-[#94ad9c]" key={platform}><th scope="row" className="p-2">{platform}</th><td className="p-2">{prior}</td><td className="p-2">{current}</td></tr>)}</tbody>
+     </table>
+    </div>
+    <p className="mt-4 leading-7">On December 23, all three platforms left the shop out of a Tesla paint protection film search. We’d check which installer pages they cited and whether the shop’s own page shows a local Tesla installation. A higher overall Gemini count can hide a gap for a specific job.</p>
+    <p className="mt-3 text-base">PEEC, checked December 24. We excluded branded questions, repair questions and six newer prompts. Missing observations are excluded from the denominators.</p>
+   </section>
    <h2 className="mt-10 font-serif text-3xl font-bold">One question, two different trends</h2>
    <p className="mt-4 text-lg leading-8">“Who installs paint protection film in Marietta, Georgia?” ChatGPT named Car and Air in 9 of 14 answers in November and 4 of 14 in December. Gemini moved from 3 of 14 to 9 of 14. For the shop, the next step is to compare which installation pages each assistant cited.</p>
    <h3 className="mt-6 text-xl font-bold">What we changed during the second measurement</h3>

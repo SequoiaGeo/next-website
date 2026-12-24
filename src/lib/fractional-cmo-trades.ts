@@ -37,9 +37,9 @@ export type ClientProofPoint = {
 export const clientProof: Record<"afcs" | "kabam" | "amazingAir", ClientProofPoint> = {
     afcs: {
         client: "A Fireman's Chimney Sweep (AFCS)",
-        headline: "365% more organic Google clicks",
-        detail: "Google Search Console recorded 26 organic clicks in the baseline 30-day window and 121 in a later complete 30-day window for this chimney and roofline service company.",
-        source: "Google Search Console, comparable 30-day windows",
+        headline: "Why a rise in search appearances deserved a closer look",
+        detail: "Google impressions more than tripled, but clicks fell from 129 to 89. The next check is which searches came from local homeowners looking for service.",
+        source: "Google Search Console, consecutive 28-day periods ending December 22, 2026",
         href: "/case-studies/firemans-chimney-sweep",
     },
     kabam: {
@@ -51,10 +51,10 @@ export const clientProof: Record<"afcs" | "kabam" | "amazingAir", ClientProofPoi
     },
     amazingAir: {
         client: "Amazing Air Solutions",
-        headline: "50% more organic Google clicks",
-        detail: "Sequoia rebuilt the website, fixed mobile navigation and the booking integration, and redirected old URLs. Google Search Console recorded 40 organic clicks April 10 to May 9 and 60 September 14 to October 13, 2026.",
-        source: "Google Search Console, comparable 30-day windows",
-        href: "/#client-case-studies",
+        headline: "Four ways to request HVAC service from a phone",
+        detail: "Visitors can check the fee for a diagnostic visit or choose a free replacement estimate before calling.",
+        source: "Mobile website checks, December 21, 2026",
+        href: "/case-studies/amazing-air-solutions",
     },
 };
 
