@@ -2,6 +2,14 @@ import Link from "next/link";
 
 const testimonials = [
   {
+    name: "Shane J.K",
+    company: "",
+    quote: "Aaron is so knowledgeable about AI SEO.",
+    source: "Google review, October 2026",
+    href: "https://www.google.com/maps?cid=5823435747371480489",
+    link: "Read our Google reviews",
+  },
+  {
     name: "Michael Bissett",
     company: "KABAM Plumbing Services",
     quote: "It’s been a really great experience working with Aaron because he has been in the trades.",
@@ -23,8 +31,8 @@ export default function HomepageTestimonials() {
   return (
     <section aria-labelledby="homepage-testimonials-heading" className="border-b border-[#173629]/15 bg-[#f7f3e9] py-10 sm:py-12">
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
-        <h2 id="homepage-testimonials-heading" className="font-serif text-3xl font-bold text-[#0D2318] sm:text-4xl">Hear from the owners we work with.</h2>
-        <div className="mt-7 grid gap-5 md:grid-cols-2">
+        <h2 id="homepage-testimonials-heading" className="font-serif text-3xl font-bold text-[#0D2318] sm:text-4xl">What clients say about the work.</h2>
+        <div className="mt-7 grid gap-5 lg:grid-cols-3">
           {testimonials.map((testimonial) => (
             <figure key={testimonial.name} className="flex h-full flex-col rounded-lg border border-[#173629]/15 bg-[#fffdf7] p-6">
               <blockquote className="flex-1 text-lg leading-relaxed text-[#173629]">
@@ -32,7 +40,7 @@ export default function HomepageTestimonials() {
               </blockquote>
               <figcaption className="mt-5 border-t border-[#173629]/15 pt-4">
                 <p className="font-bold text-[#0D2318]">{testimonial.name}</p>
-                <p className="mt-1 text-sm text-[#46574c]">{testimonial.company}</p>
+                {testimonial.company && <p className="mt-1 text-sm text-[#46574c]">{testimonial.company}</p>}
                 <p className="mt-2 text-sm text-[#46574c]">{testimonial.source}</p>
 
               </figcaption>

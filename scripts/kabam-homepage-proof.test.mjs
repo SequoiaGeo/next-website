@@ -18,6 +18,7 @@ test('homepage preserves the founder hero and limits KABAM outcome claims', () =
   assert.match(page, /<Hero \/>/);
   const card = studies.split('name: "KABAM Plumbing Services"')[1].split('];')[0];
   assert.match(card, /Client-reported experience/);
-  assert.match(card, /not an independently reconciled measurement of booked jobs/);
+  assert.match(card, /estimated the change in weekly calls/);
+  assert.doesNotMatch(card, /booked|appointments|double[d]? sales/i);
   assert.doesNotMatch(card, /116|166|154|18\.8|revenue|guaranteed/i);
 });

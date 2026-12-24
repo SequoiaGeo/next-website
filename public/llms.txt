@@ -11,7 +11,9 @@ The linked pages describe services and evidence. A tracked AI mention is not a w
 ## Evidence for contractor owners
 - [AI search for home services](https://www.sequoiageo.com/ai-search-for-home-services) explains the work, platforms and plan options for HVAC and plumbing companies.
 - [Balanced Comfort](https://www.inc.com/profile/balanced-comfort) identifies Aaron Husak as its leader and records Inc. 5000 appearances in 2021, 2022, 2023 and 2024. Those honors belong to the contractor.
-- [Amazing Air Solutions](https://www.sequoiageo.com/case-studies/amazing-air-solutions) compares Google Search Console clicks in two 30-day windows in 2026. No AI or appointment attribution.
+- [Amazing Air Solutions](https://www.sequoiageo.com/case-studies/amazing-air-solutions) documents four mobile service paths and separate Google Search Console data through December 22, 2026.
+- [Paid inquiry costs](https://www.sequoiageo.com/case-studies/window-insulation-company) shows lower cost per inquiry alongside lower volume and spend.
+- [Luma Exteriors](https://www.sequoiageo.com/case-studies/luma-exteriors) documents a Local Services Ads billing credit.
 - [KABAM Plumbing Services](https://www.sequoiageo.com/case-studies/kabam-plumbing) separates owner estimates from Google Business Profile call-button clicks.
 - [Service and city comparison](https://www.sequoiageo.com/research/ai-search-booked-jobs) includes a San Antonio observation log and a blank booking worksheet.
 

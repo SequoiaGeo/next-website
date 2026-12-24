@@ -176,13 +176,10 @@ export default function HvacMarketingIndexPage() {
               Proof, Not Promises
             </p>
             <p className="text-lg font-bold text-[#1a1a1a]">
-              What a $28,000-a-month ad budget was really buying
+              What one contractor paid per window and door inquiry
             </p>
-            <p className="mt-2 text-sm leading-relaxed text-gray-500">
-              A Central Valley home improvement company&rsquo;s dashboard was grading its own
-              homework: inflated conversion values, budget optimizing toward junk. Honest
-              measurement cut the spend to about $7,500 a month while real project inquiries
-              kept arriving.
+            <p className="mt-2 text-base leading-relaxed text-gray-700">
+              After we rebuilt tracking and cut campaigns, cost per verified inquiry fell from $125.38 in February to $76.04 in March 2026. The lower budget produced 98 inquiries, down from 242.
             </p>
             <Link
               href="/case-studies/window-insulation-company"

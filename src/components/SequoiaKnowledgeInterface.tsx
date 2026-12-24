@@ -212,7 +212,7 @@ export default function SequoiaKnowledgeInterface() {
         inputSchema: {
           type: "object",
           properties: {
-            case_id: { type: "string", enum: ["all", "kabam_plumbing", "firemans_chimney_sweep"], default: "all" },
+            case_id: { type: "string", enum: ["all", "kabam_plumbing", "firemans_chimney_sweep", "inquiry_cost"], default: "all" },
           },
           additionalProperties: false,
         },
