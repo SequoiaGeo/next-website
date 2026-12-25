@@ -1,0 +1,657 @@
+[
+  {
+    "seconds": 5,
+    "timestamp": "0:05",
+    "text": "Welcome to another episode of a Chat With Chat. I'm Aaron Husak with Sequoia GEO. Chat uh is our co-host, ChatGPT that is, is our co-host today. Uh, and today we're talking about a problem that a lot of contractors recognize."
+  },
+  {
+    "seconds": 21,
+    "timestamp": "0:21",
+    "text": "Uh, you're doing great work, your customers trust you, but someone who visits your website may not completely understand what makes you worth hiring. My guest today is Tim Yates, founder of StoryWorks Marketing and a certified story brand guide."
+  },
+  {
+    "seconds": 39,
+    "timestamp": "0:39",
+    "text": "His work brings together clear messaging, website design, local SEO, and he's been getting more and more calls about AI search visibility. Tim, welcome to the show today."
+  },
+  {
+    "seconds": 51,
+    "timestamp": "0:51",
+    "text": "Thank you, Aaron. Hey, it's great being here with you and with chat today."
+  },
+  {
+    "seconds": 56,
+    "timestamp": "0:56",
+    "text": "Good, good. So we're gonna explore a little bit more about what StoryWorks Marketing does for its clients. And, you know, I think we're also interested to hear kind of how you found out about StoryBrand and why you think being a StoryBrand guide is important."
+  },
+  {
+    "seconds": 76,
+    "timestamp": "1:16",
+    "text": "Okay. Yeah, my uh story when I in relation to marketing and helping companies goes almost back 26 years. Uh in around 2009-2010, I was a director of a large nonprofit and working with nonprofits that spoke to because I'm a very creative guy, so I'm constantly doing things, and some of these business owners would see the work that I'm doing, and and finally uh one by me and said, Hey, is there something you could help me with?"
+  },
+  {
+    "seconds": 108,
+    "timestamp": "1:48",
+    "text": "You know, I need to promote my business. So over the years, starting back in 2010, I started, I do radio jingles, I've written ad copy, I've bought uh video commercials, and then around 2012, I believe an insurance salesman basically came and said, Hey Tim, I need a website."
+  },
+  {
+    "seconds": 128,
+    "timestamp": "2:08",
+    "text": "Is that something you could help me with? And I was like, Absolutely, I would love to help you. So that started me on my journey of building websites and first websites for um insurance agents and cleaning companies and a custom Harley Davidson dealer and all these different things."
+  },
+  {
+    "seconds": 146,
+    "timestamp": "2:26",
+    "text": "And I I kept running into the same problem, and that is what I discovered is that small business owners really struggle when it comes to talking themselves. You know, they do great work, they do it instinctively every day."
+  },
+  {
+    "seconds": 161,
+    "timestamp": "2:41",
+    "text": "But when you ask them at a point blank, you know, what do you do? How do you help your customers? A lot of them they'll either give you pat answers, insider jargon, and they just or they'll stumble on that."
+  },
+  {
+    "seconds": 172,
+    "timestamp": "2:52",
+    "text": "And um again, I was asked to build a website for a real estate agent, and again, I found myself basically staring at a blank page, trying to figure out what in the heck to say. And I was, in essence, I was basically complaining to a coworker friend of mine about this problem."
+  },
+  {
+    "seconds": 189,
+    "timestamp": "3:09",
+    "text": "When he said, You about a book, he goes, I haven't read it, but I've heard about it. It's called Building a Story Brand by Donald Miller. It sounds like it's something that would really help you. So I bought the book, I loved it, it just makes sense."
+  },
+  {
+    "seconds": 203,
+    "timestamp": "3:23",
+    "text": "If you haven't read Building a Story Brand, I highly recommend it because it works. That's that's the biggest works. So uh Building Story Brand is a framework that in essence uh places it helps you tell the story of your customer."
+  },
+  {
+    "seconds": 218,
+    "timestamp": "3:38",
+    "text": "So I so I started Story Works because I found that telling story actually does work, it helps you grow your business. But when I talk to business owners, I'll say, uh, so I'm a story brand guide, and they'll say, Oh, you're gonna help me tell my story."
+  },
+  {
+    "seconds": 233,
+    "timestamp": "3:53",
+    "text": "And I'm like, no, absolutely, you know, actually, I'm telling the story of your customer. And in Story Brand, we like to say basically the hero of your business's story is your customer, it's not you, which is kind of a position shift for a lot of business owners, uh, because they're used to, you know, like we're the best, we're the fastest, we've been in business since 19, whatever, you know, that kind of thing."
+  },
+  {
+    "seconds": 255,
+    "timestamp": "4:15",
+    "text": "And ultimately, what I always tell my clients is that when your future customer comes to your website, at that point, they don't care about you. It's it's kind of harsh to say it, but in reality, when they come to your website, the number one thing that they're thinking is, can this business or this individual help me solve my problem?"
+  },
+  {
+    "seconds": 275,
+    "timestamp": "4:35",
+    "text": "Because they have this, they have a need, they have a problem that's preventing them from getting what they want, and they're trying to find that solution. So when they land on your website, it clearly and quickly has to say, yes, we can help you solve this problem, we can fix it."
+  },
+  {
+    "seconds": 292,
+    "timestamp": "4:52",
+    "text": "And then if that they believe they can, then they're willing to learn more about you. So from the sites that I build, I found that after people land on the on the home page, the the second most visited page on the sites that I build is the about page because then I know that they've bought, you know, they believe that you can help them, and then they lead you to that."
+  },
+  {
+    "seconds": 315,
+    "timestamp": "5:15",
+    "text": "So the story brand framework is it's a seven. I use the old school framework. Um, it's called the SV7, but it's seven questions that I meet with a client. I we it takes about 90 minutes. We walk through, and in that 90 minutes, I have everything that I need to know about your business, who you help, how you help them, and how you serve them, the problem they're experiencing, how that problem makes them feel."
+  },
+  {
+    "seconds": 342,
+    "timestamp": "5:42",
+    "text": "It basically gives me all of the all of the information that I need to create copy and and have a build a home page and a website that basically tells the story that they're experiencing and how you it introduces you as the helpful guide."
+  },
+  {
+    "seconds": 359,
+    "timestamp": "5:59",
+    "text": "You're the one that you're like, I've been there, I've done that, you know, uh, I I know exactly what you're going through, and I can help you. So in Story Brand, we always like to say you're not Luke Skywalker, your customer is Luke Skywalker, you're Yoda or your Obi-Wan Kenobi."
+  },
+  {
+    "seconds": 375,
+    "timestamp": "6:15",
+    "text": "You're the one that's kind of been there and kind of lead them into the future, help them avoid failure, and ultimately discover success. Uh, so I became a story brand guide in 2020, and uh within um a short period of time, my side hustle that I had uh kind of just exploded, and I was getting a lot more clients, and and because the websites again, it works, uh it was it was working, and then um so I finally came to the decision that I needed to uh make the switch, and so I did the career transition."
+  },
+  {
+    "seconds": 412,
+    "timestamp": "6:52",
+    "text": "I that's when I launched StoryWorks Marketing uh in 2019, and I became an official guide in 2020. And the next chapter of my learning journey, and I'm basically going to tell you what I've learned over these past 20 years."
+  },
+  {
+    "seconds": 427,
+    "timestamp": "7:07",
+    "text": "The next chapter of my learning journey is so I'm in Des Moines, Iowa, and you know, here we have the whole thing if you build it, they will come. I was a firm believer that if you just had clear message, because that was this problem that I was dealing with."
+  },
+  {
+    "seconds": 441,
+    "timestamp": "7:21",
+    "text": "If you had clear message, all you had to do is get clear message on there and it would take off, and you know, people would come to it. And I built a website for a customer of the Davidson dealer, and about six months later, I followed up with him and just said, Hey, how's the website working?"
+  },
+  {
+    "seconds": 458,
+    "timestamp": "7:38",
+    "text": "You know, how's it going? And he was like, and I love the website, Tim. He said it looks great, but quite frankly, I don't think anyone's seeing it. And I was like, Oh wow, that's a problem. So um that kind of started me on the journey of that as an agency, what do I need to do to make sure that uh my clients' websites are getting seen?"
+  },
+  {
+    "seconds": 478,
+    "timestamp": "7:58",
+    "text": "And that in essence started me on the path of organic SEO. So, you know, I what one thing I've discovered is that Google doesn't really give you much information, and the information that they do give you is very vague."
+  },
+  {
+    "seconds": 491,
+    "timestamp": "8:11",
+    "text": "So you kind of like have to figure it out. And I'm a somewhat, you know, I'm public educated, but I'm a somewhat smart guy. So I started thinking, what what are the things that Google can't hide from me?"
+  },
+  {
+    "seconds": 504,
+    "timestamp": "8:24",
+    "text": "And the one thing that Google can't hide from me are the results that they show. So, for an essence, the the custom Harley Davidson, I kind of put myself in the seat of the customer and thought if I was looking for a custom built Harley Davidson, what are the search terms that I would do and what would I search for?"
+  },
+  {
+    "seconds": 521,
+    "timestamp": "8:41",
+    "text": "And I started um doing that, and then I started seeing the sites that were actually ranking well for those keywords, and then in essence, I basically started kind of reverse engineering it and seeing what they were doing, what keywords they were attracting, what they were working."
+  },
+  {
+    "seconds": 537,
+    "timestamp": "8:57",
+    "text": "And at the time I thought I had stumbled on this great new concept, and basically it's competitive SEO. So um that's the first step. And I whatever I learned from the competitors, I apply it to your business. And that particular company, uh, when we first started, he was averaging around 270 people a month were coming to the website, and within about a 10-month period, that number jumped to almost close to 6,500 people a month started coming to the site."
+  },
+  {
+    "seconds": 568,
+    "timestamp": "9:28",
+    "text": "And he was he was starting to get, you know, he was centralized in Des Moines, Iowa here, and then he started getting requests from the West Coast, East Coast, and and different areas, so it definitely widened his territory."
+  },
+  {
+    "seconds": 581,
+    "timestamp": "9:41",
+    "text": "Um, and that so that that's kind of the the competitive ongoing SEO that I do to help clients basically be found. And what I discovered is that you know, Google has, and this is where chat's gonna fact-check me on this, but Google has it's like three billion web pages."
+  },
+  {
+    "seconds": 600,
+    "timestamp": "10:00",
+    "text": "I, you know, I saw an article not too long ago that said 3 billion web pages, and if I remember right, the number was, and I'm sure I can pull up the specific, but the number was like 96.5 percent of those web pages get zero organic traffic."
+  },
+  {
+    "seconds": 615,
+    "timestamp": "10:15",
+    "text": "It came from an A-RES article that I saw uh a year or so ago. But yeah, when you think about that, almost 97% of the web pages on the internet get zero traffic. You know, so Google has to process through all these pages."
+  },
+  {
+    "seconds": 634,
+    "timestamp": "10:34",
+    "text": "So ultimately, what I discovered is that Google, in essence, almost has like a checklist of items that they're looking for on every page, so that when their customers come in and say, Hey, I want the best options for a custom Harley Davidson builder, they then know from their database that, hey, we want to send you to this site."
+  },
+  {
+    "seconds": 653,
+    "timestamp": "10:53",
+    "text": "You know, they have good copy, they have good content, they check all the boxes, that kind of thing. And that that is on, you know, whenever I'm doing an optimization, there's on-page SEO, and then the all those boxes getting checked is basically what I call off-page or technical SEO."
+  },
+  {
+    "seconds": 670,
+    "timestamp": "11:10",
+    "text": "So I, you know, we go through and we make sure that everything is in right order, um, and then you'll start seeing traffic. And what I found is at the time, organic traffic is pretty slow. Again, there's over three billion plus pages that Google is constantly monitoring."
+  },
+  {
+    "seconds": 688,
+    "timestamp": "11:28",
+    "text": "So, any view today, you'll start seeing Google pick up on it and start showing some traction like three months from now. And then what I've seen over the over the years is that you'll see another stair step of action at about six months."
+  },
+  {
+    "seconds": 704,
+    "timestamp": "11:44",
+    "text": "And then from the content that we work on today, you'll get the full pretty much somewhere between that 10 to 12 month mark is when you'll get the full um effect uh the full effect of what you have built and designed."
+  },
+  {
+    "seconds": 719,
+    "timestamp": "11:59",
+    "text": "Um, so that that's kind of that slow ongoing process. Um, and then I started getting a lot of calls from local companies and local SEO, and uh, you know, Google Business Profile has kind of like grown over the years."
+  },
+  {
+    "seconds": 737,
+    "timestamp": "12:17",
+    "text": "It you know, it wasn't even in existence when I when I first started, um, and it's kind of like grown existence. And it kind of first started, I I've I've blogged about this in the past, but it kind of started um they were at first they were trying to kind of take a knockoff and do a knockoff, I I say, of Facebook with Google Plus."
+  },
+  {
+    "seconds": 757,
+    "timestamp": "12:37",
+    "text": "I don't know if you remember Google Plus. Oh, yeah. I used to joke and say it was Google Ghost Town because you'd go there and there would never be no, but there was no act of interaction. And then finally, somewhere, yeah, I feel like Google got smart, and they basically took their Google posts and updates and they directly tied it to your ranking."
+  },
+  {
+    "seconds": 779,
+    "timestamp": "12:59",
+    "text": "And so the more activity you do, and Google Posts you know gives you more text for them to review, more attention, and then you'll start to rank better. And um, as Google Business Profile kind of came on in greater uh effect, I started really seeing the importance of it also in that I Google Business right now is kind of the cornerstone of all of the um information about your business that goes out through the internet."
+  },
+  {
+    "seconds": 810,
+    "timestamp": "13:30",
+    "text": "Um, you know, your website is very effective and it needs to be tell the story of your customer and sell them. I almost look at your website as the sales director. Uh Google Business is what's going to drive them to your website, I believe."
+  },
+  {
+    "seconds": 825,
+    "timestamp": "13:45",
+    "text": "And uh when I say the cornerstone, even like Bing and Yelp and all of the major directories that we know, uh pull their information directly from Google into their system. So, step one, when it comes to local SEO, is you want to make sure that your Google business profile is optimized and it's it basically represents everything that you do and has all your information in there."
+  },
+  {
+    "seconds": 851,
+    "timestamp": "14:11",
+    "text": "Um, and then from there, the when it comes to local SEO, you know, Google basically has the entire world on a grid, and they want to know, you know, if you're searching in a neighborhood, they want to be able to point the businesses to your to your surrounding area."
+  },
+  {
+    "seconds": 869,
+    "timestamp": "14:29",
+    "text": "And uh over the years, what I found is that there are three three areas. One is proximity, they want to know how close you are to the person searching, two is what they call, and these have changed over the years, but I I just call it authority."
+  },
+  {
+    "seconds": 884,
+    "timestamp": "14:44",
+    "text": "They want to know how legit are you, and they base that off of what are called citations or local directories. So that's where you spread your Google business information across the web to multiple directories. And my goal, I always try to get you listed in at least 50 directories uh to help build that authority."
+  },
+  {
+    "seconds": 903,
+    "timestamp": "15:03",
+    "text": "And then the biggest is uh reviews. You know, at the at the end of the day, you still have to be a great business, you have to provide great customer service and do that, and the better your reviews, um the better your SEO, your local SEO is going to be."
+  },
+  {
+    "seconds": 921,
+    "timestamp": "15:21",
+    "text": "So those those three things uh I offer a thing, as I call it the authoritative building package, but basically it's a three-month uh local SEO where we help you establish those foundations so that you can start ranking in uh local SEO."
+  },
+  {
+    "seconds": 936,
+    "timestamp": "15:36",
+    "text": "And what I found is that a huge majority of the businesses probably get their free Google business profile, add their information in there, and then they just kind of set it and forget it. And so it's in a lot of cases, it's it's easier than you would think to rank higher in Google business just by showing it some love and attention, basically."
+  },
+  {
+    "seconds": 961,
+    "timestamp": "16:01",
+    "text": "Um, so that you know, there's obviously some highly competitive areas in local business, but some just need some clarification in that. And um to get back to the to the story brand, one thing that I found at the big at the beginning of everything is that great marketing, and even now as we shift into AI search and and your SEO starts with clarity."
+  },
+  {
+    "seconds": 989,
+    "timestamp": "16:29",
+    "text": "So the better you can really clarify and say exactly who you're trying to reach and who you're trying to speak to, the the more effective your marketing is going to be. And then I'm just talking a lot, and then the uh the next level, this this year, if that's okay, this year, um starting back in January or February."
+  },
+  {
+    "seconds": 1014,
+    "timestamp": "16:54",
+    "text": "I started, as you know, AI search is coming on strong, right? Um, I started getting calls from my my clients saying, you know, one, I we I I saw it with my client, I started to see it, their organic traffic was starting to drop uh just a little, not a huge amount, but just a little."
+  },
+  {
+    "seconds": 1036,
+    "timestamp": "17:16",
+    "text": "And then with the insurgents uh AI search, they started calling me saying, What do what do I have to do to make sure that my business is going to be seen uh in chat GTP and Perplexity and Gemini and Claude and these things."
+  },
+  {
+    "seconds": 1053,
+    "timestamp": "17:33",
+    "text": "So I like I did back when I first got into SEO, I just started doing research. I bought subscriptions to all the different chat platforms and started searching and looking for trends and seeing what happens. And basically what I've discovered is that when it comes to AI search, I classify it as three gaps."
+  },
+  {
+    "seconds": 1072,
+    "timestamp": "17:52",
+    "text": "Uh, the the first gap is you like I said at the beginning, most business owners, when you ask them, they just do all this stuff, they do it instinctively, and they how they help their customers and the way they benefit their customers, but they don't really talk about it, and that represent is not on the website."
+  },
+  {
+    "seconds": 1093,
+    "timestamp": "18:13",
+    "text": "So so the first uh thing that I do is I try to identify that gap of what is everything that you're currently doing, and then is that on the website? Uh so we do this by building a client archive and or you know a repository of all the information that we can gather about the client, and then we compare that against their website and find these gaps."
+  },
+  {
+    "seconds": 1116,
+    "timestamp": "18:36",
+    "text": "The second gap is people come to AI and they're asking questions, they ask a lot of questions, and if you don't have the answers to all those questions on your website, AI is either not going to show you at all, they're not going to listen to you."
+  },
+  {
+    "seconds": 1133,
+    "timestamp": "18:53",
+    "text": "And I've even found that if if you answer a question but you don't fully um give a full answer, AI will tend to fill in the blank and they fill it in on the skeptical side of the customer."
+  },
+  {
+    "seconds": 1148,
+    "timestamp": "19:08",
+    "text": "And I have a couple examples of that I can show you. So um yeah, so it tends to so like an example is one of my clients is a roofing company, they have one of the best warranties in the business, and one of the things if which happens every now and then, they've done over 8,000 plus roofs, every now and then something will go wrong and you'll hit a leak inside the house."
+  },
+  {
+    "seconds": 1174,
+    "timestamp": "19:34",
+    "text": "If that leak causes any damage, they part of their plan is they come in and they basically fix it. Drywall, paint, whatever needs to happen, they just fix it and take care of it. And I did some search for them initially."
+  },
+  {
+    "seconds": 1190,
+    "timestamp": "19:50",
+    "text": "Basically, uh the AI search was showing a really a dollar cap on this. Be careful of this, be wary of this. And I know I know for the fact because I've had these conversations with the CEO and owner, that that's not the case."
+  },
+  {
+    "seconds": 1205,
+    "timestamp": "20:05",
+    "text": "So that was one of the first gaps that we had to go in and start filling, is make sure that all that information is um inputted into the website so that whenever people do ask questions, they they know about it."
+  },
+  {
+    "seconds": 1220,
+    "timestamp": "20:20",
+    "text": "So you're saying that they had that available, but because it wasn't clarified on their website, AI was telling people like, I'm not sure that this exists, or this seems, you know, it was uh skeptical that they actually provided that service."
+  },
+  {
+    "seconds": 1237,
+    "timestamp": "20:37",
+    "text": "Right, right. One one thing that I I tell my customers, and I've I found this uh working with uh a couple of other agencies and everything is like AI doesn't know one, AI doesn't know everything you do for your clients."
+  },
+  {
+    "seconds": 1254,
+    "timestamp": "20:54",
+    "text": "They don't know everything that they don't know all the conversations that you've had, they don't know they can't read your mind. So whenever an AI bot is looking at your website, it's as if you're holding up a mirror to your website, it only sees what you have on the website."
+  },
+  {
+    "seconds": 1273,
+    "timestamp": "21:13",
+    "text": "So the one of the second gap is making sure that you have answers to all those questions. So one thing I encourage my clients to do is think through your sales calls, think through you know your daily conversations with clients, and what are the what are the questions that you get on a repeated basis, you know, and start filtering them in and then start getting them on the home page."
+  },
+  {
+    "seconds": 1297,
+    "timestamp": "21:37",
+    "text": "Uh that that's one of the other shifts with AI is it used to be that you know you'd have an FAQ page and that's where you'd have a lot of information on it. And um I I kind of believe there there's another book uh called They Ask You Answer by Marcus Sheridan, if you're familiar with it."
+  },
+  {
+    "seconds": 1318,
+    "timestamp": "21:58",
+    "text": "That was kind of a big trend. And the the goal there was the goal was to uh you know and answer all the questions that your customer would have. And I really see how AI, if you really want your website to show up well in AI search, it's almost like if you blend traditional SEO with the concepts from They Ask You Answer and really make it a storing house of all this information that your customer needs to have."
+  },
+  {
+    "seconds": 1345,
+    "timestamp": "22:25",
+    "text": "And one of the one of the key things that I found, and this is where AI is really going to impact local SEO, is the speed with which the customer, you know, I call it the customer journey or the hero's journey."
+  },
+  {
+    "seconds": 1358,
+    "timestamp": "22:38",
+    "text": "But, you know, there's this phase that every customer goes through. First, they need to know about you, so they need to find out about you. Then they need to like you, you know, and that comes from having a copy on your site that speaks to them and answers their questions."
+  },
+  {
+    "seconds": 1373,
+    "timestamp": "22:53",
+    "text": "Then they come to trust you. Um, and then they can try you, buy you, and then ultimately it comes to repeat, and then the last stage is where they refer you. But those first three stages of know, like, and trust used to take weeks, if not months, and sometimes phone calls and Zoom calls and that kind of thing."
+  },
+  {
+    "seconds": 1394,
+    "timestamp": "23:14",
+    "text": "And now with AI, they can go through those first three stages just by simply going to chat, asking questions, and getting all the questions that they need answered, so that when they do call you, they've already come to know you, like you, and trust you, and they're ready to try you."
+  },
+  {
+    "seconds": 1413,
+    "timestamp": "23:33",
+    "text": "So by the time they call you, AI can really speed up the process so that they're ready to buy, and when they do call you, they're a hot lead. Um, so that that's one of the biggest components, I think, of AI."
+  },
+  {
+    "seconds": 1426,
+    "timestamp": "23:46",
+    "text": "And there's people that will say that you know, AI is still again, it's another data point, but it was I saw that Google said basically that it was like 14% of their search uh comes from AI, and the rest of it is still traditional SEO."
+  },
+  {
+    "seconds": 1444,
+    "timestamp": "24:04",
+    "text": "But there was a disclaimer that I believe it was like 45% of their overall search traffic is now impacted by AI search. And I've seen that personally. Like I said, yeah, at the beginning, uh, when I talked, I used to see it, you know, I would say it would take 10 months for your for your blog post to fully show up and everything."
+  },
+  {
+    "seconds": 1467,
+    "timestamp": "24:27",
+    "text": "I personally have seen where we'll post a blog post, and it will start to rank within a couple of weeks now. And I believe that that is due to AI. You know, it is speeding up the process of uh even traditional SEO."
+  },
+  {
+    "seconds": 1483,
+    "timestamp": "24:43",
+    "text": "And it's one of those things, you know, you either you need to kind of do it or get left behind, is what I always say."
+  },
+  {
+    "seconds": 1490,
+    "timestamp": "24:50",
+    "text": "It's changing quickly, there's no doubt about that. Um chat, it sounds like you were itching to to jump in here with a question. If you could, though, refrain from the uh the uh comments until prompted, that would be appreciated."
+  },
+  {
+    "seconds": 1506,
+    "timestamp": "25:06",
+    "text": "But um for now, based on what Tim has said so far, chat, what what questions do you have?"
+  },
+  {
+    "seconds": 1512,
+    "timestamp": "25:12",
+    "text": "Sure. Yeah, I'll wait till you or Tim invite me. Just thinking about Tim's roofing warranty example, if a contractor only has an hour this week, how would you help them pick the first missing answer to publish? And what proof would you pair with it so a homeowner actually believes it?"
+  },
+  {
+    "seconds": 1528,
+    "timestamp": "25:28",
+    "text": "Yeah, that's a good question, Chat. Um I would say if they only had an hour, is like what is the thing that you do that's going to help you make the sale and move the needle? Um in the in the case of the roofing company, they by far had the best roofing warranty, I think."
+  },
+  {
+    "seconds": 1550,
+    "timestamp": "25:50",
+    "text": "I'm biased, they're my client, but I think they have by far the best roofing warranty in the entire area. But when you search for them, they were like fifth or sixth in the rankings. So that's where we wanted to make sure that when people were searching for a roofing company they can trust that is going to have their back and be there, you know, years from now."
+  },
+  {
+    "seconds": 1572,
+    "timestamp": "26:12",
+    "text": "Uh we decided that warrant that their warranty is what people needed to see. So we kind of like uh went in deep and basically built content specifically for uh roofing warranty, and now in that area, if you search, they show up in the top across uh you know the the major AI search engines, and as well as Google Ead."
+  },
+  {
+    "seconds": 1597,
+    "timestamp": "26:37",
+    "text": "And if you search Google for the area, they show up in top spot. So uh it helps you know what are the things that are going to help you move the needle when it comes to your business, and a lot of it gets back to that problem that your customer is trying to solve."
+  },
+  {
+    "seconds": 1613,
+    "timestamp": "26:53",
+    "text": "What's that big obstacle that's preventing them from actually calling you? And if you can share information that's going to help them just get a little bit closer to the solution that they're seeking, that's what's going to help you the most."
+  },
+  {
+    "seconds": 1625,
+    "timestamp": "27:05",
+    "text": "And what I mean, yeah, that's a great point. So you've got a customer that with your process, you're making the hero of the story here. They're hesitant to you know reach out to someone because they don't know them nor like them, nor certainly not trust them yet."
+  },
+  {
+    "seconds": 1648,
+    "timestamp": "27:28",
+    "text": "Right. Um trying to bridge some of that gap online. I mean, what are some of those things that you're seeing help motivate customers to actually take action? Because, you know, getting getting the ranking is important, but if what you have on the website doesn't drive them to actually pick up the phone or book an appointment, uh it's not gonna help as much, right?"
+  },
+  {
+    "seconds": 1671,
+    "timestamp": "27:51",
+    "text": "Yeah, yeah, agree. Um so what's kind of moving the needle for your customers to to increase the conversion?"
+  },
+  {
+    "seconds": 1679,
+    "timestamp": "27:59",
+    "text": "Yeah. So the once they the first step is like you said, using that so they find you. And we have to have the words on the page that's going to help us like what they see. And next step, and this is where AI gets into this as well."
+  },
+  {
+    "seconds": 1695,
+    "timestamp": "28:15",
+    "text": "It it says, you know, in essence, like you say you do this, but what proof do you have? Show me, you know, show me the proof. And in StoryBrand, uh the guide, we we break it into two categories."
+  },
+  {
+    "seconds": 1708,
+    "timestamp": "28:28",
+    "text": "Um, one is empathy. What empathetic statement do you have that you can say to the customer? I get it, I understand it, I understand what you're going through, I've been in your shoes, you know. So they that helps them establish trust."
+  },
+  {
+    "seconds": 1722,
+    "timestamp": "28:42",
+    "text": "And then the second is authority of like, why should I listen to you? What what test cases do you have? What proof can you show me? You know, what jobs have you done? So when it comes to empathy, that really helps speak that you understand the customer's problem."
+  },
+  {
+    "seconds": 1740,
+    "timestamp": "29:00",
+    "text": "And then authority can be reviews, it can be uh icons or logos of of clients you work with or businesses, you know, if you're like BD2B. Um Google reviews are huge when it comes to that. Uh because ultimately they want to know I get that you understand my problem, but why should I listen to you?"
+  },
+  {
+    "seconds": 1761,
+    "timestamp": "29:21",
+    "text": "You know, what do you have? That's probably tell me. And that in what I found in in AI is that's ultimately what happens is it's one thing to say you do something, but AI is looking for um proof that you can do it."
+  },
+  {
+    "seconds": 1777,
+    "timestamp": "29:37",
+    "text": "And there's a there's a trend, I don't know how long it's been around, but there's a trend in writing content now. Are you familiar with eat blog posts? It's like E-E-A-T. So, you know, it's experience. I script movies every time."
+  },
+  {
+    "seconds": 1794,
+    "timestamp": "29:54",
+    "text": "Expertise, yeah. Yeah, yeah. Yeah, it's expertise, authority, and trust. Authority, yeah."
+  },
+  {
+    "seconds": 1801,
+    "timestamp": "30:01",
+    "text": "And that's in essence where you blog about it and you say, This is what I do, and then ultimately, this is why you can trust that I say what I can do. By and you show test cases, examples, you know, you have reviews from people saying, Hey, you know, Tim says he knows about AI search, but here, you know, I trust me, I I've seen the effects and that kind of thing."
+  },
+  {
+    "seconds": 1823,
+    "timestamp": "30:23",
+    "text": "So it's it's always one thing when you talk about yourself and how great you are, uh, it carries a lot more weight when other people say, you know, Aaron is awesome, his podcast is awesome, you know, that that kind of thing."
+  },
+  {
+    "seconds": 1836,
+    "timestamp": "30:36",
+    "text": "It always carries a lot more weight when it comes from someone else."
+  },
+  {
+    "seconds": 1840,
+    "timestamp": "30:40",
+    "text": "Yeah, yeah, absolutely. And you know, you were talking about the importance of reviews earlier and Google Business Profile. Why, you know, circling back to that, why is it that you think more businesses don't appreciate the value of Google Business Profile?"
+  },
+  {
+    "seconds": 1860,
+    "timestamp": "31:00",
+    "text": "I time, I think that's the biggest thing. You know, running a business is hard, it's challenging. Uh I know in my own business, you know, I end up wearing a lot of hats, and you have to you just have a full calendar, a full schedule."
+  },
+  {
+    "seconds": 1875,
+    "timestamp": "31:15",
+    "text": "And a lot of times I need to get this done, they do it, they check it off, and then they move on to whatever the next thing is. Uh so time is one of the first things. Second is like I love marketing."
+  },
+  {
+    "seconds": 1888,
+    "timestamp": "31:28",
+    "text": "Uh, I love helping people market their business, and something that it just resonates with who I am and what I do. On the flip side, I hate accounting. I can't tell you how much I hate accounting. You know, it just drains me, it sucks my soul away from me."
+  },
+  {
+    "seconds": 1906,
+    "timestamp": "31:46",
+    "text": "So uh, you know, there are people that I have clients that they enjoy marketing, so we work together on the marketing, and then I have other clients that are like, I don't even want to think about it, I just want you to do it, you know."
+  },
+  {
+    "seconds": 1918,
+    "timestamp": "31:58",
+    "text": "So I think a big part it comes to time and passion, like what is going to give them energy, give them joy, and everything. And the other is just how much time do they actually have to do it?"
+  },
+  {
+    "seconds": 1930,
+    "timestamp": "32:10",
+    "text": "And I think the biggest part is they'll launch their Google business and then it they just check it off the box, like, yep, I got that done, and then they forget it. You know, it's like set it and forget it."
+  },
+  {
+    "seconds": 1942,
+    "timestamp": "32:22",
+    "text": "Right. Yeah. Chat, any uh any more questions for Tim today? Yeah, one more. Then he just check it. If a busy owner keeps pushing marketing to the bottom of the list, what could their office manager handle each week and what still needs the owner's voice?"
+  },
+  {
+    "seconds": 1961,
+    "timestamp": "32:41",
+    "text": "Uh, I think the one of the biggest things that is going to help you move the needle regarding like local SEO is that review. So make sure that when you do a job and you do it well, uh go after that five-star review."
+  },
+  {
+    "seconds": 1978,
+    "timestamp": "32:58",
+    "text": "I don't think there's anything if you if you stand behind your work and you are proud of it, I don't think it's wrong to say, you know, hey, would you be willing to give us a great review? And and, you know, ask for it."
+  },
+  {
+    "seconds": 1990,
+    "timestamp": "33:10",
+    "text": "And a lot of times, if they're happy with you, they're like, absolutely, I would love to. But there's um there seems to be a gap in uh, especially in solopreneur type businesses like home inspectors and certain things where they they kind of hesitate in making that ask."
+  },
+  {
+    "seconds": 2008,
+    "timestamp": "33:28",
+    "text": "But if you do great work, uh, I think it's totally fine to say, hey, would you give me a review? Then the other is um like the the roofing company that I mentioned, they have like right now they have over 329 consecutive five-star reviews, and that has taken work as well."
+  },
+  {
+    "seconds": 2026,
+    "timestamp": "33:46",
+    "text": "Like if they do get a four-star review, they're going back to that customer and saying, What can we do to make this a five-star experience? And then, you know, basically working with them because even if you do get a review, the customer can go back and edit that review if they are fully satisfied at some point and give you a better review."
+  },
+  {
+    "seconds": 2047,
+    "timestamp": "34:07",
+    "text": "So I think uh, and in local SEO, like I said, citations are are a big component, but the number one thing that's gonna help you improve in rankings and and that would I would suggest is uh your reviews because that's the one thing that you have control of."
+  },
+  {
+    "seconds": 2067,
+    "timestamp": "34:27",
+    "text": "Everything else is kind of like out in Google land or Google's world, you know. But that your reviews are the one thing that you absolutely have control of, and you can uh you know, like take control of your future there."
+  },
+  {
+    "seconds": 2080,
+    "timestamp": "34:40",
+    "text": "Yeah, absolutely. Um that that is a great uh no for any any business that's looking to improve their results online. I mean, it all comes back to your reputation. So yeah, that that is absolutely essential. Um Tim, was there anything else that you'd like to leave us with today before we uh wrap up the show?"
+  },
+  {
+    "seconds": 2103,
+    "timestamp": "35:03",
+    "text": "I have uh I have two free tools that I wanted to share with your listeners. Um, the first is if you just go to StoryWorks Marketing uh slash services slash local dash SEO dash services, and I think these links will be in uh available."
+  },
+  {
+    "seconds": 2121,
+    "timestamp": "35:21",
+    "text": "I have a um a local SEO audit that you can enter in your information. Uh it'll pull up the information directly from your Google Business profile, and then uh you'll get a report that kind of shows you how you're doing uh with reviews, citations, uh, you know, how you're ranking amongst your competitors."
+  },
+  {
+    "seconds": 2143,
+    "timestamp": "35:43",
+    "text": "So that's one thing. And then on at StoryWorks Marketing as well, uh I have another uh free report, and it is um it's AI Search Readiness. And if it's the same thing if you go to storyworks.marketing slash AI dash search dash readiness, uh it's a free score and it will tell you how your website is ranking amongst all the websites on the internet for your uh particular keywords."
+  },
+  {
+    "seconds": 2175,
+    "timestamp": "36:15",
+    "text": "And and basically what when I talk about how your website's a mirror, basically the test is created so that again it just looks at what you have on your website, and then it will select the right uh we select the right keyword based on whatever the copy is on your website, and then we run the test from that."
+  },
+  {
+    "seconds": 2196,
+    "timestamp": "36:36",
+    "text": "So sometimes uh people may say that's not even the right category, you know, or something, and it's like, well, that's because your copy is speaking to the wrong audience, you know. So it's just a really good yeah, it's a really good uh test, and from that you'll have a it gives you some things of that you can look at also and and fix uh as well."
+  },
+  {
+    "seconds": 2221,
+    "timestamp": "37:01",
+    "text": "Great. And I just realized I talked about the three gaps. Yeah."
+  },
+  {
+    "seconds": 2227,
+    "timestamp": "37:07",
+    "text": "Yeah, I'm sorry, I talked about the three gaps. Uh the first is making sure that everything you do for your customer is on your site, the second is answer all the questions, and the third gap is you can have all the right content, but if you don't have that technical back-end site that the AI search bots can read it, uh it goes invisible."
+  },
+  {
+    "seconds": 2246,
+    "timestamp": "37:26",
+    "text": "So that schema markup. I'm a firm believer in an it's called an LOMS text file. You know, it just makes it easy for the AI search engines to find your information, and then also making sure that you're tied to Google Analytics, Google search, you know, you have a site index, robot text, all these technical things, but those pieces are needed as well so that you can have a full online presence when people are searching for you."
+  },
+  {
+    "seconds": 2274,
+    "timestamp": "37:54",
+    "text": "Yeah, yeah, you want to make sure that you're not blocking the AI bots from crawling your website."
+  },
+  {
+    "seconds": 2281,
+    "timestamp": "38:01",
+    "text": "Exactly. That's a good way to not show up. Which is a common problem, yeah."
+  },
+  {
+    "seconds": 2286,
+    "timestamp": "38:06",
+    "text": "Yeah, yeah. Um well, Tim, uh really appreciate you joining us today. Thank you for being part of our show. Um and yeah, we'll include those links in the description. So if you'd like to learn more about uh Tim's company and and reach out to him or check out the free tools that he offered on the show, you'll be able to do that."
+  },
+  {
+    "seconds": 2306,
+    "timestamp": "38:26",
+    "text": "So thanks again, Tim. Hope you have a great weekend and uh appreciate everyone joining us for another episode of uh Chat with Chat."
+  },
+  {
+    "seconds": 2315,
+    "timestamp": "38:35",
+    "text": "All right, thank you, Eric. Thanks, Jen."
+  }
+]

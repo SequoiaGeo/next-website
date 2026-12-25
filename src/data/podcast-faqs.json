@@ -206,5 +206,83 @@
       "seconds": 720,
       "timestamp": "12:00"
     }
+  ],
+  "episode-8": [
+    {
+      "question": "When would a contractor bring in a fractional CMO?",
+      "answer": "Brianna describes acting as the owner’s marketing lead across multiple vendors. If each specialist has a plan but nobody decides how those plans fit together, that is a leadership job. If the priority is already clear, the next hire may be someone to carry it out.",
+      "seconds": 230,
+      "timestamp": "3:50"
+    },
+    {
+      "question": "Where should we look before paying for more leads?",
+      "answer": "Start with recent inquiries that never became appointments. Brianna describes callers and web leads who received one attempt at follow-up. Check the contact history, why the conversation stopped and whether the customer asked for another call.",
+      "seconds": 690,
+      "timestamp": "11:30"
+    },
+    {
+      "question": "Why might two call teams report very different booking rates?",
+      "answer": "An automated system might count only callers who chose to stay on the line. An office might exclude calls marked as excused. Compare the starting pool, the exclusions and the actual appointments before judging either team.",
+      "seconds": 799,
+      "timestamp": "13:19"
+    },
+    {
+      "question": "What does Brianna suggest checking every month?",
+      "answer": "Use distinct tracking numbers where appropriate and compare what each channel cost with the inquiries and bookings recorded from it. A shared phone line can leave the original source unknown.",
+      "seconds": 2338,
+      "timestamp": "38:58"
+    }
+  ],
+  "episode-9": [
+    {
+      "question": "What did the roofer leave off its website?",
+      "answer": "Tim says his client would take care of certain damage inside the home after a covered leak, including drywall and paint. That detail was hard to find online. The example is specific to that roofer’s policy.",
+      "seconds": 1155,
+      "timestamp": "19:15"
+    },
+    {
+      "question": "Where should answers to sales questions go?",
+      "answer": "Tim suggests bringing important answers onto the pages customers already visit. If the answer changes whether someone would hire you, put it near the relevant service or offer and link to the full details.",
+      "seconds": 1287,
+      "timestamp": "21:27"
+    },
+    {
+      "question": "If we have one hour, which answer should we write first?",
+      "answer": "Tim would start with the answer most likely to affect a buying decision. His roofing client had a concrete difference in its warranty, so explaining that difference took priority.",
+      "seconds": 1515,
+      "timestamp": "25:15"
+    },
+    {
+      "question": "What part of marketing can an office manager handle?",
+      "answer": "Tim points to review requests after completed jobs. Give someone in the office responsibility for asking customers for honest feedback and checking whether the team consistently follows through.",
+      "seconds": 1945,
+      "timestamp": "32:25"
+    }
+  ],
+  "episode-10": [
+    {
+      "question": "Should the agency running our ads also set the marketing strategy?",
+      "answer": "Bee distinguishes the work of a branding strategist from that of a channel specialist. Ask who will decide whether ads deserve the budget in the first place, and who will be responsible for running them.",
+      "seconds": 655,
+      "timestamp": "10:55"
+    },
+    {
+      "question": "How can AI make two competing companies sound alike?",
+      "answer": "Bee describes crowded, generic presentation slides that give the buyer little reason to choose one business. He argues that clear branding and careful editing matter more as teams use the same generation tools.",
+      "seconds": 1115,
+      "timestamp": "18:35"
+    },
+    {
+      "question": "How does Bee get paid for recommending agencies?",
+      "answer": "Bee explains that he charges a client fee and can receive a referral fee from an agency when a deal closes. He also describes situations where he recommends hiring internally. Ask any matchmaker how its compensation works.",
+      "seconds": 1780,
+      "timestamp": "29:40"
+    },
+    {
+      "question": "Should a home service owner start a YouTube channel?",
+      "answer": "Bee asks whether the people involved actually want to make videos. A channel that needs regular filming is a poor fit if nobody is willing to get on camera. Choose a format the team can keep producing.",
+      "seconds": 1938,
+      "timestamp": "32:18"
+    }
   ]
 }

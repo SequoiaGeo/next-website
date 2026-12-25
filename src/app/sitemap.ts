@@ -1,3 +1,4 @@
+import { podcastVideos } from "@/data/podcast-videos";
 import reports from "@/data/field-reports.json";
 import { guides } from "@/data/agency-guides";
 import { MetadataRoute } from "next";
@@ -17,16 +18,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Core pages
     { url: BASE_URL, lastModified: "2026-12-24", changeFrequency: "weekly", priority: 1.0 },
     { url: `${BASE_URL}/about-sequoia-geo`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/media`, lastModified: "2026-11-23", changeFrequency: "weekly", priority: 0.6 },
-    { url: `${BASE_URL}/podcast`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.6 },
-    { url: `${BASE_URL}/podcast/episode-7`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.6 },
-    { url: `${BASE_URL}/podcast/episode-6`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.6 },
-    { url: `${BASE_URL}/podcast/episode-5`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.6 },
-    { url: `${BASE_URL}/podcast/episode-4`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.6 },
-    { url: `${BASE_URL}/podcast/episode-1`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.6 },
-    { url: `${BASE_URL}/podcast/episode-2`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.6 },
-    { url: `${BASE_URL}/podcast/episode-3`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.6 },
-    { url: `${BASE_URL}/podcast/las-vegas-plumbing-ai-search`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.6 },
+    { url: `${BASE_URL}/media`, lastModified: "2026-12-23", changeFrequency: "weekly", priority: 0.6 },
+    { url: `${BASE_URL}/podcast`, lastModified: "2026-12-23", changeFrequency: "monthly", priority: 0.6 },
+    ...podcastVideos.map(video => ({
+      url: `${BASE_URL}/podcast/${video.slug}`,
+      lastModified: video.date > "2026-12-23" ? video.date : "2026-12-23",
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
     { url: `${BASE_URL}/contact`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/how-it-works`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/services`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.8 },
