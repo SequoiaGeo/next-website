@@ -16,7 +16,7 @@ export const officeLines = officeHours.map(({ days, opens, closes }) => {
 
 export const appointmentNote = "Consultations with Aaron are by appointment.";
 export const officeSummary = "Office hours (Pacific time): " + officeLines.join(", ") + ". " + appointmentNote;
-export const openingHoursSpecification = officeHours.map(({ days, opens, closes }) => ({
+export const openingHoursSpecification = officeHours.filter(({ opens, closes }) => opens !== closes).map(({ days, opens, closes }) => ({
   "@type": "OpeningHoursSpecification",
   dayOfWeek: days,
   opens,

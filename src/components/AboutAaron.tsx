@@ -61,7 +61,7 @@ export default function AboutAaron() {
               <p>
                 Most contractors trust their <strong>marketing partner</strong> to take care of things.
                 That trust is reasonable. The problem is that most <strong>marketing partners</strong> have
-                never run payroll for <strong>130 employees</strong>, watched a slow month threaten everything
+                never run payroll for <strong>133 employees</strong>, watched a slow month threaten everything
                 they built, or sat in a <strong>CSR training session</strong> wondering why <strong>booking rates</strong>
                 won&rsquo;t move.
               </p>
@@ -267,7 +267,7 @@ export default function AboutAaron() {
                 </div>
               </div>
               <div className="mt-6 border-t border-gray-100 pt-4">
-                <p className="text-xs text-gray-500 leading-relaxed">Started in a 400 sq ft office in Fresno, CA. Grew to 130 employees, 4,000+ five-star reviews, and four consecutive Inc 5000 rankings before founding Sequoia GEO.</p>
+                <p className="text-xs text-gray-500 leading-relaxed">Started in a 400 sq ft office in Fresno, CA. Grew to 133 employees, 4,000+ five-star reviews, and four consecutive Inc 5000 rankings before founding Sequoia GEO.</p>
               </div>
             </div>
           </div>

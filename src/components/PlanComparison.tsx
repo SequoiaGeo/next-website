@@ -43,7 +43,7 @@ export default function PlanComparison() {
         </table>
       </div>
       <div className="mt-5 grid gap-3 sm:grid-cols-2">
-        {[["Two Core locations","From $6,450"],["Core with Google Ads management","From $6,000"]].map(([label,amount])=>
+        {[["Two Core locations","From $6,450"]].map(([label,amount])=>
           <div className="rounded-xl border border-[#c8edd2]/40 p-5" key={label}><p>{label}</p><strong className="mt-2 block text-xl text-[#f0cb79]">{amount} per month</strong></div>)}
       </div>
       <p className="mt-3">Ad spend and approved software are separate. See the <a className="underline" href="/refund-policy">default cancellation policy</a> and <a className="underline" href="#guarantee">early exit terms</a>.</p>

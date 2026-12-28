@@ -104,7 +104,7 @@ export default function PricingPage(){
         <article className="rounded-2xl bg-[#edf4ed] p-6">
           <h3 className="text-xl font-bold">Google Ads with Core</h3>
           <p className="my-3 text-3xl font-bold">From $1,500/month</p>
-          <p>Add this to Core ($4,500/month) for a combined fee starting at $6,000/month before ad spend. For one location, trade and account, we manage search campaigns, landing page alignment, call and conversion tracking, optimization and reporting.</p>
+          <p>Add this to Core ($4,500/month). For one location, trade and account, we manage search campaigns, landing page alignment, call and conversion tracking, optimization and reporting.</p>
           <p className="mt-3">We confirm the budget and campaign scope in writing. You pay ad spend directly to Google.</p>
         </article>
       </div>
