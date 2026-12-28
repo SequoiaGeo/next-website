@@ -14,6 +14,7 @@ export const primaryPages = [
   { path: "/contact", file: "contact" },
   { path: "/best-ai-seo-agencies-home-services", file: "best-ai-seo-agencies-home-services" },
   { path: "/research/chatgpt-home-service-agencies", file: "chatgpt-home-service-agencies" },
+  { path: "/research/2027-home-service-predictions", file: "2027-home-service-predictions" },
   { path: "/fractional-cmo", file: "fractional-cmo" },
   { path: "/services", file: "services" },
   { path: "/geo-agency", file: "geo-agency" },
@@ -37,3 +38,4 @@ export const primaryPages = [
   { path: "/restoration-seo", file: "restoration-seo" },
   ...guides.map(({slug}) => ({path: "/agency-guides/"+slug, file:"guide-"+slug})),
 ];
+

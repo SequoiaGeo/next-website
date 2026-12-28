@@ -34,6 +34,7 @@ import Page8 from "@/app/case-studies/page";
 import Page9 from "@/app/contact/page";
 import Page10 from "@/app/best-ai-seo-agencies-home-services/page";
 import Page11 from "@/app/research/chatgpt-home-service-agencies/page";
+import Predictions2027 from "@/app/research/2027-home-service-predictions/page";
 import Guide from "@/app/agency-guides/[specialty]/page";
 import { guides } from "@/data/agency-guides";
 import { primaryPages } from "@/lib/primary-pages";
@@ -68,6 +69,7 @@ const pages: Record<string, () => React.ReactNode> = {
   "contact": Page9,
   "best-ai-seo-agencies-home-services": Page10,
   "chatgpt-home-service-agencies": Page11,
+  "2027-home-service-predictions": Predictions2027,
   ...Object.fromEntries(guides.map(g => ["guide-"+g.slug, () => Guide({ params:{ specialty:g.slug } })])),
   "fractional-cmo": FractionalCmo,
   services: Services,
@@ -97,3 +99,4 @@ export function GET(_request: Request, { params }: { params: { file: string } })
     "X-Content-Type-Options": "nosniff",
   } });
 }
+
