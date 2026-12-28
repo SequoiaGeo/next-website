@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   description:
     "A free check for Reedley area businesses: see what ChatGPT, Google, and Perplexity actually say when someone asks for a business like yours. Run by a local operator, 4x Inc. 5000.",
   alternates: { canonical: "https://www.sequoiageo.com/immanuel" },
+  robots: { index: false, follow: true },
 };
 
 export default function ImmanuelBannerPage() {
