@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   description:
     "A little pre-show fun for families at the Selma Arts Center: make a glowing cheer sign for your favorite cast member and find your dragon name.",
   alternates: { canonical: "https://www.sequoiageo.com/dragons" },
+  robots: { index: false, follow: true },
 };
 
 export default function DragonsPage() {

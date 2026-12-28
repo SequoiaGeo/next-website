@@ -14,19 +14,19 @@ import SnapshotNextSteps from "@/components/SnapshotNextSteps";
 
 export const metadata: Metadata = {
   other: { "dcterms.modified": "2026-12-24" },
-  title: "AI Search Marketing for HVAC and Plumbing | Sequoia GEO",
+  title: "AI Search Marketing for Home Service Companies | Sequoia GEO",
   description: "See which contractors appear when homeowners ask AI who to call. Request a local AI search review from former HVAC owner Aaron Husak.",
   alternates: { canonical: "https://www.sequoiageo.com/" },
   openGraph: {
     type: "website",
-    title: "AI Search Marketing for HVAC and Plumbing | Sequoia GEO",
+    title: "AI Search Marketing for Home Service Companies | Sequoia GEO",
     description: "See which contractors appear when homeowners ask AI who to call. Request a local AI search review from former HVAC owner Aaron Husak.",
     url: "https://www.sequoiageo.com/",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Sequoia GEO AI search for home services" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Search Marketing for HVAC and Plumbing | Sequoia GEO",
+    title: "AI Search Marketing for Home Service Companies | Sequoia GEO",
     description: "See who appears in AI search and how to improve local visibility for HVAC, plumbing and roofing companies.",
   },
 };
