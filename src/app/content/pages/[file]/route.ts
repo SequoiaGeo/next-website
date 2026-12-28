@@ -13,6 +13,10 @@ import Page0 from "@/app/page";
 import ResearchStudy from "@/app/research/[study]/page";
 import AmazingAirSolutions from "@/app/case-studies/amazing-air-solutions/page";
 import KabamPlumbing from "@/app/case-studies/kabam-plumbing/page";
+import BalancedComfort from "@/app/case-studies/balanced-comfort/page";
+import FiremansChimneySweep from "@/app/case-studies/firemans-chimney-sweep/page";
+import LumaExteriors from "@/app/case-studies/luma-exteriors/page";
+import WindowInsulationCompany from "@/app/case-studies/window-insulation-company/page";
 import AiSearchBookedJobs from "@/app/research/ai-search-booked-jobs/page";
 import FresnoContractor from "@/app/seo-agency-fresno/page";
 import RestorationAi from "@/app/geo-for-restoration/page";
@@ -46,9 +50,20 @@ const pages: Record<string, () => React.ReactNode> = {
   "home": Page0,
   "amazing-air-solutions": AmazingAirSolutions,
   "kabam-plumbing": KabamPlumbing,
+  "balanced-comfort": BalancedComfort,
+  "firemans-chimney-sweep": FiremansChimneySweep,
+  "luma-exteriors": LumaExteriors,
+  "window-insulation-company": WindowInsulationCompany,
   "car-and-air": () => ResearchStudy({ params: {study: "car-and-air"} }),
   "ai-platform-overlap": () => ResearchStudy({ params: {study: "ai-platform-overlap"} }),
   "ai-search-booked-jobs": AiSearchBookedJobs,
+  "home-service-ai-search-agencies": () => ResearchStudy({ params: {study: "home-service-ai-search-agencies"} }),
+  "hvac-plumbing-ai-agencies": () => ResearchStudy({ params: {study: "hvac-plumbing-ai-agencies"} }),
+  "hvac-25-cities": () => ResearchStudy({ params: {study: "hvac-25-cities"} }),
+  "repeat-hvac": () => ResearchStudy({ params: {study: "repeat-hvac"} }),
+  "plumbing-directories": () => ResearchStudy({ params: {study: "plumbing-directories"} }),
+  "google-reviews-ai": () => ResearchStudy({ params: {study: "google-reviews-ai"} }),
+  "sample-snapshot": () => ResearchStudy({ params: {study: "sample-snapshot"} }),
   "seo-agency-fresno": FresnoContractor,
   "geo-for-restoration": RestorationAi,
   "best-plumbing-marketing-agencies": PlumbingAgencies,

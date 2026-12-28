@@ -203,7 +203,7 @@ export default function AboutPage() {
                   </Link>
                 </div>
                 <div className="mt-6 border-t border-gray-100 pt-4">
-                  <p className="text-xs text-gray-500 leading-relaxed">Started in a 400 sq ft office in Fresno, CA. Grew to 130 employees, 4,000+ five-star reviews, and four consecutive Inc 5000 rankings before founding Sequoia GEO.</p>
+                  <p className="text-xs text-gray-500 leading-relaxed">Started in a 400 sq ft office in Fresno, CA. Grew to 133 employees, 4,000+ five-star reviews, and four consecutive Inc 5000 rankings before founding Sequoia GEO.</p>
                 </div>
               </div>
             </div>

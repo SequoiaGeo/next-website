@@ -108,6 +108,7 @@ const organizationSchema = {
   sameAs: [
     "https://www.linkedin.com/company/sequoia-geo/",
     "https://www.facebook.com/SequoiaGeoMarketingAgency",
+    "https://www.youtube.com/@SequoiaGEO",
   ],
   member: {
     "@type": "Person",

@@ -27,7 +27,7 @@ export default function SearchEverywhere() {
           </div>
         </div>
         <div className="mt-10 border-t border-[#C8EDD2]/20 pt-7">
-          <p className="max-w-4xl text-base leading-relaxed text-white/85"><strong className="text-white">What that looks like in our work:</strong> For Amazing Air, we turned actual service records into published customer answers and connected service pages. For AFCS, we rebuilt the website and measured changes in Google organic search. We report those results separately from AI mentions and booked jobs.</p>
+          <p className="max-w-4xl text-base leading-relaxed text-white/85"><strong className="text-white">What that looks like in our work:</strong> For Amazing Air, we turned actual service records into published customer answers and connected service pages. For A Fireman’s Chimney Sweep, we rebuilt the website and measured changes in Google organic search. We report those results separately from AI mentions and booked jobs.</p>
           <div className="mt-4 flex flex-wrap gap-x-7 gap-y-3 text-sm font-semibold text-[#C8EDD2]">
             <Link href="/blog/search-everywhere-optimization-home-services" className="inline-flex min-h-11 items-center underline underline-offset-4">Explore the client examples</Link>
             <Link href="/contact" className="inline-flex min-h-11 items-center underline underline-offset-4">Book a call</Link>

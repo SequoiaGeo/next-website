@@ -2,6 +2,7 @@
 const nextConfig = {
   async rewrites() { return [{ source: "/outback-proposal", destination: "/proposals/outback/index.html" }]; },
   images: {
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
     remotePatterns: [
       { protocol: "https", hostname: "i.ytimg.com" },
     ],

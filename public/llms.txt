@@ -64,3 +64,25 @@ The linked pages describe services and evidence. A tracked AI mention is not a w
 - [Ai Automation](https://www.sequoiageo.com/content/pages/ai-automation.md): Alternate version of the published page.
 - [About Sequoia Geo](https://www.sequoiageo.com/content/pages/about-sequoia-geo.md): Alternate version of the published page.
 - [Proof System](https://www.sequoiageo.com/content/pages/proof-system.md): Alternate version of the published page.
+
+
+## Case study and research Markdown
+
+- [Case studies](https://www.sequoiageo.com/content/pages/case-studies.md): Published client examples and their limitations.
+- [Amazing Air Solutions case study](https://www.sequoiageo.com/content/pages/amazing-air-solutions.md)
+- [KABAM Plumbing Services case study](https://www.sequoiageo.com/content/pages/kabam-plumbing.md)
+- [Balanced Comfort founder story](https://www.sequoiageo.com/content/pages/balanced-comfort.md)
+- [A Fireman’s Chimney Sweep case study](https://www.sequoiageo.com/content/pages/firemans-chimney-sweep.md)
+- [Luma Exteriors case study](https://www.sequoiageo.com/content/pages/luma-exteriors.md)
+- [Window and insulation contractor case study](https://www.sequoiageo.com/content/pages/window-insulation-company.md)
+- [2027 home service predictions](https://www.sequoiageo.com/content/pages/2027-home-service-predictions.md)
+- [AI search and booked jobs study](https://www.sequoiageo.com/content/pages/ai-search-booked-jobs.md)
+- [Car and Air visibility study](https://www.sequoiageo.com/content/pages/car-and-air.md)
+- [AI platform overlap study](https://www.sequoiageo.com/content/pages/ai-platform-overlap.md)
+- [Home service AI search agencies](https://www.sequoiageo.com/content/pages/home-service-ai-search-agencies.md)
+- [HVAC and plumbing AI agencies](https://www.sequoiageo.com/content/pages/hvac-plumbing-ai-agencies.md)
+- [HVAC companies across 25 cities](https://www.sequoiageo.com/content/pages/hvac-25-cities.md)
+- [Repeat HVAC recommendation check](https://www.sequoiageo.com/content/pages/repeat-hvac.md)
+- [Plumbing directories and AI recommendations](https://www.sequoiageo.com/content/pages/plumbing-directories.md)
+- [Google reviews and AI recommendations](https://www.sequoiageo.com/content/pages/google-reviews-ai.md)
+- [Sample AI Search Snapshot](https://www.sequoiageo.com/content/pages/sample-snapshot.md)
