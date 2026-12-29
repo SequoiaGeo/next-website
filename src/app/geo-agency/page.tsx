@@ -35,7 +35,7 @@ const faqs = [
   {
     question: "How does Sequoia measure AI search visibility?",
     answer:
-      "Sequoia built its own AI Search Evidence System for the work. The current release uses dated manual question panels, public-source reconciliation, lead attribution, and separate stages for citations, mentions, recommendations, referral visits, inquiries, qualified leads, and jobs booked. An automated OpenAI query and source collector remains pilot-only until its first live observation is validated. The system is included in AI SEO engagements, not added as a separate software fee.",
+      "Sequoia built its own AI Search Evidence System for the work. The current release uses dated manual question panels, public-source reconciliation, lead attribution, and separate stages: citations; mentions; recommendations; referral visits; inquiries; qualified leads; and jobs booked. An automated OpenAI query and source collector remains pilot-only until its first live observation is validated. The system is included in AI SEO engagements, not added as a separate software fee.",
   },
   {
     question: "Can an AI SEO agency guarantee a recommendation?",
@@ -64,7 +64,7 @@ const workAreas = [
   },
   {
     title: "Independent corroboration",
-    body: "Improve legitimate profiles and pursue relevant association, partner, podcast, directory, and editorial coverage. Third-party mentions are earned, not planted.",
+    body: "Improve legitimate profiles and pursue relevant coverage: association and partner listings; podcasts; directories; and editorial outlets. Third-party mentions are earned, not planted.",
   },
   {
     title: "Page clarity and conversion",
@@ -151,7 +151,7 @@ export default function GeoAgencyPage() {
       <section className="bg-[#0D2318] py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-5xl">
-            <p className="section-overline on-dark mb-4">Observed in Sequoia&rsquo;s own accounts</p>
+            <p className="section-overline on-dark mb-4">Observed in Sequoia's own accounts</p>
             <h2 className="max-w-3xl text-3xl font-extrabold text-white sm:text-4xl">
               What the visibility reports show, and what they do not prove
             </h2>
@@ -180,7 +180,7 @@ export default function GeoAgencyPage() {
               </article>
             </div>
             <p className="mt-7 max-w-4xl text-sm leading-relaxed text-[#C8EDD2]/60">
-              The leading pages were primarily agency comparisons, original statistics, and focused
+              The top pages were primarily agency comparisons, original statistics, and focused
               service pages. That makes those formats worth studying. It does not establish that the
               format caused a recommendation or a lead.
             </p>
@@ -246,7 +246,7 @@ export default function GeoAgencyPage() {
                   ["Frozen questions", "We preserve the question set and date later additions so a favorable answer cannot quietly replace the baseline."],
                   ["Source evidence", "Manual observations preserve visible citations today. Provider-returned queries and source telemetry will remain pilot evidence until the automated collector passes live validation."],
                   ["Human recommendation coding", "A name match or citation is not automatically called a recommendation. Each stage has its own evidence rule."],
-                  ["Business outcome connection", "Visibility remains a leading indicator until tracking supports an inquiry, a qualified lead, or a job booked."],
+                  ["Business outcome connection", "Visibility remains an early indicator until tracking supports an inquiry, a qualified lead, or a job booked."],
                 ].map(([title, body]) => (
                   <article key={title} className="rounded-2xl border border-white/10 bg-white/5 p-6">
                     <h3 className="font-bold text-white">{title}</h3>
@@ -270,18 +270,18 @@ export default function GeoAgencyPage() {
               <div className="mt-6 space-y-5 text-base leading-relaxed text-gray-600">
                 <p>
                   Google says the same foundational SEO practices apply to AI Overviews and AI Mode.
-                  Pages need to be crawlable, indexed, useful, internally discoverable, and eligible to
-                  appear with a snippet. Google also says no special schema is required for those features.
+                  Pages need to be crawlable and indexed, useful in themselves, discoverable through internal
+                  links, and eligible to appear with a snippet. Google also says no special schema is required for those features.
                 </p>
                 <p>
                   That guidance is specific to Google. OpenAI separately documents OAI-SearchBot access
-                  for ChatGPT Search and the use of utm_source=chatgpt.com on referral links. Neither
+                  for ChatGPT Search and the source tag it places on ChatGPT referral links. Neither
                   company publishes a formula that lets an agency guarantee a recommendation.
                 </p>
                 <p>
                   Structured data still has a supporting role when it matches visible content. It can
-                  reduce ambiguity and help search features interpret a page, but it should not be sold as
-                  an AI recommendation switch.
+                  reduce ambiguity and help search features interpret a page, but it does not switch AI
+                  recommendations on.
                 </p>
               </div>
               <div className="mt-7 flex flex-col gap-3 text-sm">
