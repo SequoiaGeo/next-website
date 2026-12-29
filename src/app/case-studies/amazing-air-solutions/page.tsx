@@ -5,7 +5,7 @@ const data = {
   "name": "Amazing Air Solutions · San Antonio, Texas",
   "published": "2026-12-20",
   "title": "A homeowner can check the visit fee before calling",
-  "summary": "A furnace repair and a replacement estimate start with different questions. We rebuilt the mobile request path so San Antonio homeowners can see when a diagnostic fee applies and when an estimate is free.",
+  "summary": "We rebuilt the mobile request path so San Antonio homeowners can see when a diagnostic fee applies and when an estimate is free.",
   "evidence": "Mobile release verified December 21, 2026 · HVAC service requests",
   "question": "What will it cost to get a technician here?",
   "action": "A homeowner picks the problem and the time they need help. The page shows the relevant fee and a way to call, text or request service. We also fixed the booking integration and made it clear when the office still needs to confirm a visit.",

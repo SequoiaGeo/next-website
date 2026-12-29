@@ -5,7 +5,7 @@ const data = {
   "name": "Window and insulation contractor · California’s Central Valley",
   "published": "2026-07-08",
   "title": "Cost per verified inquiry fell from $125 to $76",
-  "summary": "The contractor wanted to spend less without turning off every source of window and door work. In March, $7,452 in Google and Meta ads brought in 98 verified inquiries. Each inquiry cost 39% less than in February, though total volume fell.",
+  "summary": "A window and door contractor spent $7,452 on Google and Meta ads in March: 98 verified inquiries, each costing 39% less than February, though volume fell.",
   "evidence": "February and March 2026 · Paid advertising · Client name withheld",
   "question": "Which campaigns deserved the next dollar?",
   "action": "One campaign assigned $169 in value to a website visit, even if the visitor left without asking for a quote. We rebuilt tracking around calls, forms and quote requests from local homeowners who wanted windows or doors. After February’s review, we cut campaigns that weren’t producing those inquiries and shifted more of the remaining budget toward Google.",

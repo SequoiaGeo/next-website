@@ -58,7 +58,7 @@ export default function LsaStatisticsPage() {
             and contractor adoption trends.
           </p>
           <p className="mt-4 text-sm text-[#C8EDD2]/50">
-            Sources: Blue Grid Media, The Media Captain, Coalmarch, MarketingCode.com, plus first-party charged-lead data from client accounts I manage. Last updated August 2026.
+            Sources: Blue Grid Media, The Media Captain, Coalmarch, MarketingCode.com, plus first-party charged-lead data from client accounts I manage. Last updated December 2026.
           </p>
         </div>
       </section>
@@ -138,7 +138,7 @@ export default function LsaStatisticsPage() {
                 <tr className="bg-[#fafaf8]">
                   <td className="px-6 py-4 text-sm font-black text-[#1a1a1a]">All leads</td>
                   <td className="px-6 py-4 text-sm font-bold text-[#1a1a1a]">19</td>
-                  <td className="px-6 py-4 text-sm font-black text-[#1A5C3A]">$63.16 avg</td>
+                  <td className="px-6 py-4 text-sm font-black text-[#1A5C3A]">$63.17 avg</td>
                 </tr>
               </tbody>
             </table>

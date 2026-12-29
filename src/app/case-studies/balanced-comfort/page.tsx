@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Balanced Comfort Founder Story | Sequoia GEO",
   description:
-    "The operating experience Aaron Husak built over 13 years at Balanced Comfort, including four Inc 5000 appearances, more than 4,000 five-star reviews reported on the company site, and a 2024 Great Place to Work profile.",
+    "Aaron Husak's 13 years operating Balanced Comfort: four Inc 5000 appearances, more than 4,000 five-star reviews, and a 2024 Great Place to Work profile.",
   alternates: {
     canonical: "https://www.sequoiageo.com/case-studies/balanced-comfort",
   },

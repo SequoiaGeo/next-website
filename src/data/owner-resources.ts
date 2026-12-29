@@ -1,7 +1,7 @@
 export const ownerResources = [
   {
     slug: 'ai-search-with-your-current-agency', title: 'Improve AI visibility without replacing your agency',
-    answer: 'You can keep your current agency if responsibilities, access and reporting are clear. First establish which work is already included. An additional provider should fill an evidenced gap, not bill twice for the same SEO work.',
+    answer: 'Keep your current agency if responsibilities, access and reporting are clear. A second provider should fill an evidenced gap, not bill twice for SEO work.',
     tool: 'Agency Responsibility Planner',
     instructions: 'For each row, write the current owner, evidence of completion, next action and review date. Unknown means you need an answer, not that the work has failed.',
     rows: [
@@ -62,7 +62,7 @@ export const ownerResources = [
   },
   {
     slug:'ai-recommendation-comparison',title:'A competitor appears in AI. What should you compare?',
-    answer:'A higher Google position or more reviews does not establish how an AI answer will recommend companies for a particular question. Record repeated answers and their sources before drawing conclusions. Differences can generate hypotheses, but an AI explanation is not access to its ranking logic.',
+    answer:'A higher Google position or more reviews does not establish how an AI answer will recommend companies. Record repeated answers and their sources first.',
     tool:'AI Recommendation Comparison Worksheet',
     instructions:'Create one row per prompt, platform and independent run. Keep repeat appearances across different prompts. Use a separate fresh chat for each run and keep model settings, location wording and prompt wording consistent. Do not include private customer information.',
     rows:[

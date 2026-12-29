@@ -81,7 +81,7 @@ export const guides: Guide[] = [
   },
   {
     slug: "former-contractor-founders", title: "Marketing agencies founded by former contractors",
-    intro: "Which founders ran an Inc. 5000 contracting company? An owner who has staffed trucks and managed dispatch may ask different questions about your marketing budget. Find out how much access you’ll actually have to that person.",
+    intro: "Which founders ran an Inc. 5000 contracting company? An owner who staffed trucks and managed dispatch asks different questions about your marketing budget.",
     test: "Ask the person who will manage the account what they would do if the phone is ringing but half the calls are from existing customers. Then ask who would review those calls with your office manager.",
     decision: "Ask for the first meeting agenda and the name of the person who will attend. Ownership history is useful context. Evaluate the proposed work and available references separately.",
     rows: [
