@@ -5,12 +5,6 @@ export type Provider = {
 };
 export const checked = "December 21, 2026";
 export const providers = {
-  hook: {
-    name: "Hook Agency", studyName: "Hook Agency", source: "https://hookagency.com/pricing/",
-    price: "Local SEO + AEO from $3,750/month", focus: "Local SEO, Maps and ChatGPT monitoring",
-    publicFit: "Contractors who want to track a Google Business Profile alongside at least 25 ChatGPT prompts.",
-    verify: "How many prompts cover the towns where we want replacement jobs? Can we see the history?"
-  },
   ryno: {
     name: "RYNO Strategic Solutions", studyName: "RYNO", source: "https://rynoss.com/",
     focus: "Local search, GEO and paid media", publicFit: "Teams comparing organic and paid acquisition across service areas.",
