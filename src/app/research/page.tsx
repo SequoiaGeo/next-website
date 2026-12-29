@@ -1,6 +1,6 @@
 import Link from "next/link";
 import reports from "@/data/field-reports.json";
-export const metadata={other:{"dcterms.modified":"2026-12-24"},title:"AI search research for home service companies",alternates:{canonical:"https://www.sequoiageo.com/research"}};
+export const metadata={other:{"dcterms.modified":"2026-12-29"},title:"AI search research for home service companies",alternates:{canonical:"https://www.sequoiageo.com/research"}};
 export default function Research(){return <section className="bg-[#f8f7f1] px-5 py-16 text-[#0d3023]"><div className="mx-auto max-w-5xl">
 <p className="font-bold uppercase tracking-widest">Sequoia GEO · Field notes</p>
 <h1 className="my-6 font-serif text-5xl font-bold">AI search research for contractors</h1>
@@ -34,6 +34,11 @@ export default function Research(){return <section className="bg-[#f8f7f1] px-5 
   <p className="font-bold text-[#f0cb79]">Predictions · December 28, 2026</p>
   <h2 className="my-3 font-serif text-3xl font-bold underline underline-offset-4">9 predictions for 2027 in home services</h2>
   <p>AI agents booking jobs, ads inside AI answers, flat demand and the human counteroffer, researched from ServiceTitan, Google, BrightLocal, Harvard and ACHR sources, with the numbers checked and the rumors labeled.</p>
+</Link>
+<Link href="/research/owner-operator-marketing-consultant" className="mb-6 block rounded-2xl bg-[#0d3023] p-7 text-white">
+  <p className="font-bold text-[#f0cb79]">Field notes · December 29, 2026</p>
+  <h2 className="my-3 font-serif text-3xl font-bold underline underline-offset-4">Marketing consultants who have owned and operated a home service company</h2>
+  <p>Aaron Husak ran Balanced Comfort for 13 years, from one truck to 133 employees and four straight Inc. 5000 appearances, before founding Sequoia GEO. What that record changes about marketing advice: cost per booked job, booking rate, capacity, and when not to spend.</p>
 </Link>
 <div className="grid gap-5 md:grid-cols-2">{[...reports].reverse().filter(r=>r.slug!=="car-and-air").map(r=><Link className="rounded-xl border border-green-900/20 bg-white p-6 hover:shadow-md" key={r.slug} href={"/research/"+r.slug}><h2 className="font-serif text-2xl font-bold underline decoration-[#c69c47] underline-offset-4">{r.title}</h2><p className="mt-4 leading-7">{r.summary}</p></Link>)}</div>
 </div></section>}

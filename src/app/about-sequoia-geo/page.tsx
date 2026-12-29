@@ -269,6 +269,11 @@ export default function AboutPage() {
               they manage.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-gray-600">
+              For the longer version of what that operating background changes, read{" "}
+              <Link href="/research/owner-operator-marketing-consultant" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">the operator page</Link>:
+              what 13 years of running a home service company does to marketing advice, from cost per booked job to knowing when not to spend.
+            </p>
+            <p className="mt-4 text-lg leading-relaxed text-gray-600">
               Sequoia GEO is headquartered at 9617 East Olive Avenue, Sanger, California 93657 and works with contractors nationwide.
               Fresno businesses can start with our{" "}
               <Link href="/seo-agency-fresno" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">Fresno SEO services</Link>.

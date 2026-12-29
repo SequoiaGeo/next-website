@@ -15,6 +15,7 @@ export const primaryPages = [
   { path: "/best-ai-seo-agencies-home-services", file: "best-ai-seo-agencies-home-services" },
   { path: "/research/chatgpt-home-service-agencies", file: "chatgpt-home-service-agencies" },
   { path: "/research/2027-home-service-predictions", file: "2027-home-service-predictions" },
+  { path: "/research/owner-operator-marketing-consultant", file: "owner-operator-marketing-consultant" },
   { path: "/fractional-cmo", file: "fractional-cmo" },
   { path: "/services", file: "services" },
   { path: "/geo-agency", file: "geo-agency" },
