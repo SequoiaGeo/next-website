@@ -36,11 +36,11 @@ export const businessWalkthroughPost = {
     </ul></nav>
     <h2 id="before-you-start">Before you start</h2>
     <p>Use an account authorized to represent your business. Have access to the business phone number or your website&apos;s DNS settings, depending on the claim method offered. My flow also requested identity and business verification. Have the necessary information available, and enter it only through the official verification flow.</p>
-    <p>Start from <a href="https://chatgpt.com/business-hub" className="underline">ChatGPT Business Hub</a> or <a href="https://openai.com/index/introducing-businesses-chatgpt/" className="underline">OpenAI&apos;s official Businesses in ChatGPT announcement</a>. The November 10 announcement describes the beta and eligibility. The interface and available features may change.</p>
+    <p>The two official entry points are the <a href="https://chatgpt.com/business-hub" className="underline">ChatGPT Business Hub</a> and <a href="https://openai.com/index/introducing-businesses-chatgpt/" className="underline">OpenAI&apos;s official Businesses in ChatGPT announcement</a>. The November 10 announcement describes the beta and eligibility. The interface and available features may change.</p>
     <h2 id="setup-steps">The setup steps I followed</h2>
     <ol>
       <li><strong>Find the business.</strong> Search for the company name and confirm that the business shown is the one you are authorized to manage.</li>
-      <li><strong>Start the claim.</strong> Select the claim option and continue with the account you want to use to manage the profile.</li>
+      <li><strong>Starting the claim.</strong> Select the claim option and continue with the account you want to use to manage the profile.</li>
       <li><strong>Verify the claim using an offered method.</strong> My screen offered a code by text or phone call, or website DNS verification. I used the phone route. Use the options actually presented for your business.</li>
       <li><strong>Complete the additional verification request.</strong> After the claim was accepted, Business Hub asked for verification before editing business information or publishing an agent. I continued on my phone for the identity step and submitted the requested business details.</li>
       <li><strong>Check the status.</strong> Submission is not the same as approval. The verification status was still pending when I finished, so I could not demonstrate the remaining profile-editing and product-upload steps.</li>
@@ -61,7 +61,7 @@ export const businessWalkthroughPost = {
     <p>Related reading: <Link href="/blog/chatgpt-knows-your-company-does-it-recommend-you" className="underline">ChatGPT recognition versus recommendations</Link>, and <Link href="/blog/how-to-use-geo-tools-contractors" className="underline">how contractors can interpret AI search reports</Link>.</p>
     <h2 id="troubleshooting">Getting stuck? Check these points first</h2>
     <h3>My verification is still pending</h3>
-    <p>Check whether your account shows a pending review or asks for another action. In my first recording, submitting the details did not immediately unlock editing. Follow the instructions shown in your account. I cannot approve a verification or promise a review time; account-access and verification decisions belong to OpenAI.</p>
+    <p>Check whether your account shows a pending review or asks for another action. In my first recording, submitting the details did not immediately allow editing. Follow the instructions shown in your account. I cannot approve a verification or promise a review time; account-access and verification decisions belong to OpenAI.</p>
     <h3>I cannot save my photos</h3>
     <p>In my follow-up recording, the interface asked for at least three photos before saving. I discarded that attempt rather than completing the upload. Check the requirements and error message shown in your own account, including any file restrictions. That recording does not establish a universal photo requirement or a verified fix for every upload error.</p>
     <h3>My screen does not match the video</h3>
@@ -72,7 +72,7 @@ export const businessWalkthroughPost = {
     <p>Tell me where you are stuck, and I will let you know how I can help. If you need hands-on assistance, we can discuss the scope and cost before any work begins.</p>
     <ProfileHelpForm />
     <h2 id="transcript">Full walkthrough transcript</h2>
-    <p><strong>Next tutorial:</strong> once verification is complete, watch <Link href="/blog/how-to-edit-chatgpt-business-profile" className="underline">how to edit your ChatGPT business profile</Link> for category, description, contact, location, and hours updates.</p>
+    <p><strong>Next tutorial:</strong> once verification is complete, watch <Link href="/blog/how-to-edit-chatgpt-business-profile" className="underline">how to edit your ChatGPT business profile</Link> to update your category, description, contact details, location and hours.</p>
     <p>This is the supplied transcript, with editing markers removed, paragraph spacing cleaned up, and Sequoia GEO&apos;s name and website spelling corrected. Spoken observations and predictions reflect the recording, not a promise of current feature access. The notes above clarify rollout limits and verification status.</p>
     <p><a href="/transcripts/chatgpt-business-hub.txt" download className="font-semibold underline">Download the transcript as text</a></p>
     <div className="rounded-xl border border-gray-200 bg-[#fafaf8] p-5 sm:p-8">
