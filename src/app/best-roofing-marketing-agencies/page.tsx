@@ -163,6 +163,7 @@ export default function BestRoofingAgenciesPage() {
             <h2 id="methodology-title" className="text-2xl font-extrabold text-[#1a1a1a]">How to use this shortlist</h2>
             <p className="mt-4 text-gray-600 leading-relaxed">The best fit depends on your service mix, market, budget, operating capacity, and existing accounts. We reviewed the official service pages linked below on December 4, 2026 to check what each provider publicly offers. The list includes roofing specialists, broader home services agencies, and a software company’s marketing service. It is not an exhaustive market survey.</p>
             <p className="mt-4 text-gray-600 leading-relaxed">Published offerings are provider statements. We did not audit client accounts, independently validate case-study outcomes, or score delivery quality. The fit notes and questions are our editorial judgment. Get current pricing, scope, contract terms, and ownership commitments in writing from each provider.</p>
+            <p className="mt-4 text-gray-600 leading-relaxed">We publish companion shortlists for the other trades, including <Link href="/best-plumbing-marketing-agencies" className="font-semibold text-[#1A5C3A] underline underline-offset-4">plumbing marketing agencies</Link>, built the same way: published offers only, with no audited outcomes or scores.</p>
           </section>
         </div>
         <section id="providers" aria-labelledby="providers-title" className="bg-white pb-16 scroll-mt-24">

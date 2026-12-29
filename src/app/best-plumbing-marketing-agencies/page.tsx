@@ -18,7 +18,7 @@ const keys: ProviderKey[] = ["hook","rival","plumbing","ryno","scorpion","strict
 
 export default function Guide() {
   return <div className="bg-[#fafaf8] text-[#0d2318]">
-    <PageUpdate modified="2026-12-21" path="/best-plumbing-marketing-agencies" />
+    <PageUpdate modified="2026-12-21" published="2026-04-22" path="/best-plumbing-marketing-agencies" />
       <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:metadata.title,url:metadata.alternates.canonical}]} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({
       "@context":"https://schema.org", "@type":"ItemList", itemListOrder:"https://schema.org/ItemListUnordered",
