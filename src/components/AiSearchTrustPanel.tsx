@@ -4,20 +4,23 @@ const evidence = [
   {
     label: "Public measurement standard",
     title: "AI Search Measurement Methodology",
-    body: "See how Sequoia separates citations, mentions, recommendations, referral visits, inquiries, qualified leads, and jobs booked.",
+    body: "See how Sequoia separates citations; mentions; recommendations; referral visits; inquiries; qualified leads; and jobs booked.",
     href: "/ai-search-methodology",
+    linkText: "Read the measurement methodology",
   },
   {
     label: "Claim control",
     title: "Sequoia Proof System",
     body: "The rules used to establish a baseline, classify evidence, document corrections, verify implementation, and limit causal claims.",
     href: "/proof-system",
+    linkText: "Open the proof system",
   },
   {
     label: "Data handling",
     title: "AI and Client Data Policy",
     body: "What Sequoia will and will not place into AI tools, how account data is handled, and where human review remains required.",
     href: "/ai-and-client-data-policy",
+    linkText: "Review the data policy",
   },
 ] as const;
 
@@ -67,7 +70,7 @@ export default function AiSearchTrustPanel({ compact = false }: { compact?: bool
             <div className="rounded-2xl border border-[#3A9E6A]/25 bg-[#C8EDD2]/25 p-6">
               <p className="font-bold text-[#0D2318]">What testimonials prove</p>
               <p className="mt-2 text-sm leading-relaxed text-gray-700">
-                Sequoia&rsquo;s existing testimonials describe the broader client experience and marketing
+                Sequoia's existing testimonials describe the broader client experience and marketing
                 work. They are not presented as proof that AI recommendations increased.
               </p>
               <Link href="/case-studies" className="mt-4 inline-flex text-sm font-bold text-[#1A5C3A] underline underline-offset-4">
@@ -83,7 +86,7 @@ export default function AiSearchTrustPanel({ compact = false }: { compact?: bool
                 <h3 className="mt-3 text-xl font-bold text-[#0D2318]">{item.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-gray-600">{item.body}</p>
                 <Link href={item.href} className="mt-5 inline-flex text-sm font-bold text-[#1A5C3A] underline underline-offset-4">
-                  Open the source
+                  {item.linkText}
                 </Link>
               </article>
             ))}
