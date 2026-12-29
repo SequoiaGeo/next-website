@@ -59,7 +59,7 @@ export default function PodcastWatchPage({ video }: { video: PodcastVideo }) {
         </section>
         <h2 className="text-2xl font-bold text-[#0D2318]">What this conversation covers</h2>
         <ul className="mt-5 list-disc space-y-3 pl-6 leading-relaxed text-gray-700">{video.takeaways.map(item => <li key={item}>{item}</li>)}</ul>
-        <p className="mt-6 leading-relaxed text-gray-600">These conversations are exploratory. Guest experiences and claims in the recording are attributed to the speaker and have not all been independently verified. AI recommendations can change. A mention, a website visit, an inquiry, and a job booked are separate outcomes. ChatGPT participates as an AI co-host with a synthetic voice.</p>
+        <p className="mt-6 leading-relaxed text-gray-600">These conversations are exploratory. Guest experiences and claims in the recording are attributed to the speaker and have not all been independently verified. AI recommendations can change. A mention, a website visit, an inquiry, and a job booked are separate outcomes. ChatGPT co-hosts the conversation, speaking in a synthetic voice.</p>
         {video.slug === "episode-4" && <p className="mt-5 leading-relaxed text-gray-600">Music: <a href="https://incompetech.com/music/royalty-free/index.html?Search=Search&amp;isrc=USUAN1100844" className="underline underline-offset-4">Cipher by Kevin MacLeod</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" className="underline underline-offset-4">CC BY 4.0</a>. Shortened and faded for this episode.</p>}
         {video.slug === "episode-5" && <p className="mt-5 leading-relaxed text-gray-600">Music: <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844" className="underline underline-offset-4">Cipher by Kevin MacLeod</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" className="underline underline-offset-4">CC BY 4.0</a>. Excerpt trimmed and volume adjusted for this episode.</p>}
         <div className="mt-7 flex flex-wrap gap-5 font-semibold text-[#1A5C3A]">
@@ -80,7 +80,7 @@ export default function PodcastWatchPage({ video }: { video: PodcastVideo }) {
           <div className="mt-8 space-y-8">{faqs.map(faq => <article key={faq.question}>
             <h3 className="text-xl font-bold text-[#0D2318]">{faq.question}</h3>
             <p className="mt-3 leading-8 text-gray-800">{faq.answer}</p>
-            <a href={`https://www.youtube.com/watch?v=${video.videoId}&t=${faq.seconds}s`} target="_blank" rel="noopener noreferrer" aria-label={`Watch the discussion of ${faq.question} at ${faq.timestamp}`} className="mt-3 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4">Watch this discussion at {faq.timestamp}</a>
+            <a href={`https://www.youtube.com/watch?v=${video.videoId}&t=${faq.seconds}s`} target="_blank" rel="noopener noreferrer" aria-label={`Watch the discussion of ${faq.question} at ${faq.timestamp}`} className="mt-3 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4">{faq.timestamp}</a>
           </article>)}</div>
         </section>
         <section id="transcript" className="mt-14 scroll-mt-24 border-t border-gray-200 pt-10">
