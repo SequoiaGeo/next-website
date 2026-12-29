@@ -35,6 +35,7 @@ export default function Guide() {
       <AgencyTable keys={keys} />
       <h2 className="mb-3 mt-10 font-serif text-3xl font-bold">Try this on the first call</h2>
       <p className="text-lg leading-8">Take one ZIP code and ask for the pages an agency would use for an emergency repair and a planned heat pump installation. Have them trace each inquiry through dispatch. Contractor Commerce and Hatch are software options for a team that already has traffic.</p>
+      <p className="mt-4 text-lg leading-8">If the same office also books plumbing work, the companion guide compares <Link className="underline" href="/best-plumbing-marketing-agencies">plumbing marketing agencies</Link> with the same checks, so you can judge both trades before you sign.</p>
     </section>
       <section className="bg-[#fafaf8] py-16">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">

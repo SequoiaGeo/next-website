@@ -107,7 +107,7 @@ export default function BookingStudy() {
         <p>Sequoia GEO used PEEC to review one US ChatGPT answer per question per day. The prompts named San Antonio. We did not verify a searcher location within the city. We chose the company and questions from our existing example after seeing the final day. That day is included here.</p>
         <p className="mt-4">We counted an answer once if its text contained “Davco” regardless of case. We checked the name matches against the business. We counted an answer as citing a source when PEEC recorded at least one citation. A zero means no citation was recorded. The CSV uses 1 for yes and 0 for no.</p>
         <p className="mt-4">This is a descriptive example of repeated prompts. It cannot estimate homeowner demand or the number of calls generated. We have no booking data for this example and imply no business relationship. The call examples and worksheet are separate teaching tools.</p>
-        <p className="mt-5"><Link className={link} href="/ai-seo-for-hvac">HVAC search checks</Link> · <Link className={link} href="/geo-for-plumbers">Plumbing search checks</Link> · <Link className={link} href="/ai-search-methodology">Measurement method</Link></p>
+        <p className="mt-5"><Link className={link} href="/ai-seo-for-hvac">HVAC search checks</Link> · <Link className={link} href="/geo-for-plumbers">Plumbing search checks</Link> · <Link className={link} href="/ai-search-methodology">Measurement method</Link> · <Link className={link} href="/best-plumbing-marketing-agencies">Plumbing agency comparison</Link></p>
       </section>
       <aside className="border-t border-[#bacbbb] pt-7">
         <h2 className={heading}>Which questions should you track first?</h2>
