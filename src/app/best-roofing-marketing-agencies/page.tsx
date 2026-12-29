@@ -5,14 +5,14 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import AiSearchEvidencePath from "@/components/AiSearchEvidencePath";
 
 export const metadata: Metadata = {
-  title: "Best Roofing Marketing Agencies in 2027: 9 Compared and Scored",
+  title: "Best Roofing Marketing Agencies in 2027: 8 Compared and Scored",
   description:
-    "Nine roofing marketing agencies scored on published pricing, contract terms, ownership, roofing focus, proof and AI search offers, checked December 29, 2026.",
+    "Eight roofing marketing agencies scored on published pricing, contract terms, ownership, roofing focus, proof and AI search offers, checked December 29, 2026.",
   alternates: { canonical: "https://www.sequoiageo.com/best-roofing-marketing-agencies" },
   openGraph: {
     type: "article",
-    title: "Best Roofing Marketing Agencies in 2027: 9 Compared and Scored",
-    description: "Nine roofing marketing agencies scored on published pricing, contract terms, ownership, roofing focus, proof and AI search offers, checked December 29, 2026.",
+    title: "Best Roofing Marketing Agencies in 2027: 8 Compared and Scored",
+    description: "Eight roofing marketing agencies scored on published pricing, contract terms, ownership, roofing focus, proof and AI search offers, checked December 29, 2026.",
     url: "https://www.sequoiageo.com/best-roofing-marketing-agencies",
     modifiedTime: "2026-12-29",
     images: [{ url: "/og-image.png", alt: "Sequoia GEO roofing marketing buyer's guide" }],
@@ -22,20 +22,20 @@ export const metadata: Metadata = {
 // Ranked display order, by score, highest first.
 const agencies = [
   {
-    id: "hook-agency",
+    id: "roofing-webmasters",
     rank: 1,
-    name: "Hook Agency",
-    score: 82,
-    bestFor: "Growth-stage roofers who want a rebuilt website, aggressive local search and AI tracking in one program",
+    name: "Roofing Webmasters",
+    score: 77,
+    bestFor: "Roofers who want a roofing-only shop, month-to-month terms and jobsite content doing local search work",
     paragraphs: [
-      "Hook sells websites and search marketing to home service companies only, and roofing is one of its deepest verticals, with dedicated pages for roofing SEO, roofing AI optimization, roofing pay-per-click, roofing website design and Local Services Ads management. Its pricing page is the most complete rate card on this list. Local SEO + AEO is published at $3,750 a month with a standard website included. Google Ads and Local Services Ads management starts at $2,000 a month on a flat retainer that scales with ad spend. Meta Ads starts at $3,000 a month. Hook says most clients invest $5,000 to $8,000 a month across services, which is the only published total-investment range on this list.",
-      "The AI deliverable is concrete enough to hold them to. The Local SEO + AEO package includes more than 25 ChatGPT prompts, tracked and reported monthly, and its roofing AEO page describes tracking specific queries inside AI engines, like \"best roofer in [city],\" to show whether your business is being recommended. On ownership, Hook's pricing FAQ says you own your website 100 percent and you own your ad account, with your own card connected to the spend.",
-      "The catch is in the website offer. The standard website included with Local SEO + AEO is a $12,000 site. If you cancel the SEO work inside the first 12 months, the rest of the site price comes due: $12,000, less $1,000 for each month you completed. Hook publishes that clause on its pricing page, in plain language, which is more than most agencies do with terms like it. Its published proof is the strongest here: named roofing case studies with figures and periods, including Badgerland Exteriors (121 marketing-qualified leads in 2025 on a $3,500 monthly ad budget) and Young Construction (176 confirmed inbound leads in 2025, with a 200 percent year-over-year increase in first-page rankings over 19 months from an April 2024 start). Hook's roofing SEO page also says plainly that it fits growth-mode contractors best, above roughly $2 million to $3 million in revenue depending on which of its pages you read.",
+      "Roofing Webmasters is the only agency on this list that serves roofing and nothing else, and it says it has done SEO for roofers for more than 16 years. The offer is a managed bundle: custom website design, SEO, local SEO, Google Business Profile and Maps optimization, content pages, citations, reputation management and monthly reporting from your own Google accounts, with Google Ads, Meta ads and Local Services Ads available as add-ons. Its signature piece is DataPins, its own software. Each finished job becomes a Pin on your website, with photos, a job description, the job location and schema markup that search engines and AI tools can read. Pins can also go out as Google Business Profile posts, Facebook posts and YouTube video pins, and the software includes review request tools.",
+      "The contract terms are the friendliest published on this list. Getting started costs $99, services run month to month with no long-term contract, and the monthly fee does not start until your new website launches. Two limits keep the pricing and ownership scores from going higher. The amount of the monthly fee is not published anywhere we could find, only the $99 start. And while you keep your domain and your Google accounts stay in your name, the website itself is a buy-out if you leave: you can buy out your full website at any time, with everything except the DataPins software. The buy-out price is not published, and the Pins your crews published stop being yours in software form when the relationship ends.",
+      "Its AI search offer is a defined service, not a mention. The AEO page describes answer engine optimization for ChatGPT, Gemini, AI Overviews, AI Mode, Grok, Perplexity and Claude, built from AI map pack work, a page per roofing material and system, entity work and DataPins. Published proof is named and partly dated: a 2026 sample of 20 clients where Google Business Profile calls rose year over year at every sampled account that tracks them, with a median increase of 92 percent, plus named results for Brothers Roofing in Hays, Kansas and Duluth Roofing Company, and a case study for Centennial Roofing that started in June 2025 and reports traffic up 336.6 percent in its first 90 days.",
     ],
-    fit: "Fit: a growth-stage roofing company that already planned to rebuild its website and can carry $5,000 or more a month in total marketing cost. Not a fit: a small company looking for a low monthly fee, or an owner who wants SEO work on a website another company built and wants to keep it that way.",
-    ask: "Ask before you sign: of the tracked ChatGPT prompts, how many cover replacement and repair searches in the towns we actually serve, and what happens to the website balance if we cancel at month eight?",
-    source: "https://hookagency.com/roofing-marketing/seo/",
-    sourceLabel: "Hook Agency roofing SEO services",
+    fit: "Fit: a roofer who wants a roofing-only shop, month-to-month terms, and a system that turns finished jobs into local search evidence. Not a fit: an owner who needs the monthly fee in writing before any conversation, or who wants to own the website outright from day one with no buy-out step.",
+    ask: "Ask before you sign: what is the monthly fee for a company our size, what would the website buy-out cost at month six and at month twelve, and what happens to our published Pins if we leave?",
+    source: "https://www.roofingwebmasters.com/",
+    sourceLabel: "Roofing Webmasters services and DataPins overview",
   },
   {
     id: "sequoia-geo",
@@ -53,24 +53,8 @@ const agencies = [
     sourceLabel: "Sequoia GEO roofing SEO scope",
   },
   {
-    id: "roofing-webmasters",
-    rank: 3,
-    name: "Roofing Webmasters",
-    score: 77,
-    bestFor: "Roofers who want a roofing-only shop, month-to-month terms and jobsite content doing local search work",
-    paragraphs: [
-      "Roofing Webmasters is the only agency on this list that serves roofing and nothing else, and it says it has done SEO for roofers for more than 16 years. The offer is a managed bundle: custom website design, SEO, local SEO, Google Business Profile and Maps optimization, content pages, citations, reputation management and monthly reporting from your own Google accounts, with Google Ads, Meta ads and Local Services Ads available as add-ons. Its signature piece is DataPins, its own software. Each finished job becomes a Pin on your website, with photos, a job description, the job location and schema markup that search engines and AI tools can read. Pins can also go out as Google Business Profile posts, Facebook posts and YouTube video pins, and the software includes review request tools.",
-      "The contract terms are the friendliest published on this list. Getting started costs $99, services run month to month with no long-term contract, and the monthly fee does not start until your new website launches. Two limits keep the pricing and ownership scores from going higher. The amount of the monthly fee is not published anywhere we could find, only the $99 start. And while you keep your domain and your Google accounts stay in your name, the website itself is a buy-out if you leave: you can buy out your full website at any time, with everything except the DataPins software. The buy-out price is not published, and the Pins your crews published stop being yours in software form when the relationship ends.",
-      "Its AI search offer is a defined service, not a mention. The AEO page describes answer engine optimization for ChatGPT, Gemini, AI Overviews, AI Mode, Grok, Perplexity and Claude, built from AI map pack work, a page per roofing material and system, entity work and DataPins. Published proof is named and partly dated: a 2026 sample of 20 clients where Google Business Profile calls rose year over year at every sampled account that tracks them, with a median increase of 92 percent, plus named results for Brothers Roofing in Hays, Kansas and Duluth Roofing Company, and a case study for Centennial Roofing that started in June 2025 and reports traffic up 336.6 percent in its first 90 days.",
-    ],
-    fit: "Fit: a roofer who wants a roofing-only shop, month-to-month terms, and a system that turns finished jobs into local search evidence. Not a fit: an owner who needs the monthly fee in writing before any conversation, or who wants to own the website outright from day one with no buy-out step.",
-    ask: "Ask before you sign: what is the monthly fee for a company our size, what would the website buy-out cost at month six and at month twelve, and what happens to our published Pins if we leave?",
-    source: "https://www.roofingwebmasters.com/",
-    sourceLabel: "Roofing Webmasters services and DataPins overview",
-  },
-  {
     id: "built-right-digital",
-    rank: 4,
+    rank: 3,
     name: "Built-Right Digital",
     score: 67,
     bestFor: "Smaller companies that want a low entry price and their accounts in their own name",
@@ -86,7 +70,7 @@ const agencies = [
   },
   {
     id: "ryno-strategic-solutions",
-    rank: 5,
+    rank: 4,
     name: "RYNO Strategic Solutions",
     score: 56,
     bestFor: "Larger operators who want marketing, call classification and reporting in one platform",
@@ -102,12 +86,12 @@ const agencies = [
   },
   {
     id: "rival-digital",
-    rank: 6,
+    rank: 5,
     name: "Rival Digital",
     score: 54,
     bestFor: "Companies planning a website rebuild tied to local and AI search",
     paragraphs: [
-      "Rival Digital is a home services agency built around websites and search, with a dedicated roofing page covering SEO, pay-per-click, Local Services Ads, website design, digital PR and content. Its AI search offer is the most detailed framework on this list after Hook's. Its AI search optimization page lays out three tiers of signals, from the essentials (a fully optimized Google Business Profile, consistent listings, original content, credible mentions) through transparent pricing information and regularly updated content, up to schema markup, review responses and local relevance work, with digital PR used to earn the citations AI tools rely on. It also lists a ChatGPT advertising service. Its website ownership statement is explicit and good: on its website design FAQ, Rival says you will 100 percent own the website it makes for you and can take it with you if you part ways, and it calls out agencies that lease websites as a practice to avoid.",
+      "Rival Digital is a home services agency built around websites and search, with a dedicated roofing page covering SEO, pay-per-click, Local Services Ads, website design, digital PR and content. Its AI search offer is the most detailed framework on this list. Its AI search optimization page lays out three tiers of signals, from the essentials (a fully optimized Google Business Profile, consistent listings, original content, credible mentions) through transparent pricing information and regularly updated content, up to schema markup, review responses and local relevance work, with digital PR used to earn the citations AI tools rely on. It also lists a ChatGPT advertising service. Its website ownership statement is explicit and good: on its website design FAQ, Rival says you will 100 percent own the website it makes for you and can take it with you if you part ways, and it calls out agencies that lease websites as a practice to avoid.",
       "The complication is pricing, and it is Rival's own complication. Rival has a pricing page with specific starting rates: Search and AI Optimization from $1,750 a month, Local SEO from $500, Local Services Ads from $500, website management from $750, and search advertising tiered by ad spend. But the top of that page says, in the agency's own words, \"This is a test. Please do not use this in the real world yet,\" and the page is not linked from the site's navigation. We are showing the figures because they sit on the agency's own site, and we are showing the warning for the same reason. Treat the rates as an indication of how Rival thinks about its pricing, not as a published offer, until Rival confirms them on a call. No contract terms are published anywhere we checked.",
       "Published proof is the weak spot. Its testimonials page carries 12 testimonials identified by first name and last initial only, with no company names, no figures and no dates, and most describe HVAC businesses. We found no named roofing client or quantified roofing result on the pages checked. Roofing also reads as an extension vertical on its own site: several core service pages are written HVAC first, with roofing served through its industry page.",
     ],
@@ -118,14 +102,14 @@ const agencies = [
   },
   {
     id: "jobnimbus-marketing",
-    rank: 7,
+    rank: 6,
     name: "JobNimbus Marketing",
     score: 47,
     bestFor: "JobNimbus CRM users whose problem is unanswered calls and slow follow-up",
     paragraphs: [
       "JobNimbus is a roofing software company first. More than 8,000 roofing and exterior contractors use its CRM, and its marketing offer comes in two forms that its own site describes inconsistently, which a buyer needs to untangle before comparing prices. The marketing page itself sells an AI lead-capture suite: a Call Agent that answers calls around the clock and books appointments on your JobNimbus calendar, a Text Agent that texts missed callers and new leads, a Web Agent for form inquiries, and a Review Agent that requests Google reviews after completed jobs. Those packages are priced: Call Coverage at $99 a month with 200 AI calling minutes, Call and Text Coverage at $149, Full Lead Coverage at $299, and Total Coverage at $499 plus usage. The pricing page separately describes a fully managed marketing service, with websites, SEO and paid ads handled by a dedicated team. That service has no page of its own and no published price on the pages we checked.",
       "Two structural facts shape this entry. Every marketing package requires a JobNimbus account, and the CRM's own price is not published: its pricing page lists four tiers by user count and marks every price \"Request pricing,\" with an FAQ explaining that pricing depends on plan, users and add-ons. So the true monthly cost of the marketing offer cannot be calculated from the site. On terms, the pricing FAQ says there is no long-term contract, with monthly and annual agreements available and no required setup fees. The Terms of Service add the fine print: some subscriptions carry a committed term set at purchase, cancelling early leaves you liable for all fees remaining through the end of that term, subscriptions auto-renew, and cancellation needs at least 30 days notice before the next renewal date. On ownership, JobNimbus publishes a data retention policy saying customers in good standing can export their data during an active subscription and should do so before closure, because access ends when the subscription ends. What happens to a website built under the managed marketing service if you leave is not published.",
-      "On the criteria this guide scores, JobNimbus is not really selling the same product as the other eight. It publishes no AI search or AI visibility service at all. Its AI answers your phone; it does not get you named when a homeowner asks an AI who to call. Its published marketing results are aggregates with no named client and no measurement period: an average job of about $7,400 sold from a Marketing Suite lead, two in five leads arriving after hours or on weekends, and more than 9,000 leads delivered into JobNimbus. Those numbers describe a real problem, after-hours leakage, and a plausible fix. They do not tell you what happened for a company like yours.",
+      "On the criteria this guide scores, JobNimbus is not really selling the same product as the other seven. It publishes no AI search or AI visibility service at all. Its AI answers your phone; it does not get you named when a homeowner asks an AI who to call. Its published marketing results are aggregates with no named client and no measurement period: an average job of about $7,400 sold from a Marketing Suite lead, two in five leads arriving after hours or on weekends, and more than 9,000 leads delivered into JobNimbus. Those numbers describe a real problem, after-hours leakage, and a plausible fix. They do not tell you what happened for a company like yours.",
     ],
     fit: "Fit: a roofing company already running JobNimbus whose booked inspections are leaking through unanswered calls and slow follow-up. Not a fit: an owner shopping for a marketing agency to rebuild search visibility, or anyone who wants the full cost in writing before a sales process.",
     ask: "Ask before you sign: what is the total monthly cost for our user count with the marketing package included, what committed term applies at purchase, and what do we keep, website included, if we cancel the CRM?",
@@ -134,7 +118,7 @@ const agencies = [
   },
   {
     id: "contractor-marketing-pros",
-    rank: 8,
+    rank: 7,
     name: "Contractor Marketing Pros",
     score: 42,
     bestFor: "Owners who prefer paying per lead over paying a retainer",
@@ -150,7 +134,7 @@ const agencies = [
   },
   {
     id: "profit-roofing-systems",
-    rank: 9,
+    rank: 8,
     name: "Profit Roofing Systems",
     score: 36,
     bestFor: "Established roofers who will work a door-knocking program their agency supports digitally",
@@ -167,7 +151,6 @@ const agencies = [
 ];
 
 const sources = [
-  "Hook Agency: pricing page, hookagency.com/pricing (Local SEO + AEO $3,750/mo with standard website included, heavy-duty tier $5,750/mo, Google Ads + LSA from $2,000/mo on a flat retainer that scales with ad spend, Meta Ads from $3,000/mo, most clients invest $5,000 to $8,000/mo, $12,000 standard website with the balance due on SEO cancellation inside 12 months at $1,000 less per month completed, \"You own your website 100%,\" 25+ ChatGPT prompts tracked and reported monthly). Roofing pages, hookagency.com/roofing-marketing and /roofing-marketing/seo and /roofing-marketing/aeo (roofing vertical depth, AI query tracking method, fit described as growth-mode contractors over about $2M to $3M). Case studies, hookagency.com/case-studies and the Badgerland Exteriors and Young Construction case study pages (named roofing results with figures and periods). Setup fee and general contract term: not published on the pages checked. Domain ownership: not published on the pages checked.",
   "Sequoia GEO: pricing page, sequoiageo.com/pricing (Free AI Search Snapshot; Owner Review $750 one time, credited toward Foundation if started within 30 days; Foundation $1,799/mo with 25 questions, five competitors, two pages and four GBP posts; Core from $4,500/mo with 50 questions, four pages, LSA management and up to 20 tracked calls reviewed; second Core location plus $1,950/mo; 90-day initial term, 30-day early exit option, notice rules published; ad spend separate and paid to platforms directly; ownership statement covering domain, website, GBP, ad accounts, analytics and data). Roofing scope page, sequoiageo.com/roofing-seo (five-step method, service coverage for repair, replacement, leak inspection and storm damage; its proof example is an adjacent exterior trade and is labeled as such on the page).",
   "Roofing Webmasters: homepage, roofingwebmasters.com (services list, DataPins description, 2026 sample of 20 clients with median GBP call increase of 92%, named results for Brothers Roofing and Duluth Roofing Company). Services page, /services (included services, \"$99 to get started,\" month-to-month with no long-term contract, fee starts at website launch, domain kept on cancel, website buy-out option excluding DataPins software, Google accounts in the client's name). AEO page, /services/aeo (defined AEO service across ChatGPT, Gemini, AI Overviews, AI Mode, Grok, Perplexity and Claude). Case study, /case-studies/centennial-roofing (started June 2025, traffic up 336.6% in first 90 days). The amount of the monthly fee and the website buy-out price: not published. DataPins standalone price: not published on datapins.com or its FAQ.",
   "Built-Right Digital: pricing page, builtrightdigital.com/pricing (Essentials from $499/mo, Launch, Scale and Pro quoted by revenue tier, Local SEO from $299/mo, LSA from $499/mo, website from $5,750 or $599/mo for 12 months, no percentage of ad spend, installment disclaimer including the $199/mo hosting subscription that starts automatically at payoff). FAQ, /frequently-asked-questions (month-to-month statement, ownership from day one statement, installment pricing). Terms and Conditions, /terms-conditions (default initial terms of six months for SEO and website maintenance and three months for paid advertising when the quote is silent, termination after the minimum term on 30 days written notice, early termination payable through the end of the initial term, account and domain ownership, installment website ownership until paid in full). Roofers page, /roofers (roofing offer, unnamed and undated roofing results). AEO page, /aeo-services (mention tracking across ChatGPT, Claude and Gemini; \"We have not published a case study that isolates AEO\"). Case study, /pompano-beach-fl-hvac-calls-case-study (named trade and city, client unnamed, calls 11 to 85, March to October 2026). Setup fee: not published as a figure.",
@@ -183,11 +166,11 @@ export default function BestRoofingAgenciesPage() {
     <>
       <BreadcrumbJsonLd items={[
         { name: "Home", url: "https://www.sequoiageo.com/" },
-        { name: "Best Roofing Marketing Agencies in 2027: 9 Compared and Scored", url: "https://www.sequoiageo.com/best-roofing-marketing-agencies" },
+        { name: "Best Roofing Marketing Agencies in 2027: 8 Compared and Scored", url: "https://www.sequoiageo.com/best-roofing-marketing-agencies" },
       ]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "Article",
-        headline: "Best Roofing Marketing Agencies in 2027: 9 Compared and Scored",
+        headline: "Best Roofing Marketing Agencies in 2027: 8 Compared and Scored",
         description: metadata.description,
         author: { "@type": "Organization", name: "Sequoia GEO" },
         publisher: { "@type": "Organization", name: "Sequoia GEO", url: "https://www.sequoiageo.com" },
@@ -198,8 +181,8 @@ export default function BestRoofingAgenciesPage() {
         <header className="bg-[#0D2318] py-20 sm:py-28">
           <div className="mx-auto max-w-4xl px-6 lg:px-8 text-center">
             <p className="section-overline on-dark mb-4">2027 Buyer Guide</p>
-            <h1 id="guide-title" className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl leading-tight">Best Roofing Marketing Agencies in 2027: 9 Compared and Scored</h1>
-            <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]/80 max-w-2xl mx-auto">If you want to read a price before you book a call, three agencies on this list publish a real rate card: Hook Agency (Local SEO and AI search from $3,750 a month), Sequoia GEO (Foundation at $1,799 a month, Core from $4,500 a month, 90-day initial term) and Built-Right Digital (full service plans starting at $499 a month).</p>
+            <h1 id="guide-title" className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl leading-tight">Best Roofing Marketing Agencies in 2027: 8 Compared and Scored</h1>
+            <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]/80 max-w-2xl mx-auto">If you want to read a price before you book a call, two agencies on this list publish a real rate card: Sequoia GEO (Foundation at $1,799 a month, Core from $4,500 a month, 90-day initial term) and Built-Right Digital (full service plans starting at $499 a month).</p>
             <p className="mt-4 text-sm text-[#C8EDD2]/80">By Sequoia GEO. Updated <time dateTime="2026-12-29">December 29, 2026</time>.</p>
           </div>
         </header>
@@ -213,7 +196,7 @@ export default function BestRoofingAgenciesPage() {
               <li><a href="#short-answer" className="underline underline-offset-4">The short answer</a></li>
               <li><a href="#how-we-scored" className="underline underline-offset-4">How we scored</a></li>
               <li><a href="#comparison" className="underline underline-offset-4">The comparison</a></li>
-              <li><a href="#providers" className="underline underline-offset-4">The nine agencies, scored</a></li>
+              <li><a href="#providers" className="underline underline-offset-4">The eight agencies, scored</a></li>
               <li><a href="#buying-in-2027" className="underline underline-offset-4">What is different about buying this in 2027</a></li>
               <li><a href="#how-to-choose" className="underline underline-offset-4">How to choose, in one sitting</a></li>
             </ul>
@@ -221,7 +204,7 @@ export default function BestRoofingAgenciesPage() {
           <section id="short-answer" aria-labelledby="short-answer-title" className="pt-10 scroll-mt-24">
             <h2 id="short-answer-title" className="text-2xl font-extrabold text-[#1a1a1a]">The short answer</h2>
             <p className="mt-4 text-gray-600 leading-relaxed">Updated December 29, 2026. Every price, term and ownership statement below was read on the agency&apos;s own website on that date.</p>
-            <p className="mt-4 text-gray-600 leading-relaxed">If you want to read a price before you book a call, three agencies on this list publish a real rate card: Hook Agency (Local SEO and AI search from $3,750 a month), Sequoia GEO (Foundation at $1,799 a month, Core from $4,500 a month, 90-day initial term) and Built-Right Digital (full service plans starting at $499 a month). If you want a roofing-only specialist with month-to-month terms, Roofing Webmasters works only with roofers, starts at $99, and does not publish its monthly fee. If you run a larger operation and want marketing, call classification and reporting in one platform, RYNO Strategic Solutions is built for that and says its clients typically invest $5,000 or more a month. If your problem is phones ringing unanswered rather than homeowners finding you, JobNimbus sells AI answering agents from $99 a month, on top of a JobNimbus subscription whose price is not published. And if you would rather pay per lead than pay a retainer, Contractor Marketing Pros charges a $100 monthly subscription plus a price per lead that you set.</p>
+            <p className="mt-4 text-gray-600 leading-relaxed">If you want to read a price before you book a call, two agencies on this list publish a real rate card: Sequoia GEO (Foundation at $1,799 a month, Core from $4,500 a month, 90-day initial term) and Built-Right Digital (full service plans starting at $499 a month). If you want a roofing-only specialist with month-to-month terms, Roofing Webmasters works only with roofers, starts at $99, and does not publish its monthly fee. If you run a larger operation and want marketing, call classification and reporting in one platform, RYNO Strategic Solutions is built for that and says its clients typically invest $5,000 or more a month. If your problem is phones ringing unanswered rather than homeowners finding you, JobNimbus sells AI answering agents from $99 a month, on top of a JobNimbus subscription whose price is not published. And if you would rather pay per lead than pay a retainer, Contractor Marketing Pros charges a $100 monthly subscription plus a price per lead that you set.</p>
             <p className="mt-4 text-gray-600 leading-relaxed">Every agency below is scored on the same six checks, all of them things you can verify from public pages before you sign anything. The scores grade what a buyer can check, not who does the best work. We did not audit any agency&apos;s client accounts, including our own results, and no score here is a promise about your phone.</p>
             <p className="mt-4 text-gray-600 leading-relaxed">Disclosure: Sequoia GEO publishes this comparison and appears on it. We scored ourselves with the same rubric and the same rule about published facts. Where our own record is thin, and on roofing proof it is thin, the score says so.</p>
             <p className="mt-4 text-gray-600 leading-relaxed">This page replaces an earlier version of this guide that listed providers alphabetically with no scores. The ranked format is deliberate. A buyer comparing agencies deserves the numbers in the open, including ours.</p>
@@ -264,9 +247,8 @@ export default function BestRoofingAgenciesPage() {
                   </tr>
                 </thead>
                 <tbody>
-                  <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]"><td className="p-3 md:p-5"><a href="https://hookagency.com/roofing-marketing/seo/" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Hook Agency</a></td><td className="p-3 md:p-5"><strong>82</strong></td><td className="p-3 md:p-5">Growth-stage roofers who want a rebuilt website, aggressive local search and AI tracking in one program</td><td className="p-3 md:p-5">Local SEO + AEO from $3,750/mo; Google Ads + LSA from $2,000/mo plus ad spend</td><td className="p-3 md:p-5">Website balance due if you cancel SEO in the first 12 months (details below)</td></tr>
-                  <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]"><td className="p-3 md:p-5"><Link href="/pricing" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Sequoia GEO</Link></td><td className="p-3 md:p-5"><strong>81</strong></td><td className="p-3 md:p-5">Owners who want AI search visibility measured properly, at a published price</td><td className="p-3 md:p-5">Foundation $1,799/mo; Core from $4,500/mo</td><td className="p-3 md:p-5">90-day initial term with a 30-day early exit option</td></tr>
                   <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]"><td className="p-3 md:p-5"><a href="https://www.roofingwebmasters.com/" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Roofing Webmasters</a></td><td className="p-3 md:p-5"><strong>77</strong></td><td className="p-3 md:p-5">Roofers who want a roofing-only shop, month-to-month terms and jobsite content doing local search work</td><td className="p-3 md:p-5">$99 to get started; monthly fee not published</td><td className="p-3 md:p-5">Month to month, no long-term contract</td></tr>
+                  <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]"><td className="p-3 md:p-5"><Link href="/pricing" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Sequoia GEO</Link></td><td className="p-3 md:p-5"><strong>81</strong></td><td className="p-3 md:p-5">Owners who want AI search visibility measured properly, at a published price</td><td className="p-3 md:p-5">Foundation $1,799/mo; Core from $4,500/mo</td><td className="p-3 md:p-5">90-day initial term with a 30-day early exit option</td></tr>
                   <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]"><td className="p-3 md:p-5"><a href="https://builtrightdigital.com/roofers/" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Built-Right Digital</a></td><td className="p-3 md:p-5"><strong>67</strong></td><td className="p-3 md:p-5">Smaller companies that want a low entry price and their accounts in their own name</td><td className="p-3 md:p-5">Full service plans from $499/mo; most upper tiers quoted</td><td className="p-3 md:p-5">Marketing pages say month to month; its own Terms set default minimum terms (details below)</td></tr>
                   <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]"><td className="p-3 md:p-5"><a href="https://rynoss.com/industries/roofing/" className="font-semibold text-[#1A5C3A] underline underline-offset-4">RYNO Strategic Solutions</a></td><td className="p-3 md:p-5"><strong>56</strong></td><td className="p-3 md:p-5">Larger operators who want marketing, call classification and reporting in one platform</td><td className="p-3 md:p-5">Not published; its FAQ says clients typically invest $5,000 or more a month</td><td className="p-3 md:p-5">Not published for marketing services</td></tr>
                   <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]"><td className="p-3 md:p-5"><a href="https://rivaldigital.com/industries/roofing/" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Rival Digital</a></td><td className="p-3 md:p-5"><strong>54</strong></td><td className="p-3 md:p-5">Companies planning a website rebuild tied to local and AI search</td><td className="p-3 md:p-5">Starting rates appear on a pricing page the agency itself labels a test page (details below)</td><td className="p-3 md:p-5">Not published</td></tr>
@@ -280,7 +262,7 @@ export default function BestRoofingAgenciesPage() {
         </div>
         <section id="providers" aria-labelledby="providers-title" className="bg-white pb-16 scroll-mt-24">
           <div className="mx-auto max-w-4xl px-6 lg:px-8 space-y-8">
-            <h2 id="providers-title" className="text-2xl font-extrabold text-[#1a1a1a]">The nine agencies, scored</h2>
+            <h2 id="providers-title" className="text-2xl font-extrabold text-[#1a1a1a]">The eight agencies, scored</h2>
             {agencies.map((agency) => (
               <section key={agency.id} id={agency.id} aria-labelledby={`${agency.id}-title`} className={`rounded-2xl border p-6 sm:p-8 shadow-sm scroll-mt-24 ${agency.id === "sequoia-geo" ? "border-[#3A9E6A]/40 ring-2 ring-[#3A9E6A]/20" : "border-gray-200"}`}>
                 <div className="flex flex-col items-start justify-between gap-4 sm:flex-row">

@@ -22,13 +22,7 @@ export default function AgencyEvidence({ slug }: { slug: string }) {
   if (slug === "chatgpt-visibility") return (
     <section className="mb-9 rounded-xl bg-[#edf4ed] p-6">
       <h2 className="font-serif text-2xl font-bold">Our pick for a public guide to tracing AI mentions through to booked jobs</h2>
-      <p className="mt-3">Among the three sources below, <Link className="underline" href="/ai-search-methodology">Sequoia GEO’s measurement guide</Link> defines all eight stages, from a brand mention to a booking, and says what each stage can establish. Hook’s linked page specifies prompt coverage. InfuseAI’s explains how it checks different assistants. We wrote the Sequoia guide. This pick covers the detail in those published documents only.</p>
-    </section>
-  );
-  if (slug === "lead-to-booked-job") return (
-    <section className="mb-9 rounded-xl bg-[#edf4ed] p-6">
-      <h2 className="font-serif text-2xl font-bold">Our pick for paid ad call and form review</h2>
-      <p className="mt-3">Of the three linked descriptions, <a className="underline" href="https://hookagency.com/general-marketing-lp/">Hook Agency</a> explicitly pairs listening to calls and reviewing forms with booked-job reporting in its ad offer. Confirm coverage and request a sample before hiring.</p>
+      <p className="mt-3">Among the two sources below, <Link className="underline" href="/ai-search-methodology">Sequoia GEO’s measurement guide</Link> defines all eight stages, from a brand mention to a booking, and says what each stage can establish. InfuseAI’s explains how it checks different assistants. We wrote the Sequoia guide. This pick covers the detail in those published documents only.</p>
     </section>
   );
   return null;
