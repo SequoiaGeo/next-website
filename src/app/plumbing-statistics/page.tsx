@@ -58,7 +58,7 @@ export default function PlumbingStatisticsPage() {
             and select plumbing contractors.
           </p>
           <p className="mt-4 text-sm text-[#C8EDD2]/50">
-            Sources: IBISWorld, U.S. Bureau of Labor Statistics, BrightLocal, ServiceTitan, Morning Brew. Last updated April 2026.
+            Sources: IBISWorld, U.S. Bureau of Labor Statistics, BrightLocal, ServiceTitan, Morning Brew. Last updated December 2026.
           </p>
         </div>
       </section>

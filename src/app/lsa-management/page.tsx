@@ -6,7 +6,7 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 export const metadata: Metadata = {
   title: "LSA Management for HVAC & Home Service Contractors | Sequoia GEO",
   description:
-    "Google Local Services Ads management by someone who ran a home services company for 13 years. Profile oversight, eligible lead disputes, and outcome reconciliation where the available data supports it.",
+    "Google Local Services Ads management by a 13-year home services operator: profile oversight, eligible lead disputes, and outcome reconciliation.",
   alternates: { types: { "text/markdown": "https://www.sequoiageo.com/content/pages/lsa-management.md" },
     canonical: "https://www.sequoiageo.com/lsa-management",
   },

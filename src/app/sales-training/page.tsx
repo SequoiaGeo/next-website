@@ -5,7 +5,7 @@ import SalesTrainingFeedback from "@/components/SalesTrainingFeedback";
 export const metadata: Metadata = {
   title: "Sales Training Tool for Home Service Contractors | Talk N Sell Pro",
   description:
-    "Free AI-powered sales training tool built for HVAC, plumbing, roofing, and restoration contractors. Practice phone objections, booking scripts, and closing conversations. Custom versions available for your team.",
+    "Free AI-powered sales training for HVAC, plumbing, roofing and restoration contractors: practice phone objections, booking scripts and closing conversations.",
   alternates: {
     canonical: "https://www.sequoiageo.com/sales-training",
   },

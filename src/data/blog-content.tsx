@@ -39,7 +39,7 @@ export const posts: Record<string, Post> = {
   "what-are-chatgpt-ads": {
     title: "What Are ChatGPT Ads and Should Your Business Run Them?",
     description:
-      "OpenAI opened self-serve ChatGPT advertising in beta in May 2026. A first-hand explainer from someone who installed the conversion pixel, wired the tracking, and launched live campaigns: how the platform works, what it costs, and an honest framework for deciding whether to test it.",
+      "A first-hand explainer on ChatGPT ads: OpenAI opened self-serve advertising in beta in May 2026. How the platform works, what it costs, and whether to test it.",
     date: "July 2026",
     dateISO: "2026-07-27",
     readTime: "9 min read",
@@ -290,7 +290,7 @@ export const posts: Record<string, Post> = {
   "what-we-find-inside-contractor-marketing-accounts": {
     title: "What We Find Inside Contractor Marketing Accounts",
     description:
-      "Six findings from real contractor marketing audits: page views counted as conversions, bot traffic, a Google Guaranteed account that could not deliver a call, and the three questions that would have caught all of it.",
+      "Six findings from contractor marketing audits: page views counted as conversions, bot traffic, and a Google Guaranteed account that could not deliver a call.",
     date: "July 2026",
     dateISO: "2026-07-08",
     readTime: "5 min read",
@@ -960,7 +960,7 @@ export const posts: Record<string, Post> = {
   "roofing-seo-complete-guide-to-ranking": {
     title: "Roofing SEO: The Complete Guide to Ranking in 2026",
     description:
-      "A contractor-level framework for roofing SEO in 2026. Map Pack ranking signals, Google Ads for storm leads vs. maintenance, review velocity benchmarks, and how AI search is changing roofing lead generation.",
+      "Roofing SEO in 2026: Map Pack ranking signals, Google Ads for storm leads vs. maintenance, review velocity, and how AI search is changing lead generation.",
     date: "February 2026",
     dateISO: "2026-02-05",
     readTime: "11 min read",
@@ -1126,7 +1126,7 @@ export const posts: Record<string, Post> = {
   "gmb-multi-location-strategy": {
     title: "How to Manage Google Business Profiles for Multiple Locations (2026)",
     description:
-      "When to create separate listings, how to avoid duplicate-content penalties, and the review strategy that works across multiple Google Business Profiles. A field-tested playbook for multi-location service businesses.",
+      "When to create separate listings, how to avoid duplicate-content penalties, and the review strategy that works across multiple Google Business Profiles.",
     date: "December 2025",
     dateISO: "2025-12-10",
     readTime: "8 min read",
@@ -1276,7 +1276,7 @@ export const posts: Record<string, Post> = {
   "how-much-does-a-fractional-cmo-cost-pricing-models-what-you-get": {
     title: "How Much Does a Fractional CMO Cost? Pricing Models and What You Actually Get",
     description:
-      "Fractional CMO pricing ranges from $2,000 to $15,000+ per month depending on scope, time commitment, and what the role actually covers. Here's how to evaluate whether it's worth it for your company size.",
+      "Fractional CMO pricing runs $2,000 to $15,000+ per month depending on scope and time commitment. How to evaluate if it is worth it for your company size.",
     date: "March 2026",
     dateISO: "2026-03-04",
     readTime: "7 min read",
@@ -1390,7 +1390,7 @@ export const posts: Record<string, Post> = {
   "hvac-geo-ai-era": {
     title: "HVAC Marketing in the AI Era: How Generative Engine Optimization Changes Everything",
     description:
-      "ChatGPT, Perplexity, and Google's AI features can answer HVAC questions before a homeowner visits a website. Here is how to improve source coverage and measure visibility without treating one answer as proof.",
+      "ChatGPT, Perplexity and Google's AI features answer HVAC questions before a homeowner visits a website. Improve source coverage and measure visibility.",
     date: "November 2025",
     dateISO: "2025-11-18",
     readTime: "9 min read",
@@ -1500,7 +1500,7 @@ export const posts: Record<string, Post> = {
   "plumber-geo-ai-search-optimization": {
     title: "AI Search Optimization for Plumbers: Getting Your Business Recommended by ChatGPT and Google AI",
     description:
-      "When homeowners ask AI for plumber recommendations, which businesses get named? Here's the practical framework for plumbing companies to build AI search visibility, citations, content authority, review signals, and structured data.",
+      "When homeowners ask AI for plumber recommendations, which businesses get named? A practical framework for plumbing companies to build AI search visibility.",
     date: "October 2025",
     dateISO: "2025-10-22",
     readTime: "8 min read",
@@ -1641,7 +1641,7 @@ export const posts: Record<string, Post> = {
   "local-seo-for-plumbers": {
     title: "Local SEO for Plumbers: The Complete Guide to Ranking in Your Market (2026)",
     description:
-      "A complete local SEO framework for plumbing companies, from Google Business Profile optimization and review velocity to service page structure, citation building, and measuring what actually drives booked jobs.",
+      "A complete local SEO framework for plumbing companies: Google Business Profile optimization, review velocity, service pages, citations, and booked jobs.",
     date: "September 2025",
     dateISO: "2025-09-15",
     modifiedDate: "December 20, 2026",
@@ -2413,7 +2413,7 @@ export const posts: Record<string, Post> = {
   "which-marketing-agency-specializes-in-contractors": {
     title: "How to Choose a Digital Marketing Agency for Contractors (Without Getting Burned)",
     description:
-      "I hired and fired three marketing agencies before building our own systems at Balanced Comfort. Here's what I learned about what separates contractor marketing specialists from generalists who say they specialize.",
+      "I hired and fired three marketing agencies before building our own systems at Balanced Comfort. What separates contractor specialists from generalists.",
     date: "April 2026",
     dateISO: "2026-04-18",
     readTime: "16 min read",
@@ -3469,7 +3469,7 @@ export const posts: Record<string, Post> = {
   "gbp-suspension-reinstatement-playbook": {
     title: "Google Business Profile Suspended: The Complete Reinstatement Playbook for Contractors",
     description:
-      "A complete step-by-step playbook for HVAC, plumbing, and roofing contractors dealing with a suspended Google Business Profile. Covers soft vs. hard suspensions, common causes, the appeal process, and what to do if the appeal is denied.",
+      "Step-by-step playbook for HVAC, plumbing, and roofing contractors with a suspended Google Business Profile: soft vs. hard suspensions, appeals, and denials.",
     date: "April 2026",
     dateISO: "2026-04-18",
     readTime: "14 min read",
@@ -3809,7 +3809,7 @@ export const posts: Record<string, Post> = {
   "ai-red-flags-contractor-marketing": {
     title: "AI Marketing Red Flags Every Contractor Should Know Before Signing a Contract",
     description:
-      "Agencies are hiding behind AI to justify mediocre work and charge full rates. Here are the specific red flags that tell you an agency is cutting corners with AI, and what legitimate AI use actually looks like in home services marketing.",
+      "Agencies hide behind AI to justify mediocre work at full rates. Here are the red flags that show corner-cutting, and what legitimate AI use looks like.",
     date: "April 2026",
     dateISO: "2026-04-18",
     readTime: "11 min read",
@@ -4121,7 +4121,7 @@ export const posts: Record<string, Post> = {
   "gbp-utm-tracking-ga4": {
     title: "Google Business Profile UTM Tracking: The Complete GA4 Setup Guide for Contractors",
     description:
-      "Most contractors have no idea how much traffic their Google Business Profile is actually sending to their website. Here is the complete step-by-step process for adding UTM parameters to your GBP links and building a GA4 report that shows exactly what your listing is driving.",
+      "Most contractors cannot see how much traffic their Google Business Profile sends to their website. Add UTM parameters to GBP links and build the GA4 report.",
     date: "April 2026",
     dateISO: "2026-04-18",
     readTime: "12 min read",
@@ -4593,7 +4593,7 @@ export const posts: Record<string, Post> = {
   "dead-phone-number-lsa": {
     title: "We Found a Dead Phone Number in a Live LSA Campaign. The Agency Never Noticed.",
     description:
-      "A contractor had Google Local Service Ads running for months. Google Guaranteed badge active. Budget spending. Every single lead was hitting a phone number nobody answered. The agency's report showed green.",
+      "Google Local Service Ads ran for months, badge active, budget spending, yet every lead hit a phone number nobody answered. The agency's report showed green.",
     date: "April 2026",
     dateISO: "2026-04-14",
     readTime: "6 min read",
