@@ -7,5 +7,77 @@ export const podcastVideos = [
   { slug: "episode-5", videoId: "ohuHLY-sisY", label: "Episode 5", title: "Why homeowners hire your competitor instead of you", date: "2026-11-03", duration: "PT36M6S", runtime: "36:06", description: "Benjamin Behrooz, founder and CEO of Branding Los Angeles, joins Aaron Husak and ChatGPT to discuss why being found does not always lead to being hired, and how home service businesses can build trust and turn customer interest into booked jobs.", service: "/geo-agency", takeaways: ["What to audit in your reputation, messaging and operations before spending more on marketing.", "How documenting real jobs can help homeowners evaluate your experience.", "What competitors' negative reviews can reveal about service gaps your business can address.", "Why diversified lead sources, human follow-through and testing ideas before scaling matter."] },
   {"slug": "episode-6", "videoId": "7TaO1SCdOnQ", "label": "Episode 6", "title": "How Contractors Can Get Found in AI Search | Jason AI Wade", "date": "2026-11-16", "duration": "PT56M10S", "runtime": "56:10", "description": "Jason AI Wade joins Aaron Husak and ChatGPT to discuss how home service businesses can turn customer questions and job experience into useful content, keep business information accurate, and build trust as AI changes search.", "service": "/geo-agency", "takeaways": ["Turn customer questions and real job experience into useful website and video content.", "Keep service details, business profiles, photos, and customer information accurate.", "Review AI-generated content and outreach before it reaches customers.", "Improve your About page so homeowners understand who you are and what you do.", "Balance website improvements with customer follow-up and local relationships."]},
   {"slug": "episode-7", "videoId": "qO0cT9yBO6s", "label": "Episode 7", "title": "SEO as a Science: Beyond Best Practices | Josh Bachynski", "date": "2026-11-23", "duration": "PT1H14M20S", "runtime": "1:14:20", "description": "Josh Bachynski joins Aaron Husak and ChatGPT to discuss SEO experiments, AI-generated content, and how home service owners can evaluate marketing results beyond rankings.", "service": "/geo-agency", "takeaways": ["How Josh approaches correlation studies and single-variable SEO experiments.", "Why AI-generated content still needs context about the business and its customers.", "Questions to ask an SEO consultant about test conditions, recent work, and evidence.", "Why rankings, qualified calls, and booked jobs are different measures of marketing performance."]},
+  {
+    "slug": "episode-8",
+    "videoId": "97gw1OLt-CY",
+    "label": "Episode 8",
+    "title": "Is a Fractional CMO Worth It? | Brianna Skiffington",
+    "date": "2026-11-30",
+    "duration": "PT39M36S",
+    "runtime": "39:36",
+    "guest": "Brianna Skiffington",
+    "guestCompany": "Free Agency",
+    "guestUrl": "https://freeagency.ai/bri-skiffington/",
+    "audioId": "20204530",
+    "service": "/fractional-cmo",
+    "serviceLabel": "Explore fractional CMO services",
+    "description": "Who owns the gap between a new lead and a booked job? Brianna Skiffington of Free Agency joins Aaron Husak to explain when a contractor needs marketing leadership and where to look before buying more leads.",
+    "takeaways": [
+      "Give one person responsibility for coordinating the website, ads and office follow-up.",
+      "Look for inquiries that got one call back and then fell off the list.",
+      "Ask which calls were excluded before comparing two booking rates."
+    ],
+    "exerciseTitle": "Rebuild one week’s booking rate",
+    "exercise": "Pick one week and count unique, eligible service inquiries. Match each to a confirmed appointment. Then review the calls marked as excused or unrelated. If you uncover two genuine requests among the exclusions, put them back in the count and check whether either booked.",
+    "example": "For example, 8 bookings from 10 eligible inquiries is 80%. If two unbooked service requests were left out, the same 8 bookings represent 67% of 12 inquiries, rounded. Ask the team which definition it uses."
+  },
+  {
+    "slug": "episode-9",
+    "videoId": "SHswEzZwH6s",
+    "label": "Episode 9",
+    "title": "Does Your Website Tell a Story? | Tim Yates",
+    "date": "2026-12-16",
+    "duration": "PT38M39S",
+    "runtime": "38:39",
+    "guest": "Tim Yates",
+    "guestCompany": "StoryWorks Marketing",
+    "guestUrl": "https://storyworks.marketing/about",
+    "audioId": "20278541",
+    "service": "/websites",
+    "serviceLabel": "Explore contractor website design",
+    "description": "If a new roof leaks, who pays to fix the ceiling? Tim Yates of StoryWorks Marketing tells Aaron Husak how a roofer left a valuable warranty detail off its website and how to find the questions missing from yours.",
+    "takeaways": [
+      "Listen for the question a homeowner asks just before choosing between two estimates.",
+      "Compare your published answer with the written terms your team actually honors.",
+      "Give the office a repeatable way to collect questions and request customer feedback."
+    ],
+    "exerciseTitle": "Put one sales conversation to work",
+    "exercise": "Ask your estimator for the last question a homeowner asked before signing. Open the relevant service page on a phone and try to find the answer. If it is missing, write it in the estimator’s words and verify it against your agreement.",
+    "example": "For a roof warranty, spell out who inspects the leak, which repairs are covered, whether interior damage is included and how to file a claim. Link to the actual terms so a homeowner can check the limits."
+  },
+  {
+    "slug": "episode-10",
+    "videoId": "Mmg8r72xXfk",
+    "label": "Episode 10",
+    "title": "How to Pick a Marketing Agency | Behdad \"Bee\" Jamshidi",
+    "date": "2026-12-18",
+    "duration": "PT34M32S",
+    "runtime": "34:32",
+    "guest": "Behdad \"Bee\" Jamshidi",
+    "guestCompany": "CJAM Marketing",
+    "guestUrl": "https://cjammarketing.com/",
+    "audioId": "20278540",
+    "service": "/geo-agency",
+    "serviceLabel": "Explore AI search services",
+    "description": "One agency wants to run ads. Another says to start recording videos. Behdad “Bee” Jamshidi of CJAM Marketing talks with Aaron Husak about comparing proposals, understanding referral fees and choosing work your team can sustain.",
+    "takeaways": [
+      "Separate the person deciding which channel to fund from the person hired to run it.",
+      "Find out how an agency matchmaker gets paid and who makes the shortlist.",
+      "Ask who will actually produce next month’s content before committing to a new channel."
+    ],
+    "exerciseTitle": "Give two agencies the same assignment",
+    "exercise": "Pick one job type, one service area and the number of additional appointments your team can handle. Give both agencies that brief. Ask each to name the first change it would make, what your team must contribute and what would make it stop or change course.",
+    "example": "If one proposal calls for weekly videos, put names next to scripting, recording, editing and follow-up. If nobody can take a task, ask the agency to revise the plan before comparing prices."
+  },
 ] as const;
 export type PodcastVideo = (typeof podcastVideos)[number];
