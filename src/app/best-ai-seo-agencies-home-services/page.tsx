@@ -205,7 +205,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
         <h2 className="text-3xl font-bold">A second lens: who shows up in ChatGPT answers today</h2>
         <div className="mt-5 space-y-5 text-lg leading-8 text-gray-700">
           <p>
-            Scores above grade the published record. A different question is who AI answers already name. In our study of 60 US ChatGPT answers, collected November 16 to December 15, 2026, the providers on this list appeared at these rates: RYNO 59, Scorpion 54, CI Web Group 49, WebFX 48, First Page Sage 13, Thrive 3, Sequoia GEO 1, iPullRank 0, Searchbloom 0.
+            Scores above grade the published record. A different question is who AI answers already name. In our study of 60 US ChatGPT answers, collected November 16 to December 15, 2026, the providers in the study appeared at these rates: RYNO 59, Scorpion 54, CI Web Group 49, WebFX 48, First Page Sage 13, Thrive 3, Sequoia GEO 1, iPullRank 0, Searchbloom 0.
           </p>
           <p>
             Read that table with care. It is dated, it covers one engine, and frequency is not quality. A provider can be named often because it markets to the whole country, and a local operator&apos;s agency can be named rarely and still do the better work in one metro. We publish it because buyers ask, and because our own number in it is poor. What it cannot tell you is who will book jobs for your company.
