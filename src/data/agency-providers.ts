@@ -15,11 +15,6 @@ export const providers = {
     focus: "Home service marketing and lead management", publicFit: "Owners who want one team to manage customer acquisition and follow-up technology.",
     verify: "Which numbers, website files and customer records can we take with us when service ends?"
   },
-  ci: {
-    name: "CI Web Group", studyName: "CI Web Group", source: "https://ciwebgroup.com/featured-customers/grayducttechnologies",
-    focus: "HVAC websites and structured service information", publicFit: "HVAC companies weighing a rebuild alongside search visibility.",
-    verify: "Which improvements could you make on our current site?"
-  },
   rival: {
     name: "Rival Digital", source: "https://rivaldigital.com/", focus: "Trade websites and AI search optimization",
     publicFit: "Companies coordinating a site refresh with local search campaigns.",
