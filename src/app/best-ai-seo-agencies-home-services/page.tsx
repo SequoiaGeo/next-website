@@ -7,9 +7,9 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 
 export const metadata: Metadata = {
   other: { "dcterms.modified": "2026-12-29" },
-  title: "Best AI SEO Agencies for Home Services in 2027: 9 Compared and Scored",
+  title: "Best AI SEO Agencies for Home Services in 2027: 8 Compared and Scored",
   description:
-    "Nine AI SEO agencies for home services, scored on published pricing, contract terms, ownership, focus, proof and AI search offers.",
+    "Eight AI SEO agencies for home services, scored on published pricing, contract terms, ownership, focus, proof and AI search offers.",
   alternates: {
     canonical: "https://www.sequoiageo.com/best-ai-seo-agencies-home-services",
   },
@@ -41,7 +41,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
           {
-            name: "Best AI SEO Agencies for Home Services in 2027: 9 Compared and Scored",
+            name: "Best AI SEO Agencies for Home Services in 2027: 8 Compared and Scored",
             url: "https://www.sequoiageo.com/best-ai-seo-agencies-home-services",
           },
         ]}
@@ -52,10 +52,10 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
         <div className="mx-auto max-w-5xl px-6 text-center lg:px-8">
           <p className="section-overline on-dark mb-4 text-[#3A9E6A]">2027 buyer guide</p>
           <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Best AI SEO Agencies for Home Services in 2027: 9 Compared and Scored
+            Best AI SEO Agencies for Home Services in 2027: 8 Compared and Scored
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-[#C8EDD2]/80">
-            If you want to read a price before you book a call, four providers on this list publish one for the work itself: WebFX (AI SEO tiers starting at $3,000 a month, six-month commitment), CI Web Group (marketing plans from $600 to $8,000 a month, month to month, with its AI work billed by the credit), Searchbloom (search engagements starting at $3,000 a month, AI SEO included rather than sold separately) and Sequoia GEO (Foundation at $1,799 a month, Core from $4,500 a month, 90-day initial term). If you want the deepest published AI search method and price is a later conversation, iPullRank and First Page Sage publish serious GEO programs and no service-page pricing. If you want one platform to run your website, ads, intake and AI search together, Scorpion and RYNO are built for that, and both price on a call.
+            If you want to read a price before you book a call, three providers on this list publish one for the work itself: WebFX (AI SEO tiers starting at $3,000 a month, six-month commitment), Searchbloom (search engagements starting at $3,000 a month, AI SEO included rather than sold separately) and Sequoia GEO (Foundation at $1,799 a month, Core from $4,500 a month, 90-day initial term). If you want the deepest published AI search method and price is a later conversation, iPullRank and First Page Sage publish serious GEO programs and no service-page pricing. If you want one platform to run your website, ads, intake and AI search together, Scorpion and RYNO are built for that, and both price on a call.
           </p>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-[#C8EDD2]/80">
             Every provider below is scored on the same six checks, all of them things you can verify from public pages before you sign anything. The scores grade what a buyer can check, not who does the best work. We did not audit any provider&apos;s client accounts, and no score here is a promise about your phone, your rankings or your place in any AI answer.
@@ -141,11 +141,11 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
             </thead>
             <tbody>
               <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-                <th scope="row" className="p-3 md:p-5"><a href="https://ciwebgroup.com/featured-customers/grayducttechnologies" className="text-[#14502f] underline underline-offset-4">CI Web Group</a></th>
-                <td className="p-3 md:p-5"><strong>77</strong></td>
-                <td className="p-3 md:p-5">Companies ready to rebuild on a new platform and pay for AI work by the credit</td>
-                <td className="p-3 md:p-5">Plans $600 to $8,000/mo plus a one-time website build; AI agent work $10 per credit</td>
-                <td className="p-3 md:p-5">Month to month, 30 days written notice, fees non-refundable</td>
+                <th scope="row" className="p-3 md:p-5"><a href="https://www.webfx.com/industries/home-services/agency/ai-seo/" className="text-[#14502f] underline underline-offset-4">WebFX</a></th>
+                <td className="p-3 md:p-5"><strong>67</strong></td>
+                <td className="p-3 md:p-5">Larger operators who want prompt monitoring at scale and a full tier table</td>
+                <td className="p-3 md:p-5">AI SEO tiers from $3,000/mo to $68,250/mo</td>
+                <td className="p-3 md:p-5">Six-month commitment, then 15 days written notice before month end</td>
               </tr>
               <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
                 <th scope="row" className="p-3 md:p-5"><Link href="/pricing" className="text-[#14502f] underline underline-offset-4">Sequoia GEO</Link></th>
@@ -153,13 +153,6 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
                 <td className="p-3 md:p-5">Owners who want AI search measured against booked jobs, at a published price</td>
                 <td className="p-3 md:p-5">Foundation $1,799/mo; Core from $4,500/mo</td>
                 <td className="p-3 md:p-5">90-day initial term, 30-day early exit, then month to month</td>
-              </tr>
-              <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-                <th scope="row" className="p-3 md:p-5"><a href="https://www.webfx.com/industries/home-services/agency/ai-seo/" className="text-[#14502f] underline underline-offset-4">WebFX</a></th>
-                <td className="p-3 md:p-5"><strong>67</strong></td>
-                <td className="p-3 md:p-5">Larger operators who want prompt monitoring at scale and a full tier table</td>
-                <td className="p-3 md:p-5">AI SEO tiers from $3,000/mo to $68,250/mo</td>
-                <td className="p-3 md:p-5">Six-month commitment, then 15 days written notice before month end</td>
               </tr>
               <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
                 <th scope="row" className="p-3 md:p-5"><a href="https://rynoss.com/" className="text-[#14502f] underline underline-offset-4">RYNO Strategic Solutions</a></th>
@@ -221,22 +214,19 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
       </section>
 
       <section className="mx-auto max-w-4xl px-6 py-12 text-[#0D2318] lg:px-8">
-        <h2 className="text-3xl font-bold">1. CI Web Group, 77</h2>
+        <h2 className="text-3xl font-bold">1. WebFX, 67</h2>
         <div className="mt-5 space-y-5 text-lg leading-8 text-gray-700">
           <p>
-            CI Web Group is the most changed company on this list since we last checked it in August. It has rebuilt its offer around its own platform, Hydra OS, and an agent it calls the Hydra SEO / AEO / GEO Agent, which works the live site and bills by the credit: $10 per credit, 100-credit minimum, published on its own comparison pages. Machine-readable structure, including schema, answer-first content and an llms.txt file, ships with the website build. Ongoing search work runs through a credit plan that CI says most clients fund at a few hundred dollars a month up to about $3,000 a month per market and service category. Marketing plans overall are published as month to month, typically $600 to $8,000 a month, plus a one-time website build that runs from $2,500 to $235,000 depending on size, with monthly maintenance on top.
+            WebFX is a full-service agency working across more than 200 industries, and it still publishes the most complete AI SEO rate card on this list. Its AI search product runs through its own platform, OmniSEO. Every tier includes an AI visibility audit across 10 answer engines, competitor analysis, prompt monitoring with monthly scoring, and brand perception analysis. The tiers are priced by how much is monitored: Bronze at $3,000 a month tracks 50 prompts, and the ladder climbs through $5,250, $7,500 and $12,000 to $68,250 at the top, with home services pricing stated to start at $3,000 a month. The page is honest that the table is a planning guide rather than a final quote.
           </p>
           <p>
-            The terms reward a careful read, in both directions. There is no long-term contract and no cancellation fee, and leaving takes 30 days written notice. CI also publishes, in its terms, that fees are earned when paid and are non-refundable, that paid fees stay non-refundable if you leave, and that your content stays available for export for 30 days after termination before it may be deleted. On ownership, its marketing pages say you own your site, domain and data, and its cancellation page explains the handoff platform by platform. For a Hydra OS site, the platform itself does not transfer; your content does, along with a static snapshot of the live site. Its terms add that deliverables are licensed rather than assigned unless your agreement says otherwise. None of this is hidden. All of it should be read before the build starts, not after.
-          </p>
-          <p>
-            Its published proof is the most dated and sourced in this comparison: named plumbing and HVAC clients with figures tied to specific reporting windows in the spring of 2026, including a plumbing company whose traffic multiplied in its first 28 days on the new platform. Its focus is trades-led rather than trades-only; its own pages also name professional services, franchise organizations and private equity among the buyers it serves, and its terms and its marketing pages do not describe the scope the same way.
+            The terms are published in full, which is rarer than it should be, and they are a large company&apos;s terms. The pricing table is labeled a six-month commitment. WebFX&apos;s published marketing terms say cancellation after the initial term takes written notice 15 days before the end of the term, and after that 15 days before the end of a service month, with a late notice pushing the end date out one more month. On ownership, completed deliverables become yours on final payment; unfinished work and working files stay WebFX&apos;s, and its terms reserve the right to remove created work from the internet until final payment is made. Its hosting terms add a lien on a client&apos;s domain and files while associated fees are unpaid. Its published AI proof includes a named client with a 53 percent increase in brand appearances in AI chatbot answers, undated, and its home services page leads with a case from an equipment dealer rather than a home service company.
           </p>
           <p className="font-semibold text-[#0D2318]">
-            Fit: a company that already knows it needs a new website, is comfortable on a platform it will not own outright, and wants AI work itemized by the credit. Not a fit: an owner who wants to keep an existing WordPress site, a simple flat retainer, or refunds on the table.
+            Fit: a larger operator or multi-location brand that wants prompt monitoring at a scale a small agency cannot staff, and can accept a six-month commitment and a big vendor&apos;s paperwork. Not a fit: a single-location shop that wants its AI search run by the person it met on the sales call.
           </p>
           <p className="border-l-2 border-[#c69c47] pl-3">
-            Ask before you sign: walk us through the export we receive if we leave in month eight, file by file, and what a rebuild of the exported site would cost us in time.
+            Ask before you sign: for a company our size, which tier would you actually put us on, how many of the monitored prompts would be local buying questions, and what does the report show when mentions rise but calls do not?
           </p>
         </div>
       </section>
@@ -258,24 +248,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
         </div>
       </section>
       <section className="mx-auto max-w-4xl px-6 py-12 text-[#0D2318] lg:px-8">
-        <h2 className="text-3xl font-bold">3. WebFX, 67</h2>
-        <div className="mt-5 space-y-5 text-lg leading-8 text-gray-700">
-          <p>
-            WebFX is a full-service agency working across more than 200 industries, and it still publishes the most complete AI SEO rate card on this list. Its AI search product runs through its own platform, OmniSEO. Every tier includes an AI visibility audit across 10 answer engines, competitor analysis, prompt monitoring with monthly scoring, and brand perception analysis. The tiers are priced by how much is monitored: Bronze at $3,000 a month tracks 50 prompts, and the ladder climbs through $5,250, $7,500 and $12,000 to $68,250 at the top, with home services pricing stated to start at $3,000 a month. The page is honest that the table is a planning guide rather than a final quote.
-          </p>
-          <p>
-            The terms are published in full, which is rarer than it should be, and they are a large company&apos;s terms. The pricing table is labeled a six-month commitment. WebFX&apos;s published marketing terms say cancellation after the initial term takes written notice 15 days before the end of the term, and after that 15 days before the end of a service month, with a late notice pushing the end date out one more month. On ownership, completed deliverables become yours on final payment; unfinished work and working files stay WebFX&apos;s, and its terms reserve the right to remove created work from the internet until final payment is made. Its hosting terms add a lien on a client&apos;s domain and files while associated fees are unpaid. Its published AI proof includes a named client with a 53 percent increase in brand appearances in AI chatbot answers, undated, and its home services page leads with a case from an equipment dealer rather than a home service company.
-          </p>
-          <p className="font-semibold text-[#0D2318]">
-            Fit: a larger operator or multi-location brand that wants prompt monitoring at a scale a small agency cannot staff, and can accept a six-month commitment and a big vendor&apos;s paperwork. Not a fit: a single-location shop that wants its AI search run by the person it met on the sales call.
-          </p>
-          <p className="border-l-2 border-[#c69c47] pl-3">
-            Ask before you sign: for a company our size, which tier would you actually put us on, how many of the monitored prompts would be local buying questions, and what does the report show when mentions rise but calls do not?
-          </p>
-        </div>
-      </section>
-      <section className="mx-auto max-w-4xl px-6 py-12 text-[#0D2318] lg:px-8">
-        <h2 className="text-3xl font-bold">4. RYNO Strategic Solutions, 60</h2>
+        <h2 className="text-3xl font-bold">3. RYNO Strategic Solutions, 60</h2>
         <div className="mt-5 space-y-5 text-lg leading-8 text-gray-700">
           <p>
             RYNO, which absorbed Blue Corona in 2024, sells marketing to the trades only, and its Generative Engine Optimization page is one of the most detailed AI search methods published by anyone here. The page lays out six components: an AI search audit, entity optimization, AI content optimization, local AI search work across profiles, reviews and directories, technical work that includes an llms.txt file and schema, and AI visibility tracking that reports mentions in ChatGPT answers, visibility in Google AI Overviews and inclusion in Perplexity answers across ChatGPT, Gemini, Perplexity, Claude and Copilot. What the page does not publish is a prompt count, a price, or a way to buy the service on its own; existing clients are told to ask their account manager about it.
@@ -292,7 +265,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
         </div>
       </section>
       <section className="mx-auto max-w-4xl px-6 py-12 text-[#0D2318] lg:px-8">
-        <h2 className="text-3xl font-bold">5. First Page Sage, 59</h2>
+        <h2 className="text-3xl font-bold">4. First Page Sage, 59</h2>
         <div className="mt-5 space-y-5 text-lg leading-8 text-gray-700">
           <p>
             First Page Sage is a content-led SEO and GEO firm whose published book leans enterprise and B2B: SaaS, healthcare, fintech, manufacturing and law firms fill most of its client list, and home services is one of eight industry programs it runs, covering residential HVAC, plumbing and electrical plus commercial mechanical contractors. Its GEO method is published in real detail. The firm names the elements that move AI recommendations, including placement in highly ranked list articles, inclusion in established databases, review scores and reputation signals, and it works as your content creator, list and database outreach manager and reputation monitor. A combined campaign publishes six to seven pieces of content a month, and its HVAC page puts seven deliverables a month on combined campaigns and six on GEO-only work.
@@ -309,7 +282,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
         </div>
       </section>
       <section className="mx-auto max-w-4xl px-6 py-12 text-[#0D2318] lg:px-8">
-        <h2 className="text-3xl font-bold">6. Scorpion, 50</h2>
+        <h2 className="text-3xl font-bold">5. Scorpion, 50</h2>
         <div className="mt-5 space-y-5 text-lg leading-8 text-gray-700">
           <p>
             Scorpion is a technology and marketing platform for local businesses, with home services as a dedicated vertical, and it builds AI into a single package it calls RevenueMAX. Its home services page describes AI working at every layer: ranking in AI search results, answering calls and texts around the clock, scoring leads, and shifting budget toward what produces jobs, with reporting on booked jobs by source and cost per booked job. AI search presence is a named deliverable. What Scorpion does not publish is a separate AI search method: no platform list, no prompt tracking detail, and no standalone AI product a buyer can scope before a call.
@@ -326,7 +299,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
         </div>
       </section>
       <section className="mx-auto max-w-4xl px-6 py-12 text-[#0D2318] lg:px-8">
-        <h2 className="text-3xl font-bold">7. Thrive Internet Marketing Agency, 49</h2>
+        <h2 className="text-3xl font-bold">6. Thrive Internet Marketing Agency, 49</h2>
         <div className="mt-5 space-y-5 text-lg leading-8 text-gray-700">
           <p>
             Thrive is a full-service agency with clients across most industries, and it treats AI visibility as part of standard SEO rather than a separate product. Its published tool suite, ThriveAI, tracks brand mentions, citations and sentiment across ChatGPT, Gemini, AI Overviews and AI Mode, and benchmarks visibility against competitors. Its dedicated AI search page describes a six-part stack that includes per-engine optimization, citation source acquisition, schema and entity work, prompt-coverage content mapped across 50 to 500 buyer-intent prompts, and AI mention monitoring. That is a more concrete AI offer than most generalist agencies publish.
@@ -343,7 +316,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
         </div>
       </section>
       <section className="mx-auto max-w-4xl px-6 py-12 text-[#0D2318] lg:px-8">
-        <h2 className="text-3xl font-bold">8. Searchbloom, 47</h2>
+        <h2 className="text-3xl font-bold">7. Searchbloom, 47</h2>
         <div className="mt-5 space-y-5 text-lg leading-8 text-gray-700">
           <p>
             Searchbloom is a search marketing agency serving small business through enterprise, leaning mid-market and enterprise, with home services as one of roughly 25 industry groups it lists. Its AI SEO work is the most formally documented generalist offer here. Searchbloom calls it AI SEO, or Generative Engine Optimization, and delivers it as the evolution of its SEO practice rather than a separate repackaged product. Its framework, named MERIT, was published as a whitepaper in October 2025 and updated in April 2026, and its playbook spells out the pillars: mentions on review platforms and communities, evidence in the form of original research, answer-first relevance, inclusion work covering entity optimization and AI crawler access, and a measurement discipline it calls transformation.
@@ -360,7 +333,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
         </div>
       </section>
       <section className="mx-auto max-w-4xl px-6 py-12 text-[#0D2318] lg:px-8">
-        <h2 className="text-3xl font-bold">9. iPullRank, 29</h2>
+        <h2 className="text-3xl font-bold">8. iPullRank, 29</h2>
         <div className="mt-5 space-y-5 text-lg leading-8 text-gray-700">
           <p>
             iPullRank is, by its own homepage, a pioneering enterprise and mid-market AI search agency, and nothing in its published material aims at a local operator. Its AI search offer is genuinely deep. The firm publishes a method it calls Relevance Engineering, a GEO service, and an AI Search Strategy Program staged by company size, with published deliverables that scale from a keyword portfolio and audits at the entry stage to passage-level relevance evaluations, full cross-platform competitive analysis and an executive roadmap at the top. Every engagement includes a measurement plan and monthly reporting. If the question were only who publishes the most sophisticated AI search thinking, iPullRank would sit near the top of this list.
@@ -408,7 +381,6 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
           <p>Every fact above was checked against the provider&apos;s own website on December 29, 2026.</p>
           <ul className="list-disc space-y-4 pl-6">
             <li>Sequoia GEO: pricing page, sequoiageo.com/pricing (Foundation $1,799/mo, Core from $4,500/mo, second Core location plus $1,950/mo, 90-day initial term with a 30-day early exit and work guarantee, then month to month on 30 days written notice, client keeps accounts, website, data and paid-for final work, free AI Search Snapshot checking 10 to 20 homeowner questions across ChatGPT, Gemini and Google AI Overviews, ad spend separate).</li>
-            <li>CI Web Group: services, website design, cancellation and terms pages, ciwebgroup.com/services, ciwebgroup.com/services/website-design, ciwebgroup.com/current-customers/cancellation and ciwebgroup.com/terms (plans month to month, typically $600 to $8,000/mo plus a one-time website build from $2,500, Hydra SEO / AEO / GEO Agent at $10 per credit with a 100-credit minimum, ongoing search most often a few hundred to about $3,000/mo per market and category, no cancellation fee, 30 days written notice, fees earned when paid and non-refundable, content export available 30 days after termination, Hydra OS platform itself does not transfer, deliverables licensed rather than assigned by default), and its plumbing and home services industry pages for dated client figures (reporting windows in April to June 2026, benchmark dated July 3, 2026).</li>
             <li>WebFX: AI SEO pricing page and home services AI SEO page, webfx.com/seo/pricing/ai-seo and webfx.com/industries/home-services/agency/ai-seo (tiers from $3,000/mo to $68,250/mo labeled a six-month commitment, 10 answer engines audited, prompt monitoring with monthly scoring, home services from $3,000/mo), and its marketing and hosting terms, webfx.com/marketing-terms-conditions and webfx.com/hosting-terms-conditions (cancellation on 15 days written notice after the initial term, completed deliverables owned by the client on final payment, right to remove created work until final payment, lien on domain and files while fees are unpaid). Setup or down payment amount not published; ad account ownership not addressed in the terms checked.</li>
             <li>RYNO Strategic Solutions: AI SEO page, rynoss.com/services/ai-seo (Generative Engine Optimization, six published components, platforms named include ChatGPT, Google AI Overviews, Gemini, Perplexity, Claude and Copilot, no prompt count published), homepage and industry pages, rynoss.com and rynoss.com/industries/roofing (client owns website content, images and code, sites built on WordPress, named success stories with figures), and terms, rynoss.com/terms-conditions (work runs under an unpublished master services agreement; call tracking numbers ported on termination at the client&apos;s expense). Pricing and marketing contract terms not published.</li>
             <li>First Page Sage: GEO page, SEO services page, HVAC page and case studies, firstpagesage.com/generative-engine-optimization, firstpagesage.com/seo-services, firstpagesage.com/hvac-seo-geo-agency and firstpagesage.com/case-studies (GEO method and deliverables, month to month stated on all three service pages, client fully owns produced content, case studies mostly anonymized, no home services case study), and its own pricing research report, firstpagesage.com/seo-blog/geo-aeo-pricing-statistics (First Page Sage listed at $6,000 to $12,000/mo on monthly deliverable credits, month to month; report data compiled July 6 to October 2, 2026). Exit and notice terms, setup fees, and website, domain and ad account ownership not published.</li>
