@@ -282,6 +282,7 @@ export default function HvacSeoPage() {
           <li><Link className="inline-flex min-h-11 items-center" href="/agency-guides/bilingual-hvac-answering-services">How to test booking in Spanish</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/pricing#comparison">Compare monthly plans from $1,799</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/best-ai-seo-agencies-home-services">AI SEO agencies for home services, compared and scored</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/best-garage-door-marketing-agencies">Garage door marketing agencies, compared and scored</Link></li>
         </ul>
       </section>
       <div id="trade-snapshot" className="scroll-mt-28">
