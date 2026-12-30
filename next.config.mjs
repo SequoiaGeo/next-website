@@ -23,6 +23,7 @@ const nextConfig = {
     return [
       { source: "/ai-seo-pricing", destination: "/pricing", permanent: true },
       { source: "/ai-search-snapshot", destination: "/ai-search-assessment", permanent: true },
+      { source: "/home-service-marketing-scorecard", destination: "/audit", permanent: true },
       { source: "/services/ai-seo", destination: "/ai-search-for-home-services", permanent: true },
       { source: "/resources/marketing-ownership-checklist", destination: "/leaving-my-marketing-agency#marketing-ownership-checklist", permanent: true },
       { source: "/resources/marketing-leadership-fit", destination: "/fractional-cmo#marketing-leadership-fit", permanent: true },
