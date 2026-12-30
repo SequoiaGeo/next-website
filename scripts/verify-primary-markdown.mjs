@@ -52,7 +52,8 @@ async function check(path) {
     assert.ok(!md.body.includes('is one of the providers'));
   } else if(['/agency-guides/hvac-ai-search','/agency-guides/plumbing-ai-search','/agency-guides/chatgpt-visibility'].includes(path)){
     assert.match(md.body,/^\| Agency and source \| Monitoring and scope \| Monthly fee and term \| Ask them \|\n\| --- \| --- \| --- \| --- \|\n\| /m,path);
-    for(const term of ['$1,799/month','$3,750/month','25+ ChatGPT prompts','25 fixed homeowner questions','/pricing#foundation']) assert.ok(md.body.includes(term),path+' '+term);
+    assert.doesNotMatch(md.body,/hookagency[.]com|ciwebgroup[.]com/i,path);
+    for(const term of ['$1,799/month','25 fixed homeowner questions','/pricing#foundation']) assert.ok(md.body.includes(term),path+' '+term);
   } else if(path.startsWith('/agency-guides/')) assert.match(md.body,/^\| Agency and source .+\n\| --- \| --- \| --- \|\n\| /m,path);
   return [path,md.headers.get('vary'),html.headers.get('vary')];
 }

@@ -18,9 +18,11 @@ test("hours are consistent in the footer, contact text and structured data", () 
     const schema = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].map(m => JSON.parse(m[1])).find(x => x.contactPoint?.hoursAvailable);
     assert.equal(schema.contactPoint.description, summary);
     assert.deepEqual(schema.location.openingHoursSpecification, schema.contactPoint.hoursAvailable);
+    // Sunday is marked closed in copy. Machine-readable hours include open days only.
+    assert.ok(!schema.contactPoint.hoursAvailable.some(x => x.dayOfWeek.includes("Sunday")));
     assert.deepEqual(schema.contactPoint.hoursAvailable.map(x => [x.dayOfWeek, x.opens, x.closes]), [
       [["Monday","Tuesday","Wednesday","Thursday","Friday"],"08:00","18:00"],
-      [["Saturday"],"09:00","14:00"], [["Sunday"],"00:00","00:00"],
+      [["Saturday"],"09:00","14:00"],
     ]);
   }
 });

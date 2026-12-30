@@ -43,15 +43,14 @@ const entries: ComparisonEntry[] = [
   {
     name: "Built-Right Digital",
     category: "Marketing agencies",
-    fit: "Smaller shops that want a low entry price and month-to-month terms",
-    price: "Plans from $499/mo, flat retainer",
-    term: "Confirm the minimum term in writing. Marketing copy and default contract terms differ.",
-    ask: "Which tier would you put a plumbing company of our size in, what does that tier publish each month, and what does the website installment balance look like if we leave at month six?",
+    fit: "Smaller shops comparing flat monthly plans for their website, search and ads",
+    price: "Plans from $499/month. Ask for a quote for your scope.",
+    term: "Full service plans are advertised as month to month. Check the minimum term in the signed quote.",
+    ask: "If we leave after four months, what fees remain and when do we get the site and ad accounts?",
     source: "https://builtrightdigital.com/pricing/",
     notes: [
-      "Built-Right works only with home service businesses: roofers, HVAC, plumbers, electricians and remodelers. Its pricing starts lower than anyone else on this list. Plans begin at $499 a month on a flat retainer instead of a percentage of ad spend, and the tiers rise from there, with the top tier quoted as custom. The contract terms are the friendliest published here: Full Service plans run month to month, with no long-term contract. Built-Right states that you keep full ownership of your website, domain, hosting and ad accounts. One detail to read carefully: a website built on its 12-month installment plan stays Built-Right's property until the balance is paid in full, and a $199 a month hosting subscription follows. Both facts are published on its pricing page, which is the kind of fine print this guide exists to surface.",
-      "Its AI search offer is real but general: generative and answer engine optimization described in its own FAQ, aimed at home services as a group rather than plumbing in particular. Published proof is mostly testimonials and averages, not named case studies with dates.",
-      "Fit: a smaller shop that wants to start under $1,000 a month, keep its assets, and stay free to leave. Not a fit: an owner who wants a plumbing-only specialist, or a shop whose main problem is AI search rather than ads.",
+      "The pricing page describes month-to-month full service plans. Ask the provider to put the minimum term for each service, any default commitment and the required notice in your proposal.",
+      "If you finance a website, confirm when ownership transfers and what balance remains if you cancel. The published installment offer also describes a $199 monthly hosting subscription after payoff. Include it when comparing the full cost.",
     ],
   },
   {

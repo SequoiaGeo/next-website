@@ -3,6 +3,29 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 const read = path=>readFileSync(path,"utf8");
 const built = slug=>read(".next/server/app/"+slug+".html").split("<script>self.__next_f")[0].replace(/<!--.*?-->/g,"");
+test("buyer guides keep visible provider lists, FAQs, plan limits and Snapshot paths aligned", () => {
+  for (const [slug, size] of Object.entries({
+    "best-hvac-marketing-agencies": 7,
+    "best-plumbing-marketing-agencies": 7,
+    "best-roofing-marketing-agencies": 8,
+    "best-ai-seo-agencies-home-services": 8,
+  })) {
+    const html = built(slug);
+    const data = [...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].map(m => JSON.parse(m[1]));
+    const list = data.find(d => d["@type"] === "ItemList");
+    const faq = data.find(d => d["@type"] === "FAQPage");
+    assert.equal(list.numberOfItems, size, slug);
+    assert.equal(list.itemListOrder, "https://schema.org/ItemListUnordered");
+    const rows = [...html.matchAll(/<th[^>]*scope="row"[^>]*><a href="([^"]+)"/g)].map(m => m[1]);
+    assert.equal(new Set(rows).size, size, slug);
+    assert.deepEqual(list.itemListElement.map(item => new URL(item.url).hash), rows);
+    assert.ok(faq.mainEntity.length >= 3);
+    assert.doesNotMatch(html, /hookagency\.com|ciwebgroup\.com|honest weak spot|Compared and Scored/i);
+    for (const term of ['href="/ai-search-assessment"', 'href="/research/sample-snapshot"', '10 to 20 questions', 'two business days', 'Foundation does not include CRM matching', 'one compatible CRM', 'day 60', 'No provider paid for inclusion']) {
+      assert.ok(html.includes(term), slug+" "+term);
+    }
+  }
+});
 test("December agency check keeps links separate from citations",()=>{
   const data=read("public/research/agency-links-december-2026.csv").trim().split(/\r?\n/).slice(1).map(s=>s.split(","));
   assert.equal(data.length,60);
@@ -26,7 +49,8 @@ test("trade guide sources, rates, scope and terms render together",()=>{
   for(const name of ["hvac-ai-search","plumbing-ai-search","chatgpt-visibility"]){
     const s=built("agency-guides/"+name).split("<table")[1].split("</table>")[0];
     assert.equal((s.match(/scope="col"/g)||[]).length,4);
-    for(const text of ["https://hookagency.com/pricing/","25+ ChatGPT prompts","$3,750/month","/pricing#foundation","$1,799/month","25 fixed homeowner questions","90-day initial term","publisher"])assert.ok(s.includes(text),name+" "+text);
+    assert.doesNotMatch(s,/hookagency[.]com|ciwebgroup[.]com/i);
+    for(const text of ["/pricing#foundation","$1,799/month","25 fixed homeowner questions","90-day initial term","publisher"])assert.ok(s.includes(text),name+" "+text);
   }
 });
 test("worksheet and episode anchors match transcript cues",()=>{
