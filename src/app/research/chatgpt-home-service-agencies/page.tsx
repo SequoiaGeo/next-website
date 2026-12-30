@@ -14,6 +14,7 @@ export default function Study(){
       temporalCoverage:"2026-11-16/2026-12-15", spatialCoverage:"United States",
       hasPart:{"@type":"Dataset", name:"Agency names and domain citations across 60 ChatGPT answers", description:metadata.description,
         url:metadata.alternates.canonical+"#agency-counts", creator:{"@id":"https://www.sequoiageo.com/#organization"},
+        license:"https://creativecommons.org/licenses/by/4.0/",
         distribution:{"@type":"DataDownload",encodingFormat:"text/csv",contentUrl:"https://www.sequoiageo.com/research/agency-citations.csv"}},
       author:{"@id":"https://www.sequoiageo.com/#organization"}, publisher:{"@id":"https://www.sequoiageo.com/#organization"}
     })}}/>
