@@ -75,6 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/best-plumbing-marketing-agencies`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-roofing-marketing-agencies`, lastModified: "2026-12-04", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-ai-seo-agencies-home-services`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/best-ai-visibility-tools-home-services`, lastModified: "2026-12-29", changeFrequency: "monthly", priority: 0.8 },
 
     // Case studies
     { url: `${BASE_URL}/case-studies`, lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.8 },
