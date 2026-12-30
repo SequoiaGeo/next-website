@@ -54,7 +54,7 @@ export default function Guide() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({
       "@context":"https://schema.org", "@type":"ItemList", itemListOrder:"https://schema.org/ItemListOrderAscending",
       itemListElement:keys.map((key,i)=>({"@type":"ListItem",position:i+1,name:providers[key].name,url:new URL(providers[key].source,metadata.alternates.canonical).href}))
-    }}} />
+    })}} />
     <FaqJsonLd faqs={faqs} />
     <section className="bg-[#0D2318] px-5 py-14 text-white">
       <div className="mx-auto max-w-5xl flex flex-col items-start justify-between gap-5">
