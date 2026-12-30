@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import AiSearchEvidencePath from "@/components/AiSearchEvidencePath";
+import FaqJsonLd from "@/components/FaqJsonLd";
 
 export const metadata: Metadata = {
   title: "Best Roofing Marketing Agencies in 2027: 8 Compared and Scored",
@@ -161,6 +162,39 @@ const sources = [
   "Profit Roofing Systems: homepage and services pages, profitroofingsystems.com and /services (MADMAT system, SEO, Google Ads, Facebook Ads, social media, websites). NeighborGOOD page, /services/doorknocking (system description, client must doorknock, fit thresholds of $1M revenue and $50K annual marketing budget). Case studies, /case-studies and individual studies (The Roof Mentors, 226 leads in one month, 22 percent conversion rate, undated; Chappelle Roofing Facebook campaign, reach 66,053 and 249,054 impressions over two months, undated; unnamed New Jersey roofer, income $794,836 in 2022 to $837,240 in 2023, 37 percent of quality leads from SEO). Pricing page URL returns 404 and no service fee is published on the pages checked. Service contract terms and ownership statements: not published; its terms page covers use of its own website only. AI search offer: not published.",
 ];
 
+const faqs = [
+  {
+    question: "How were the agencies on this list scored?",
+    answer:
+      "Each agency gets up to 100 points across six criteria: pricing transparency (20), contract and exit (20), asset ownership (15), roofing focus (15), published proof (15), and a defined AI search offer (15). Every point comes from the agency's own website, checked on December 29, 2026. The scores grade what a buyer can verify from public pages before a sales call, not who does the best work.",
+  },
+  {
+    question: "Which roofing marketing agencies publish their pricing?",
+    answer:
+      "Two agencies on this list publish a real rate card. Sequoia GEO publishes Foundation at $1,799 a month and Core from $4,500 a month, with a 90-day initial term. Built-Right Digital lists full service plans starting at $499 a month. Roofing Webmasters starts at $99 with month-to-month terms but does not publish its monthly fee. Rival Digital lists Search and AI Optimization from $1,750 a month on its pricing page. RYNO Strategic Solutions publishes no rate; its FAQ says clients typically invest $5,000 or more a month.",
+  },
+  {
+    question: "Why are a CRM and a pay-per-lead company on a list of agencies?",
+    answer:
+      "Because a roofer comparing this page is often choosing between business models, not just between agencies. JobNimbus is a CRM that sells AI answering agents, and every one of its marketing packages requires a JobNimbus account. Contractor Marketing Pros is not a retainer agency at all: you pay a $100 monthly subscription and a price per lead that you set. Both are scored on the same published record as the agencies, and their entries say plainly what they are.",
+  },
+  {
+    question: "Can an agency pay to improve its score or position on this list?",
+    answer:
+      "No. Every score comes from facts published on the provider's own website, and the ranking follows the scores. Inclusion is free: our submission page states that no fee or reciprocal link is required, and that a submission does not guarantee publication or a particular position.",
+  },
+  {
+    question: "Who publishes this list?",
+    answer:
+      "Sequoia GEO publishes it, and Sequoia GEO appears on it, scored with the same rubric and the same rule about published facts. That conflict is disclosed on this page. Our roofing proof is thin, and our entry says so: Sequoia does not publish a roofing case that ties a dated AI search baseline to booked roofing jobs for a named client. Verify any agency's pricing, terms, and ownership statements on its own website before you sign.",
+  },
+  {
+    question: "What should I ask a roofing marketing agency before I sign?",
+    answer:
+      "Ask for the monthly fee in writing, not just the cost to start. Ask what a website buy-out would cost at month six and at month twelve, and what happens to your jobsite photos, reviews, and published job records if you leave. Read the terms document, not just the marketing page: on this list, two agencies publish easier terms on their marketing pages than their own terms pages allow. And ask how the agency separates repair calls, replacement estimates, and storm inquiries in its reporting, because a blended lead count can look healthy while your replacement schedule sits empty.",
+  },
+];
+
 export default function BestRoofingAgenciesPage() {
   return (
     <>
@@ -168,6 +202,7 @@ export default function BestRoofingAgenciesPage() {
         { name: "Home", url: "https://www.sequoiageo.com/" },
         { name: "Best Roofing Marketing Agencies in 2027: 8 Compared and Scored", url: "https://www.sequoiageo.com/best-roofing-marketing-agencies" },
       ]} />
+      <FaqJsonLd faqs={faqs} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "Article",
         headline: "Best Roofing Marketing Agencies in 2027: 8 Compared and Scored",
@@ -199,6 +234,7 @@ export default function BestRoofingAgenciesPage() {
               <li><a href="#providers" className="underline underline-offset-4">The eight agencies, scored</a></li>
               <li><a href="#buying-in-2027" className="underline underline-offset-4">What is different about buying this in 2027</a></li>
               <li><a href="#how-to-choose" className="underline underline-offset-4">How to choose, in one sitting</a></li>
+              <li><a href="#faq" className="underline underline-offset-4">Questions, answered straight</a></li>
             </ul>
           </nav>
           <section id="short-answer" aria-labelledby="short-answer-title" className="pt-10 scroll-mt-24">
@@ -298,6 +334,17 @@ export default function BestRoofingAgenciesPage() {
                 <li key={index}>{source}</li>
               ))}
             </ul>
+          </section>
+          <section id="faq" aria-labelledby="faq-title" className="pt-10 scroll-mt-24">
+            <h2 id="faq-title" className="text-2xl font-extrabold text-[#1a1a1a]">Questions, answered straight</h2>
+            <div className="mt-6 space-y-4">
+              {faqs.map((faq) => (
+                <details key={faq.question} className="rounded-xl border border-gray-200 bg-[#fafaf8] p-6">
+                  <summary className="cursor-pointer font-bold text-[#1a1a1a]">{faq.question}</summary>
+                  <p className="mt-3 text-gray-600 leading-relaxed">{faq.answer}</p>
+                </details>
+              ))}
+            </div>
           </section>
         </div>
       </article>

@@ -2,6 +2,7 @@ import PageUpdate from "@/components/PageUpdate";
 import AgencyGuides from "@/components/AgencyGuides";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
+import FaqJsonLd from "@/components/FaqJsonLd";
 
 import { providers, type ProviderKey } from "@/data/agency-providers";
 
@@ -13,6 +14,39 @@ export const metadata = {
 };
 const keys: ProviderKey[] = ["commerce","sequoia","rival","ryno","scorpion","hatch","lemon"];
 
+const faqs = [
+  {
+    question: "How were the agencies on this list scored?",
+    answer:
+      "Each provider gets up to 100 points across six criteria: pricing transparency (20), contract and exit (20), asset ownership (15), HVAC and trade focus (15), published proof (15), and a defined AI search offer (15). Every point comes from the provider's own website, checked on December 29, 2026. The scores grade what a buyer can verify from public pages before a sales call, not who does the best work.",
+  },
+  {
+    question: "Which HVAC marketing agencies publish their pricing?",
+    answer:
+      "Three entries on this list publish a figure for the work itself. Rival Digital lists Search and AI Optimization from $1,750 a month on its pricing page. Contractor Commerce, which is quoting software rather than an agency, lists plans from $450 a month. Sequoia GEO publishes Foundation at $1,799 a month and Core from $4,500 a month, with a 90-day initial term. Scorpion and RYNO Strategic Solutions price on a call. Hatch prices its software by revenue tier and conversation volume without publishing a dollar figure, and Lemon Seed Marketing publishes no pricing.",
+  },
+  {
+    question: "Why are software products on a list of marketing agencies?",
+    answer:
+      "Because a buyer comparing this page is often choosing between hiring help and buying a tool. Contractor Commerce sells online quoting software, and Hatch sells an AI customer service platform for follow-up. Both are scored on the same published record as the agencies. A software score is not a claim that the tool does an agency's job, and each entry says which is which.",
+  },
+  {
+    question: "Can an agency pay to improve its score or position on this list?",
+    answer:
+      "No. Every score comes from facts published on the provider's own website, and the ranking follows the scores. Inclusion is free: our submission page states that no fee or reciprocal link is required, and that a submission does not guarantee publication or a particular position.",
+  },
+  {
+    question: "Who publishes this list?",
+    answer:
+      "Sequoia GEO publishes it, and Sequoia GEO appears on it, scored with the same rubric and the same rule about published facts. That conflict is disclosed on this page. Where our own record is thin, the score says so. Verify any provider's pricing, contract terms, and ownership statements on its own website before you sign.",
+  },
+  {
+    question: "What should I ask an HVAC marketing agency before I sign?",
+    answer:
+      "Ask which page or listing brings in one specific kind of work, and how a customer gets from there to your dispatch board. Ask how many distinct inquiries became booked visits last month for a client like you, and how the provider knows. Get the exit in writing before you sign: the term, the notice period, anything that comes due when you cancel, and exactly which files, accounts, and content you keep. And ask for repair and replacement results separately, because a blended report can look healthy while your installation schedule sits empty.",
+  },
+];
+
 export default function Guide() {
   return <div className="bg-[#fafaf8] text-[#0d2318]">
     <PageUpdate modified="2026-12-29" path="/best-hvac-marketing-agencies" />
@@ -20,7 +54,8 @@ export default function Guide() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({
       "@context":"https://schema.org", "@type":"ItemList", itemListOrder:"https://schema.org/ItemListOrderAscending",
       itemListElement:keys.map((key,i)=>({"@type":"ListItem",position:i+1,name:providers[key].name,url:new URL(providers[key].source,metadata.alternates.canonical).href}))
-    })}} />
+    }}} />
+    <FaqJsonLd faqs={faqs} />
     <section className="bg-[#0D2318] px-5 py-14 text-white">
       <div className="mx-auto max-w-5xl flex flex-col items-start justify-between gap-5">
         <p className="font-bold uppercase tracking-widest text-[#f0cb79]">2027 buyer guide</p>
@@ -227,6 +262,18 @@ export default function Guide() {
               </Link>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-5xl px-5 py-12">
+        <h2 className="mb-4 font-serif text-3xl font-bold">Before choosing an HVAC marketing agency</h2>
+        <div className="mt-6 space-y-4">
+          {faqs.map((faq) => (
+            <details key={faq.question} className="rounded-xl border border-[#ccd9ce] bg-white p-6">
+              <summary className="cursor-pointer font-bold text-[#0d2318]">{faq.question}</summary>
+              <p className="mt-3 text-lg leading-8">{faq.answer}</p>
+            </details>
+          ))}
         </div>
       </section>
 
