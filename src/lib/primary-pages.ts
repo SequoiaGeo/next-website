@@ -42,6 +42,8 @@ export const primaryPages = [
   { path: "/research/sample-snapshot", file: "sample-snapshot" },
   { path: "/seo-agency-fresno", file: "seo-agency-fresno" },
   { path: "/geo-for-restoration", file: "geo-for-restoration" },
+  { path: "/best-garage-door-marketing-agencies", file: "best-garage-door-marketing-agencies" },
+  { path: "/best-ai-visibility-tools-home-services", file: "best-ai-visibility-tools-home-services" },
   { path: "/best-hvac-marketing-agencies", file: "best-hvac-marketing-agencies" },
   { path: "/best-roofing-marketing-agencies", file: "best-roofing-marketing-agencies" },
   { path: "/best-plumbing-marketing-agencies", file: "best-plumbing-marketing-agencies" },

@@ -1,3 +1,4 @@
+import ComparisonSnapshot, { SnapshotLink } from "@/components/ComparisonSnapshot";
 import { aiOffers } from "@/data/ai-scope";
 import BilingualBookingTest from "@/components/BilingualBookingTest";
 import AgencyEvidence from "@/components/AgencyEvidence";
@@ -38,6 +39,7 @@ export default function Page(props: Props) {
         <Link href="/best-ai-seo-agencies-home-services" className="text-[#C8EDD2] underline">Home service agency comparisons</Link>
         <h1 className="my-6 font-serif text-4xl font-bold sm:text-6xl">{g.title}</h1>
         <p className="max-w-3xl text-xl leading-relaxed">{g.intro}</p>
+        <div className="mt-5"><SnapshotLink guide={g.slug} placement="intro" /></div>
       </div>
     </header>
     <article className="mx-auto max-w-4xl px-5 py-10 text-lg leading-relaxed">
@@ -78,11 +80,7 @@ export default function Page(props: Props) {
       </aside>}
       {bilingual ? <BilingualBookingTest /> : <><h2 className="mb-3 mt-9 font-serif text-3xl font-bold">Before you sign</h2><p>{g.decision}</p></>}
       {g.slug === "ai-search-with-an-existing-web-team" && <p className="mt-4">Confirm current terms before signing. See <Link className="underline" href="/ai-search-methodology">how we check AI answers</Link>.</p>}
-      <div className="mt-8 rounded-2xl bg-[#0D2318] p-6 text-white">
-        <h2 className="font-serif text-2xl font-bold">See who gets recommended in your area</h2>
-        <p className="my-4">{bilingual ? "Our free Snapshot checks 10 to 20 questions. You’ll get the companies named, sources and three priorities by email within two business days. Tell us if you want to discuss Spanish-language coverage before choosing the questions." : "Sequoia’s free Snapshot checks public answers and sources for your business. Bring one service and one city."}</p>
-        <Link className="inline-block rounded-lg bg-[#C8EDD2] px-5 py-3 font-bold text-[#0D2318]" href="/ai-search-assessment">{bilingual ? "Get my free AI Search Snapshot" : "Request a Free AI Search Snapshot"}</Link>
-      </div>
+      <div className="mt-8"><ComparisonSnapshot guide={g.slug} /></div>
     </article>
     <AgencyGuides current={g.slug} />
   </main>;

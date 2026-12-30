@@ -1,3 +1,4 @@
+import { tradePageDate } from "@/data/comparison-date";
 import PageUpdate from "@/components/PageUpdate";
 import FaqJsonLd from "@/components/FaqJsonLd";
 import FieldExpert from "@/components/FieldExpert";
@@ -10,7 +11,7 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-30" },
+  other: { "dcterms.modified": tradePageDate },
   title: "Roofing SEO: Costs, What to Check, and How to Choose (2027 Guide)",
   description:
     "A 2027 guide to roofing SEO: what the work involves, what it costs at the providers that publish prices, what to check before you sign, and how to judge it by booked jobs, from a home services operator.",
@@ -67,7 +68,7 @@ const faqs = [
 export default function RoofingSeoPage() {
   return (
     <>
-      <PageUpdate modified="2026-12-30" path="/roofing-seo" />
+      <PageUpdate modified={tradePageDate} path="/roofing-seo" />
       <ServiceJsonLd
         serviceType={"Roofing SEO"}
         description={"SEO for roofing companies led by Aaron Husak, whose home-services career began in 2006 and includes 13 years as an owner and operator."}
@@ -448,7 +449,7 @@ export default function RoofingSeoPage() {
           <li><Link className="inline-flex min-h-11 items-center" href="/case-studies/luma-exteriors">Local map results for Luma</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/pricing#comparison">Compare monthly plans from $1,799</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/best-ai-seo-agencies-home-services">Compare the best AI SEO agencies for home services</Link></li>
-          <li><Link className="inline-flex min-h-11 items-center" href="/best-garage-door-marketing-agencies">Garage door marketing agencies, compared and scored</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/best-garage-door-marketing-agencies">Compare garage door marketing agencies</Link></li>
         </ul>
       </section>
       <div id="trade-snapshot" className="scroll-mt-28">

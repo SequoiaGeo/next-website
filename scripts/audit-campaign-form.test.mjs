@@ -78,7 +78,8 @@ test("only designated intake pages collect company details", async () => {
   assert.equal(inlineFormPages.length, 16);
   // The comparison guides now use the dedicated Snapshot flow.
   assert.ok(!inlineFormPages.some(page => page.startsWith("best-") && page.includes("agencies")));
-  assert.match(await readFile(path.join(appRoot,"../components/AgencyTable.tsx"), "utf8"), /href="\/ai-search-assessment"/);
+  assert.match(await readFile(path.join(appRoot,"../components/AgencyTable.tsx"), "utf8"), /href="\/ai-search-assessment#assessment-form"/);
+  assert.match(await readFile(path.join(appRoot,"ai-search-assessment/page.tsx"), "utf8"), /id="assessment-form"/);
   assert.ok(inlineFormPages.includes("page.tsx"));
   assert.match(await readFile(path.join(appRoot,"page.tsx"),"utf8"), /source="homepage_top"/);
 });

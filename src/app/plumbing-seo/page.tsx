@@ -1,3 +1,4 @@
+import { tradePageDate } from "@/data/comparison-date";
 import PageUpdate from "@/components/PageUpdate";
 import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
@@ -10,7 +11,7 @@ import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 import FreeTools from "@/components/FreeTools";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-30" },
+  other: { "dcterms.modified": tradePageDate },
   title: "Plumbing SEO Services, Owner-Led | Sequoia GEO",
   description:
     "Plumbing SEO focused on local visibility, qualified calls, and jobs booked. Review your priorities with Aaron Husak, a former plumbing operator, in a 15-minute call.",
@@ -82,7 +83,7 @@ export default function PlumbingSeoPage() {
         description={"SEO for plumbing companies, run by a home services operator rather than an account manager, measured against booked jobs."}
         url={"https://www.sequoiageo.com/plumbing-seo"}
       />
-      <PageUpdate path="/plumbing-seo" modified="2026-12-30" />
+      <PageUpdate path="/plumbing-seo" modified={tradePageDate} />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -285,7 +286,7 @@ export default function PlumbingSeoPage() {
           <li><Link className="inline-flex min-h-11 items-center" href="/how-much-do-hvac-plumbing-leads-cost">What a plumbing lead costs</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/pricing#comparison">Compare monthly plans from $1,799</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/best-ai-seo-agencies-home-services">The best AI SEO agencies for home services, scored on published facts</Link></li>
-          <li><Link className="inline-flex min-h-11 items-center" href="/best-garage-door-marketing-agencies">Garage door marketing agencies, compared and scored</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/best-garage-door-marketing-agencies">Compare garage door marketing agencies</Link></li>
         </ul>
       </section>
       <div id="trade-snapshot" className="scroll-mt-28">

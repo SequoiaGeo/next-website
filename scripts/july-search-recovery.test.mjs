@@ -37,9 +37,11 @@ test("rendering assets remain crawlable and service sitemap dates match this edi
   const robots = read("src/app/robots.ts");
   assert.doesNotMatch(robots, /["']\/_next\/["']/);
   assert.match(robots, /"\/api\/"/);
-  const sitemap = read("src/app/sitemap.ts");
+  const sitemap = read(".next/server/app/sitemaps/pages.xml.body");
   for (const trade of ["hvac", "plumbing", "roofing"]) {
-    const modified = trade === "hvac" ? "2026-12-24" : "2026-12-21";
-    assert.ok(sitemap.includes(`/${trade}-seo\`, lastModified: "${modified}"`));
+    const html = read(`.next/server/app/${trade}-seo.html`);
+    const modified = html.match(/name="dcterms.modified" content="(\d{4}-\d{2}-\d{2})"/)?.[1];
+    assert.ok(modified && modified >= "2026-12-30", trade);
+    assert.ok(sitemap.includes(`/${trade}-seo</loc><lastmod>${modified}</lastmod>`), trade);
   }
 });

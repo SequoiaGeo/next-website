@@ -1,4 +1,4 @@
-import { comparisonDate } from "@/data/comparison-date";
+import { comparisonDate, tradePageDate } from "@/data/comparison-date";
 import reports from "@/data/field-reports.json";
 import { guides } from "@/data/agency-guides";
 import { MetadataRoute } from "next";
@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     { url: `${BASE_URL}/auto-detailing-marketing`, lastModified: "2026-10-12", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/research/chatgpt-home-service-agencies`, lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.8 },
-    ...guides.map(g => ({ url: BASE_URL + "/agency-guides/" + g.slug, lastModified: g.reviewed ?? "2026-12-16" })),
+    ...guides.map(g => ({ url: BASE_URL + "/agency-guides/" + g.slug, lastModified: comparisonDate })),
     { url: BASE_URL + "/submit-your-agency", lastModified: "2026-12-16" },
     { url: BASE_URL + "/ai-search-for-home-services", lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.8 },
     // Core pages
@@ -59,9 +59,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/websites`, lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.8 },
 
     // Trade-specific SEO pages
-    { url: `${BASE_URL}/hvac-seo`, lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/plumbing-seo`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/roofing-seo`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/hvac-seo`, lastModified: tradePageDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/plumbing-seo`, lastModified: tradePageDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/roofing-seo`, lastModified: tradePageDate, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/restoration-seo`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/hvac-marketing`, lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.8 },
 
@@ -77,7 +77,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/best-roofing-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-garage-door-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-ai-seo-agencies-home-services`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/best-ai-visibility-tools-home-services`, lastModified: "2026-12-29", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/best-ai-visibility-tools-home-services`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.8 },
 
     // Case studies
     { url: `${BASE_URL}/case-studies`, lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.8 },
@@ -146,7 +146,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  const studies = ["", "/ai-search-booked-jobs", "/2027-home-service-predictions", "/owner-operator-marketing-consultant", ...reports.map(r=>"/"+r.slug)].map(path=>({url:BASE_URL+"/research"+path,lastModified:!path || path==="/car-and-air"?"2026-12-24":path==="/hvac-plumbing-ai-agencies"?"2026-12-21":path==="/ai-search-booked-jobs"?"2026-12-20":path==="/2027-home-service-predictions"?"2026-12-28":path==="/owner-operator-marketing-consultant"?"2026-12-29":path==="/ai-platform-overlap"?"2026-12-20":"2026-12-18"}));
+  const studies = ["", "/ai-search-booked-jobs", "/2027-home-service-predictions", "/owner-operator-marketing-consultant", ...reports.map(r=>"/"+r.slug)].map(path=>({url:BASE_URL+"/research"+path,lastModified:!path?"2026-12-30":path==="/car-and-air"?"2026-12-24":path==="/hvac-plumbing-ai-agencies"?"2026-12-21":path==="/ai-search-booked-jobs"?"2026-12-20":path==="/2027-home-service-predictions"?"2026-12-28":path==="/owner-operator-marketing-consultant"?"2026-12-30":path==="/ai-platform-overlap"?"2026-12-20":"2026-12-18"}));
   return [...staticPages, ...cityPages, ...blogPages, ...studies];
 }
 

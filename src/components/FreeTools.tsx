@@ -3,7 +3,7 @@ import Link from "next/link";
 const tools = [
   {
     title: "Marketing Leak Calculator",
-    body: "Enter your monthly spend, inbound calls, and booking rate. See exactly how much revenue is leaking versus what the same budget could produce.",
+    body: "Compare how many appointments you could book at different booking rates using your qualified inquiries and monthly marketing spend.",
     href: "/marketing-leak-calculator",
     cta: "Calculate your leak",
   },

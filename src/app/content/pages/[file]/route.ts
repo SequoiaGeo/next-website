@@ -20,6 +20,8 @@ import WindowInsulationCompany from "@/app/case-studies/window-insulation-compan
 import AiSearchBookedJobs from "@/app/research/ai-search-booked-jobs/page";
 import FresnoContractor from "@/app/seo-agency-fresno/page";
 import RestorationAi from "@/app/geo-for-restoration/page";
+import GarageAgencies from "@/app/best-garage-door-marketing-agencies/page";
+import VisibilityTools from "@/app/best-ai-visibility-tools-home-services/page";
 import HvacAgencies from "@/app/best-hvac-marketing-agencies/page";
 import RoofingAgencies from "@/app/best-roofing-marketing-agencies/page";
 import PlumbingAgencies from "@/app/best-plumbing-marketing-agencies/page";
@@ -69,6 +71,8 @@ const pages: Record<string, () => React.ReactNode> = {
   "sample-snapshot": () => ResearchStudy({ params: {study: "sample-snapshot"} }),
   "seo-agency-fresno": FresnoContractor,
   "geo-for-restoration": RestorationAi,
+  "best-garage-door-marketing-agencies": GarageAgencies,
+  "best-ai-visibility-tools-home-services": VisibilityTools,
   "best-hvac-marketing-agencies": HvacAgencies,
   "best-roofing-marketing-agencies": RoofingAgencies,
   "best-plumbing-marketing-agencies": PlumbingAgencies,

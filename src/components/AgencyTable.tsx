@@ -1,3 +1,4 @@
+import ComparisonSnapshot, { SnapshotLink } from "@/components/ComparisonSnapshot";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import PageUpdate from "@/components/PageUpdate";
@@ -53,6 +54,7 @@ export default function AgencyTable({keys: entries, title, path, question, descr
   tip: string;
 }) {
   const url = "https://www.sequoiageo.com" + path;
+  const guide = path.slice(1);
   const groups = [...new Set(entries.map(item => item.category))];
   const schema = {
     "@context": "https://schema.org", "@type": "ItemList", name: title,
@@ -76,8 +78,9 @@ export default function AgencyTable({keys: entries, title, path, question, descr
           <a href="#comparison" className="py-2">Compare prices</a>
           <a href="#providers" className="py-2">Provider details</a>
           <a href="#how-to-choose" className="py-2">What to ask</a>
-          <a href="#snapshot" className="py-2">Free Snapshot</a>
+          <a href="#snapshot" className="py-2">What you’ll get</a>
         </nav>
+        <div className="mt-4"><SnapshotLink guide={guide} placement="intro" /></div>
       </div>
     </header>
 
@@ -110,6 +113,8 @@ export default function AgencyTable({keys: entries, title, path, question, descr
       <p className="mt-4">Select a provider name for the source and questions to ask. <a className={link} href="#sources">How we compared offers</a></p>
     </section>
 
+    <div className={section + " pb-9"}><ComparisonSnapshot guide={guide} /></div>
+
     <section id="how-to-choose" className="scroll-mt-36 bg-[#e8f1e9]">
       <div className={section + " grid gap-6 py-9 md:grid-cols-2 md:gap-12"}>
         <div>
@@ -138,7 +143,7 @@ export default function AgencyTable({keys: entries, title, path, question, descr
           {entry.name===sequoia.name && <>
             <p className="mt-4 max-w-4xl leading-7">We publish gains and declines side by side. In our <Link href="/research/car-and-air" className={link}>Car and Air study</Link>, Gemini named the shop in 116 of 392 answers, up from 76. ChatGPT mentions fell from 45 to 38 in the same comparison. Both periods were during service. The study measures visibility. Bookings require a separate match to the shop’s records.</p>
             <p className="mt-3 max-w-4xl leading-7"><strong>Foundation at $1,799/month</strong> covers AI monitoring and local search work. <strong>Core from $4,500/month</strong> adds matching to booked jobs and invoices in one compatible CRM when records share an identifier.</p>
-            <Link className={link+" mt-3 inline-block py-2"} href="/ai-search-assessment">Request your free AI Search Snapshot</Link>
+            <Link className={link+" mt-3 inline-block py-2"} href="/ai-search-assessment#assessment-form" data-analytics-source={`guide_${guide}_provider`}>Request your free AI Search Snapshot</Link>
           </>}
           <details className="mt-3">
             <summary className={"cursor-pointer py-2 "+link}>Scope and terms for {entry.name}</summary>
@@ -156,15 +161,13 @@ export default function AgencyTable({keys: entries, title, path, question, descr
       <p id="how-we-scored" className="mt-3 max-w-4xl leading-7">Updated <time dateTime={comparisonDate}>December 30, 2026</time>. Providers are not assigned a universal score or rank. We reviewed public information about prices, cancellation, ownership, trade experience, client evidence and AI search services. A missing figure means we could not confirm it in the cited material. Ask for current written terms. We did not independently audit each company’s results.</p>
       <p id="buying-in-2027" className="mt-3 max-w-4xl leading-7">Our <Link className={link} href="/research/chatgpt-home-service-agencies">60 US ChatGPT answers</Link> from November 16 to December 15, 2026 measure how often names appeared. “Unmeasured” means we did not count that company. An appearance does not establish a recommendation, inquiry or booked job.</p>
     </section>
-    <section id="snapshot" className="scroll-mt-36 bg-[#0d2318] text-white">
-      <div className={section+" max-w-4xl py-10 text-center sm:py-14"}>
-        <h2 className="font-serif text-3xl font-bold sm:text-4xl">Before you hire an agency, find out where you stand.</h2>
-        <p className="mx-auto mt-4 max-w-2xl text-lg leading-7 text-[#d6ebdc]">We’ll check 10 to 20 questions homeowners ask in your market, show which competitors appear and which sites AI cites, and email you three priorities within two business days.</p>
-        <div className="mt-6 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <Link href="/ai-search-assessment" className="inline-flex min-h-12 items-center justify-center rounded-lg bg-[#f0cb79] px-5 py-3 font-bold text-[#0d2318] hover:bg-[#f8dc9e]">Get My Free AI Search Snapshot</Link>
-          <Link href="/research/sample-snapshot" className="py-2 font-semibold underline underline-offset-4">See a sample Snapshot</Link>
+    <section className="bg-[#0d2318] text-white">
+      <div className={section+" flex flex-col items-start justify-between gap-5 py-9 md:flex-row md:items-center"}>
+        <div>
+          <h2 className="font-serif text-2xl font-bold">Bring your local results to the sales call</h2>
+          <p className="mt-2">Ask each agency how they would address the three priorities in your Snapshot.</p>
         </div>
-        <p className="mt-4 text-base text-[#c8edd2]">No meeting or account access required.</p>
+        <SnapshotLink guide={guide} placement="closing" />
       </div>
     </section>
   </article>;
