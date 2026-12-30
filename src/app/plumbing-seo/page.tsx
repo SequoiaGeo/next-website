@@ -285,6 +285,7 @@ export default function PlumbingSeoPage() {
           <li><Link className="inline-flex min-h-11 items-center" href="/how-much-do-hvac-plumbing-leads-cost">What a plumbing lead costs</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/pricing#comparison">Compare monthly plans from $1,799</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/best-ai-seo-agencies-home-services">The best AI SEO agencies for home services, scored on published facts</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/best-garage-door-marketing-agencies">Garage door marketing agencies, compared and scored</Link></li>
         </ul>
       </section>
       <div id="trade-snapshot" className="scroll-mt-28">
