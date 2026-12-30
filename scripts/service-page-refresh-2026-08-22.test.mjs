@@ -41,7 +41,8 @@ test("plumbing refresh contains the registered search and conversion elements", 
 
 test("roofing refresh contains the registered search and conversion elements", () => {
   for (const phrase of [
-    "Roofing SEO Services Managed by a Home Services Operator",
+    "Roofing SEO: Costs, What to Check, and How to Choose",
+    'data-analytics-source="roofing_seo_snapshot"',
     "Roofing SEO Services Built to Generate",
     "Calls and Jobs Booked",
     "How Sequoia GEO Runs Roofing SEO",
@@ -67,7 +68,10 @@ test("the combined refresh preserves approved proof limits and current authority
 });
 
 test("visible roofing FAQ copy matches the structured-data source strings", () => {
-  assert.match(roofing, /text: item\.a/);
-  assert.match(roofing, /<p className="mt-3 text-sm leading-relaxed text-gray-600">\{item\.a\}<\/p>/);
+  assert.match(roofing, /<FaqJsonLd faqs=\{faqs\}/);
+  assert.match(roofing, /faqs\.map\(\(item\)/);
+  assert.match(roofing, /\{item\.question\}<\/h3>/);
+  assert.match(read("src/components/FaqJsonLd.tsx"), /text: faq\.answer/);
+  assert.match(roofing, /<p className="mt-3 text-sm leading-relaxed text-gray-600">\{item\.answer\}<\/p>/);
   assert.doesNotMatch(roofing, /i === 1|i === 5/);
 });

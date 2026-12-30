@@ -30,6 +30,7 @@ test('overflow and dark overline repairs remain scoped', () => {
   assert.match(css, /\.prose\s*\{\s*overflow-wrap: anywhere;/);
   assert.match(css, /\.section-overline\.on-dark/);
   for (const route of ['best-roofing-marketing-agencies', 'best-plumbing-marketing-agencies']) {
-    assert.match(read(`app/${route}/page.tsx`), /flex flex-col items-start justify-between/);
+    assert.match(read(`app/${route}/page.tsx`), /<AgencyTable keys=/);
+    assert.match(read("components/AgencyTable.tsx"), /flex flex-col items-start justify-between/);
   }
 });

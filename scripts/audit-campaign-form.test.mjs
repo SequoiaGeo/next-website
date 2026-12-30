@@ -64,7 +64,7 @@ test("only designated intake pages collect company details", async () => {
       assert.match(source, /source="(hvac|plumbing|roofing)_seo_page"/);
       continue;
     }
-    if (["page.tsx", path.join("auto-detailing-marketing","page.tsx"), path.join("best-plumbing-marketing-agencies","page.tsx")].includes(path.relative(appRoot, filename))) {
+    if (["page.tsx", path.join("auto-detailing-marketing","page.tsx")].includes(path.relative(appRoot, filename))) {
       assert.match(source, /collectCompany/);
       continue;
     }
@@ -75,7 +75,10 @@ test("only designated intake pages collect company details", async () => {
     assert.doesNotMatch(source, /collectCompany|companyRequired/, filename);
   }
 
-  assert.equal(inlineFormPages.length, 17);
+  assert.equal(inlineFormPages.length, 16);
+  // The comparison guides now use the dedicated Snapshot flow.
+  assert.ok(!inlineFormPages.some(page => page.startsWith("best-") && page.includes("agencies")));
+  assert.match(await readFile(path.join(appRoot,"../components/AgencyTable.tsx"), "utf8"), /href="\/ai-search-assessment"/);
   assert.ok(inlineFormPages.includes("page.tsx"));
   assert.match(await readFile(path.join(appRoot,"page.tsx"),"utf8"), /source="homepage_top"/);
 });

@@ -1,3 +1,4 @@
+import { comparisonDate } from "@/data/comparison-date";
 import reports from "@/data/field-reports.json";
 import { guides } from "@/data/agency-guides";
 import { MetadataRoute } from "next";
@@ -71,10 +72,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/web-design-fresno`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.8 },
 
     // Trade-specific comparison pages
-    { url: `${BASE_URL}/best-hvac-marketing-agencies`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/best-plumbing-marketing-agencies`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/best-roofing-marketing-agencies`, lastModified: "2026-12-04", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/best-ai-seo-agencies-home-services`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/best-hvac-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/best-plumbing-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/best-roofing-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/best-ai-seo-agencies-home-services`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/best-ai-visibility-tools-home-services`, lastModified: "2026-12-29", changeFrequency: "monthly", priority: 0.8 },
 
     // Case studies
