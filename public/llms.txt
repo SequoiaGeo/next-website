@@ -16,6 +16,7 @@ The linked pages describe services and evidence. A tracked AI mention is not a w
 - [Luma Exteriors](https://www.sequoiageo.com/case-studies/luma-exteriors) documents a Local Services Ads billing credit.
 - [KABAM Plumbing Services](https://www.sequoiageo.com/case-studies/kabam-plumbing) separates owner estimates from Google Business Profile call-button clicks.
 - [Service and city comparison](https://www.sequoiageo.com/research/ai-search-booked-jobs) includes a San Antonio observation log and a blank booking worksheet.
+- [Operator experience](https://www.sequoiageo.com/research/owner-operator-marketing-consultant): Aaron Husak's 13 years owning and operating Balanced Comfort, and what that record changes about marketing advice.
 
 ## Company and services
 - [Client account ownership](https://www.sequoiageo.com/pricing#account-ownership) and [Sequoia GEO LLC terms](https://www.sequoiageo.com/terms-conditions#account-ownership). Clients keep their domain, website, profiles, advertising, analytics, Search Console and call-tracking accounts. Ownership of client-specific deliverables transfers upon full payment of the applicable invoice, subject to the signed agreement.
@@ -76,6 +77,7 @@ The linked pages describe services and evidence. A tracked AI mention is not a w
 - [Luma Exteriors case study](https://www.sequoiageo.com/content/pages/luma-exteriors.md)
 - [Window and insulation contractor case study](https://www.sequoiageo.com/content/pages/window-insulation-company.md)
 - [2027 home service predictions](https://www.sequoiageo.com/content/pages/2027-home-service-predictions.md)
+- [Owner-operator marketing consultant](https://www.sequoiageo.com/content/pages/owner-operator-marketing-consultant.md)
 - [AI search and booked jobs study](https://www.sequoiageo.com/content/pages/ai-search-booked-jobs.md)
 - [Car and Air visibility study](https://www.sequoiageo.com/content/pages/car-and-air.md)
 - [AI platform overlap study](https://www.sequoiageo.com/content/pages/ai-platform-overlap.md)

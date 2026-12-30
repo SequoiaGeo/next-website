@@ -144,7 +144,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  const studies = ["", "/ai-search-booked-jobs", "/2027-home-service-predictions", ...reports.map(r=>"/"+r.slug)].map(path=>({url:BASE_URL+"/research"+path,lastModified:!path || path==="/car-and-air"?"2026-12-24":path==="/hvac-plumbing-ai-agencies"?"2026-12-21":path==="/ai-search-booked-jobs"?"2026-12-20":path==="/2027-home-service-predictions"?"2026-12-28":path==="/ai-platform-overlap"?"2026-12-20":"2026-12-18"}));
+  const studies = ["", "/ai-search-booked-jobs", "/2027-home-service-predictions", "/owner-operator-marketing-consultant", ...reports.map(r=>"/"+r.slug)].map(path=>({url:BASE_URL+"/research"+path,lastModified:!path || path==="/car-and-air"?"2026-12-24":path==="/hvac-plumbing-ai-agencies"?"2026-12-21":path==="/ai-search-booked-jobs"?"2026-12-20":path==="/2027-home-service-predictions"?"2026-12-28":path==="/owner-operator-marketing-consultant"?"2026-12-29":path==="/ai-platform-overlap"?"2026-12-20":"2026-12-18"}));
   return [...staticPages, ...cityPages, ...blogPages, ...studies];
 }
 
