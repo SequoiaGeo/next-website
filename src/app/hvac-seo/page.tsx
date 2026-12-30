@@ -1,3 +1,4 @@
+import { tradePageDate } from "@/data/comparison-date";
 import PageUpdate from "@/components/PageUpdate";
 import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
@@ -10,7 +11,7 @@ import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 import FreeTools from "@/components/FreeTools";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-30" },
+  other: { "dcterms.modified": tradePageDate },
   title: "HVAC SEO Services for Repair and Installation | Sequoia GEO",
   description:
     "HVAC SEO from an operator who ran a home services company for 13 years and grew it to 133 employees. Rankings tied to qualified calls and jobs booked.",
@@ -60,7 +61,7 @@ const faqs = [
 export default function HvacSeoPage() {
   return (
     <>
-      <PageUpdate path="/hvac-seo" modified="2026-12-30" />
+      <PageUpdate path="/hvac-seo" modified={tradePageDate} />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -282,7 +283,7 @@ export default function HvacSeoPage() {
           <li><Link className="inline-flex min-h-11 items-center" href="/agency-guides/bilingual-hvac-answering-services">How to test booking in Spanish</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/pricing#comparison">Compare monthly plans from $1,799</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/best-ai-seo-agencies-home-services">AI SEO agencies for home services, compared and scored</Link></li>
-          <li><Link className="inline-flex min-h-11 items-center" href="/best-garage-door-marketing-agencies">Garage door marketing agencies, compared and scored</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/best-garage-door-marketing-agencies">Compare garage door marketing agencies</Link></li>
         </ul>
       </section>
       <div id="trade-snapshot" className="scroll-mt-28">

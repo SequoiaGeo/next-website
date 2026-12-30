@@ -1,9 +1,10 @@
+import ComparisonSnapshot, { SnapshotLink } from "@/components/ComparisonSnapshot";
 import PageUpdate from "@/components/PageUpdate";
 import AgencyGuides from "@/components/AgencyGuides";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata = {
-  other: { "dcterms.modified": "2026-12-29" },
+  other: { "dcterms.modified": "2026-12-30" },
   title: "Best AI Visibility Tools for Home Service Companies: 10 Compared",
   description: "Ten AI visibility tools scored for home service companies on location tracking, engines, citations and price. None ties visibility to booked jobs.",
   alternates: { canonical: "https://www.sequoiageo.com/best-ai-visibility-tools-home-services" },
@@ -22,8 +23,8 @@ const tools = [
 ];
 
 export default function Guide() {
-  return <div className="bg-[#fafaf8] text-[#0d2318]">
-    <PageUpdate modified="2026-12-29" published="2026-12-29" path="/best-ai-visibility-tools-home-services" />
+  return <div className="bg-[#fafaf8] text-[#0d2318] [overflow-wrap:anywhere]">
+    <PageUpdate modified="2026-12-30" published="2026-12-29" path="/best-ai-visibility-tools-home-services" />
       <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:metadata.title,url:metadata.alternates.canonical}]} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({
       "@context":"https://schema.org", "@type":"ItemList", itemListOrder:"https://schema.org/ItemListOrderAscending",
@@ -33,7 +34,11 @@ export default function Guide() {
       <div className="mx-auto max-w-5xl flex flex-col items-start justify-between gap-5">
         <p className="font-bold uppercase tracking-widest text-[#f0cb79]">2027 buyer guide</p>
         <h1 className="max-w-4xl font-serif text-4xl font-bold sm:text-6xl">Best AI Visibility Tools for Home Service Companies: 10 Compared and Scored</h1>
-        <p className="max-w-3xl text-xl leading-8">If you run one shop and want to know whether AI assistants recommend you in your own service area, two tools answer that question at a price a 3 to 30 truck company can carry: Local Falcon, which runs the same homeowner question at up to 441 points across your service area from $24.99 a month, and BrightLocal, which scores AI answers per location inside plans that start at $31 a month on annual billing. If you want the deepest location tracking money can buy, Promptwatch pins a point on the map and reads answers within a radius as small as 20 meters, but a single business only unlocks city tracking at $579 a month. If your question is which sources AI cites and what to go earn next, Peec AI publishes the strongest citation detail in this set.</p>
+        <p className="max-w-3xl text-xl leading-8">A national mention can tell you very little about the next town over. Compare what each tool measures by location, what it costs and which answers you can check yourself.</p>
+        <div className="flex flex-wrap items-center gap-5">
+          <a className="py-2 font-semibold underline underline-offset-4" href="#tools">Compare the tools</a>
+          <SnapshotLink guide="best-ai-visibility-tools-home-services" placement="intro" />
+        </div>
       </div>
     </section>
     <section className="mx-auto max-w-5xl px-5 py-12">
@@ -44,42 +49,43 @@ export default function Guide() {
       <p className="mb-4 text-lg leading-8">Disclosure: Sequoia GEO publishes this comparison. Sequoia GEO also pays for two of the tools on it, Peec AI and BrightLocal, in its own client work. Both are scored on published facts only, under the same rubric and the same rule as everyone else. Firsthand use is disclosed where it exists and is never scored, and where a vendor's published record is thin, the score says so.</p>
       <h2 className="mb-3 mt-10 font-serif text-3xl font-bold">How we scored</h2>
       <p className="mb-4 text-lg leading-8">Each tool gets up to 100 points across six criteria. Every point comes from the vendor's own website, checked on December 29, 2026.</p>
-      <table className="w-full table-fixed text-left text-base leading-6 [overflow-wrap:anywhere]">
-        <thead className="bg-[#0d2318] text-white"><tr>
-          <th scope="col" className="p-3 md:p-5">Criterion</th>
-          <th scope="col" className="p-3 md:p-5">Points</th>
-          <th scope="col" className="p-3 md:p-5">What earns them</th>
+      <table role="table" className="block w-full text-left text-base leading-6 lg:table lg:table-fixed">
+        <caption className="sr-only">Scoring criteria and weights</caption>
+        <thead role="rowgroup" className="sr-only bg-[#0d2318] text-white lg:not-sr-only lg:table-header-group"><tr role="row">
+          <th role="columnheader" scope="col" className="p-3 md:p-5">Criterion</th>
+          <th role="columnheader" scope="col" className="p-3 md:p-5">Points</th>
+          <th role="columnheader" scope="col" className="p-3 md:p-5">What earns them</th>
         </tr></thead>
-        <tbody>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <td className="p-3 md:p-5">Location-level tracking</td>
-            <td className="p-3 font-bold md:p-5">25</td>
-            <td className="p-3 md:p-5">A geo-grid or a pinned point with a radius at the top, per-location scoring next, a city or region selector next, country-only tracking at the bottom. Scored on the tier a single business would actually buy</td>
+        <tbody role="rowgroup" className="grid gap-4 md:grid-cols-2 lg:table-row-group">
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4">Location-level tracking</th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Points</span>25</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">What earns them</span>A geo-grid or a pinned point with a radius at the top, per-location scoring next, a city or region selector next, country-only tracking at the bottom. Scored on the tier a single business would actually buy</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <td className="p-3 md:p-5">Engines covered</td>
-            <td className="p-3 font-bold md:p-5">20</td>
-            <td className="p-3 md:p-5">How many of the engines homeowners actually ask (ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Claude) the tool tracks, weighted toward the first four</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4">Engines covered</th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Points</span>20</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">What earns them</span>How many of the engines homeowners actually ask (ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Claude) the tool tracks, weighted toward the first four</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <td className="p-3 md:p-5">Citation and source detail</td>
-            <td className="p-3 font-bold md:p-5">15</td>
-            <td className="p-3 md:p-5">Cited domains and pages, source classification (directories, reviews, editorial, user content), citation gaps, and whether the tool shows you which sources to go earn</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4">Citation and source detail</th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Points</span>15</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">What earns them</span>Cited domains and pages, source classification (directories, reviews, editorial, user content), citation gaps, and whether the tool shows you which sources to go earn</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <td className="p-3 md:p-5">Visibility to booked jobs</td>
-            <td className="p-3 font-bold md:p-5">15</td>
-            <td className="p-3 md:p-5">Published attribution from AI visibility to calls, forms, bookings or revenue</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4">Visibility to booked jobs</th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Points</span>15</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">What earns them</span>Published attribution from AI visibility to calls, forms, bookings or revenue</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <td className="p-3 md:p-5">Published pricing and terms</td>
-            <td className="p-3 font-bold md:p-5">15</td>
-            <td className="p-3 md:p-5">A public price for the entry tier and for the location tier, clear billing terms, a real free trial, and no quote-only gate. Points off for renewal traps and terms that keep your data</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4">Published pricing and terms</th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Points</span>15</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">What earns them</span>A public price for the entry tier and for the location tier, clear billing terms, a real free trial, and no quote-only gate. Points off for renewal traps and terms that keep your data</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <td className="p-3 md:p-5">Fit for a non-marketer owner</td>
-            <td className="p-3 font-bold md:p-5">10</td>
-            <td className="p-3 md:p-5">A single-business path rather than an agency or enterprise sales process, prompt limits that make sense for 1 to 3 locations, a price proportionate to a small shop's marketing budget, reporting an owner can read in five minutes</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4">Fit for a non-marketer owner</th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Points</span>10</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">What earns them</span>A single-business path rather than an agency or enterprise sales process, prompt limits that make sense for 1 to 3 locations, a price proportionate to a small shop's marketing budget, reporting an owner can read in five minutes</td>
           </tr>
         </tbody>
       </table>
@@ -90,85 +96,86 @@ export default function Guide() {
       <h2 className="mb-3 mt-10 font-serif text-3xl font-bold">How we know what we track: a short methods note</h2>
       <p className="mb-4 text-lg leading-8">Sequoia GEO studies AI answers directly, and two of those studies sit behind this page. In our study of 60 US ChatGPT answers, collected November 16 to December 15, 2026, we counted which providers AI answers named in home service categories and which sources they cited. On December 29, 2026, we split our own tracked prompts in Peec AI by category: prompts about AI search for home services showed Sequoia at 3.1 percent visibility, against 0.78 percent for HVAC agency prompts and 0.25 percent for plumbing agency prompts, with overall non-branded visibility at 1.9 percent. When Sequoia is mentioned in the home services bucket it places well, averaging position 2.7. The gap is mention frequency, and mention frequency is a citation gap: in the December baseline, the most visible competitor had 486 cited URLs against our 23.</p>
       <p className="mb-4 text-lg leading-8">Read those numbers with care. They are dated, the prompt history behind the split is 10 to 13 days of runs, and the samples are small. We publish them because they are the reason this page scores citation detail at 15 points and location tracking at 25: for a local company, being cited by the sources AI trusts, in the towns you actually serve, is the work. A tool that cannot show you either one is a brand thermometer, not a local marketing instrument.</p>
-      <h2 className="mb-4 mt-10 font-serif text-3xl font-bold">The comparison</h2>
-      <table className="w-full table-fixed text-left text-base leading-6 [overflow-wrap:anywhere]">
-        <thead className="bg-[#0d2318] text-white"><tr>
-          <th scope="col" className="p-3 md:p-5">Tool</th>
-          <th scope="col" className="p-3 md:p-5">Score</th>
-          <th scope="col" className="p-3 md:p-5">Best for</th>
-          <th scope="col" className="p-3 md:p-5">Published pricing</th>
-          <th scope="col" className="p-3 md:p-5">Location tracking</th>
+      <h2 className="mb-4 mt-10 font-serif text-3xl font-bold" id="tools" style={{scrollMarginTop:"9rem"}}>The comparison</h2>
+      <table role="table" className="block w-full text-left text-base leading-6 lg:table lg:table-fixed">
+        <caption className="sr-only">Tool features and published pricing</caption>
+        <thead role="rowgroup" className="sr-only bg-[#0d2318] text-white lg:not-sr-only lg:table-header-group"><tr role="row">
+          <th role="columnheader" scope="col" className="p-3 md:p-5">Tool</th>
+          <th role="columnheader" scope="col" className="p-3 md:p-5">Score</th>
+          <th role="columnheader" scope="col" className="p-3 md:p-5">Best for</th>
+          <th role="columnheader" scope="col" className="p-3 md:p-5">Published pricing</th>
+          <th role="columnheader" scope="col" className="p-3 md:p-5">Location tracking</th>
         </tr></thead>
-        <tbody>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <th scope="row" className="p-3 md:p-5"><a href="https://www.localfalcon.com/pricing" className="text-[#14502f] underline underline-offset-4">Local Falcon</a></th>
-            <td className="p-3 font-bold md:p-5">71</td>
-            <td className="p-3 md:p-5">Owners who want to see AI answers across the whole service area, point by point</td>
-            <td className="p-3 md:p-5">From $24.99/mo</td>
-            <td className="p-3 md:p-5">Geo-grid, 9 to 441 points across a city or service area</td>
+        <tbody role="rowgroup" className="grid gap-4 md:grid-cols-2 lg:table-row-group">
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4"><a href="https://www.localfalcon.com/pricing" className="text-[#14502f] underline underline-offset-4">Local Falcon</a></th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Score</span>71</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Best for</span>Owners who want to see AI answers across the whole service area, point by point</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Published pricing</span>From $24.99/mo</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Location tracking</span>Geo-grid, 9 to 441 points across a city or service area</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <th scope="row" className="p-3 md:p-5"><a href="https://promptwatch.com/pricing" className="text-[#14502f] underline underline-offset-4">Promptwatch</a></th>
-            <td className="p-3 font-bold md:p-5">67</td>
-            <td className="p-3 md:p-5">Companies that want the deepest location product and can pay for the tier that unlocks it</td>
-            <td className="p-3 md:p-5">From $95/mo; city tracking for a brand at $579/mo</td>
-            <td className="p-3 md:p-5">State and city on higher tiers; pinned point with a 20 m to 5 km radius</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4"><a href="https://promptwatch.com/pricing" className="text-[#14502f] underline underline-offset-4">Promptwatch</a></th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Score</span>67</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Best for</span>Companies that want the deepest location product and can pay for the tier that unlocks it</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Published pricing</span>From $95/mo; city tracking for a brand at $579/mo</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Location tracking</span>State and city on higher tiers; pinned point with a 20 m to 5 km radius</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <th scope="row" className="p-3 md:p-5"><a href="https://www.brightlocal.com/pricing" className="text-[#14502f] underline underline-offset-4">BrightLocal</a></th>
-            <td className="p-3 font-bold md:p-5">66</td>
-            <td className="p-3 md:p-5">A single shop that wants location-level AI scoring inside a local SEO plan</td>
-            <td className="p-3 md:p-5">From $31/mo on annual billing, AI visibility included</td>
-            <td className="p-3 md:p-5">Per-location scoring against named local competitors</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4"><a href="https://www.brightlocal.com/pricing" className="text-[#14502f] underline underline-offset-4">BrightLocal</a></th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Score</span>66</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Best for</span>A single shop that wants location-level AI scoring inside a local SEO plan</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Published pricing</span>From $31/mo on annual billing, AI visibility included</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Location tracking</span>Per-location scoring against named local competitors</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <th scope="row" className="p-3 md:p-5"><a href="https://visible.seranking.com/pricing" className="text-[#14502f] underline underline-offset-4">SE Visible (SE Ranking)</a></th>
-            <td className="p-3 font-bold md:p-5">58</td>
-            <td className="p-3 md:p-5">Owners who want published prices, unlimited locations and strong citation analytics</td>
-            <td className="p-3 md:p-5">From $89/mo; unlimited locations at $189/mo</td>
-            <td className="p-3 md:p-5">City or region selection; each location counts as a separate prompt</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4"><a href="https://visible.seranking.com/pricing" className="text-[#14502f] underline underline-offset-4">SE Visible (SE Ranking)</a></th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Score</span>58</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Best for</span>Owners who want published prices, unlimited locations and strong citation analytics</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Published pricing</span>From $89/mo; unlimited locations at $189/mo</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Location tracking</span>City or region selection; each location counts as a separate prompt</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <th scope="row" className="p-3 md:p-5"><a href="https://peec.ai/pricing" className="text-[#14502f] underline underline-offset-4">Peec AI</a></th>
-            <td className="p-3 font-bold md:p-5">57</td>
-            <td className="p-3 md:p-5">Owners and agencies who care most about which sources AI cites</td>
-            <td className="p-3 md:p-5">From $95/mo</td>
-            <td className="p-3 md:p-5">Countries per project; city or radius detail not published</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4"><a href="https://peec.ai/pricing" className="text-[#14502f] underline underline-offset-4">Peec AI</a></th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Score</span>57</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Best for</span>Owners and agencies who care most about which sources AI cites</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Published pricing</span>From $95/mo</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Location tracking</span>Countries per project; city or radius detail not published</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <th scope="row" className="p-3 md:p-5"><a href="https://uberall.com/en-us/pricing-geo-studio" className="text-[#14502f] underline underline-offset-4">Uberall GEO Studio</a></th>
-            <td className="p-3 font-bold md:p-5">55</td>
-            <td className="p-3 md:p-5">Multi-location brands that want per-location visibility inside a listings platform</td>
-            <td className="p-3 md:p-5">From $109/mo; location tier at $449/mo</td>
-            <td className="p-3 md:p-5">Per-location visibility on the Scale tier</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4"><a href="https://uberall.com/en-us/pricing-geo-studio" className="text-[#14502f] underline underline-offset-4">Uberall GEO Studio</a></th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Score</span>55</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Best for</span>Multi-location brands that want per-location visibility inside a listings platform</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Published pricing</span>From $109/mo; location tier at $449/mo</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Location tracking</span>Per-location visibility on the Scale tier</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <th scope="row" className="p-3 md:p-5"><a href="https://www.semrush.com/pricing/ai/" className="text-[#14502f] underline underline-offset-4">Semrush AI Visibility Toolkit</a></th>
-            <td className="p-3 font-bold md:p-5">51</td>
-            <td className="p-3 md:p-5">Owners already working in Semrush who want AI tracking in the same account</td>
-            <td className="p-3 md:p-5">$99/mo per domain, billed annually</td>
-            <td className="p-3 md:p-5">A location is set per campaign; its resolution is not published</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4"><a href="https://www.semrush.com/pricing/ai/" className="text-[#14502f] underline underline-offset-4">Semrush AI Visibility Toolkit</a></th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Score</span>51</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Best for</span>Owners already working in Semrush who want AI tracking in the same account</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Published pricing</span>$99/mo per domain, billed annually</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Location tracking</span>A location is set per campaign; its resolution is not published</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <th scope="row" className="p-3 md:p-5"><a href="https://otterly.ai/pricing" className="text-[#14502f] underline underline-offset-4">Otterly.AI</a></th>
-            <td className="p-3 font-bold md:p-5">49</td>
-            <td className="p-3 md:p-5">Brand-level only: owners who want the widest engine coverage cheaply</td>
-            <td className="p-3 md:p-5">From about $29/mo</td>
-            <td className="p-3 md:p-5">Country level only</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4"><a href="https://otterly.ai/pricing" className="text-[#14502f] underline underline-offset-4">Otterly.AI</a></th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Score</span>49</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Best for</span>Brand-level only: owners who want the widest engine coverage cheaply</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Published pricing</span>From about $29/mo</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Location tracking</span>Country level only</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <th scope="row" className="p-3 md:p-5"><a href="https://writesonic.com/pricing" className="text-[#14502f] underline underline-offset-4">Writesonic GEO</a></th>
-            <td className="p-3 font-bold md:p-5">48</td>
-            <td className="p-3 md:p-5">Owners who want a ranked list of fixes alongside the tracking</td>
-            <td className="p-3 md:p-5">From $79/mo on annual billing</td>
-            <td className="p-3 md:p-5">Hyperlocal tracking only on the $399/mo Scale tier</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4"><a href="https://writesonic.com/pricing" className="text-[#14502f] underline underline-offset-4">Writesonic GEO</a></th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Score</span>48</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Best for</span>Owners who want a ranked list of fixes alongside the tracking</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Published pricing</span>From $79/mo on annual billing</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Location tracking</span>Hyperlocal tracking only on the $399/mo Scale tier</td>
           </tr>
-          <tr className="border-b border-[#ccd9ce] align-top odd:bg-white even:bg-[#eff5ed]">
-            <th scope="row" className="p-3 md:p-5"><a href="https://nightwatch.io/pricing" className="text-[#14502f] underline underline-offset-4">Nightwatch</a></th>
-            <td className="p-3 font-bold md:p-5">46</td>
-            <td className="p-3 md:p-5">Owners already buying rank tracking who want AI visibility riding along</td>
-            <td className="p-3 md:p-5">From EUR 79/mo on annual billing</td>
-            <td className="p-3 md:p-5">AI prompt location pinning not published; location claims cover rank tracking</td>
+          <tr role="row" className="block min-w-0 rounded-xl border border-[#c9d9ce] bg-white p-4 align-top lg:table-row lg:even:bg-[#eff5ed]">
+            <th role="rowheader" scope="row" className="block text-lg lg:table-cell lg:p-4"><a href="https://nightwatch.io/pricing" className="text-[#14502f] underline underline-offset-4">Nightwatch</a></th>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Score</span>46</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Best for</span>Owners already buying rank tracking who want AI visibility riding along</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Published pricing</span>From EUR 79/mo on annual billing</td>
+            <td role="cell" className="mt-3 block lg:table-cell lg:p-4"><span aria-hidden="true" className="block text-sm font-bold text-[#236043] lg:hidden">Location tracking</span>AI prompt location pinning not published; location claims cover rank tracking</td>
           </tr>
         </tbody>
       </table>
@@ -227,7 +234,7 @@ export default function Guide() {
       <h2 className="mb-3 mt-10 font-serif text-3xl font-bold">What to do first, before you buy anything</h2>
       <p className="mb-4 text-lg leading-8">Run a baseline by hand. Write down 10 to 20 questions your customers actually ask an AI assistant before they call anyone: the emergency version ("who can fix a burst pipe in [your town] today"), the replacement version ("best HVAC company near me for a new system"), and the trust version ("is [your company] any good"). Ask them in ChatGPT, Gemini and Google's AI answers, in your service area, and write down who gets named, who gets cited, and whether your company's facts (phone, hours, services, towns) come back right. Date the page. That sheet of paper is your baseline, it costs nothing, and it is the thing every tool on this page is really selling you a faster version of.</p>
       <p className="mb-4 text-lg leading-8">Then buy the cheapest tool that repeats that baseline at the location level on a schedule: for most single shops that is BrightLocal or Local Falcon from the list above. Keep a call log next to it, answered, qualified, booked, by source, because no tool here will do that half for you. Recheck the baseline monthly, fix the facts the answers get wrong (your Google Business Profile, your listings, the pages AI cites), and let a quarter of data, not a demo, tell you whether to move up a tier.</p>
-      <p className="mb-4 text-lg leading-8">Sequoia GEO runs this baseline for home service companies as a free AI Search Snapshot, checking 10 to 20 local homeowner questions across ChatGPT, Gemini and Google AI Overviews before any engagement, and our paid work is measured on answered, qualified and booked jobs rather than mentions. If you would rather hand the whole loop to someone, start there. If you run it yourself with a tool from this page, the page has done its job.</p>
+      <ComparisonSnapshot guide="best-ai-visibility-tools-home-services" />
       <h2 className="mb-3 mt-10 font-serif text-3xl font-bold">Sources and verification notes</h2>
       <p className="mb-4 text-lg leading-8">Every fact above was checked against the vendor's own website on December 29, 2026.</p>
       <ul className="mb-4 list-disc pl-6 text-lg leading-8">

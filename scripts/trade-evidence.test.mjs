@@ -5,6 +5,7 @@ const read = path=>readFileSync(path,"utf8");
 const built = slug=>read(".next/server/app/"+slug+".html").split("<script>self.__next_f")[0].replace(/<!--.*?-->/g,"");
 test("buyer guides keep visible provider lists, FAQs, plan limits and Snapshot paths aligned", () => {
   for (const [slug, size] of Object.entries({
+    "best-garage-door-marketing-agencies": 10,
     "best-hvac-marketing-agencies": 7,
     "best-plumbing-marketing-agencies": 7,
     "best-roofing-marketing-agencies": 8,
@@ -25,6 +26,25 @@ test("buyer guides keep visible provider lists, FAQs, plan limits and Snapshot p
       assert.ok(html.includes(term), slug+" "+term);
     }
   }
+});
+test("every comparison provides a tracked form shortcut and a sample report",()=>{
+  const specialty = [...read("src/data/agency-guides.ts").matchAll(/"?slug"?: "([^"]+)"/g)].map(m=>m[1]);
+  const guides = ["best-ai-visibility-tools-home-services","best-ai-seo-agencies-home-services",
+    ...["garage-door","hvac","plumbing","roofing"].map(trade=>"best-"+trade+"-marketing-agencies"),
+    ...specialty.map(slug=>"agency-guides/"+slug)];
+  assert.ok(guides.length >= 14);
+  for (const path of guides) {
+    const html = built(path);
+    const slug = path.split("/").pop();
+    for (const placement of ["intro","comparison"]) {
+      const tag = "guide_"+slug+"_"+placement;
+      assert.ok([...html.matchAll(/<a [^>]*>/g)].some(([link]) =>
+        link.includes('data-analytics-source="'+tag+'"') && link.includes('href="/ai-search-assessment#assessment-form"')),tag);
+    }
+    assert.equal(html.split('id="snapshot"').length,2,path);
+    assert.ok(html.includes('href="/research/sample-snapshot"') && html.includes("two business days"),path);
+  }
+  assert.match(built("ai-search-assessment"),/id="assessment-form"/);
 });
 test("December agency check keeps links separate from citations",()=>{
   const data=read("public/research/agency-links-december-2026.csv").trim().split(/\r?\n/).slice(1).map(s=>s.split(","));
