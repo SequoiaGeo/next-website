@@ -5,7 +5,7 @@ import InlineLeadForm from "@/components/InlineLeadForm";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "Plumbing Industry Statistics 2026 | Market Size, Employment & Consumer Data",
+  title: "Plumbing Industry Statistics 2026 | Market Size and Employment",
   description:
     "25+ sourced plumbing industry statistics for 2026: market size, employment, labor shortage, average ticket, and how homeowners search for plumbers. Data from IBISWorld, BLS, and more.",
   alternates: {
