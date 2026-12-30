@@ -5,7 +5,7 @@ const data = {
   "name": "A Fireman’s Chimney Sweep · Treasure Valley, Idaho",
   "published": "2026-07-07",
   "title": "When search visibility grew, fewer people clicked",
-  "summary": "Google showed the chimney company’s site about 24,500 times in the latest 28 days, up from 7,480. Clicks fell from 129 to 89. The next useful question is which searches put a local homeowner one step away from scheduling a sweep.",
+  "summary": "Google showed the chimney company’s site 24,500 times in 28 days, up from 7,480, while clicks fell from 129 to 89. Which searches lead to a scheduled sweep?",
   "evidence": "Google Search Console · Two 28-day periods ending December 22, 2026",
   "question": "Which services are homeowners trying to book?",
   "action": "We rebuilt the former Wix site with separate pages for the work the company does and the communities it serves. We redirected older links and made it easier to call or request a quote on a phone. The next step is to separate local service searches from general chimney questions before changing those pages.",

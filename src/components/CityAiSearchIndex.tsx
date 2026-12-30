@@ -32,7 +32,7 @@ export default function CityAiSearchIndex() {
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-gray-600">{city.indexDescription}</p>
               <span className="mt-5 inline-block text-sm font-semibold text-[#1A5C3A] underline underline-offset-4">
-                View the market method
+                View the {city.city} market method
               </span>
             </Link>
           ))}

@@ -1,63 +1,73 @@
+import PageUpdate from "@/components/PageUpdate";
+import FaqJsonLd from "@/components/FaqJsonLd";
 import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
 import type { Metadata } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
-import CalculatorBanner from "@/components/CalculatorBanner";
+import FreeTools from "@/components/FreeTools";
 import InlineLeadForm from "@/components/InlineLeadForm";
 import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-21" },
-  title: "Roofing SEO Services Managed by a Home Services Operator",
+  other: { "dcterms.modified": "2026-12-30" },
+  title: "Roofing SEO: Costs, What to Check, and How to Choose (2027 Guide)",
   description:
-    "Roofing SEO built around local visibility, attributable calls, and jobs booked. Aaron Husak's home-services career began in 2006 and includes 13 years as an owner and operator.",
+    "A 2027 guide to roofing SEO: what the work involves, what it costs at the providers that publish prices, what to check before you sign, and how to judge it by booked jobs, from a home services operator.",
   alternates: {
     canonical: "https://www.sequoiageo.com/roofing-seo",
   },
   openGraph: {
-    title: "Roofing SEO Services Managed by a Home Services Operator",
+    title: "Roofing SEO: Costs, What to Check, and How to Choose (2027 Guide)",
     description:
-      "Roofing SEO built around local visibility, attributable calls, and jobs booked. Aaron Husak's home-services career began in 2006 and includes 13 years as an owner and operator.",
+      "A 2027 guide to roofing SEO: what the work involves, what it costs at the providers that publish prices, what to check before you sign, and how to judge it by booked jobs, from a home services operator.",
     url: "https://www.sequoiageo.com/roofing-seo",
     type: "website",
   },
 };
 
-const roofingFaqs = [
+const faqs = [
   {
-    q: "How long does roofing SEO take to produce results?",
-    a: "There is no universal timeline. Technical corrections can be verified after release, while crawling, indexing, local visibility, calls, qualified leads, and jobs booked move on different schedules. We establish the baseline first, document releases, and agree on an observation window that fits the market and scope. No agency can promise page one by a fixed date.",
+    question: "How long does roofing SEO take to produce results?",
+    answer:
+      "There is no universal timeline. Technical corrections can be verified after release, while crawling, indexing, local visibility, calls, qualified leads, and jobs booked move on different schedules. We establish the baseline first, document releases, and agree on an observation window that fits the market and scope. No agency can promise page one by a fixed date.",
   },
   {
-    q: "How much does roofing SEO cost?",
-    a: "AI Search Foundation costs $1,799 per month. Core starts at $4,500 per month and includes Local Services Ads management for one location. Both have a 90-day initial term and a 30-day early exit option. The scope depends on the market, the starting point, and the verified constraints. Ad spend is separate, and the business retains ownership of its domain, analytics, ad accounts, and published pages.",
+    question: "How much does roofing SEO cost?",
+    answer:
+      "AI Search Foundation costs $1,799 per month. Core starts at $4,500 per month and includes Local Services Ads management for one location. Both have a 90-day initial term and a 30-day early exit option. The scope depends on the market, the starting point, and the verified constraints. Ad spend is separate, and the business retains ownership of its domain, analytics, ad accounts, and published pages.",
   },
   {
-    q: "Do I need roofing SEO if I am already running Google Ads?",
-    a: "They can work together, but the right mix depends on demand, cost per qualified lead, booking rate, seasonality, and current organic visibility. Keep paid and organic attribution separate, then shift budget only when lead and booked-job data supports the decision.",
+    question: "Do I need roofing SEO if I am already running Google Ads?",
+    answer:
+      "They can work together, but the right mix depends on demand, cost per qualified lead, booking rate, seasonality, and current organic visibility. Keep paid and organic attribution separate, then shift budget only when lead and booked-job data supports the decision.",
   },
   {
-    q: "What makes roofing SEO different from general SEO?",
-    a: "Roofing search demand is local, seasonal, and divided across repairs, replacements, storm work, and insurance-related questions. A useful program maps those distinct needs to the services and locations the company can fulfill, then measures which organic inquiries qualify and become booked jobs.",
+    question: "What makes roofing SEO different from general SEO?",
+    answer:
+      "Roofing search demand is local, seasonal, and divided across repairs, replacements, storm work, and insurance-related questions. A useful program maps those distinct needs to the services and locations the company can fulfill, then measures which organic inquiries qualify and become booked jobs.",
   },
   {
-    q: "How does storm damage affect roofing SEO strategy?",
-    a: "Hail and high winds can create abrupt local demand. Before storm season, verify crawl access, location and service information, tracking, phone coverage, and the landing paths used by both organic and paid traffic. Existing visibility may help during a spike, but it does not guarantee that one company captures the demand.",
+    question: "How does storm damage affect roofing SEO strategy?",
+    answer:
+      "Hail and high winds can create abrupt local demand. Before storm season, verify crawl access, location and service information, tracking, phone coverage, and the landing paths used by both organic and paid traffic. Existing visibility may help during a spike, but it does not guarantee that one company captures the demand.",
   },
   {
-    q: "What is AI SEO for roofing companies?",
-    a: "AI SEO, also called generative engine optimization or GEO, improves the crawlability, accuracy, usefulness, and corroboration of a roofing company's public information, then measures whether relevant AI products mention, cite, recommend, or refer a prospect to it. The foundation remains SEO, and no provider controls the answer an AI product gives.",
+    question: "What is AI SEO for roofing companies?",
+    answer:
+      "AI SEO, also called generative engine optimization or GEO, improves the crawlability, accuracy, usefulness, and corroboration of a roofing company's public information, then measures whether relevant AI products mention, cite, recommend, or refer a prospect to it. The foundation remains SEO, and no provider controls the answer an AI product gives.",
   },
   {
-    q: "How do I know if my roofing SEO company is performing?",
-    a: "Ask for reporting that connects organic visits to valid calls, qualified leads, and booked roofing jobs. Clicks and impressions describe visibility, but they do not prove demand. The report should also show what was released, what remains uncertain, and how duplicate or unqualified inquiries are handled.",
+    question: "How do I know if my roofing SEO company is performing?",
+    answer:
+      "Ask for reporting that connects organic visits to valid calls, qualified leads, and booked roofing jobs. Clicks and impressions describe visibility, but they do not prove demand. The report should also show what was released, what remains uncertain, and how duplicate or unqualified inquiries are handled.",
   },
 ];
 
 export default function RoofingSeoPage() {
   return (
     <>
+      <PageUpdate modified="2026-12-30" path="/roofing-seo" />
       <ServiceJsonLd
         serviceType={"Roofing SEO"}
         description={"SEO for roofing companies led by Aaron Husak, whose home-services career began in 2006 and includes 13 years as an owner and operator."}
@@ -69,23 +79,7 @@ export default function RoofingSeoPage() {
           { name: "Roofing SEO", url: "https://www.sequoiageo.com/roofing-seo" },
         ]}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: roofingFaqs.map((item) => ({
-              "@type": "Question",
-              name: item.q,
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: item.a,
-              },
-            })),
-          }),
-        }}
-      />
+      <FaqJsonLd faqs={faqs} />
       {/* Hero */}
       <section className="relative overflow-hidden bg-[#fafaf8] py-14 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -94,6 +88,7 @@ export default function RoofingSeoPage() {
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               Roofing SEO Services
             </div>
+            <p className="mb-4 text-sm text-gray-500">Sequoia GEO · Updated December 30, 2026</p>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               Roofing SEO Services Built to Generate{" "}
               <span className="text-[#1A5C3A]">Calls and Jobs Booked</span>
@@ -104,6 +99,28 @@ export default function RoofingSeoPage() {
               <Link href="/contact#book" data-analytics-source="roofing_seo_hero_review" className="inline-flex min-h-11 items-center font-semibold underline">Book a 15-minute call</Link>
             </div>
             <FieldExpert job="roof replacements" />
+          </div>
+        </div>
+      </section>
+      {/* Short answer */}
+      <section className="bg-white pt-14">
+        <div className="mx-auto max-w-4xl px-6 lg:px-8">
+          <div className="rounded-2xl border border-[#3A9E6A]/30 bg-[#fafaf8] p-7 sm:p-8">
+            <p className="text-xs font-bold uppercase tracking-widest text-[#1A5C3A] mb-3">
+              Short answer
+            </p>
+            <p className="text-lg leading-relaxed text-[#1a1a1a]">
+              Roofing SEO is the work that gets a roofing company found in Google search, the map
+              pack, and AI answers when a homeowner looks for a roofer, and gets that homeowner to
+              a page that turns into a call. Done properly it covers four things: pages for each
+              service and area you actually cover, a Google Business Profile that matches them,
+              reviews and listings that corroborate the company, and tracking that separates a
+              click from a booked job. At Sequoia GEO it costs $1,799 a month for Foundation or
+              from $4,500 a month for Core, on a 90-day initial term with a 30-day early exit, and
+              ad spend is separate. This guide walks through what the work involves, what it costs
+              at the providers that publish prices, what to check before you sign, and how to
+              judge whether any provider, including us, is performing.
+            </p>
           </div>
         </div>
       </section>
@@ -204,6 +221,146 @@ export default function RoofingSeoPage() {
         </div>
       </section>
 
+      {/* Guide: what roofing SEO involves, what it costs, what to check, how to judge it */}
+      <section className="bg-[#fafaf8] py-20">
+        <div className="mx-auto max-w-4xl px-6 lg:px-8">
+          <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-4xl">
+            What roofing SEO actually involves
+          </h2>
+          <p className="mt-5 text-lg leading-relaxed text-gray-600">
+            Roofing search demand is local, seasonal, and split across different kinds of jobs. A
+            leak repair after a storm, a full replacement estimate, and a commercial project are
+            three different searches, made by people in different frames of mind, and a useful
+            program treats them separately instead of pointing everything at one homepage.
+          </p>
+          <p className="mt-5 text-lg leading-relaxed text-gray-600">
+            The working parts are not mysterious. Service and area coverage comes first: a page
+            for each service you actually perform, written around what the homeowner needs to
+            decide, and local coverage that reflects where your crews really go, not a page for
+            every city in the state. Your Google Business Profile has to match those pages on
+            name, services, hours, and service area, because for a lot of local searches the
+            profile is the result. Reviews and listings corroborate the company: recent reviews
+            tied to real jobs, and consistent details across the directories a homeowner or an AI
+            assistant might check. Underneath all of it sit the technical foundations: crawl
+            access, clean redirects, accurate sitemaps, and a phone number and estimate path that
+            work on a phone.
+          </p>
+          <p className="mt-5 text-lg leading-relaxed text-gray-600">
+            The last part is the one most often skipped. Measurement has to separate a click from
+            a call, a call from a qualified inquiry, and an inquiry from a booked job, by source.
+            Without that separation, every report looks like progress and none of it tells you
+            whether the phone produced work your crews could run.
+          </p>
+
+          <h2 className="mt-14 text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-4xl">
+            What roofing SEO costs
+          </h2>
+          <p className="mt-5 text-lg leading-relaxed text-gray-600">
+            Prices in this trade are hard to compare because most providers do not publish them.
+            Of the eight providers scored in our roofing agencies guide, only a few put a monthly
+            figure on their own website. The ones that do are in the table below, with their
+            published terms. Where a provider publishes no rate, the table says so. Guessing at a
+            competitor&apos;s price would make the table easier to read and wrong.
+          </p>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full border-collapse text-left text-base">
+              <thead>
+                <tr className="border-b-2 border-[#0D2318]">
+                  <th className="py-3 pr-4 font-bold">Provider</th>
+                  <th className="py-3 pr-4 font-bold">Published price</th>
+                  <th className="py-3 font-bold">Published terms</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-gray-200">
+                  <td className="py-3 pr-4 font-semibold">Sequoia GEO</td>
+                  <td className="py-3 pr-4">Foundation $1,799/mo; Core from $4,500/mo; a second Core location adds $1,950/mo</td>
+                  <td className="py-3">90-day initial term with a 30-day early exit; ad spend separate</td>
+                </tr>
+                <tr className="border-b border-gray-200">
+                  <td className="py-3 pr-4 font-semibold">Built-Right Digital</td>
+                  <td className="py-3 pr-4">Full service plans from $499/mo</td>
+                  <td className="py-3">Marketing pages say month to month; its own Terms set default minimum terms where a signed quote is silent</td>
+                </tr>
+                <tr className="border-b border-gray-200">
+                  <td className="py-3 pr-4 font-semibold">Rival Digital</td>
+                  <td className="py-3 pr-4">Search and AI Optimization from $1,750/mo</td>
+                  <td className="py-3">Contract terms not published</td>
+                </tr>
+                <tr className="border-b border-gray-200">
+                  <td className="py-3 pr-4 font-semibold">Roofing Webmasters</td>
+                  <td className="py-3 pr-4">$99 to get started; monthly fee not published</td>
+                  <td className="py-3">Month to month; the website is a buy-out if you leave</td>
+                </tr>
+                <tr className="border-b border-gray-200">
+                  <td className="py-3 pr-4 font-semibold">RYNO Strategic Solutions</td>
+                  <td className="py-3 pr-4">No published rate; its FAQ says clients typically invest $5,000 or more a month</td>
+                  <td className="py-3">Not published for marketing services</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 text-sm leading-relaxed text-gray-500">
+            Published prices and terms read on each provider&apos;s own website and checked on
+            December 29, 2026, for our guide to the{" "}
+            <Link href="/best-roofing-marketing-agencies" className="font-semibold text-[#1A5C3A] underline">
+              best roofing marketing agencies
+            </Link>
+            . Providers that publish no rate are listed as such rather than estimated.
+          </p>
+
+          <h2 className="mt-14 text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-4xl">
+            What to check before you sign
+          </h2>
+          <ul className="mt-5 space-y-4 text-lg leading-relaxed text-gray-600">
+            <li>
+              <strong className="text-[#1a1a1a]">The monthly fee, in writing.</strong> If the
+              amount only exists on a sales call, you are not comparison shopping, you are being
+              sold in sequence.
+            </li>
+            <li>
+              <strong className="text-[#1a1a1a]">The term and the exit.</strong> The initial term,
+              the notice period, and anything that comes due if you leave early, including a
+              website buy-out. Two agencies in our roofing guide have marketing pages that promise
+              easier terms than their own terms pages allow, so read the terms page, not the
+              headline.
+            </li>
+            <li>
+              <strong className="text-[#1a1a1a]">What you own.</strong> Your domain, website, ad
+              accounts, analytics, and content, during the work and after it. If the website is
+              rented or bought out on exit, that belongs in the price comparison.
+            </li>
+            <li>
+              <strong className="text-[#1a1a1a]">What the report counts.</strong> Whether it
+              separates answered calls, qualified inquiries, and booked jobs, or reports traffic
+              and rankings and stops there.
+            </li>
+            <li>
+              <strong className="text-[#1a1a1a]">Who does the work.</strong> Whether you talk to
+              the person running your program, or hand off to an account manager after the sale.
+            </li>
+          </ul>
+
+          <h2 className="mt-14 text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-4xl">
+            How to judge whether it is working
+          </h2>
+          <p className="mt-5 text-lg leading-relaxed text-gray-600">
+            Start with a baseline before anything changes: rankings, profile activity, calls,
+            forms, and jobs booked, recorded with dates. Every change after that gets judged
+            against the baseline over an agreed window, because roofing demand moves with the
+            weather and a storm week can make a weak program look strong.
+          </p>
+          <p className="mt-5 text-lg leading-relaxed text-gray-600">
+            Then ask the same four questions every month. How many inquiries did search produce?
+            How many were qualified? How many booked? What did each booked job cost? A provider
+            who cannot answer those from your records is reporting on visibility, not on your
+            business. I ran a home services company for 13 years, from one truck to 133
+            employees, before it was acquired in December 2024, and those are the numbers I ran
+            that company on. They are the numbers this page is built around.
+          </p>
+        </div>
+      </section>
+
       {/* Keep AI-specific intent on the dedicated roofing AI SEO pillar. */}
       <section className="bg-white py-16">
         <div className="mx-auto max-w-4xl px-6 text-center lg:px-8">
@@ -235,10 +392,10 @@ export default function RoofingSeoPage() {
             </h2>
           </div>
           <div className="space-y-6">
-            {roofingFaqs.map((item) => (
-              <div key={item.q} className="rounded-2xl border border-gray-200 p-7">
-                <h3 className="text-base font-bold text-[#1a1a1a]">{item.q}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-gray-600">{item.a}</p>
+            {faqs.map((item) => (
+              <div key={item.question} className="rounded-2xl border border-gray-200 p-7">
+                <h3 className="text-base font-bold text-[#1a1a1a]">{item.question}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-gray-600">{item.answer}</p>
               </div>
             ))}
           </div>
@@ -279,8 +436,8 @@ export default function RoofingSeoPage() {
           </div>
         </div>
       </section>
-      {/* Free tool: see what the numbers mean for YOUR business */}
-      <CalculatorBanner />
+      {/* Free tools: see what the numbers mean for YOUR business */}
+      <FreeTools />
 
 
       <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
@@ -290,6 +447,7 @@ export default function RoofingSeoPage() {
           <li><Link className="inline-flex min-h-11 items-center" href="/best-roofing-marketing-agencies">Compare roofing agencies</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/case-studies/luma-exteriors">Local map results for Luma</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/pricing#comparison">Compare monthly plans from $1,799</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/best-ai-seo-agencies-home-services">Compare the best AI SEO agencies for home services</Link></li>
         </ul>
       </section>
       <div id="trade-snapshot" className="scroll-mt-28">

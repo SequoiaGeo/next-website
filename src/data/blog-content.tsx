@@ -39,7 +39,7 @@ export const posts: Record<string, Post> = {
   "what-are-chatgpt-ads": {
     title: "What Are ChatGPT Ads and Should Your Business Run Them?",
     description:
-      "OpenAI opened self-serve ChatGPT advertising in beta in May 2026. A first-hand explainer from someone who installed the conversion pixel, wired the tracking, and launched live campaigns: how the platform works, what it costs, and an honest framework for deciding whether to test it.",
+      "A first-hand explainer on ChatGPT ads: OpenAI opened self-serve advertising in beta in May 2026. How the platform works, what it costs, and whether to test it.",
     date: "July 2026",
     dateISO: "2026-07-27",
     readTime: "9 min read",
@@ -290,7 +290,7 @@ export const posts: Record<string, Post> = {
   "what-we-find-inside-contractor-marketing-accounts": {
     title: "What We Find Inside Contractor Marketing Accounts",
     description:
-      "Six findings from real contractor marketing audits: page views counted as conversions, bot traffic, a Google Guaranteed account that could not deliver a call, and the three questions that would have caught all of it.",
+      "Six findings from contractor marketing audits: page views counted as conversions, bot traffic, and a Google Guaranteed account that could not deliver a call.",
     date: "July 2026",
     dateISO: "2026-07-08",
     readTime: "5 min read",
@@ -676,7 +676,7 @@ export const posts: Record<string, Post> = {
         </p>
         <p>
           Who is actually ranking in local search results in your area? What are they doing that you are
-          not? This playbook walks through the exact process used when auditing a new client&rsquo;s
+          not? This playbook walks through the exact process used when auditing a new client&apos;s
           competitive analysis, from finding the right local competitors to tracking the right metrics
           month over month.
         </p>
@@ -700,15 +700,11 @@ export const posts: Record<string, Post> = {
         </p>
         <p>
           Open Google in an incognito window so your search history does not skew the local search results,
-          and run these searches:
+          and run these searches with your own service and city filled in. Using the HVAC company in
+          Federal Way from Step 5 as the example, the list looks like this: HVAC service in Federal Way,
+          HVAC service near me, best HVAC service in Federal Way, emergency HVAC service in Federal Way,
+          and HVAC service in the neighboring city or suburb you also want to win.
         </p>
-        <ul>
-          <li>[your service] + [your city]</li>
-          <li>[your service] near me</li>
-          <li>best [your service] + [your city]</li>
-          <li>emergency [your service] + [your city]</li>
-          <li>[your service] + [neighboring city or suburb]</li>
-        </ul>
         <p>
           Run 8 to 10 keyword variations and document who appears in the local pack consistently.
         </p>
@@ -718,7 +714,7 @@ export const posts: Record<string, Post> = {
         </p>
         <p>
           If you want more precise data, use a tool like{" "}
-          <strong>BrightLocal&rsquo;s Local Search Grid</strong> or <strong>GMBspy</strong> to see local
+          <strong>BrightLocal&apos;s Local Search Grid</strong> or <strong>GMBspy</strong> to see local
           pack rankings across a geographic grid rather than a single search point.
         </p>
         <p>
@@ -727,7 +723,7 @@ export const posts: Record<string, Post> = {
           gives you a more complete picture of your actual local visibility.
         </p>
 
-        <h2>Step 2: Benchmark Each Competitor&rsquo;s Google Business Profile</h2>
+        <h2>Step 2: Benchmark Each Competitor&apos;s Google Business Profile</h2>
         <p>
           Google says local results are mainly based on relevance, distance, and prominence. A competitor
           review should therefore document the complete Business Profile and the surrounding web evidence,
@@ -755,9 +751,9 @@ export const posts: Record<string, Post> = {
           who has 180 reviews today and 220 in 90 days is a different threat than one stuck at 180 for a year.
         </p>
 
-        <h2>Step 3: Analyze Competitors&rsquo; Websites</h2>
+        <h2>Step 3: Analyze Competitors&apos; Websites</h2>
         <p>
-          Open each competitor&rsquo;s website and work through this local SEO checklist. You are looking
+          Open each competitor&apos;s website and work through this local SEO checklist. Look
           for gaps between their site and yours, and between their site and what Google actually rewards
           in local search results.
         </p>
@@ -766,14 +762,14 @@ export const posts: Record<string, Post> = {
         <p><strong>City and location pages:</strong> Are there separate pages for each city or suburb they serve?</p>
         <p><strong>NAP consistency:</strong> Is their Name, Address, Phone in the footer and matching their Google Business Profile exactly?</p>
         <p><strong>Embedded Google Map:</strong> Most high-ranking local sites include one on their contact or homepage.</p>
-        <p><strong>Local business schema:</strong> Use Google&rsquo;s Rich Results Test to check whether supported structured data matches the visible page. Schema can make eligible facts machine-readable, but it is not a direct local ranking factor.</p>
+        <p><strong>Local business schema:</strong> Use Google&apos;s Rich Results Test to check whether supported structured data matches the visible page. Schema can make eligible facts machine-readable, but it is not a direct local ranking factor.</p>
         <p><strong>Page speed:</strong> Run their site through Google PageSpeed Insights. Note the mobile score specifically, since local search results skew heavily mobile.</p>
         <p><strong>Content depth:</strong> Are their service pages 200 words or 1,000 words? Thin pages rank poorly for competitive local SEO terms.</p>
         <p><strong>Blog or resource content:</strong> Do they publish content consistently? This builds topical authority and local SEO visibility over time.</p>
         <p>
           A competitor with a slow site but 15 dedicated service pages gives you two clear paths: beat
-          their speed, and match or exceed their content depth. You are not looking for a perfect
-          competitor&rsquo;s website. You are identifying opportunities to outperform them.
+          their speed, and match or exceed their content depth. The goal is not a perfect
+          competitor&apos;s website. You are identifying opportunities to outperform them.
         </p>
 
         <h2>Step 4: Check Their Backlink and Citation Profile</h2>
@@ -787,10 +783,10 @@ export const posts: Record<string, Post> = {
           faster win.
         </p>
         <p>
-          Free options for backlink research include Moz Link Explorer and Google Search Console&rsquo;s
+          Free options for backlink research include Moz Link Explorer and Google Search Console&apos;s
           Links report. Paid options like <strong>Ahrefs</strong> or <strong>SEMrush</strong> give deeper
           local SEO competitor data. For citation auditing specifically,{" "}
-          <strong>Whitespark&rsquo;s Citation Finder</strong> is purpose-built for this.
+          <strong>Whitespark&apos;s Citation Finder</strong> was built for exactly this.
         </p>
         <p>
           The highest-value citation sources for most local contractors are chamber of commerce directories,
@@ -810,7 +806,7 @@ export const posts: Record<string, Post> = {
         </p>
         <p>
           If you run an HVAC company in Federal Way, Washington, do not set your location to
-          &ldquo;Seattle-Tacoma.&rdquo; Set it to Federal Way or use specific zip codes. Broad metro
+          "Seattle-Tacoma." Set it to Federal Way or use specific zip codes. Broad metro
           settings show you a different competitive analysis than the one that actually affects your
           local search rankings.
         </p>
@@ -823,7 +819,7 @@ export const posts: Record<string, Post> = {
           Tools that handle hyper-local SEO rank tracking well include:
         </p>
         <p>
-          <strong>BrightLocal</strong> is the best purpose-built tool for local SEO tracking across
+          <strong>BrightLocal</strong> is the best tool built specifically for local SEO tracking across
           multiple locations and service areas.
         </p>
         <p>
@@ -842,17 +838,17 @@ export const posts: Record<string, Post> = {
         <h2>How to Prioritize What You Find</h2>
         <p>
           After completing a local SEO competitor analysis, you will have a list of gaps. The right
-          local SEO strategy sequences these by leverage, not by ease.
+          local SEO strategy sequences these by impact, not by ease.
         </p>
         <p>
           <strong>Reviews and velocity first.</strong> If local competitors have 2x your review count
-          or are getting 5x your monthly velocity, that is the highest-leverage local SEO gap to close.
+          or are getting 5x your monthly velocity, that is the local SEO gap that matters most.
           A systematic review request process (text after job completion) moves this faster than anything else.
         </p>
         <p>
           <strong>Missing service pages second.</strong> If local competitors have dedicated pages for
-          AC repair, AC installation, furnace repair, and heat pumps, and you have one &ldquo;HVAC
-          Services&rdquo; page, you are missing local search rankings for every one of those queries.
+          AC repair, AC installation, furnace repair, and heat pumps, and you have one "HVAC
+          Services" page, you are missing local search rankings for every one of those queries.
         </p>
         <p>
           <strong>Citation gaps third.</strong> Find the top 10 directories your local competitors are
@@ -861,7 +857,7 @@ export const posts: Record<string, Post> = {
         </p>
         <p>
           <strong>Technical issues fourth.</strong> If your site fails on mobile speed or is missing
-          local business schema, fix those after the higher-leverage items are handled. These matter for
+          local business schema, fix those after the bigger items are handled. These matter for
           local SEO but move the needle more slowly than reviews and content.
         </p>
 
@@ -871,7 +867,7 @@ export const posts: Record<string, Post> = {
           competitors appear consistently. Record their Google Business Profile stats in a spreadsheet.
         </p>
         <p>
-          <strong>Week 2:</strong> Analyze each competitor&rsquo;s website for local SEO signals. Check
+          <strong>Week 2:</strong> Analyze each competitor&apos;s website for local SEO signals. Check
           service pages, city pages, local business schema, NAP consistency, and content depth. Compare
           to your own site.
         </p>
@@ -909,7 +905,7 @@ export const posts: Record<string, Post> = {
           impossible to know what actually improved your local visibility.
         </p>
         <p>
-          Treating every gap as equally urgent instead of sequencing by leverage wastes time on
+          Treating every gap as equally urgent instead of sequencing by impact wastes time on
           lower-impact local SEO work while high-impact gaps stay open.
         </p>
 
@@ -935,7 +931,7 @@ export const posts: Record<string, Post> = {
         <h3>Can I perform a local SEO competitor analysis without paid tools?</h3>
         <p>
           Yes, for the most part. The local pack analysis, Google Business Profile benchmarking, and
-          competitors&rsquo; websites checklist require no paid tools. Google Search Console gives you
+          competitors&apos; websites checklist require no paid tools. Google Search Console gives you
           your own local search rankings and backlink data for free. BrightLocal ($30 to $50/month)
           is the main paid tool worth the investment for grid-based local pack tracking. Whitespark
           ($20/month) is useful for a thorough citation audit.
@@ -964,7 +960,7 @@ export const posts: Record<string, Post> = {
   "roofing-seo-complete-guide-to-ranking": {
     title: "Roofing SEO: The Complete Guide to Ranking in 2026",
     description:
-      "A contractor-level framework for roofing SEO in 2026. Map Pack ranking signals, Google Ads for storm leads vs. maintenance, review velocity benchmarks, and how AI search is changing roofing lead generation.",
+      "Roofing SEO in 2026: Map Pack ranking signals, Google Ads for storm leads vs. maintenance, review velocity, and how AI search is changing lead generation.",
     date: "February 2026",
     dateISO: "2026-02-05",
     readTime: "11 min read",
@@ -1130,7 +1126,7 @@ export const posts: Record<string, Post> = {
   "gmb-multi-location-strategy": {
     title: "How to Manage Google Business Profiles for Multiple Locations (2026)",
     description:
-      "When to create separate listings, how to avoid duplicate-content penalties, and the review strategy that works across multiple Google Business Profiles. A field-tested playbook for multi-location service businesses.",
+      "When to create separate listings, how to avoid duplicate-content penalties, and the review strategy that works across multiple Google Business Profiles.",
     date: "December 2025",
     dateISO: "2025-12-10",
     readTime: "8 min read",
@@ -1280,7 +1276,7 @@ export const posts: Record<string, Post> = {
   "how-much-does-a-fractional-cmo-cost-pricing-models-what-you-get": {
     title: "How Much Does a Fractional CMO Cost? Pricing Models and What You Actually Get",
     description:
-      "Fractional CMO pricing ranges from $2,000 to $15,000+ per month depending on scope, time commitment, and what the role actually covers. Here's how to evaluate whether it's worth it for your company size.",
+      "Fractional CMO pricing runs $2,000 to $15,000+ per month depending on scope and time commitment. How to evaluate if it is worth it for your company size.",
     date: "March 2026",
     dateISO: "2026-03-04",
     readTime: "7 min read",
@@ -1394,7 +1390,7 @@ export const posts: Record<string, Post> = {
   "hvac-geo-ai-era": {
     title: "HVAC Marketing in the AI Era: How Generative Engine Optimization Changes Everything",
     description:
-      "ChatGPT, Perplexity, and Google's AI features can answer HVAC questions before a homeowner visits a website. Here is how to improve source coverage and measure visibility without treating one answer as proof.",
+      "ChatGPT, Perplexity and Google's AI features answer HVAC questions before a homeowner visits a website. Improve source coverage and measure visibility.",
     date: "November 2025",
     dateISO: "2025-11-18",
     readTime: "9 min read",
@@ -1504,7 +1500,7 @@ export const posts: Record<string, Post> = {
   "plumber-geo-ai-search-optimization": {
     title: "AI Search Optimization for Plumbers: Getting Your Business Recommended by ChatGPT and Google AI",
     description:
-      "When homeowners ask AI for plumber recommendations, which businesses get named? Here's the practical framework for plumbing companies to build AI search visibility, citations, content authority, review signals, and structured data.",
+      "When homeowners ask AI for plumber recommendations, which businesses get named? A practical framework for plumbing companies to build AI search visibility.",
     date: "October 2025",
     dateISO: "2025-10-22",
     readTime: "8 min read",
@@ -1645,7 +1641,7 @@ export const posts: Record<string, Post> = {
   "local-seo-for-plumbers": {
     title: "Local SEO for Plumbers: The Complete Guide to Ranking in Your Market (2026)",
     description:
-      "A complete local SEO framework for plumbing companies, from Google Business Profile optimization and review velocity to service page structure, citation building, and measuring what actually drives booked jobs.",
+      "A complete local SEO framework for plumbing companies: Google Business Profile optimization, review velocity, service pages, citations, and booked jobs.",
     date: "September 2025",
     dateISO: "2025-09-15",
     modifiedDate: "December 20, 2026",
@@ -2016,15 +2012,15 @@ export const posts: Record<string, Post> = {
     content: (
       <div className="prose prose-lg max-w-none">
         <p>
-          If you ask most plumbing company owners what keywords they&rsquo;re targeting, you&rsquo;ll get the
-          same three answers: &ldquo;plumber near me,&rdquo; &ldquo;[city] plumber,&rdquo; and
-          &ldquo;emergency plumber.&rdquo; That&rsquo;s it. And that&rsquo;s exactly why most plumbing SEO
+          If you ask most plumbing company owners what keywords they&apos;re targeting, you&apos;ll get the
+          same three answers: "plumber near me," "[city] plumber," and
+          "emergency plumber." That&apos;s it. And that&apos;s exactly why most plumbing SEO
           campaigns underperform.
         </p>
         <p>
           I ran Balanced Comfort Heating and Air in Fresno for 13 years. We did plumbing alongside HVAC and
-          water treatment, so I&rsquo;ve lived inside the local search game from both sides of the work order.
-          The keyword decisions that moved our rankings weren&rsquo;t the obvious ones. They were specific,
+          water treatment, so I&apos;ve lived inside the local search game from both sides of the work order.
+          The keyword decisions that moved our rankings weren&apos;t the obvious ones. They were specific,
           intent-driven, and tied directly to the jobs we actually wanted to book.
         </p>
         <p>
@@ -2038,19 +2034,19 @@ export const posts: Record<string, Post> = {
           There are two problems I see constantly with plumbing keyword strategy.
         </p>
         <p>
-          The first is targeting keywords that are too broad. &ldquo;Plumber near me&rdquo; gets searched, but
+          The first is targeting keywords that are too broad. "Plumber near me" gets searched, but
           it gets searched by everyone from homeowners with a dripping faucet to property managers bidding out a
           remodel. The intent is all over the map. A click costs you the same whether it turns into a $95 drain
           cleaning or a $4,200 water heater replacement.
         </p>
         <p>
           The second problem is ignoring what your own call data tells you. Your CRM is full of the exact
-          language real customers use when they call. They don&rsquo;t say &ldquo;plumbing services.&rdquo;
-          They say &ldquo;my water heater isn&rsquo;t making hot water&rdquo; or &ldquo;the drain under my
-          sink is leaking.&rdquo; Those phrases are keyword gold.
+          language real customers use when they call. They don&apos;t say "plumbing services."
+          They say "my water heater isn&apos;t making hot water" or "the drain under my
+          sink is leaking." Those phrases are keyword gold.
         </p>
         <p>
-          Good keyword strategy connects search intent to your most profitable job types. That&rsquo;s the only
+          Good keyword strategy connects search intent to your most profitable job types. That&apos;s the only
           metric that matters.
         </p>
 
@@ -2058,8 +2054,8 @@ export const posts: Record<string, Post> = {
 
         <h3>1. Emergency and Urgency Keywords</h3>
         <p>
-          These are high-value and high-volume. Someone searching &ldquo;emergency plumber near me&rdquo; at
-          11pm has already decided to hire someone. They&rsquo;re not comparing options. They need help now.
+          These are high-value and high-volume. Someone searching "emergency plumber near me" at
+          11pm has already decided to hire someone. They&apos;re not comparing options. They need help now.
         </p>
         <p>
           Target these aggressively in your Google Ads, your GBP services section, and at minimum one dedicated
@@ -2075,7 +2071,7 @@ export const posts: Record<string, Post> = {
 
         <h3>2. Service-Specific Keywords</h3>
         <p>
-          This is where most of your SEO opportunity lives. Instead of competing for &ldquo;plumber,&rdquo; you
+          This is where most of your SEO opportunity lives. Instead of competing for "plumber," you
           compete for specific services where your margin is strongest. The search volume is lower, but the
           conversion rate is dramatically higher because the searcher already knows what they need.
         </p>
@@ -2096,7 +2092,7 @@ export const posts: Record<string, Post> = {
 
         <h3>3. Location-Based Keywords</h3>
         <p>
-          In a multi-city market, you can&rsquo;t win all of them with one homepage. The plumbers who dominate
+          In a multi-city market, you can&apos;t win all of them with one homepage. The plumbers who dominate
           local search have location-specific pages that combine service and geography.
         </p>
         <ul>
@@ -2112,13 +2108,13 @@ export const posts: Record<string, Post> = {
 
         <h3>4. Problem-Based Keywords</h3>
         <p>
-          These are informational searches with strong commercial intent. Someone searching &ldquo;why is my
-          water heater not making hot water&rdquo; is about 60 seconds away from calling a plumber. If your
+          These are informational searches with strong commercial intent. Someone searching "why is my
+          water heater not making hot water" is about 60 seconds away from calling a plumber. When your
           website answers that question, you become the expert they call.
         </p>
         <ul>
           <li>Water heater not making hot water</li>
-          <li>Drain won&rsquo;t unclog</li>
+          <li>Drain won&apos;t unclog</li>
           <li>Low water pressure in house</li>
           <li>Water heater making noise</li>
           <li>Why is my toilet running</li>
@@ -2133,9 +2129,9 @@ export const posts: Record<string, Post> = {
         <h3>5. Commercial Intent Modifiers</h3>
         <p>
           Adding these modifiers to any service keyword shifts the intent toward someone ready to spend money:
-          &ldquo;cost&rdquo; or &ldquo;price&rdquo; (water heater replacement cost), &ldquo;near me&rdquo;
-          (leak detection near me), &ldquo;same day&rdquo; (same day plumber), &ldquo;best&rdquo; (best
-          plumber in [city]), &ldquo;licensed&rdquo; (licensed plumber [city]).
+          "cost" or "price" (water heater replacement cost), "near me"
+          (leak detection near me), "same day" (same day plumber), "best" (best
+          plumber in [city]), "licensed" (licensed plumber [city]).
         </p>
 
         <h2>High-Value Plumbing Keywords With Real Search Context</h2>
@@ -2172,7 +2168,7 @@ export const posts: Record<string, Post> = {
         <p>
           If your website has been live for more than six months, Search Console is showing you exactly which
           queries are already driving impressions to your pages. Sort by impressions, filter for positions 5
-          through 20, and those are your lowest-hanging fruit. You&rsquo;re already ranking. A dedicated service
+          through 20, and those are your lowest-hanging fruit. You&apos;re already ranking. A dedicated service
           page or a better title tag can push those into the top 3.
         </p>
 
@@ -2182,16 +2178,15 @@ export const posts: Record<string, Post> = {
           from real people in your area. Do it on mobile. Do it logged out. Collect every variation.
         </p>
         <p>
-          Then check the &ldquo;People also ask&rdquo; box on the results page. Every question in that box is
+          Then check the "People also ask" box on the results page. Every question in that box is
           a keyword opportunity and a blog post topic.
         </p>
 
         <h3>Use Your CRM Data</h3>
         <p>
           Pull your last 12 months of call recordings or job descriptions. What language do customers use to
-          describe their problem? Those exact phrases map to how people search. A customer who says &ldquo;my
-          water heater is dripping from the bottom&rdquo; is searching for exactly that phrase. If you have a
-          page that matches it, you capture them.
+          describe their problem? Those exact phrases map to how people search. A customer who says "my
+          water heater is dripping from the bottom" is searching for exactly that phrase. A page that matches it captures them.
         </p>
 
         <h3>Check Competitor GBP Listings</h3>
@@ -2206,16 +2201,16 @@ export const posts: Record<string, Post> = {
         <h3>Google Business Profile</h3>
         <p>
           Your GBP is the most important ranking factor for local map pack results. Use keywords in your primary
-          category (always &ldquo;Plumber&rdquo; as primary), additional service categories, the services
+          category (always "Plumber" as primary), additional service categories, the services
           section with keyword-rich descriptions, your business description, and weekly GBP posts targeting
           specific service terms.
         </p>
 
         <h3>Website Title Tags</h3>
         <p>
-          Every service page needs a unique title tag. Format: [Service] in [City, State] | [Company Name].
-          Example: Water Heater Installation in Fresno, CA | Balanced Comfort Plumbing. Never let two pages
-          share the same title tag.
+          Every service page needs a unique title tag. The format is your service, then the city and state,
+          then your company name, like this: Water Heater Installation in Fresno, CA | Balanced Comfort
+          Plumbing. Never let two pages share the same title tag.
         </p>
 
         <h3>Service Page H1s and URL Slugs</h3>
@@ -2227,24 +2222,24 @@ export const posts: Record<string, Post> = {
 
         <h3>Meta Descriptions</h3>
         <p>
-          Meta descriptions don&rsquo;t directly move rankings but they control click-through rates. Include
+          Meta descriptions don&apos;t directly move rankings but they control click-through rates. Include
           your primary keyword, your city, and a call to action. Keep it under 155 characters.
         </p>
 
         <h2>What Plumbers Get Wrong About Keyword Strategy</h2>
         <p>
           <strong>Targeting volume over intent.</strong> A keyword with 10,000 monthly searches sounds
-          impressive until you realize it attracts renters who can&rsquo;t hire you, DIYers who will never
-          call, and searchers in cities you don&rsquo;t serve. A keyword with 200 monthly searches that means
-          &ldquo;I need a licensed plumber to replace my water heater today in Fresno&rdquo; is worth ten
+          impressive until you realize it attracts renters who can&apos;t hire you, DIYers who will never
+          call, and searchers in cities you don&apos;t serve. A keyword with 200 monthly searches that means
+          "I need a licensed plumber to replace my water heater today in Fresno" is worth ten
           times more.
         </p>
         <p>
-          <strong>Building city pages that don&rsquo;t rank.</strong> Creating 40 location pages each with two
+          <strong>Building city pages that don&apos;t rank.</strong> Creating 40 location pages each with two
           paragraphs of swapped-city content is a fast route to a Google quality penalty. Location pages need
           real content: job types specific to that area, references that make sense to local residents, and
-          reviews from customers in that ZIP code. If you wouldn&rsquo;t send a potential client to that page,
-          Google won&rsquo;t send searchers to it.
+          reviews from customers in that ZIP code. If you wouldn&apos;t send a potential client to that page,
+          Google won&apos;t send searchers to it.
         </p>
         <p>
           <strong>Ignoring long-tail keywords in blog content.</strong> Most plumbing websites have no blog at
@@ -2255,7 +2250,7 @@ export const posts: Record<string, Post> = {
         </p>
         <p>
           <strong>Not tracking keyword performance back to revenue.</strong> Ranking for a keyword is
-          meaningless if it doesn&rsquo;t produce booked jobs at a good ticket. Connect your call tracking to
+          meaningless if it doesn&apos;t produce booked jobs at a good ticket. Connect your call tracking to
           your CRM and map every inbound call to its source keyword. Within 90 days you will know which
           keywords produce drain cleanings and which produce water heater replacements. Cut the low-ticket terms
           from your ad spend and double down on the high-ticket terms in your SEO.
@@ -2263,20 +2258,20 @@ export const posts: Record<string, Post> = {
 
         <h2>The Best Free Keyword Research Tools for Plumbers</h2>
         <p>
-          You don&rsquo;t need an expensive subscription to start building a smart keyword list. These keyword
+          You don&apos;t need an expensive subscription to start building a smart keyword list. These keyword
           research tools will cover most of what a plumbing business needs at the local level.
         </p>
 
         <h3>Google Keyword Planner</h3>
         <p>
-          Google Keyword Planner is the starting point for any serious keyword research effort. It&rsquo;s free
+          Google Keyword Planner is the starting point for any serious keyword research effort. It&apos;s free
           inside Google Ads, and it gives you real search volume ranges for any keyword you enter. Type in
-          &ldquo;drain cleaning service&rdquo; and Google Keyword Planner will show you monthly search volumes,
+          "drain cleaning service" and Google Keyword Planner will show you monthly search volumes,
           seasonal trends, and related search terms you might not have considered.
         </p>
         <p>
           Pull a list of your top 20 services, run each one through Google Keyword Planner, and look at the
-          related keywords it surfaces. You&rsquo;ll find long tail variations with lower competition and
+          related keywords it surfaces. You&apos;ll find long tail variations with lower competition and
           clearer search intent than your primary terms.
         </p>
 
@@ -2287,7 +2282,7 @@ export const posts: Record<string, Post> = {
           Console shows you the exact search terms real people are using to find your specific website right now.
         </p>
         <p>
-          Filter for queries where you&rsquo;re in position 5 through 20, sort by impressions. Those are
+          Filter for queries where you&apos;re in position 5 through 20, sort by impressions. Those are
           keywords where your website is appearing in search engine results pages but not getting clicks. A
           better title tag or a more specific landing page can move those rankings up fast.
         </p>
@@ -2297,30 +2292,30 @@ export const posts: Record<string, Post> = {
           Both tools offer paid tiers with precise search volume, keyword difficulty scores, and competitor
           analysis. For a plumbing business spending more than $2,000 per month on marketing, the investment
           makes sense. You can see every keyword your competitors rank for in search engine results, identify
-          gaps in your coverage, and prioritize by volume and difficulty. That said, if you&rsquo;re just
+          gaps in your coverage, and prioritize by volume and difficulty. That said, if you&apos;re just
           getting started, free keyword research tools will take you far before you need a premium subscription.
         </p>
 
         <h2>Understanding Search Intent for Plumbing Keywords</h2>
         <p>
-          Search intent is the reason someone is typing a query into a search engine. It&rsquo;s the single
-          most important concept in keyword strategy, and it&rsquo;s the one most plumbing companies completely
+          Search intent is the reason someone is typing a query into a search engine. It&apos;s the single
+          most important concept in keyword strategy, and it&apos;s the one most plumbing companies completely
           ignore.
         </p>
 
         <h3>Informational Intent</h3>
         <p>
-          The searcher wants to learn something. &ldquo;Why is my water pressure low&rdquo; or &ldquo;how long
-          do water heaters last&rdquo; are informational searches. The potential customers running these
-          searches aren&rsquo;t ready to book yet, but they&rsquo;re in the early stages of a buying decision.
+          The searcher wants to learn something. "Why is my water pressure low" or "how long
+          do water heaters last" are informational searches. The potential customers running these
+          searches aren&apos;t ready to book yet, but they&apos;re in the early stages of a buying decision.
           Your job is to answer the question completely, establish credibility, and make it easy for them to
-          call when they&rsquo;re ready.
+          call when they&apos;re ready.
         </p>
 
         <h3>Transactional Intent</h3>
         <p>
-          The searcher is ready to act. &ldquo;Emergency plumber near me,&rdquo; &ldquo;water heater
-          installation [city],&rdquo; and &ldquo;same day drain cleaning&rdquo; all signal transactional
+          The searcher is ready to act. "Emergency plumber near me," "water heater
+          installation [city]," and "same day drain cleaning" all signal transactional
           intent. Someone typing these into a search engine has a problem they need solved today. These keywords
           should map to your highest-converting landing pages with phone numbers above the fold. They also need
           to be in your GBP services section because the search engine algorithm uses that data to determine
@@ -2329,9 +2324,9 @@ export const posts: Record<string, Post> = {
 
         <h3>Commercial Investigation Intent</h3>
         <p>
-          The searcher is evaluating options. &ldquo;Best plumber in [city]&rdquo; or &ldquo;plumbing company
-          reviews&rdquo; are commercial investigation searches. These potential customers have a need but
-          haven&rsquo;t decided who to hire. Search engine results for these terms favor Google Business
+          The searcher is evaluating options. "Best plumber in [city]" or "plumbing company
+          reviews" are commercial investigation searches. These potential customers have a need but
+          haven&apos;t decided who to hire. Search engine results for these terms favor Google Business
           Profiles with strong review counts and recent review velocity.
         </p>
 
@@ -2346,7 +2341,7 @@ export const posts: Record<string, Post> = {
           Every high-margin service deserves its own dedicated page. Water heater installation, drain cleaning,
           sewer line repair, pipe repair, slab leak repair, gas line repair, and tankless water heater
           installation should each have a page. Search engines rank pages, not websites. If all your services
-          are on one page, you&rsquo;re asking it to compete for dozens of different keywords simultaneously.
+          are on one page, you&apos;re asking it to compete for dozens of different keywords simultaneously.
           It will rank for none of them at a meaningful level.
         </p>
 
@@ -2369,15 +2364,15 @@ export const posts: Record<string, Post> = {
 
         <h2>Tracking Keyword Rankings and Connecting Them to Revenue</h2>
         <p>
-          A plumbing SEO strategy isn&rsquo;t a one-time project. Set up rank tracking for your 20 highest-
+          A plumbing SEO strategy isn&apos;t a one-time project. Set up rank tracking for your 20 highest-
           priority keywords. Check monthly, not weekly. Search engine rankings fluctuate constantly. Monthly
           trends are what matter.
         </p>
         <p>
           Connect your call tracking to your CRM and map every inbound call to its source keyword. This is the
           system we built at Balanced Comfort that changed how we spent our SEO and advertising budget. Once
-          we could see that &ldquo;tankless water heater installation Fresno&rdquo; produced calls with an
-          average ticket four times higher than &ldquo;plumber near me,&rdquo; the allocation decision was
+          we could see that "tankless water heater installation Fresno" produced calls with an
+          average ticket four times higher than "plumber near me," the allocation decision was
           obvious.
         </p>
         <p>
@@ -2385,12 +2380,12 @@ export const posts: Record<string, Post> = {
           content is thin, whether it serves the actual search intent, whether it demonstrates real expertise.
           In the plumbing industry, that means showing licensing credentials, real customer outcomes, and
           specific technical knowledge. Generic content fails these updates. Content written by someone who
-          actually runs a plumbing business doesn&rsquo;t.
+          actually runs a plumbing business doesn&apos;t.
         </p>
 
-        <h2>The Keyword Approach That Built Balanced Comfort&rsquo;s Rankings</h2>
+        <h2>The Keyword Approach That Built Balanced Comfort&apos;s Rankings</h2>
         <p>
-          When I was running Balanced Comfort, we didn&rsquo;t start with a keyword spreadsheet. We started
+          When I was running Balanced Comfort, we didn&apos;t start with a keyword spreadsheet. We started
           with our most profitable job types and worked backward. What was someone searching for before they
           called about a tankless water heater installation? What did they type before a slab leak call? We
           built service pages and GBP content around those specific searches.
@@ -2406,8 +2401,8 @@ export const posts: Record<string, Post> = {
           keyword strategy around capturing more of those exact searches.
         </p>
         <p>
-          If you want to know which keywords are worth targeting for your specific market and service mix,
-          start with the Full Picture Audit. I&rsquo;ll analyze your current rankings, your GBP health, and
+          To find the keywords worth targeting for your specific market and service mix,
+          start with the Full Picture Audit. I&apos;ll analyze your current rankings, your GBP health, and
           your call data, then show you exactly where the gap is between where you rank now and where the
           money is.
         </p>
@@ -2418,7 +2413,7 @@ export const posts: Record<string, Post> = {
   "which-marketing-agency-specializes-in-contractors": {
     title: "How to Choose a Digital Marketing Agency for Contractors (Without Getting Burned)",
     description:
-      "I hired and fired three marketing agencies before building our own systems at Balanced Comfort. Here's what I learned about what separates contractor marketing specialists from generalists who say they specialize.",
+      "I hired and fired three marketing agencies before building our own systems at Balanced Comfort. What separates contractor specialists from generalists.",
     date: "April 2026",
     dateISO: "2026-04-18",
     readTime: "16 min read",
@@ -3474,7 +3469,7 @@ export const posts: Record<string, Post> = {
   "gbp-suspension-reinstatement-playbook": {
     title: "Google Business Profile Suspended: The Complete Reinstatement Playbook for Contractors",
     description:
-      "A complete step-by-step playbook for HVAC, plumbing, and roofing contractors dealing with a suspended Google Business Profile. Covers soft vs. hard suspensions, common causes, the appeal process, and what to do if the appeal is denied.",
+      "Step-by-step playbook for HVAC, plumbing, and roofing contractors with a suspended Google Business Profile: soft vs. hard suspensions, appeals, and denials.",
     date: "April 2026",
     dateISO: "2026-04-18",
     readTime: "14 min read",
@@ -3814,7 +3809,7 @@ export const posts: Record<string, Post> = {
   "ai-red-flags-contractor-marketing": {
     title: "AI Marketing Red Flags Every Contractor Should Know Before Signing a Contract",
     description:
-      "Agencies are hiding behind AI to justify mediocre work and charge full rates. Here are the specific red flags that tell you an agency is cutting corners with AI, and what legitimate AI use actually looks like in home services marketing.",
+      "Agencies hide behind AI to justify mediocre work at full rates. Here are the red flags that show corner-cutting, and what legitimate AI use looks like.",
     date: "April 2026",
     dateISO: "2026-04-18",
     readTime: "11 min read",
@@ -4126,7 +4121,7 @@ export const posts: Record<string, Post> = {
   "gbp-utm-tracking-ga4": {
     title: "Google Business Profile UTM Tracking: The Complete GA4 Setup Guide for Contractors",
     description:
-      "Most contractors have no idea how much traffic their Google Business Profile is actually sending to their website. Here is the complete step-by-step process for adding UTM parameters to your GBP links and building a GA4 report that shows exactly what your listing is driving.",
+      "Most contractors cannot see how much traffic their Google Business Profile sends to their website. Add UTM parameters to GBP links and build the GA4 report.",
     date: "April 2026",
     dateISO: "2026-04-18",
     readTime: "12 min read",
@@ -4598,7 +4593,7 @@ export const posts: Record<string, Post> = {
   "dead-phone-number-lsa": {
     title: "We Found a Dead Phone Number in a Live LSA Campaign. The Agency Never Noticed.",
     description:
-      "A contractor had Google Local Service Ads running for months. Google Guaranteed badge active. Budget spending. Every single lead was hitting a phone number nobody answered. The agency's report showed green.",
+      "Google Local Service Ads ran for months, badge active, budget spending, yet every lead hit a phone number nobody answered. The agency's report showed green.",
     date: "April 2026",
     dateISO: "2026-04-14",
     readTime: "6 min read",

@@ -2,7 +2,6 @@ export type Guide = {
   slug: string; reviewed?: string; description?: string; title: string; intro: string; test: string; decision: string;
   rows: [string, string, string, string][];
 };
-const hook = "https://hookagency.com/general-marketing-lp/";
 const infuse = "https://infuseai.agency/home-services";
 const method = "/ai-search-methodology";
 
@@ -10,17 +9,11 @@ export const guides: Guide[] = [
   {
     "slug": "ai-search-with-an-existing-web-team",
     "reviewed": "2026-12-17",
-    "title": "Already have a website team? Compare three AI search providers before paying twice.",
+    "title": "Already have a website team? Compare two AI search providers before paying twice.",
     "intro": "Your web company bills you for two service pages a month. An AI search proposal includes two more. Before you sign, ask both teams who will update the page a homeowner actually finds.",
     "test": "Try this with one job you want more of. Ask each provider how they would handle an AC replacement page showing an expired financing offer. Who finds the error, who can change it, and who checks the answer again?",
     "decision": "Ask for one example with a page address, the correction, the person responsible for publishing, and a date to recheck. If both providers include the same work, ask for a revised scope. Keep a copy of the original answer so you can tell whether the source changed and whether the AI answer changed too.",
     "rows": [
-      [
-        "Hook Agency",
-        "https://hookagency.com/general-marketing-lp/",
-        "If your concern is access. Hook describes client ownership of logins, assets and performance data. Its Local SEO + AEO plan lists monthly reporting on local rankings, Google Business Profile visibility and 25 or more ChatGPT prompts.",
-        "Can my current team keep publishing while you provide the monthly findings? Show me how we'd share the change history."
-      ],
       [
         "InfuseAI",
         "https://infuseai.agency/home-services",
@@ -43,7 +36,6 @@ export const guides: Guide[] = [
     rows: [
       ["Sequoia GEO", "/pricing#foundation", "Compare emergency AC repair with replacement estimates in the same town.", "Which searches would you monitor if I had two open installation slots next week?"],
       ["HVAC SEO", "https://hvacseo.io/research/hvac-ai-visibility-index/", "Compare the results across systems before acting on a single screenshot.", "Can you run the comparison again for our service area and equipment mix?"],
-      ["Hook Agency", "https://hookagency.com/pricing/", "Ask to see separate results for AC repair and full system replacement.", "Can you separate emergency service from installation estimates in each town?"],
     ]
   },
   {
@@ -54,7 +46,6 @@ export const guides: Guide[] = [
     rows: [
       ["InfuseAI", infuse, "Describes checks across several AI products and links to plumbing-specific material. A fit for comparing the business facts those products can read.", "Which source would you correct first if an answer promises 24-hour service?"],
       ["Sequoia GEO", "/pricing#foundation", "Compare a burst pipe tonight with a planned tankless installation. Check hours, service areas and the route to an estimate.", "What would you correct if AI says we offer after-hours dispatch when we don’t?"],
-      ["Hook Agency", "https://hookagency.com/pricing/", "The local SEO package tracks search visibility. Call and form review is described separately under paid ads.", "Does your quoted scope cover organic calls and calls transferred to dispatch?"],
     ]
   },
   {
@@ -63,7 +54,6 @@ export const guides: Guide[] = [
     test: "Give each provider a completed project with permission to use its photos, a roof type and a town. Ask how they would document the work, check any manufacturer credentials and connect the project to an estimate request without publishing a customer address.",
     decision: "Ask to see one finished project page and its sources. If you only replace roofs, check whether the agency will flag recommendations that send you small repair calls.",
     rows: [
-      ["Hook Agency", "https://hookagency.com/blog/contractor-ai-search-readiness-checklist/", "Publishes a roofing website checklist. Use it to compare how much work each bidder proposes on the existing site.", "Which three checks would change our reroof estimate page?"],
       ["InfuseAI", "https://infuseai.agency/results/roofing-contractor-central-us", "Publishes a roofing contractor case study. Review the metric and time period before applying it to your market.", "What portion of the reported visibility came from Google versus AI recommendations?"],
       ["Sequoia GEO", "/ai-seo-for-roofers", "Our roofing guide focuses the review on information a homeowner can verify about the contractor.", "Which public sources support our materials, service area and scope of work?"]
     ]
@@ -75,13 +65,12 @@ export const guides: Guide[] = [
     decision: "For a first review, request one example with all three columns. For ongoing work, require a stable question set and a record of any changes to geography or platform.",
     rows: [
       ["Sequoia GEO", "/pricing#foundation", "Reports separate brand mentions, links and citations. Review the same questions across two periods.", "Can I see a question where our company appeared on one platform but disappeared from another?"],
-      ["Hook Agency", "https://hookagency.com/pricing/", "Compare what customers see in ChatGPT with the local results for the same query.", "Can you show a dated answer, its cited sources and whether a homeowner could click through?"],
       ["InfuseAI", infuse, "Describes testing across multiple assistants and reviewing crawler access.", "When two assistants disagree, how do you decide whether anything needs fixing?"]
     ]
   },
   {
     slug: "former-contractor-founders", title: "Marketing agencies founded by former contractors",
-    intro: "Which founders ran an Inc. 5000 contracting company? An owner who has staffed trucks and managed dispatch may ask different questions about your marketing budget. Find out how much access you’ll actually have to that person.",
+    intro: "Which founders ran an Inc. 5000 contracting company? An owner who staffed trucks and managed dispatch asks different questions about your marketing budget.",
     test: "Ask the person who will manage the account what they would do if the phone is ringing but half the calls are from existing customers. Then ask who would review those calls with your office manager.",
     decision: "Ask for the first meeting agenda and the name of the person who will attend. Ownership history is useful context. Evaluate the proposed work and available references separately.",
     rows: [
@@ -95,7 +84,6 @@ export const guides: Guide[] = [
     test: "Request a redacted example with the original source, inquiry, booking status and follow-up. Add a missed call, a repeat customer and a cancellation. Ask which records count toward the booking rate and why.",
     decision: "Choose a provider that can explain what stays unknown. A call to your main line without a referral record or a customer’s explanation should stay unattributed.",
     rows: [
-      ["Hook Agency", hook, "Its paid advertising offer describes listening to calls, reading forms and reporting booked jobs.", "Does that review include organic calls and calls transferred through an answering service?"],
       ["Scorpion", "https://www.scorpion.co/home-services/marketing-solutions/leads-ai/", "Leads AI covers lead scoring and identifying which leads generate bookings.", "Can my team correct a classification and see the change in the next report?"],
       ["Sequoia GEO", method, "Our measurement guide defines the stages from an AI mention through a booked job. Matching inquiries to appointments depends on access to your records.", "Which parts of the match can you verify with the systems we already use?"]
     ]

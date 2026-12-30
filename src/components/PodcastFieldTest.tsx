@@ -35,6 +35,6 @@ export default function PodcastFieldTest({slug,videoId}:{slug:string;videoId:str
       <Link href={t.evidence}>{t.label}</Link>
       <Link href={`/agency-guides/${t.guide}-ai-search`}>Compare {t.trade} agencies</Link>
     </div>
-    <p>Prefer a second set of eyes? <Link href="/ai-search-assessment" data-analytics-source={`podcast_${slug}_snapshot`} className="font-bold underline">Request a free AI Search Snapshot</Link>. Within two business days, we’ll email the companies named, sources cited and three priorities for your market.</p>
+    <p>Prefer a second set of eyes? <Link href="/ai-search-assessment" data-analytics-source={`podcast_${slug}_snapshot`} className="font-bold underline">Request a free AI Search Snapshot</Link>. Within two business days, we'll email the companies named, sources cited and three priorities for your market.</p>
   </section>;
 }

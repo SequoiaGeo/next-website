@@ -25,13 +25,13 @@ export const aiSearchTradeSurfaces: AiSearchTradeSurface[] = [
     shortLabel: "HVAC",
     href: "/ai-seo-for-hvac",
     description:
-      "Service, equipment, seasonality, and geography made easier to retrieve and verify across conventional and AI-assisted search.",
+      "Service and equipment, seasonality and geography: the details made easier to retrieve and verify across conventional and AI-assisted search.",
   },
   {
     label: "AI SEO for roofing companies",
     shortLabel: "Roofing",
     href: "/ai-seo-for-roofers",
     description:
-      "Repair, replacement, storm, insurance, and credential information organized so search systems can distinguish what is true.",
+      "Repair and replacement, storm work, insurance, and credential information, organized so search systems can distinguish what is true.",
   },
 ];
