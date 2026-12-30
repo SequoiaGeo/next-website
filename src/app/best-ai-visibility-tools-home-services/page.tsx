@@ -4,7 +4,7 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata = {
   other: { "dcterms.modified": "2026-12-29" },
-  title: "Best AI Visibility Tools for Home Service Companies: 10 Compared and Scored",
+  title: "Best AI Visibility Tools for Home Service Companies: 10 Compared",
   description: "Ten AI visibility tools scored for home service companies on location tracking, engines, citations and price. None ties visibility to booked jobs.",
   alternates: { canonical: "https://www.sequoiageo.com/best-ai-visibility-tools-home-services" },
 };

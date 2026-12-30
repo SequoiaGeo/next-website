@@ -9,7 +9,7 @@ export const guides: Guide[] = [
   {
     "slug": "ai-search-with-an-existing-web-team",
     "reviewed": "2026-12-17",
-    "title": "Already have a website team? Compare two AI search providers before paying twice.",
+    "title": "Already have a website team? Compare AI search providers first.",
     "intro": "Your web company bills you for two service pages a month. An AI search proposal includes two more. Before you sign, ask both teams who will update the page a homeowner actually finds.",
     "test": "Try this with one job you want more of. Ask each provider how they would handle an AC replacement page showing an expired financing offer. Who finds the error, who can change it, and who checks the answer again?",
     "decision": "Ask for one example with a page address, the correction, the person responsible for publishing, and a date to recheck. If both providers include the same work, ask for a revised scope. Keep a copy of the original answer so you can tell whether the source changed and whether the AI answer changed too.",
