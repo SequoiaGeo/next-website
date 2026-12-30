@@ -2,7 +2,7 @@ import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
 import type { Metadata } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
-import CalculatorBanner from "@/components/CalculatorBanner";
+import FreeTools from "@/components/FreeTools";
 import InlineLeadForm from "@/components/InlineLeadForm";
 import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
@@ -279,8 +279,8 @@ export default function RoofingSeoPage() {
           </div>
         </div>
       </section>
-      {/* Free tool: see what the numbers mean for YOUR business */}
-      <CalculatorBanner />
+      {/* Free tools: see what the numbers mean for YOUR business */}
+      <FreeTools />
 
 
       <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
