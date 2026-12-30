@@ -9,7 +9,7 @@ import FractionalCmoProof from "@/components/FractionalCmoProof";
 import FractionalCmoTradeLinks from "@/components/FractionalCmoTradeLinks";
 
 const PAGE_URL = "https://www.sequoiageo.com/fractional-cmo-for-hvac-companies";
-const TITLE = "Fractional CMO for HVAC Companies, From a Former HVAC Owner | Sequoia GEO";
+const TITLE = "Fractional CMO for HVAC Companies | Former HVAC Owner";
 const DESCRIPTION = "Fractional CMO for HVAC companies doing $5M to $20M. Aaron Husak leads your agencies and ties marketing decisions to crew capacity. From $7,000 per month.";
 
 export const metadata: Metadata = {

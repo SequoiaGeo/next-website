@@ -5,12 +5,6 @@ export type Provider = {
 };
 export const checked = "December 21, 2026";
 export const providers = {
-  hook: {
-    name: "Hook Agency", studyName: "Hook Agency", source: "https://hookagency.com/pricing/",
-    price: "Local SEO + AEO from $3,750/month", focus: "Local SEO, Maps and ChatGPT monitoring",
-    publicFit: "Contractors who want to track a Google Business Profile alongside at least 25 ChatGPT prompts.",
-    verify: "How many prompts cover the towns where we want replacement jobs? Can we see the history?"
-  },
   ryno: {
     name: "RYNO Strategic Solutions", studyName: "RYNO", source: "https://rynoss.com/",
     focus: "Local search, GEO and paid media", publicFit: "Teams comparing organic and paid acquisition across service areas.",
@@ -20,11 +14,6 @@ export const providers = {
     name: "Scorpion", studyName: "Scorpion", source: "https://www.scorpion.co/home-services/",
     focus: "Home service marketing and lead management", publicFit: "Owners who want one team to manage customer acquisition and follow-up technology.",
     verify: "Which numbers, website files and customer records can we take with us when service ends?"
-  },
-  ci: {
-    name: "CI Web Group", studyName: "CI Web Group", source: "https://ciwebgroup.com/featured-customers/grayducttechnologies",
-    focus: "HVAC websites and structured service information", publicFit: "HVAC companies weighing a rebuild alongside search visibility.",
-    verify: "Which improvements could you make on our current site?"
   },
   rival: {
     name: "Rival Digital", source: "https://rivaldigital.com/", focus: "Trade websites and AI search optimization",

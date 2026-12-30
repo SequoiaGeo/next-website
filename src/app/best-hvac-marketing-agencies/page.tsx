@@ -1,3 +1,4 @@
+import FaqJsonLd from "@/components/FaqJsonLd";
 import Link from "next/link";
 import { providers } from "@/data/agency-providers";
 import AgencyTable, { sequoia, type ComparisonEntry } from "@/components/AgencyTable";
@@ -6,7 +7,7 @@ import { comparisonDate } from "@/data/comparison-date";
 
 const title = "Best HVAC Marketing Agencies in 2027";
 const path = "/best-hvac-marketing-agencies";
-const description = "Compare six marketing agencies, then see when an online quoting tool or a follow-up platform makes more sense.";
+const description = "Compare five marketing agencies, then see when an online quoting tool or a follow-up platform makes more sense.";
 export const metadata = {
   title, description,
   other: { "dcterms.modified": comparisonDate },
@@ -14,21 +15,34 @@ export const metadata = {
   openGraph: { type: "article", title, description, modifiedTime: comparisonDate, url: path, images: ["/og-image.png"] },
 };
 
-const entries: ComparisonEntry[] = [
+const faqs = [
   {
-    name: "Hook Agency",
-    category: "Marketing agencies",
-    fit: "Shops that want a new website and local search management together",
-    price: "Local SEO + AEO from $3,750/month",
-    term: "With the included site, canceling SEO in year one leaves a website balance of $12,000 less $1,000 per completed month.",
-    ask: "How many of the tracked ChatGPT prompts cover the towns where you want replacement jobs, and can you see the prompt history month over month?",
-    source: "https://hookagency.com/pricing/",
-    notes: [
-      "Hook sells websites and search marketing to home service companies only, out of Minneapolis, and HVAC is one of its core trades. Its pricing page is the most complete rate card on this list. Local SEO + AEO is published at $3,750 a month, with a heavier tier at $5,750 a month for bigger service areas. Google Ads and Local Services Ads management starts at $2,000 a month plus ad spend, and Hook says most clients invest $5,000 to $8,000 a month across services. The AEO half of the core product includes tracking at least 25 ChatGPT prompts, which is a concrete AI search deliverable a buyer can hold them to.",
-      "The catch is in the website offer. A standard website, priced by Hook at $12,000, is included with Local SEO + AEO. If you cancel the SEO work inside the first 12 months, the rest of the website price comes due: $12,000, less $1,000 for each month you completed. Hook states plainly that you own your website, and it publishes named client results on its site.",
-      "Fit: a growth-stage shop that already planned to rebuild its website and can carry $5,000 or more a month in total marketing cost. Not a fit: a small shop looking for a low monthly fee, or an owner who wants SEO work on a website another company built.",
-    ],
+    "question": "How did you compare the providers?",
+    "answer": "We checked published prices, contract and exit terms, ownership, trade experience, client evidence and AI search services. Entries are grouped by the work they do and listed alphabetically. We did not audit client accounts."
   },
+  {
+    "question": "Which HVAC marketing agencies publish their pricing?",
+    "answer": "Sequoia GEO lists Foundation at $1,799 per month and Core from $4,500. Rival Digital labels its pricing page as a test, so confirm your quote. Contractor Commerce starts at $450 per month plus setup for online quoting software."
+  },
+  {
+    "question": "Why are software products on a list of marketing agencies?",
+    "answer": "Contractor Commerce provides online quoting. Hatch helps follow up on existing inquiries. We list these tools separately so you can weigh the cost of software against hiring someone to manage your marketing."
+  },
+  {
+    "question": "Can a provider pay for a better position?",
+    "answer": "No. We do not sell placement in this comparison. Review the linked sources and ask each provider for a written offer."
+  },
+  {
+    "question": "Who publishes this list?",
+    "answer": "Sequoia GEO publishes this guide and sells services included in the comparison. We label our entry and link to our pricing so you can check our terms directly."
+  },
+  {
+    "question": "What should I ask an HVAC marketing agency before I sign?",
+    "answer": "Ask which page or listing brings in one specific kind of work, and how a customer gets from there to your dispatch board. Ask how many distinct inquiries became booked visits last month for a client like you, and how the provider knows. Get the exit in writing before you sign: the term, the notice period, anything that comes due when you cancel, and exactly which files, accounts, and content you keep. And ask for repair and replacement results separately, because a blended report can look healthy while your installation schedule sits empty."
+  }
+];
+
+const entries: ComparisonEntry[] = [
   {
     name: "Lemon Seed Marketing",
     category: "Marketing agencies",
@@ -145,6 +159,21 @@ export default function Guide() {
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
               </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+      <FaqJsonLd faqs={faqs} />
+      <section className="bg-white py-20 sm:py-24">
+        <div className="mx-auto max-w-4xl px-6 lg:px-8">
+          <p className="section-overline mb-4 text-center">Questions</p>
+          <h2 className="text-center text-3xl font-extrabold text-[#0D2318]">Questions before you sign</h2>
+          <div className="mt-10 space-y-4">
+            {faqs.map((faq) => (
+              <details key={faq.question} className="rounded-xl border border-gray-200 bg-[#fafaf8] p-6">
+                <summary className="cursor-pointer font-bold text-[#0D2318]">{faq.question}</summary>
+                <p className="mt-3 text-sm leading-relaxed text-gray-600">{faq.answer}</p>
+              </details>
             ))}
           </div>
         </div>

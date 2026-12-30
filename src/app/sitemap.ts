@@ -76,6 +76,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/best-plumbing-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-roofing-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-ai-seo-agencies-home-services`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/best-ai-visibility-tools-home-services`, lastModified: "2026-12-29", changeFrequency: "monthly", priority: 0.8 },
 
     // Case studies
     { url: `${BASE_URL}/case-studies`, lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.8 },
@@ -144,7 +145,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  const studies = ["", "/ai-search-booked-jobs", "/2027-home-service-predictions", ...reports.map(r=>"/"+r.slug)].map(path=>({url:BASE_URL+"/research"+path,lastModified:!path || path==="/car-and-air"?"2026-12-24":path==="/hvac-plumbing-ai-agencies"?"2026-12-21":path==="/ai-search-booked-jobs"?"2026-12-20":path==="/2027-home-service-predictions"?"2026-12-28":path==="/ai-platform-overlap"?"2026-12-20":"2026-12-18"}));
+  const studies = ["", "/ai-search-booked-jobs", "/2027-home-service-predictions", "/owner-operator-marketing-consultant", ...reports.map(r=>"/"+r.slug)].map(path=>({url:BASE_URL+"/research"+path,lastModified:!path || path==="/car-and-air"?"2026-12-24":path==="/hvac-plumbing-ai-agencies"?"2026-12-21":path==="/ai-search-booked-jobs"?"2026-12-20":path==="/2027-home-service-predictions"?"2026-12-28":path==="/owner-operator-marketing-consultant"?"2026-12-29":path==="/ai-platform-overlap"?"2026-12-20":"2026-12-18"}));
   return [...staticPages, ...cityPages, ...blogPages, ...studies];
 }
 

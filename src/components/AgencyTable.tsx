@@ -120,7 +120,7 @@ export default function AgencyTable({keys: entries, title, path, question, descr
         <aside className="rounded-xl bg-white p-5 sm:p-7">
           <h3 className="font-serif text-2xl font-bold">Why we ask about dispatch</h3>
           <p className="mt-2 leading-7">Sequoia GEO founder Aaron Husak spent 13 years running Balanced Comfort, a home service company that grew to 133 employees and made the Inc. 5000 four times. A full call board could still leave an installation crew idle.</p>
-          <p className="mt-3 leading-7">We typically work with teams running 3 to 30 trucks. <a href="#sequoia-geo" className={link}>See what each plan tracks</a>.</p>
+          <p className="mt-3 leading-7">We typically work with teams running 3 to 30 trucks. <a href="#sequoia-geo" className={link}>See what each plan tracks</a> or <Link className={link} href="/research/owner-operator-marketing-consultant">check the founder research</Link>.</p>
         </aside>
       </div>
     </section>
@@ -153,7 +153,7 @@ export default function AgencyTable({keys: entries, title, path, question, descr
     </section>
     <section id="sources" className={section + " pb-10"}>
       <h2 id="sources-title" className="font-serif text-2xl font-bold">How we compared offers</h2>
-      <p id="how-we-scored" className="mt-3 max-w-4xl leading-7">Updated <time dateTime={comparisonDate}>December 29, 2026</time>. Providers are not assigned a universal score or rank. We reviewed public information about prices, cancellation, ownership, trade experience, client evidence and AI search services. A missing figure means we could not confirm it in the cited material. Ask for current written terms. We did not independently audit each company’s results.</p>
+      <p id="how-we-scored" className="mt-3 max-w-4xl leading-7">Updated <time dateTime={comparisonDate}>December 30, 2026</time>. Providers are not assigned a universal score or rank. We reviewed public information about prices, cancellation, ownership, trade experience, client evidence and AI search services. A missing figure means we could not confirm it in the cited material. Ask for current written terms. We did not independently audit each company’s results.</p>
       <p id="buying-in-2027" className="mt-3 max-w-4xl leading-7">Our <Link className={link} href="/research/chatgpt-home-service-agencies">60 US ChatGPT answers</Link> from November 16 to December 15, 2026 measure how often names appeared. “Unmeasured” means we did not count that company. An appearance does not establish a recommendation, inquiry or booked job.</p>
     </section>
     <section id="snapshot" className="scroll-mt-36 bg-[#0d2318] text-white">

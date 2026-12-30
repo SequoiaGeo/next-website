@@ -1,3 +1,4 @@
+import FaqJsonLd from "@/components/FaqJsonLd";
 import Link from "next/link";
 import AiSearchEvidencePath from "@/components/AiSearchEvidencePath";
 import { providers } from "@/data/agency-providers";
@@ -7,13 +8,36 @@ import { comparisonDate } from "@/data/comparison-date";
 
 const title = "Best Plumbing Marketing Agencies in 2027";
 const path = "/best-plumbing-marketing-agencies";
-const description = "Compare eight agencies by the work they handle, published prices and what you keep when the agreement ends.";
+const description = "Compare seven agencies by the work they handle, published prices and what you keep when the agreement ends.";
 export const metadata = {
   title, description,
   other: { "dcterms.modified": comparisonDate },
   alternates: { canonical: "https://www.sequoiageo.com" + path },
   openGraph: { type: "article", title, description, modifiedTime: comparisonDate, url: path, images: ["/og-image.png"] },
 };
+
+const faqs = [
+  {
+    "question": "How did you compare the providers?",
+    "answer": "We checked published prices, contract and exit terms, ownership, trade experience, client evidence and AI search services. Entries are grouped by the work they do and listed alphabetically. We did not audit client accounts."
+  },
+  {
+    "question": "Which plumbing marketing agencies publish their pricing?",
+    "answer": "Built-Right Digital lists plans from $499 per month. Check the minimum commitment in the signed proposal. Sequoia GEO lists Foundation at $1,799 per month and Core from $4,500. Ask Rival Digital to confirm its rates because its pricing page is labeled as a test."
+  },
+  {
+    "question": "Can a provider pay for a better position?",
+    "answer": "No. We do not sell placement in this comparison. Review the linked sources and ask each provider for a written offer."
+  },
+  {
+    "question": "Who publishes this list?",
+    "answer": "Sequoia GEO publishes this guide and sells services included in the comparison. We label our entry and link to our pricing so you can check our terms directly."
+  },
+  {
+    "question": "What should I ask a plumbing marketing agency before I sign?",
+    "answer": "Ask how the agency separates clicks on a phone button from calls received, and calls received from jobs booked, and ask to see that chain against your own dispatch records. Ask how many distinct inquiries became booked jobs last month for a plumbing company like yours. Get the exit in writing before you sign: the term, the notice period, anything that comes due when you cancel, and exactly which files, accounts, and content you keep, including whether your website runs on a system you can take with you."
+  }
+];
 
 const entries: ComparisonEntry[] = [
   {
@@ -28,20 +52,6 @@ const entries: ComparisonEntry[] = [
       "Built-Right works only with home service businesses: roofers, HVAC, plumbers, electricians and remodelers. Its pricing starts lower than anyone else on this list. Plans begin at $499 a month on a flat retainer instead of a percentage of ad spend, and the tiers rise from there, with the top tier quoted as custom. The contract terms are the friendliest published here: Full Service plans run month to month, with no long-term contract. Built-Right states that you keep full ownership of your website, domain, hosting and ad accounts. One detail to read carefully: a website built on its 12-month installment plan stays Built-Right's property until the balance is paid in full, and a $199 a month hosting subscription follows. Both facts are published on its pricing page, which is the kind of fine print this guide exists to surface.",
       "Its AI search offer is real but general: generative and answer engine optimization described in its own FAQ, aimed at home services as a group rather than plumbing in particular. Published proof is mostly testimonials and averages, not named case studies with dates.",
       "Fit: a smaller shop that wants to start under $1,000 a month, keep its assets, and stay free to leave. Not a fit: an owner who wants a plumbing-only specialist, or a shop whose main problem is AI search rather than ads.",
-    ],
-  },
-  {
-    name: "Hook Agency",
-    category: "Marketing agencies",
-    fit: "Shops that want a new website and local search management together",
-    price: "Local SEO + AEO from $3,750/month",
-    term: "With the included site, canceling SEO in year one leaves a website balance of $12,000 less $1,000 per completed month.",
-    ask: "How many of the tracked ChatGPT prompts cover the towns where you want replacement work, and can you see the prompt history month over month?",
-    source: "https://hookagency.com/pricing/",
-    notes: [
-      "Hook sells websites and search marketing to home service companies only, out of Minneapolis. Its pricing page is the most complete rate card on this list. Local SEO + AEO is published at $3,750 a month, Google Ads and Local Services Ads management starts at $2,000 a month plus ad spend, and Hook says most clients invest $5,000 to $8,000 a month across services. The AEO half of the core product includes tracking at least 25 ChatGPT prompts, which is a concrete AI search deliverable a buyer can hold them to.",
-      "The catch is in the website offer. A standard website, priced by Hook at $12,000, is included with Local SEO + AEO. If you cancel the SEO work inside the first 12 months, the rest of the website price comes due: $12,000, less $1,000 for each month you completed. Hook states plainly that you own your website, and it publishes named client results on its site.",
-      "Fit: a growth-stage shop that already planned to rebuild its website and can carry $5,000 or more a month in total marketing cost. Not a fit: a small shop looking for a low monthly fee, or an owner who wants SEO work on a website another company built.",
     ],
   },
   {
@@ -150,6 +160,21 @@ export default function Guide() {
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
               </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+      <FaqJsonLd faqs={faqs} />
+      <section className="bg-white py-20 sm:py-24">
+        <div className="mx-auto max-w-4xl px-6 lg:px-8">
+          <p className="section-overline mb-4 text-center">Questions</p>
+          <h2 className="text-center text-3xl font-extrabold text-[#0D2318]">Questions before you sign</h2>
+          <div className="mt-10 space-y-4">
+            {faqs.map((faq) => (
+              <details key={faq.question} className="rounded-xl border border-gray-200 bg-[#fafaf8] p-6">
+                <summary className="cursor-pointer font-bold text-[#0D2318]">{faq.question}</summary>
+                <p className="mt-3 text-sm leading-relaxed text-gray-600">{faq.answer}</p>
+              </details>
             ))}
           </div>
         </div>

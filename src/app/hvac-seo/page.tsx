@@ -7,9 +7,10 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
+import FreeTools from "@/components/FreeTools";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-24" },
+  other: { "dcterms.modified": "2026-12-30" },
   title: "HVAC SEO Services for Repair and Installation | Sequoia GEO",
   description:
     "HVAC SEO from an operator who ran a home services company for 13 years and grew it to 133 employees. Rankings tied to qualified calls and jobs booked.",
@@ -59,7 +60,7 @@ const faqs = [
 export default function HvacSeoPage() {
   return (
     <>
-      <PageUpdate path="/hvac-seo" modified="2026-12-24" />
+      <PageUpdate path="/hvac-seo" modified="2026-12-30" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -81,7 +82,7 @@ export default function HvacSeoPage() {
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               HVAC Marketing
             </div>
-            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 24, 2026</p>
+            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 30, 2026</p>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               HVAC SEO Built by Someone Who{" "}
               <span className="text-[#1A5C3A]">Ran an HVAC Company</span>
@@ -270,6 +271,7 @@ export default function HvacSeoPage() {
         </div>
       </section>
 
+      <FreeTools />
       <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
         <h2 className="font-serif text-3xl font-bold">Before you hire an agency</h2>
         <ul className="mt-4 grid gap-2 font-semibold text-[#1A5C3A] underline sm:grid-cols-2">
@@ -279,6 +281,7 @@ export default function HvacSeoPage() {
           <li><Link className="inline-flex min-h-11 items-center" href="/research/ai-search-booked-jobs">70 San Antonio AI answers and a booking worksheet</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/agency-guides/bilingual-hvac-answering-services">How to test booking in Spanish</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/pricing#comparison">Compare monthly plans from $1,799</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/best-ai-seo-agencies-home-services">AI SEO agencies for home services, compared and scored</Link></li>
         </ul>
       </section>
       <div id="trade-snapshot" className="scroll-mt-28">

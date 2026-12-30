@@ -7,9 +7,10 @@ import InlineLeadForm from "@/components/InlineLeadForm";
 import type { Metadata } from "next";
 import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
+import FreeTools from "@/components/FreeTools";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-21" },
+  other: { "dcterms.modified": "2026-12-30" },
   title: "Plumbing SEO Services, Owner-Led | Sequoia GEO",
   description:
     "Plumbing SEO focused on local visibility, qualified calls, and jobs booked. Review your priorities with Aaron Husak, a former plumbing operator, in a 15-minute call.",
@@ -81,7 +82,7 @@ export default function PlumbingSeoPage() {
         description={"SEO for plumbing companies, run by a home services operator rather than an account manager, measured against booked jobs."}
         url={"https://www.sequoiageo.com/plumbing-seo"}
       />
-      <PageUpdate path="/plumbing-seo" modified="2026-12-21" />
+      <PageUpdate path="/plumbing-seo" modified="2026-12-30" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -97,7 +98,7 @@ export default function PlumbingSeoPage() {
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               Plumbing SEO Services
             </div>
-            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 21, 2026</p>
+            <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 30, 2026</p>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               Plumbing SEO Services Built to Generate{" "}
               <span className="text-[#1A5C3A]">Calls and Jobs Booked</span>
@@ -274,6 +275,7 @@ export default function PlumbingSeoPage() {
         </div>
       </section>
 
+      <FreeTools />
       <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
         <h2 className="font-serif text-3xl font-bold">Before you hire an agency</h2>
         <ul className="mt-4 grid gap-2 font-semibold text-[#1A5C3A] underline sm:grid-cols-2">
@@ -282,6 +284,7 @@ export default function PlumbingSeoPage() {
           <li><Link className="inline-flex min-h-11 items-center" href="/how-much-should-plumbers-spend-on-marketing">Plumbing marketing budgets</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/how-much-do-hvac-plumbing-leads-cost">What a plumbing lead costs</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/pricing#comparison">Compare monthly plans from $1,799</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/best-ai-seo-agencies-home-services">The best AI SEO agencies for home services, scored on published facts</Link></li>
         </ul>
       </section>
       <div id="trade-snapshot" className="scroll-mt-28">

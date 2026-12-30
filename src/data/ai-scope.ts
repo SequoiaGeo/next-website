@@ -14,11 +14,6 @@ export const aiOffers: Record<string, { coverage: string; terms: string; href: s
     terms: "AI Search Foundation, " + foundation.price + "/month. " + foundation.term,
     href: foundation.href,
   },
-  "Hook Agency": {
-    coverage: "25+ ChatGPT prompts, local rankings and Google Business Profile visibility reported monthly.",
-    terms: "Local SEO + AEO from $3,750/month. Confirm the minimum term and any other engines.",
-    href: "https://hookagency.com/pricing/",
-  },
   "HVAC SEO": {
     coverage: "Publishes an HVAC visibility index across AI platforms. Confirm the client prompt count and engines separately.",
     terms: "Quote after audit. Three months initially, then monthly with 30 days’ notice.",

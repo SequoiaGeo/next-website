@@ -5,7 +5,7 @@ import { comparisonDate } from "@/data/comparison-date";
 
 const title = "Best AI SEO Agencies for Home Services in 2027";
 const path = "/best-ai-seo-agencies-home-services";
-const description = "Compare ten providers on pricing, terms and what they can show you about calls and booked work.";
+const description = "Compare eight providers on pricing, terms and what they can show you about calls and booked work.";
 export const metadata = {
   title, description,
   other: { "dcterms.modified": comparisonDate },
@@ -32,21 +32,6 @@ const faqs = [
 ];
 const entries: ComparisonEntry[] = [
   {
-    name: "CI Web Group",
-    category: "Marketing agencies",
-    fit: "Companies ready to rebuild on a new platform and pay for AI work by the credit",
-    price: "Plans $600 to $8,000/mo plus a one-time website build. AI agent work $10 per credit",
-    term: "Month to month, 30 days written notice, fees non-refundable",
-    ask: "Walk us through the export we receive if we leave in month eight, file by file, and what a rebuild of the exported site would cost us in time.",
-    source: "https://ciwebgroup.com/featured-customers/grayducttechnologies",
-    notes: [
-      "CI Web Group is the most changed company on this list since we last checked it in August. It has rebuilt its offer around its own platform, Hydra OS, and an agent it calls the Hydra SEO / AEO / GEO Agent, which works the live site and bills by the credit: $10 per credit, 100-credit minimum, published on its own comparison pages. Machine-readable structure, including schema, answer-first content and an llms.txt file, ships with the website build. Ongoing search work runs through a credit plan that CI says most clients fund at a few hundred dollars a month up to about $3,000 a month per market and service category. Marketing plans overall are published as month to month, typically $600 to $8,000 a month, plus a one-time website build that runs from $2,500 to $235,000 depending on size, with monthly maintenance on top.",
-      "The terms reward a careful read, in both directions. There is no long-term contract and no cancellation fee, and leaving takes 30 days written notice. CI also publishes, in its terms, that fees are earned when paid and are non-refundable, that paid fees stay non-refundable if you leave, and that your content stays available for export for 30 days after termination before it may be deleted. On ownership, its marketing pages say you own your site, domain and data, and its cancellation page explains the handoff platform by platform. For a Hydra OS site, the platform itself does not transfer. Your content does, along with a static snapshot of the live site. Its terms add that deliverables are licensed rather than assigned unless your agreement says otherwise. None of this is hidden. All of it should be read before the build starts, not after.",
-      "Its published proof is the most dated and sourced in this comparison: named plumbing and HVAC clients with figures tied to specific reporting windows in the spring of 2026, including a plumbing company whose traffic multiplied in its first 28 days on the new platform. Its focus is trades-led rather than trades-only. Its own pages also name professional services, franchise organizations and private equity among the buyers it serves, and its terms and its marketing pages do not describe the scope the same way.",
-      "Fit: a company that already knows it needs a new website, is comfortable on a platform it will not own outright, and wants AI work itemized by the credit. Not a fit: an owner who wants to keep an existing WordPress site, a flat retainer, or refunds on the table.",
-    ],
-  },
-  {
     name: "First Page Sage",
     category: "Marketing agencies",
     fit: "Companies that want a content-led GEO program and no contract",
@@ -58,20 +43,6 @@ const entries: ComparisonEntry[] = [
       "First Page Sage is a content-led SEO and GEO firm whose published book leans enterprise and B2B: SaaS, healthcare, fintech, manufacturing and law firms fill most of its client list, and home services is one of eight industry programs it runs, covering residential HVAC, plumbing and electrical plus commercial mechanical contractors. Its GEO method is published in real detail. A combined campaign publishes six to seven pieces of content a month, and its HVAC page puts seven deliverables a month on combined campaigns and six on GEO-only work.",
       "On money, First Page Sage is month to month and says so plainly and repeatedly: no long-term contracts, on its homepage, its services page and its HVAC page. The price is harder to find. No service page publishes one. The figure that exists is in the firm's own October 2026 pricing research report, which lists First Page Sage itself at $6,000 to $12,000 a month on monthly deliverable credits, month to month from the first month. That is a real published number from the firm's own site, and it sits where an enterprise-leaning firm usually sits. What a deliverable credit buys, and any setup fee, are not published. On ownership, the firm states that your team fully owns the content it produces for your website. Website, domain and ad account ownership are not addressed on the pages checked. Its case studies are detailed but mostly anonymized, and none of its published case studies is a home service company. The HVAC proof is aggregate figures without a named client.",
       "Fit: a larger home service company, or a group with commercial work, that wants a content and authority program aimed at AI recommendations and is comfortable at an enterprise price with no contract. Not a fit: a residential operator who wants a local specialist, a published rate card, or proof from a named contractor.",
-    ],
-  },
-  {
-    name: "Hook Agency",
-    category: "Marketing agencies",
-    fit: "Shops that want local search and AI tracking in one bundled product",
-    price: "Local SEO + AEO from $3,750/month",
-    term: "With the included site, canceling SEO in year one leaves a website balance of $12,000 less $1,000 per completed month.",
-    ask: "How many of the tracked ChatGPT prompts cover the towns where you want replacement work, and can you see the prompt history month over month?",
-    source: "https://hookagency.com/pricing/",
-    notes: [
-      "Hook sells websites and search marketing to home service companies only, out of Minneapolis, and it sells AI search as part of the core product rather than an add-on. The product is called Local SEO + AEO, published at $3,750 a month, and the pricing page states what the AEO half includes: at least 25 ChatGPT prompts, tracked and reported monthly, alongside local rankings and Google Business Profile visibility. Google Ads and Local Services Ads management starts at $2,000 a month plus ad spend, and Hook says most clients invest $5,000 to $8,000 a month across services. Its pricing page names clients with figures, including a Michigan mechanical contractor credited with 35 new organic rankings five months after a website redesign.",
-      "Its SEO agreements run 12 months before going month to month. Hook's own December 2026 explanation of its exit terms says the agreement has a three-month minimum, and leaving inside year one takes 10 days notice plus half of one month's fee. A standard website, priced at $12,000, is included with Local SEO + AEO, and if you cancel the SEO work inside the first 12 months the rest of the website price comes due, $12,000 less $1,000 for each month completed. Hook states plainly that you own your website and your ad account.",
-      "Fit: a growth-stage shop that already planned to rebuild its website, wants ChatGPT tracking it can hold the agency to, and can carry $5,000 or more a month in total marketing cost. Not a fit: a small shop looking for a low monthly fee, or an owner who wants out in the first year without a balance coming due.",
     ],
   },
   {
@@ -173,7 +144,7 @@ export default function Guide() {
       <section className="bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <p className="section-overline mb-4 text-center">Questions</p>
-          <h2 className="text-center text-3xl font-extrabold text-[#0D2318]">Before choosing an AI SEO agency</h2>
+          <h2 className="text-center text-3xl font-extrabold text-[#0D2318]">Questions before you sign</h2>
           <div className="mt-10 space-y-4">
             {faqs.map((faq) => (
               <details key={faq.question} className="rounded-xl border border-gray-200 bg-[#fafaf8] p-6">

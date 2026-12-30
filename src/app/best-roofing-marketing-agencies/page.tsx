@@ -1,3 +1,4 @@
+import FaqJsonLd from "@/components/FaqJsonLd";
 import Link from "next/link";
 import AiSearchEvidencePath from "@/components/AiSearchEvidencePath";
 import AgencyTable, { sequoia, type ComparisonEntry } from "@/components/AgencyTable";
@@ -14,6 +15,33 @@ export const metadata = {
   openGraph: { type: "article", title, description, modifiedTime: comparisonDate, url: path, images: ["/og-image.png"] },
 };
 
+const faqs = [
+  {
+    "question": "How did you compare the providers?",
+    "answer": "We checked published prices, contract and exit terms, ownership, trade experience, client evidence and AI search services. Entries are grouped by the work they do and listed alphabetically. We did not audit client accounts."
+  },
+  {
+    "question": "Which roofing marketing agencies publish their pricing?",
+    "answer": "Built-Right Digital lists plans from $499 per month. Sequoia GEO lists Foundation at $1,799 per month and Core from $4,500. Ask Roofing Webmasters for the ongoing monthly fee in addition to the starting charge."
+  },
+  {
+    "question": "Why are a CRM and a pay-per-lead company on a list of agencies?",
+    "answer": "An agency can manage your marketing. With pay-per-lead services, you pay for individual inquiries under a separate agreement. CRM tools help staff respond. Compare costs per inspection held and ask who owns the contact records."
+  },
+  {
+    "question": "Can a provider pay for a better position?",
+    "answer": "No. We do not sell placement in this comparison. Review the linked sources and ask each provider for a written offer."
+  },
+  {
+    "question": "Who publishes this list?",
+    "answer": "Sequoia GEO publishes this guide and sells services included in the comparison. We label our entry and link to our pricing so you can check our terms directly."
+  },
+  {
+    "question": "What should I ask a roofing marketing agency before I sign?",
+    "answer": "Ask for the monthly fee in writing, not just the cost to start. Ask what a website buy-out would cost at month six and at month twelve, and what happens to your jobsite photos, reviews, and published job records if you leave. Read the terms document, not just the marketing page: on this list, two agencies publish easier terms on their marketing pages than their own terms pages allow. And ask how the agency separates repair calls, replacement estimates, and storm inquiries in its reporting, because a blended lead count can look healthy while your replacement schedule sits empty."
+  }
+];
+
 const entries: ComparisonEntry[] = [
   {
     name: "Built-Right Digital",
@@ -28,21 +56,6 @@ const entries: ComparisonEntry[] = [
       "This entry carries the most important fine print on the page, so read it slowly. Built-Right's pricing page and FAQ say full service plans are month to month with no long-term contracts, and its FAQ says you own your website and accounts from day one. Its own Terms and Conditions say something narrower. Under the Terms, the initial term is whatever your signed quote specifies, and if the quote is silent, the defaults are six months for SEO and website maintenance and three months for paid advertising. Termination is allowed after the minimum term on 30 days written notice, and early termination means paying all fees due through the rest of the initial term. On ownership, the Terms say ad and analytics accounts are yours and are transferred back within 15 business days if you are current on payments, and your domain is yours at all times. But a website paid for on the installment plan stays Built-Right's property until the full amount is paid, and leaving early means paying the remaining balance to receive ownership. The pricing page's own disclaimer adds that a $199 a month hosting subscription starts automatically when the installment plan is paid off, and bills until you cancel it. None of this makes Built-Right a bad choice. It makes the signed quote and the Terms the documents that matter, not the pricing page headline.",
       "Published proof is mixed. Its best documented case study is dated and measured by call tracking, a Pompano Beach HVAC company whose monthly calls grew from 11 to 85 between March and October 2026, but the client is not named and the trade is HVAC, not roofing. The roofing results on its roofers page are unnamed and undated: 160 or more roofing leads a month with zero ad spend in Houston, 53 booked roofing appointments in three months, and similar tiles. Those may all be true.",
       "Fit: a smaller roofing company that wants to start under $1,000 a month, keep its ad accounts and domain in its own name, and is willing to read the Terms before signing. Not a fit: an owner who takes \"month to month\" at face value without reading the quote, or who wants a roofing-only specialist.",
-    ],
-  },
-  {
-    name: "Hook Agency",
-    category: "Marketing agencies",
-    fit: "Growth-stage roofers who want a rebuilt website, aggressive local search and AI tracking in one program",
-    price: "Local SEO + AEO from $3,750/month",
-    term: "With the included site, canceling SEO in year one leaves a website balance of $12,000 less $1,000 per completed month.",
-    ask: "Of the tracked ChatGPT prompts, how many cover replacement and repair searches in the towns we actually serve, and what happens to the website balance if we cancel at month eight?",
-    source: "https://hookagency.com/pricing/",
-    notes: [
-      "Hook sells websites and search marketing to home service companies only, and roofing is one of its deepest verticals, with dedicated pages for roofing SEO, roofing AI optimization, roofing pay-per-click, roofing website design and Local Services Ads management. Its pricing page is the most complete rate card on this list. Local SEO + AEO is published at $3,750 a month with a standard website included. Google Ads and Local Services Ads management starts at $2,000 a month on a flat retainer that scales with ad spend. Meta Ads starts at $3,000 a month. Hook says most clients invest $5,000 to $8,000 a month across services, which is the only published total-investment range on this list.",
-      "The AI deliverable is concrete enough to hold them to. The Local SEO + AEO package includes more than 25 ChatGPT prompts, tracked and reported monthly, and its roofing AEO page describes tracking specific queries inside AI engines, like \"best roofer in [city],\" to show whether your business is being recommended. On ownership, Hook's pricing FAQ says you own your website 100 percent and you own your ad account, with your own card connected to the spend.",
-      "The catch is in the website offer. The standard website included with Local SEO + AEO is a $12,000 site. If you cancel the SEO work inside the first 12 months, the rest of the site price comes due: $12,000, less $1,000 for each month you completed. Hook publishes that clause on its pricing page, in plain language, which is more than most agencies do with terms like it. Its published proof is the strongest here: named roofing case studies with figures and periods, including Badgerland Exteriors (121 marketing-qualified leads in 2025 on a $3,500 monthly ad budget) and Young Construction (176 confirmed inbound leads in 2025, with a 200 percent year-over-year increase in first-page rankings over 19 months from an April 2024 start). Hook's roofing SEO page also says plainly that it fits growth-mode contractors best, above roughly $2 million to $3 million in revenue depending on which of its pages you read.",
-      "Fit: a growth-stage roofing company that already planned to rebuild its website and can carry $5,000 or more a month in total marketing cost. Not a fit: a small company looking for a low monthly fee, or an owner who wants SEO work on a website another company built and wants to keep it that way.",
     ],
   },
   {
@@ -158,6 +171,21 @@ export default function Guide() {
           ].map((link) => <Link key={link.href} href={link.href} className="rounded-xl border border-gray-200 bg-[#fafaf8] px-5 py-4 text-sm font-semibold text-[#1A5C3A] shadow-sm hover:border-[#3A9E6A]/40 hover:shadow-md transition">{link.label}</Link>)}</div>
         </div>
       </aside>
+      <FaqJsonLd faqs={faqs} />
+      <section className="bg-white py-20 sm:py-24">
+        <div className="mx-auto max-w-4xl px-6 lg:px-8">
+          <p className="section-overline mb-4 text-center">Questions</p>
+          <h2 className="text-center text-3xl font-extrabold text-[#0D2318]">Questions before you sign</h2>
+          <div className="mt-10 space-y-4">
+            {faqs.map((faq) => (
+              <details key={faq.question} className="rounded-xl border border-gray-200 bg-[#fafaf8] p-6">
+                <summary className="cursor-pointer font-bold text-[#0D2318]">{faq.question}</summary>
+                <p className="mt-3 text-sm leading-relaxed text-gray-600">{faq.answer}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
       <AgencyGuides />
     </>
   );
