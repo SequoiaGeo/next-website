@@ -290,6 +290,7 @@ export default function RoofingSeoPage() {
           <li><Link className="inline-flex min-h-11 items-center" href="/best-roofing-marketing-agencies">Compare roofing agencies</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/case-studies/luma-exteriors">Local map results for Luma</Link></li>
           <li><Link className="inline-flex min-h-11 items-center" href="/pricing#comparison">Compare monthly plans from $1,799</Link></li>
+          <li><Link className="inline-flex min-h-11 items-center" href="/best-ai-seo-agencies-home-services">Compare the best AI SEO agencies for home services</Link></li>
         </ul>
       </section>
       <div id="trade-snapshot" className="scroll-mt-28">
