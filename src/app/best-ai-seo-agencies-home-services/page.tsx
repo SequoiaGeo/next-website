@@ -6,7 +6,7 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import FaqJsonLd from "@/components/FaqJsonLd";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-29" },
+  other: { "dcterms.modified": "2026-12-30" },
   title: "Best AI SEO Agencies for Home Services in 2027: 8 Compared and Scored",
   description:
     "Eight AI SEO agencies for home services, scored on published pricing, contract terms, ownership, focus, proof and AI search offers.",
@@ -36,7 +36,7 @@ const faqs = [
 export default function BestAiSeoAgenciesHomeServicesPage() {
   return (
     <div className="min-h-screen bg-[#fafaf8]">
-      <PageUpdate modified="2026-12-29" path="/best-ai-seo-agencies-home-services" />
+      <PageUpdate modified="2026-12-30" path="/best-ai-seo-agencies-home-services" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -54,6 +54,7 @@ export default function BestAiSeoAgenciesHomeServicesPage() {
           <h1 className="font-serif text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
             Best AI SEO Agencies for Home Services in 2027: 8 Compared and Scored
           </h1>
+          <p className="mt-4 text-sm text-[#C8EDD2]/70">By Sequoia GEO. Updated <time dateTime="2026-12-30">December 30, 2026</time>.</p>
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-[#C8EDD2]/80">
             If you want to read a price before you book a call, three providers on this list publish one for the work itself: WebFX (AI SEO tiers starting at $3,000 a month, six-month commitment), Searchbloom (search engagements starting at $3,000 a month, AI SEO included rather than sold separately) and Sequoia GEO (Foundation at $1,799 a month, Core from $4,500 a month, 90-day initial term). If you want the deepest published AI search method and price is a later conversation, iPullRank and First Page Sage publish serious GEO programs and no service-page pricing. If you want one platform to run your website, ads, intake and AI search together, Scorpion and RYNO are built for that, and both price on a call.
           </p>
