@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import FieldVitals from '@/components/FieldVitals';
 import AiReferrerTracker from "@/components/AiReferrerTracker";
 import CampaignAttributionTracker from "@/components/CampaignAttributionTracker";
 import SitewideIntentTracker from "@/components/SitewideIntentTracker";
@@ -15,7 +16,7 @@ export default function ConsentTracking({ gaId, clarityId }: { gaId?: string; cl
   }, [gaId, clarityId]);
   if (!ready) return null;
   return <>
-    {gaId && <><AiReferrerTracker /><SitewideIntentTracker /></>}
+    {gaId && <><FieldVitals /><AiReferrerTracker /><SitewideIntentTracker /></>}
     <CampaignAttributionTracker />
   </>;
 }
