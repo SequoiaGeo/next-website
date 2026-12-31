@@ -104,7 +104,7 @@ export default function PlumbingSeoPage() {
               Plumbing SEO Services Built to Generate{" "}
               <span className="text-[#1A5C3A]">Calls and Jobs Booked</span>
             </h1>
-            <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">Does the same plumber show up for a clogged drain tonight and a planned sewer repair? We check both searches and how each customer can reach you.</p>
+            <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">Does the same plumber show up for a clogged drain tonight and a planned sewer repair? We check which companies appear for each job, what the homeowner sees and whether your office can trace the inquiry to a booked visit.</p>
             <div className="mt-6 flex flex-wrap items-center justify-center gap-5">
               <a href="#trade-snapshot" data-analytics-source="plumbing_seo_snapshot" className="inline-flex min-h-12 items-center rounded-lg bg-[#0D3828] px-5 py-3 font-bold text-white">Get my free AI Search Snapshot</a>
               <Link href="/contact#book" data-analytics-source="plumbing_seo_hero_review" className="inline-flex min-h-11 items-center font-semibold underline">Book a 15-minute call</Link>

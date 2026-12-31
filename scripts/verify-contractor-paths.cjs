@@ -24,7 +24,7 @@ async function check(ctx, [slug, id, source], width) {
     const response = await page.goto(base+"/"+slug, {waitUntil:"domcontentloaded"});
     assert.equal(response.status(), 200);
     await page.evaluate(() => document.fonts.ready);
-    const decline = page.getByRole("button",{name:"Decline",exact:true});
+    const decline = page.getByRole("button",{name:"Decline cookies",exact:true});
     // Wait for the consent UI to mount so a layout shift cannot move the CTA mid-click.
     if (await decline.isVisible() || (await ctx.cookies()).length === 0) {
       await decline.waitFor({state:"visible",timeout:2000}).catch(()=>{});

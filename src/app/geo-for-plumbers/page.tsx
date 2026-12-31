@@ -110,7 +110,7 @@ export default function GeoForPlumbersPage() {
               AI SEO for Plumbers: Help Homeowners{" "}
               <span className="text-[#1A5C3A]">Find and Choose Your Company</span>
             </h1>
-            <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-700">See who appears for drain clearing and sewer estimates in your city. Get three priorities by email within two business days.</p>
+            <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-700">Who can fix a leaking pipe, clear a blocked drain or quote a sewer repair in your city? Get three priorities by email within two business days.</p>
           <div className="mt-5 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
                 href="/ai-search-assessment#assessment-form" data-analytics-source="plumbing_geo_hero"
@@ -130,7 +130,7 @@ export default function GeoForPlumbersPage() {
           <div className="mx-auto max-w-3xl rounded-2xl border border-[#bed3c5] bg-white p-5 text-left text-[#0d3023] sm:p-7">
             <h2 className="font-serif text-2xl font-bold">What does AI search visibility cost for plumbing?</h2>
             <p className="my-3">Our <Link className="font-semibold underline" href={foundation.href}>Foundation plan</Link> costs {foundation.price} per month for one trade and location. Each month we check {foundation.monitoring}, work on two pages and publish four Google Business Profile posts.</p>
-            <p className="text-base">Comparing answer engine optimization (AEO) or generative engine optimization (GEO) services? {foundation.term} <Link className="underline" href="/pricing#guarantee">Read the terms</Link>.</p>
+            <p className="text-base">No provider can guarantee an AI recommendation. Comparing answer engine optimization (AEO) or generative engine optimization (GEO) services? {foundation.term} <Link className="underline" href="/pricing#guarantee">Read the terms</Link>.</p>
             <div className="mt-4 flex flex-wrap gap-x-6 gap-y-3 font-semibold underline"><Link href="/podcast/las-vegas-plumbing-ai-search#field-test">Try the Las Vegas plumbing test</Link><Link href="/agency-guides/plumbing-ai-search">Compare plumbing agencies</Link></div>
           </div>
 
