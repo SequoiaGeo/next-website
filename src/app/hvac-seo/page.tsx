@@ -106,6 +106,7 @@ export default function HvacSeoPage() {
           <Link href="/research/ai-search-booked-jobs#servicetitan" prefetch={false}>Trace a call to a booked job</Link>
         </div>
       </section>
+      <div className="mobile-details">
       <section aria-labelledby="hvac-client-result" className="bg-[#eef5ef] py-10 sm:py-12">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-wide text-[#1A5C3A]">San Antonio HVAC · Checked December 21, 2026</p>
@@ -299,6 +300,7 @@ export default function HvacSeoPage() {
           collectCompany
           buttonText="Get My Free AI Search Snapshot"
         />
+      </div>
       </div>
     </>
   );
