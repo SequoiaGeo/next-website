@@ -337,3 +337,21 @@ h1[class], h2[class] {
 .forest-navigation[data-homepage="true"] .brand-logo { width: 83.2px; height: 83.2px; }
 @media (max-width: 1023px) { .forest-navigation[data-homepage="true"] .brand-logo { width: 67.6px; height: 67.6px; } }
 @media (max-width: 1023px) { .forest-navigation[data-homepage="true"] #mobile-navigation { top: 84px; } }
+
+/* The two longest landing pages have over a dozen stacked sections. Let
+   mobile browsers postpone off-screen layout, while keeping every section
+   in the HTML. Resolve the full layout before fragment navigation or print. */
+@media screen and (max-width: 767px) {
+  html:not(:has(:target)) .forest-home > section:nth-of-type(n+4),
+  html:not(:has(:target)) #main-content:has(> #hvac-cost) > section:nth-of-type(n+3) {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto var(--section-height, 1200px);
+  }
+  .forest-home > :is(#client-case-studies, #search-everywhere, #proof) { --section-height: 1750px; }
+  .forest-home > #pricing-plans { --section-height: 2200px; }
+  .forest-home > :is(#how-it-works, #questions, #services) { --section-height: 875px; }
+  .forest-home > #contact { --section-height: 500px; }
+  #main-content:has(> #hvac-cost) > section:is(:nth-of-type(4), :nth-of-type(5), :nth-of-type(7)) { --section-height: 1500px; }
+  #main-content:has(> #hvac-cost) > section:is(:nth-of-type(8), :nth-of-type(9)) { --section-height: 2300px; }
+  #main-content:has(> #hvac-cost) > section:is(:nth-of-type(6), :nth-of-type(10), :nth-of-type(12)) { --section-height: 520px; }
+}
