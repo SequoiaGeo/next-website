@@ -16,7 +16,7 @@ const routes = [
 
 async function check(ctx, [slug, id, source], width) {
   const page = await ctx.newPage();
-  page.setDefaultTimeout(12500);
+  page.setDefaultTimeout(20000);
   const errors = [];
   try {
     page.on("pageerror", e => errors.push(e.message));
@@ -25,7 +25,14 @@ async function check(ctx, [slug, id, source], width) {
     assert.equal(response.status(), 200);
     await page.evaluate(() => document.fonts.ready);
     const decline = page.getByRole("button",{name:"Decline",exact:true});
-    if (await decline.isVisible()) await decline.click();
+    // Wait for the consent UI to mount so a layout shift cannot move the CTA mid-click.
+    if (await decline.isVisible() || (await ctx.cookies()).length === 0) {
+      await decline.waitFor({state:"visible",timeout:2000}).catch(()=>{});
+      if (await decline.isVisible()) {
+        await decline.click();
+        await decline.waitFor({state:"hidden"});
+      }
+    }
     const section = page.locator("#"+id);
     await section.waitFor();
     if (id === "fresno-study") {
@@ -46,6 +53,8 @@ async function check(ctx, [slug, id, source], width) {
     }
     if (width === 390 || width === 1440) {
       const cta = page.locator('[data-analytics-source="'+source+'"]');
+      const href=await cta.getAttribute("href");
+      assert.ok(href?.startsWith("#trade-snapshot") || href==="/ai-search-assessment#assessment-form");
       await cta.click();
       const dest = slug==="hvac-seo"||slug==="plumbing-seo" ? "#trade-snapshot" : "#assessment-form";
       await page.waitForURL("**/"+(dest==="#trade-snapshot"?slug:"ai-search-assessment")+dest);

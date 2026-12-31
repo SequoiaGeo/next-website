@@ -92,19 +92,19 @@ export default function PlumbingSeoPage() {
       />
       <FaqJsonLd faqs={faqs} />
       {/* Hero */}
-      <section className="relative overflow-hidden bg-[#fafaf8] py-14 sm:py-28">
+      <section className="relative overflow-hidden bg-[#fafaf8] py-8 sm:py-14">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#3A9E6A]/30 bg-white px-5 py-2 text-sm font-medium text-[#1A5C3A] shadow-sm mb-6">
+            <div className="hidden sm:inline-flex items-center gap-2 rounded-full border border-[#3A9E6A]/30 bg-white px-5 py-2 text-sm font-medium text-[#1A5C3A] shadow-sm mb-6">
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               Plumbing SEO Services
             </div>
             <p className="mb-3 text-sm font-semibold text-[#24593b]">Sequoia GEO · Updated December 30, 2026</p>
-            <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
+            <h1 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               Plumbing SEO Services Built to Generate{" "}
               <span className="text-[#1A5C3A]">Calls and Jobs Booked</span>
             </h1>
-            <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">When a drain backs up tonight, does AI suggest the same plumber it names for a planned sewer repair? We check the services and neighborhoods your crews cover, correct conflicting information and match inquiries to booked work when your records allow.</p>
+            <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">Does the same plumber show up for a clogged drain tonight and a planned sewer repair? We check both searches and how each customer can reach you.</p>
             <div className="mt-6 flex flex-wrap items-center justify-center gap-5">
               <a href="#trade-snapshot" data-analytics-source="plumbing_seo_snapshot" className="inline-flex min-h-12 items-center rounded-lg bg-[#0D3828] px-5 py-3 font-bold text-white">Get my free AI Search Snapshot</a>
               <Link href="/contact#book" data-analytics-source="plumbing_seo_hero_review" className="inline-flex min-h-11 items-center font-semibold underline">Book a 15-minute call</Link>

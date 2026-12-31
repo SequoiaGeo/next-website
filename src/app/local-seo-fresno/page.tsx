@@ -113,23 +113,19 @@ export default function LocalSeoFresnoPage() {
       />
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-[#fafaf8] py-20 sm:py-28">
+      <section className="relative overflow-hidden bg-[#fafaf8] py-8 sm:py-14">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#3A9E6A]/30 bg-white px-5 py-2 text-sm font-medium text-[#1A5C3A] shadow-sm mb-6">
+            <div className="hidden sm:inline-flex items-center gap-2 rounded-full border border-[#3A9E6A]/30 bg-white px-5 py-2 text-sm font-medium text-[#1A5C3A] shadow-sm mb-6">
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               Local SEO · Fresno, CA
             </div>
-            <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
+            <h1 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               Local SEO in Fresno for{" "}
               <span className="text-[#1A5C3A]">home service companies</span>
             </h1>
-            <p className="mt-6 text-xl leading-relaxed text-gray-600">
-              If your crews need more AC replacements in Fresno, a full calendar of repair calls can hide the problem.
-              We check which services show up in Google Maps and which inquiries lead to estimates.
-            </p>
-            <p className="mt-4 text-lg leading-relaxed text-gray-600">
-              Tell us the job and neighborhood you want to reach. Aaron checks 10 to 20 local homeowner questions and emails three priorities within two business days.
+            <p className="mt-4 text-lg leading-7 text-gray-700 sm:text-xl">
+              Does your shop show up for AC replacement as often as repair? Tell us your service and neighborhood. Get three local search priorities by email within two business days.
             </p>
             <div className="mt-7 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Link href="/ai-search-assessment#assessment-form" data-analytics-source="fresno_maps_snapshot" className="inline-flex min-h-12 items-center justify-center rounded-lg bg-[#1A5C3A] px-6 py-4 text-base font-bold text-white hover:bg-[#0D2318]">
@@ -354,7 +350,7 @@ export default function LocalSeoFresnoPage() {
               No pitch deck. No obligation. Just a straight read on your situation from someone
               who has spent 13 years marketing a local Fresno business.
             </p>
-            <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+            <div className="mt-5 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
                 href="#book" data-analytics-source="fresno_footer_review"
                 className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#0D2318] shadow-lg transition hover:bg-[#C8EDD2]"

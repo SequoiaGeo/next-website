@@ -99,29 +99,21 @@ export default function GeoForPlumbersPage() {
       />
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-[#fafaf8] py-20 sm:py-28">
+      <section className="relative overflow-hidden bg-[#fafaf8] py-8 sm:py-14">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#3A9E6A]/30 bg-white px-5 py-2 text-sm font-medium text-[#1A5C3A] shadow-sm mb-6">
+            <div className="hidden sm:inline-flex items-center gap-2 rounded-full border border-[#3A9E6A]/30 bg-white px-5 py-2 text-sm font-medium text-[#1A5C3A] shadow-sm mb-6">
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               AI SEO · Plumbing Companies
             </div>
-            <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
+            <h1 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               AI SEO for Plumbers: Help Homeowners{" "}
               <span className="text-[#1A5C3A]">Find and Choose Your Company</span>
             </h1>
-            <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-700">Who can fix a leaking pipe, clear a blocked drain tonight or quote a tankless water heater installation? We test those searches, check your hours and follow the path to an estimate. No provider can guarantee an AI recommendation.</p>
-          <Link href="#fresno-study" className="mt-4 inline-block font-bold text-[#14502f] underline">See the Fresno drain and sewer study</Link>
-          <FieldExpert job="water heater installations" />
-          <div className="mx-auto max-w-3xl rounded-2xl border border-[#bed3c5] bg-white p-5 text-left text-[#0d3023] sm:p-7">
-            <h2 className="font-serif text-2xl font-bold">What does AI search visibility cost for plumbing?</h2>
-            <p className="my-3">Our <Link className="font-semibold underline" href={foundation.href}>Foundation plan</Link> costs {foundation.price} per month for one trade and location. Each month we check {foundation.monitoring}, work on two pages and publish four Google Business Profile posts.</p>
-            <p className="text-base">Comparing answer engine optimization (AEO) or generative engine optimization (GEO) services? {foundation.term} <Link className="underline" href="/pricing#guarantee">Read the terms</Link>.</p>
-            <div className="mt-4 flex flex-wrap gap-x-6 gap-y-3 font-semibold underline"><Link href="/podcast/las-vegas-plumbing-ai-search#field-test">Try the Las Vegas plumbing test</Link><Link href="/agency-guides/plumbing-ai-search">Compare plumbing agencies</Link></div>
-          </div>
-          <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+            <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-700">See who appears for drain clearing and sewer estimates in your city. Get three priorities by email within two business days.</p>
+          <div className="mt-5 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
-                href="/ai-search-assessment#assessment-form"
+                href="/ai-search-assessment#assessment-form" data-analytics-source="plumbing_geo_hero"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
                 Request a Free AI Search Snapshot
@@ -133,6 +125,15 @@ export default function GeoForPlumbersPage() {
                 (559) 521-3122
               </a>
             </div>
+          <Link href="#fresno-study" className="mt-4 inline-block font-bold text-[#14502f] underline">See the Fresno drain and sewer study</Link>
+          <FieldExpert job="water heater installations" />
+          <div className="mx-auto max-w-3xl rounded-2xl border border-[#bed3c5] bg-white p-5 text-left text-[#0d3023] sm:p-7">
+            <h2 className="font-serif text-2xl font-bold">What does AI search visibility cost for plumbing?</h2>
+            <p className="my-3">Our <Link className="font-semibold underline" href={foundation.href}>Foundation plan</Link> costs {foundation.price} per month for one trade and location. Each month we check {foundation.monitoring}, work on two pages and publish four Google Business Profile posts.</p>
+            <p className="text-base">Comparing answer engine optimization (AEO) or generative engine optimization (GEO) services? {foundation.term} <Link className="underline" href="/pricing#guarantee">Read the terms</Link>.</p>
+            <div className="mt-4 flex flex-wrap gap-x-6 gap-y-3 font-semibold underline"><Link href="/podcast/las-vegas-plumbing-ai-search#field-test">Try the Las Vegas plumbing test</Link><Link href="/agency-guides/plumbing-ai-search">Compare plumbing agencies</Link></div>
+          </div>
+
           </div>
         </div>
       </section>
