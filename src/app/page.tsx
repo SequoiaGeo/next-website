@@ -66,6 +66,7 @@ export default function Home() {
           <Link className="mt-4 inline-block font-bold underline underline-offset-4" href="/research/chatgpt-home-service-agencies">See the questions, results and data</Link>
         </div>
       </section>
+      <div className="mobile-details">
       <HomepageCaseStudies />
       <HomepageTestimonials />
       <SearchPlans />
@@ -191,6 +192,7 @@ export default function Home() {
         </div>
       </section>
       <p className="forest-results-note">Results vary. Rankings, lead volume and AI recommendations are not guaranteed.</p>
+      </div>
     </div>
   );
 }
