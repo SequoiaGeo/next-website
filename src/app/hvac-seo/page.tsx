@@ -91,7 +91,7 @@ export default function HvacSeoPage() {
             <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">Need more replacement estimates? I’ll compare who appears for emergency AC repair and heat pump installation, then check how each homeowner reaches your team.</p>
             <div className="mt-6 flex flex-wrap items-center justify-center gap-5">
               <a href="#trade-snapshot" data-analytics-source="hvac_seo_snapshot" className="inline-flex min-h-12 items-center rounded-lg bg-[#0D3828] px-5 py-3 font-bold text-white">Get my free AI Search Snapshot</a>
-              <Link href="/contact#book" data-analytics-source="hvac_seo_hero_review" className="inline-flex min-h-11 items-center font-semibold underline">Book a 15-minute call</Link>
+              <Link href="/contact#book" data-analytics-source="hvac_seo_hero_review" className="inline-flex min-h-11 items-center font-semibold underline" prefetch={false}>Book a 15-minute call</Link>
             </div>
             <FieldExpert job="system replacements" caseHref="/case-studies/amazing-air-solutions" caseLabel="See Amazing Air’s mobile booking example" />
           </div>
@@ -102,8 +102,8 @@ export default function HvacSeoPage() {
         <p>At Sequoia GEO, AI Search Foundation costs $1,799 per month for one trade and location. We check 25 homeowner questions, work on two pages and publish four Google Business Profile posts each month. Core starts at $4,500 per month and adds Local Services Ads management. Ad spend is separate.</p>
         <p>If you have room for more system replacements, ask for the number of replacement estimates that made it onto the calendar. Keep routine maintenance and emergency repair calls separate.</p>
         <div className="flex flex-wrap gap-x-6 gap-y-3 font-semibold underline">
-          <Link href="/how-much-does-seo-cost-for-contractors#hvac">Compare the first 90 days of HVAC costs</Link>
-          <Link href="/research/ai-search-booked-jobs#servicetitan">Trace a call to a booked job</Link>
+          <Link href="/how-much-does-seo-cost-for-contractors#hvac" prefetch={false}>Compare the first 90 days of HVAC costs</Link>
+          <Link href="/research/ai-search-booked-jobs#servicetitan" prefetch={false}>Trace a call to a booked job</Link>
         </div>
       </section>
       <section aria-labelledby="hvac-client-result" className="bg-[#eef5ef] py-10 sm:py-12">
@@ -115,8 +115,8 @@ export default function HvacSeoPage() {
             <div className="rounded-xl bg-white p-5"><h3 className="text-xl font-bold">“My AC stopped cooling.”</h3><p className="mt-2 leading-7">The homeowner selects a visit time and sees the applicable diagnostic fee. Dispatch can check whether a service visit was scheduled.</p></div>
             <div className="rounded-xl bg-white p-5"><h3 className="text-xl font-bold">“What would a new unit cost?”</h3><p className="mt-2 leading-7">The replacement path shows a free estimate. The office can track those estimate requests separately from repair calls.</p></div>
           </div>
-          <p className="mt-5 leading-7">The test verified the fee display. For a separate look at discovery, our <Link href="/research/ai-search-booked-jobs#questions" className="font-semibold underline">San Antonio ChatGPT study</Link> named Davco Service Co. in 8 of 14 answers about reliable AC repair and 0 of 14 when the question also asked about pricing and reviews. Neither check measures jobs booked.</p>
-          <Link href="/case-studies/amazing-air-solutions" className="mt-5 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4 hover:text-[#0D2318]">See Amazing Air&rsquo;s work and results</Link><Link href="/best-hvac-marketing-agencies#seo-check" className="mt-4 block font-semibold text-[#1A5C3A] underline">Compare five HVAC agencies on SEO and tracking</Link>
+          <p className="mt-5 leading-7">The test verified the fee display. For a separate look at discovery, our <Link href="/research/ai-search-booked-jobs#questions" className="font-semibold underline" prefetch={false}>San Antonio ChatGPT study</Link> named Davco Service Co. in 8 of 14 answers about reliable AC repair and 0 of 14 when the question also asked about pricing and reviews. Neither check measures jobs booked.</p>
+          <Link href="/case-studies/amazing-air-solutions" className="mt-5 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4 hover:text-[#0D2318]" prefetch={false}>See Amazing Air&rsquo;s work and results</Link><Link href="/best-hvac-marketing-agencies#seo-check" className="mt-4 block font-semibold text-[#1A5C3A] underline" prefetch={false}>Compare five HVAC agencies on SEO and tracking</Link>
         </div>
       </section>
       <section aria-labelledby="hvac-service-scope" className="bg-white py-16 sm:py-20">
@@ -131,8 +131,8 @@ export default function HvacSeoPage() {
               ["Progress you can review", "Review completed changes, remaining priorities, search visibility, and captured inquiries. Report qualified leads and booked jobs when the records verify them, with attribution gaps stated plainly."],
             ].map(([title, description]) => <div key={title} className="rounded-xl border border-gray-200 p-6"><dt className="text-lg font-bold text-[#1A5C3A]">{title}</dt><dd className="mt-3 leading-relaxed text-gray-600">{description}</dd></div>)}
           </dl>
-          <p className="mt-6 leading-relaxed text-gray-600">A full website rebuild, paid-ad management, and ad spend are not automatically included. <Link href="/websites" className="font-semibold text-[#1A5C3A] underline">Website projects</Link> and <Link href="/pricing" className="font-semibold text-[#1A5C3A] underline">ongoing search engagements</Link> have a written scope. No rankings or AI recommendations are guaranteed.</p>
-<p className="mt-5 leading-relaxed">For the AI-search part of the plan, read <Link href="/blog/get-business-mentioned-ai-search-contractors" className="font-semibold underline underline-offset-4">how contractors can improve their AI search sources</Link>.</p>
+          <p className="mt-6 leading-relaxed text-gray-600">A full website rebuild, paid-ad management, and ad spend are not automatically included. <Link href="/websites" className="font-semibold text-[#1A5C3A] underline" prefetch={false}>Website projects</Link> and <Link href="/pricing" className="font-semibold text-[#1A5C3A] underline" prefetch={false}>ongoing search engagements</Link> have a written scope. No rankings or AI recommendations are guaranteed.</p>
+<p className="mt-5 leading-relaxed">For the AI-search part of the plan, read <Link href="/blog/get-business-mentioned-ai-search-contractors" className="font-semibold underline underline-offset-4" prefetch={false}>how contractors can improve their AI search sources</Link>.</p>
         </div>
       </section>
       <section className="bg-white py-20">
@@ -175,7 +175,7 @@ export default function HvacSeoPage() {
             market: an exteriors contractor I manage in a Texas metro pays $150.68 average on the
             same platform, 38 charged leads at $5,725.87 from March through July 2026. These are
             real charged prices, not estimates. Charged-lead data across more trades is in{" "}
-            <Link href="/how-much-do-hvac-plumbing-leads-cost" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">
+            <Link href="/how-much-do-hvac-plumbing-leads-cost" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]" prefetch={false}>
               how much HVAC and plumbing leads cost
             </Link>.
           </p>

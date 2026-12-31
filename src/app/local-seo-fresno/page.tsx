@@ -128,10 +128,10 @@ export default function LocalSeoFresnoPage() {
               Does your shop show up for AC replacement as often as repair? Tell us your service and neighborhood. Get three local search priorities by email within two business days.
             </p>
             <div className="mt-7 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link href="/ai-search-assessment#assessment-form" data-analytics-source="fresno_maps_snapshot" className="inline-flex min-h-12 items-center justify-center rounded-lg bg-[#1A5C3A] px-6 py-4 text-base font-bold text-white hover:bg-[#0D2318]">
+              <Link href="/ai-search-assessment#assessment-form" data-analytics-source="fresno_maps_snapshot" className="inline-flex min-h-12 items-center justify-center rounded-lg bg-[#1A5C3A] px-6 py-4 text-base font-bold text-white hover:bg-[#0D2318]" prefetch={false}>
                 Get my free AI Search Snapshot
               </Link>
-              <Link href="/research/sample-snapshot" className="py-2 font-bold text-[#1A5C3A] underline">See a sample report</Link>
+              <Link href="/research/sample-snapshot" className="py-2 font-bold text-[#1A5C3A] underline" prefetch={false}>See a sample report</Link>
             </div>
             <div className="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[#14502f]">
               <Link href="#book" data-analytics-source="fresno_hero_review" className="py-2 font-semibold underline">Book a 15-minute call</Link>
@@ -189,7 +189,7 @@ export default function LocalSeoFresnoPage() {
               },
             ].map((item) => (
               <div key={item.title} className="rounded-2xl border border-white/10 bg-white/5 p-6">
-                <h3 className="text-base font-bold text-[#3A9E6A]">{item.title}</h3>
+                <h3 className="text-base font-bold text-[#8EDBB4]">{item.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#C8EDD2]/70">{item.body}</p>
               </div>
             ))}
@@ -283,7 +283,7 @@ export default function LocalSeoFresnoPage() {
                 },
               ].map((item) => (
                 <div key={item.number} className="flex gap-6">
-                  <div className="flex-shrink-0 text-4xl font-black text-[#C8EDD2]">{item.number}</div>
+                  <div className="flex-shrink-0 text-4xl font-black text-[#367958]">{item.number}</div>
                   <div>
                     <h3 className="text-base font-bold text-[#1a1a1a]">{item.heading}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-gray-600">{item.body}</p>

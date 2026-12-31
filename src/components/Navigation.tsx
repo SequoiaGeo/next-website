@@ -115,13 +115,13 @@ export default function Navigation() {
     <header
       data-homepage={isHomepage}
       data-over-hero={isHomepage && !scrolled && !mobileOpen && !servicesOpen && !resourcesOpen}
-      className={`forest-navigation sticky top-0 z-50 w-full transition-all duration-300 ${
+      className={`forest-navigation ${mobileOpen ? "fixed inset-x-0" : "sticky"} top-0 z-50 w-full transition-colors duration-300 ${
         scrolled ? "border-b border-gray-200 shadow-sm" : "border-b border-gray-100"
       }`}
     >
       <nav aria-label="Main navigation" className="container-narrow flex items-center justify-between py-3 lg:py-4">
         {/* Logo */}
-        <Link href="/" aria-label="Sequoia GEO homepage" className="flex items-center gap-3 shrink-0">
+        <Link prefetch={false} href="/" aria-label="Sequoia GEO homepage" className="flex items-center gap-3 shrink-0">
           <Image src="/logo.png" alt="Sequoia GEO" width={64} height={64} sizes={isHomepage ? "(max-width: 1023px) 68px, 84px" : "64px"} className="brand-logo" priority />
         </Link>
 
@@ -155,7 +155,7 @@ export default function Navigation() {
                       {group.group}
                     </p>
                     {group.items.map((item) => (
-                      <Link
+                      <Link prefetch={false}
                         key={item.href}
                         href={item.href}
                         onClick={() => setServicesOpen(false)}
@@ -170,21 +170,21 @@ export default function Navigation() {
             )}
           </div>
 
-          <Link
+          <Link prefetch={false}
             href="/case-studies"
             className="text-sm font-medium text-gray-700 hover:text-[#1A5C3A] transition-colors"
           >
             Client Work
           </Link>
 
-          <Link
+          <Link prefetch={false}
             href="/pricing"
             className="text-sm font-medium whitespace-nowrap text-gray-700 hover:text-[#1A5C3A] transition-colors"
           >
             Pricing
           </Link>
 
-          <Link
+          <Link prefetch={false}
             href="/podcast"
             className="text-sm font-medium text-gray-700 hover:text-[#1A5C3A] transition-colors"
           >
@@ -231,7 +231,7 @@ export default function Navigation() {
                           {item.label}
                         </a>
                       ) : (
-                        <Link
+                        <Link prefetch={false}
                           key={item.href}
                           href={item.href}
                           onClick={() => setResourcesOpen(false)}
@@ -247,7 +247,7 @@ export default function Navigation() {
             )}
           </div>
 
-          <Link
+          <Link prefetch={false}
             href="/about-sequoia-geo"
             className="text-sm font-medium text-gray-700 hover:text-[#1A5C3A] transition-colors"
           >
@@ -267,7 +267,7 @@ export default function Navigation() {
             </svg>
             (559) 521-3122
           </a>
-          <Link
+          <Link prefetch={false}
             href="/ai-search-assessment"
             onClick={() => trackCtaIntent("header_desktop", "intake")}
             className="forest-button forest-nav-button"
@@ -301,7 +301,7 @@ export default function Navigation() {
           mobileOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
       >
-        <div className="flex flex-col px-6 py-8 gap-2">
+        {mobileOpen && <div className="flex flex-col px-6 py-8 gap-2">
           {/* Mobile Services accordion */}
           <button
             onClick={() => setMobileServicesOpen(!mobileServicesOpen)}
@@ -326,7 +326,7 @@ export default function Navigation() {
                 <div key={group.group} className="mb-3">
                   <p className="text-xs font-bold text-[#3A9E6A] uppercase tracking-wider py-1">{group.group}</p>
                   {group.items.map((item) => (
-                    <Link
+                    <Link prefetch={false}
                       key={item.href}
                       href={item.href}
                       onClick={() => setMobileOpen(false)}
@@ -340,7 +340,7 @@ export default function Navigation() {
             </div>
           )}
 
-          <Link
+          <Link prefetch={false}
             href="/case-studies"
             onClick={() => setMobileOpen(false)}
             className="text-lg font-medium text-gray-800 hover:text-[#1A5C3A] py-3 border-b border-gray-100 transition-colors"
@@ -348,7 +348,7 @@ export default function Navigation() {
             Client Work
           </Link>
 
-          <Link
+          <Link prefetch={false}
             href="/pricing"
             onClick={() => setMobileOpen(false)}
             className="text-lg font-medium text-gray-800 hover:text-[#1A5C3A] py-3 border-b border-gray-100 transition-colors"
@@ -356,7 +356,7 @@ export default function Navigation() {
             Pricing
           </Link>
 
-          <Link
+          <Link prefetch={false}
             href="/podcast"
             onClick={() => setMobileOpen(false)}
             className="text-lg font-medium text-gray-800 hover:text-[#1A5C3A] py-3 border-b border-gray-100 transition-colors"
@@ -400,7 +400,7 @@ export default function Navigation() {
                         {item.label}
                       </a>
                     ) : (
-                      <Link
+                      <Link prefetch={false}
                         key={item.href}
                         href={item.href}
                         onClick={() => setMobileOpen(false)}
@@ -415,7 +415,7 @@ export default function Navigation() {
             </div>
           )}
 
-          <Link
+          <Link prefetch={false}
             href="/about-sequoia-geo"
             onClick={() => setMobileOpen(false)}
             className="text-lg font-medium text-gray-800 hover:text-[#1A5C3A] py-3 border-b border-gray-100 transition-colors"
@@ -433,7 +433,7 @@ export default function Navigation() {
               </svg>
               (559) 521-3122
             </a>
-            <Link
+            <Link prefetch={false}
               href="/ai-search-assessment"
               onClick={() => {
                 setMobileOpen(false);
@@ -444,7 +444,7 @@ export default function Navigation() {
               Free AI Search Snapshot
             </Link>
           </div>
-        </div>
+        </div>}
       </div>
     </header>
   );

@@ -205,7 +205,7 @@ export default function InlineLeadForm({
                       required
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
-                      className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
+                      className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-[#1a1a1a] placeholder-gray-500 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
                       placeholder="Your name"
                     />
                   </div>
@@ -219,7 +219,7 @@ export default function InlineLeadForm({
                       required={!snapshot}
                       value={form.phone}
                       onChange={(e) => setForm({ ...form, smsConsent: e.target.value.trim() ? form.smsConsent : false, phone: e.target.value })}
-                      className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
+                      className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-[#1a1a1a] placeholder-gray-500 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
                       placeholder="(555) 555-5555"
                     />
                   </div>
@@ -235,7 +235,7 @@ export default function InlineLeadForm({
                     required
                     value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
-                    className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
+                    className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-[#1a1a1a] placeholder-gray-500 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
                     placeholder="you@company.com"
                   />
                 </div>
@@ -252,7 +252,7 @@ export default function InlineLeadForm({
                       type="text"
                       required={snapshot} value={form.company}
                       onChange={(e) => setForm({ ...form, company: e.target.value })}
-                      className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-[#1a1a1a] placeholder-gray-400 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
+                      className="mt-1.5 w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-[#1a1a1a] placeholder-gray-500 focus:border-[#3A9E6A] focus:outline-none focus:ring-2 focus:ring-[#3A9E6A]/20"
                       placeholder={companyPlaceholder}
                     />
                   </div>
@@ -291,7 +291,7 @@ export default function InlineLeadForm({
                   {loading ? "Sending…" : buttonText}
                 </button>
 
-                <p className="text-center text-xs text-gray-400">
+                <p className="text-center text-sm text-gray-600">
                   Prefer to talk? <a href="tel:5595213122" onClick={() => trackCallIntent(`${source}_inline_form`)} className="font-medium text-[#1A5C3A]">(559) 521-3122</a>
                 </p>
               </form>

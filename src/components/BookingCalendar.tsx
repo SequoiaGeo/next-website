@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { trackEvent } from "@/lib/analytics";
 import { readCampaignAttribution } from "@/lib/campaign-attribution";
 import { readAiAttribution } from "@/lib/ai-attribution";
@@ -49,10 +49,29 @@ function trackBookingInteraction(interactionType: "calendar_focus" | "fallback_c
  */
 export default function BookingCalendar({ className }: { className?: string }) {
   const iframeRef = useRef<HTMLIFrameElement>(null);
+  // Keep the calendar's full space reserved. Load Google when the visitor
+  // approaches the scheduler, or immediately on a direct booking link.
+  const [loadCalendar, setLoadCalendar] = useState(false);
+  useEffect(() => {
+    const frame = iframeRef.current;
+    if (!frame || location.hash === "#book" || !("IntersectionObserver" in window)) {
+      setLoadCalendar(true);
+      return;
+    }
+    const near = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        setLoadCalendar(true);
+        near.disconnect();
+      }
+    }, { rootMargin: "120px 0px" });
+    near.observe(frame);
+    return () => near.disconnect();
+  }, []);
   const engaged = useRef(false);
   const viewed = useRef(false);
 
   useEffect(() => {
+    if (!loadCalendar) return;
     const onBlur = () => {
       if (engaged.current) return;
       if (document.activeElement === iframeRef.current) {
@@ -89,13 +108,15 @@ export default function BookingCalendar({ className }: { className?: string }) {
       observer?.disconnect();
       if (viewTimer) clearTimeout(viewTimer);
     };
-  }, []);
+  }, [loadCalendar]);
 
   return (
     <div className={className}>
       <iframe
+        className="booking-frame"
         ref={iframeRef}
-        src={EMBED_URL}
+        src={loadCalendar ? EMBED_URL : undefined}
+        onFocus={() => setLoadCalendar(true)}
         style={{ border: 0 }}
         width="100%"
         height="700"
@@ -104,7 +125,7 @@ export default function BookingCalendar({ className }: { className?: string }) {
         loading="lazy"
       />
       {/* Always-visible fallback in case the embed fails to load */}
-      <p className="mt-3 text-center text-sm text-gray-500">
+      <p className="mt-3 text-center text-sm text-gray-600">
         Calendar not loading?{" "}
         <a
           href={SHORT_LINK}

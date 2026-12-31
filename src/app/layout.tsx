@@ -1,4 +1,5 @@
 import { officeSummary, openingHoursSpecification } from "@/lib/office-hours";
+import { CONSENT_KEY, CONSENT_VERSION, CONSENT_DURATION_MS } from "@/lib/cookie-consent.mjs";
 import type { Metadata } from "next";
 import "./globals.css";
 import Navigation from "@/components/Navigation";
@@ -175,6 +176,16 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        {/* Reserve first-visit banner space from first paint. The CSS rule only
+            suppresses the initial prompt for returning visitors. CookieBanner
+            always rechecks consent before enabling any tracking. */}
+        <style id="choice-layout">{`@media (scripting: none) { [data-initial-consent], .booking-frame { display:none } }`}</style>
+        <script dangerouslySetInnerHTML={{__html: `try {
+          const v = JSON.parse(localStorage.getItem("${CONSENT_KEY}")), now = Date.now();
+          if (v && v.version === ${CONSENT_VERSION} && ["accepted","declined"].includes(v.choice)
+              && Number.isFinite(v.expiresAt) && v.expiresAt > now && v.expiresAt <= now + ${CONSENT_DURATION_MS})
+            document.getElementById("choice-layout").sheet.insertRule("[data-initial-consent]{display:none}");
+        } catch {}`}} />
         <link rel="describedby" href="/llms.txt" type="text/markdown" />
         <link rel="preload" href="/fonts/sequoia-fraunces-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="preload" href="/fonts/sequoia-inter-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
@@ -191,6 +202,8 @@ export default function RootLayout({
           Skip to main content
         </a>
 
+        {/* Stream the consent prompt before content so its height is known on slow connections. */}
+        <CookieBanner gaId={process.env.NEXT_PUBLIC_GA_ID} clarityId={process.env.NEXT_PUBLIC_CLARITY_ID} />
         <ChromeGate>
           <Navigation />
         </ChromeGate>
@@ -203,7 +216,6 @@ export default function RootLayout({
             landing pages that ship their own StickyCallBar. */}
         <StickyMobileCTA />
 
-        <CookieBanner gaId={process.env.NEXT_PUBLIC_GA_ID} clarityId={process.env.NEXT_PUBLIC_CLARITY_ID} />
         <SequoiaKnowledgeInterface />
 
       </body>
