@@ -1,0 +1,66 @@
+name: Public link review
+on:
+  schedule:
+    - cron: '40 18 * * 3'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/public-link-review.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Extract public internal links
+        run: |
+          python - <<'PY'
+          import urllib.parse,urllib.request,re
+          from html.parser import HTMLParser
+          origin='https://www.sequoiageo.com'
+          urls=set()
+          class Links(HTMLParser):
+              def handle_starttag(self,tag,attrs):
+                  href=dict(attrs).get('href')
+                  if tag=='a' and href:
+                      u=urllib.parse.urlsplit(urllib.parse.urljoin(page,href))
+                      if u.netloc=='www.sequoiageo.com' and re.fullmatch(r'/[a-zA-Z0-9_./-]*',u.path) and not u.path.startswith('/api/'):
+                          urls.add(origin+u.path)
+          for route in ['/','/contact','/hvac-seo','/local-seo-fresno','/pricing','/ai-search-assessment']:
+              page=origin+route
+              with urllib.request.urlopen(page,timeout=25) as response:
+                  Links().feed(response.read().decode())
+          assert 10<=len(urls)<=1000
+          with open('public-links.txt','w') as f: print(*sorted(urls),sep=chr(10),file=f)
+          PY
+      - name: Check public website links with Lychee
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8
+        with:
+          fail: false
+          failIfEmpty: true
+          format: json
+          jobSummary: false
+          output: link-report.json
+          args: >-
+            --no-progress --exclude-all-private --max-concurrency 4 --max-retries 1 --timeout 15
+            public-links.txt
+      - name: Summarize public links
+        run: |
+          python - <<'PY'
+          import json,os,re
+          report=json.load(open('link-report.json'))
+          ok=report['successful']
+          failed=report['errors']
+          errors=report['timeouts']
+          print('LinkReviewTotals',ok,failed,errors)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out:
+              print(f'Checked public links with Lychee. {ok} successful, {failed} errors, {errors} timed out.',file=out)
+              for items in [*report['error_map'].values(),*report['timeout_map'].values()]:
+                  for item in items:
+                      url=item.get('url','')
+                      if re.fullmatch(r'https://www[.]sequoiageo[.]com/[a-zA-Z0-9_./-]*',url):
+                          print('*',url,file=out)
+          if failed or errors or not ok: raise SystemExit(1)
+          PY
