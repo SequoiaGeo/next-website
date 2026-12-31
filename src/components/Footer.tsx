@@ -180,7 +180,7 @@ export default function Footer() {
               <ul className="space-y-1 text-sm leading-6 text-pale-green/90">
                 {officeLines.map(line => <li key={line}>{line}</li>)}
               </ul>
-              <p className="mt-2 text-sm text-pale-green/80">{appointmentNote}</p>
+              <p className="mt-2 text-sm text-pale-green">{appointmentNote}</p>
             </div>
           </div>
 
@@ -190,7 +190,7 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-white/10">
         <div className="container-narrow py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-sm text-pale-green/80">
+          <p className="text-sm text-pale-green">
             &copy; 2026 Sequoia GEO. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
@@ -198,7 +198,7 @@ export default function Footer() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm text-pale-green/80 hover:text-white transition-colors"
+                className="text-sm text-pale-green hover:text-white transition-colors"
               >
                 {link.label}
               </a>
