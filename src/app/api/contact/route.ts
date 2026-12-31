@@ -1,3 +1,4 @@
+import { safeAnalyticsState } from "@/lib/capture-diagnostics.mjs";
 import { Resend } from "resend";
 import { NextResponse } from "next/server";
 import { randomUUID } from "node:crypto";
@@ -258,6 +259,7 @@ export async function POST(req: Request) {
     const safeCompany = escapeHtml(company);
     const safeMessage = escapeHtml(message);
     const safeSource = escapeHtml(source);
+    const analyticsState = safeAnalyticsState(body.analyticsState);
     const safeCampaign = campaignAttribution
       ? {
           utm_source: escapeHtml(campaignAttribution.utm_source),
@@ -337,6 +339,7 @@ export async function POST(req: Request) {
               <td style="padding: 10px 0; border-bottom: 1px solid #eee; font-size: 13px; color: #888;">Source</td>
               <td style="padding: 10px 0; border-bottom: 1px solid #eee; font-size: 14px; color: #1a1a1a;">${safeSource}</td>
             </tr>
+            <tr><td>Browser analytics at submit</td><td>${analyticsState}</td></tr>
             ${safeCampaign ? `
             <tr>
               <td style="padding: 10px 0; border-bottom: 1px solid #eee; font-size: 13px; color: #888;">Campaign</td>
@@ -430,6 +433,7 @@ export async function POST(req: Request) {
       {
         leadId,
         captureKind: "contact",
+        analyticsState,
         profileHelpContext: isProfileHelp ? message : undefined,
         estimateAiConsent: source === "estimate_review" && body.estimateAiConsent === true,
         firstName: legacyWebhookPayload.firstName,

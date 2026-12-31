@@ -124,5 +124,7 @@ export function trackCtaIntent(source: string, ctaContract?: string) {
 /** Fire an arbitrary GA4 event (engagement, clicks, etc.). */
 export function trackEvent(name: string, params: Record<string, unknown> = {}) {
   if (typeof window === "undefined" || typeof window.gtag !== "function") return;
-  window.gtag("event", name, { experience_version: EXPERIENCE_VERSION, ...analyticsEventParams(params) });
+  try {
+    window.gtag("event", name, { experience_version: EXPERIENCE_VERSION, ...analyticsEventParams(params) });
+  } catch { /* Optional analytics cannot change the outcome of a form. */ }
 }

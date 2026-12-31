@@ -10,6 +10,7 @@ const DIRECT_ENV = {
 const BASE_INPUT = {
   leadId: "11111111-2222-4333-8444-555555555555",
   captureKind: "contact",
+  analyticsState: "tag_pending",
   firstName: "Lead",
   lastName: "Example",
   email: "Lead@example.com",
@@ -182,6 +183,7 @@ test("creates a standard contact without tags, DND changes, opportunities, or ra
 
   const note = calls.find((call) => new URL(call.url).pathname.endsWith("/notes") && call.init.method === "POST");
   const noteBody = JSON.parse(note.init.body).body;
+  assert.match(noteBody, /analytics_at_submit: tag_pending/);
   assert.match(noteBody, /lead_id: 11111111-2222-4333-8444-555555555555/);
   assert.match(noteBody, /campaign: facebook \/ organic_social \/ public_surface_audit_august/);
   assert.match(noteBody, /reported_discovery_source: ai_assistant/);
