@@ -166,14 +166,14 @@ button:focus-visible {
   src: url("/fonts/sequoia-inter-latin.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
-  font-display: swap;
+  font-display: optional;
 }
 @font-face {
   font-family: "Sequoia Fraunces";
   src: url("/fonts/sequoia-fraunces-latin.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
-  font-display: swap;
+  font-display: optional;
 }
 :root {
   --font-inter: "Sequoia Inter", Arial;
