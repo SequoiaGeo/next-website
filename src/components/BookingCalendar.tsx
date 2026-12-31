@@ -48,12 +48,13 @@ function trackBookingInteraction(interactionType: "calendar_focus" | "fallback_c
  * scheduler visibility and interaction only. A focus event is not a booking.
  */
 export default function BookingCalendar({ className }: { className?: string }) {
+  const slotRef = useRef<HTMLDivElement>(null);
   const iframeRef = useRef<HTMLIFrameElement>(null);
   // Keep the calendar's full space reserved. Load Google when the visitor
   // approaches the scheduler, or immediately on a direct booking link.
   const [loadCalendar, setLoadCalendar] = useState(false);
   useEffect(() => {
-    const frame = iframeRef.current;
+    const frame = slotRef.current;
     if (!frame || location.hash === "#book" || !("IntersectionObserver" in window)) {
       setLoadCalendar(true);
       return;
@@ -112,18 +113,18 @@ export default function BookingCalendar({ className }: { className?: string }) {
 
   return (
     <div className={className}>
-      <iframe
-        className="booking-frame"
-        ref={iframeRef}
-        src={loadCalendar ? EMBED_URL : undefined}
-        onFocus={() => setLoadCalendar(true)}
-        style={{ border: 0 }}
-        width="100%"
-        height="700"
-        frameBorder="0"
-        title="Book a strategy call with Aaron Husak"
-        loading="lazy"
-      />
+      <div ref={slotRef} className="booking-frame h-[700px]">
+        {loadCalendar && (
+          <iframe
+            ref={iframeRef}
+            src={EMBED_URL}
+            style={{ border: 0 }}
+            width="100%"
+            height="700"
+            title="Book a strategy call with Aaron Husak"
+          />
+        )}
+      </div>
       {/* Always-visible fallback in case the embed fails to load */}
       <p className="mt-3 text-center text-sm text-gray-600">
         Calendar not loading?{" "}
