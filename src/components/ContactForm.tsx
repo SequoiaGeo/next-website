@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef, FormEvent } from "react";
 import { trackCallIntent, trackCapturedLead, trackEvent } from "@/lib/analytics";
+import { analyticsAtSubmit } from "@/lib/capture-diagnostics.mjs";
 import { readCampaignAttribution } from "@/lib/campaign-attribution";
 import { readAiAttribution } from "@/lib/ai-attribution";
 import BookingCalendar from "@/components/BookingCalendar";
@@ -20,6 +21,7 @@ import { trackKnowledgeStage } from "@/lib/sequoia-knowledge-analytics";
 
 export default function ContactForm({ showEngagementTerms = true }: { showEngagementTerms?: boolean }) {
   const [submitted, setSubmitted] = useState(false);
+  const submitting = useRef(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [hasPreparedDraft, setHasPreparedDraft] = useState(false);
@@ -100,6 +102,8 @@ export default function ContactForm({ showEngagementTerms = true }: { showEngage
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const market = new FormData(e.currentTarget);
+    if (submitting.current) return;
+    submitting.current = true;
     setLoading(true);
     setError(null);
 
@@ -109,6 +113,7 @@ export default function ContactForm({ showEngagementTerms = true }: { showEngage
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...form,
+          analyticsState: analyticsAtSubmit(window),
           businessWebsite: market.get("businessWebsite"),
           snapshotTrade: market.get("snapshotTrade"),
           snapshotServiceArea: market.get("snapshotServiceArea"),
@@ -123,6 +128,9 @@ export default function ContactForm({ showEngagementTerms = true }: { showEngage
       if (!res.ok) throw new Error("Submission failed");
       const result = (await res.json().catch(() => ({}))) as Record<string, unknown>;
       if (!form.website) {
+        if (result.success !== true || result.captured !== true) {
+          throw new Error("Capture was not confirmed");
+        }
         const captured = trackCapturedLead(result, {
           source: knowledgeOriginRef.current
             ? "sequoia_knowledge_interface"
@@ -146,6 +154,7 @@ export default function ContactForm({ showEngagementTerms = true }: { showEngage
       trackEvent("form_error", { source: "contact_form", cta_contract: "intake" });
       setError("Something went wrong. Please call (559) 521-3122 or email Aaron@sequoiageo.com directly.");
     } finally {
+      submitting.current = false;
       setLoading(false);
     }
   };

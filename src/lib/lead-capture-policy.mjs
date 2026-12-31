@@ -54,7 +54,8 @@ export function dispatchCapturedLead(response, params, emitters) {
     measurement_contract: LEAD_MEASUREMENT_CONTRACT,
     lead_id: response.leadId,
   };
-  if (emitConversion) emitConversion(measurement);
-  if (emitEvent) emitEvent("form_success", measurement);
+  // A failed optional destination must not turn a saved request into a retry.
+  try { if (emitConversion) emitConversion(measurement); } catch { /* Independent destination */ }
+  try { if (emitEvent) emitEvent("form_success", measurement); } catch { /* Receipt already saved */ }
   return true;
 }

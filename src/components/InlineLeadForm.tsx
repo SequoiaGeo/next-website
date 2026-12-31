@@ -8,6 +8,7 @@
 
 import { useState, useEffect, useRef, FormEvent } from "react";
 import { trackCallIntent, trackCapturedLead, trackCtaIntent, trackEvent } from "@/lib/analytics";
+import { analyticsAtSubmit } from "@/lib/capture-diagnostics.mjs";
 import { readCampaignAttribution } from "@/lib/campaign-attribution";
 import { readAiAttribution } from "@/lib/ai-attribution";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
@@ -94,6 +95,7 @@ export default function InlineLeadForm({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...form,
+          analyticsState: analyticsAtSubmit(window),
           ...(tradeSnapshot ? { requestType: "trade_snapshot" } : {}),
           businessWebsite: market.get("businessWebsite"),
           snapshotTrade: market.get("snapshotTrade"),

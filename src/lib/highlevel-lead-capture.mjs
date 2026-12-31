@@ -1,3 +1,4 @@
+import { safeAnalyticsState } from "./capture-diagnostics.mjs";
 const HIGHLEVEL_API_BASE = "https://services.leadconnectorhq.com";
 const HIGHLEVEL_API_VERSION = "2021-07-28";
 const REQUEST_TIMEOUT_MS = 4500;
@@ -96,6 +97,7 @@ function evidenceNote(input, now) {
     `captured_at: ${now().toISOString()}`,
     `record_type: ${input.isSyntheticTest ? "synthetic_test" : "website_submission"}`,
     `capture_kind: ${CAPTURE_KINDS.has(input.captureKind) ? input.captureKind : "contact"}`,
+    `analytics_at_submit: ${safeAnalyticsState(input.analyticsState)}`,
     `form_source: ${FORM_SOURCES.has(input.source) ? input.source : "contact_form"}`,
     ...(input.source === "estimate_review" && input.estimateAiConsent === true
       ? ["estimate_review_consent: ChatGPT, Claude, Gemini and human review of authorized redacted sample; version 2026-09-25; no marketing consent; document to follow by email"] : []),
