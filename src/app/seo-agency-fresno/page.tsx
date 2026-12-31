@@ -76,26 +76,23 @@ export default function SeoAgencyFresnoPage() {
       />
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-[#fafaf8] py-20 sm:py-28">
+      <section className="relative overflow-hidden bg-[#fafaf8] py-8 sm:py-14">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#3A9E6A]/30 bg-white px-5 py-2 text-sm font-medium text-[#1A5C3A] shadow-sm mb-6">
+            <div className="hidden sm:inline-flex items-center gap-2 rounded-full border border-[#3A9E6A]/30 bg-white px-5 py-2 text-sm font-medium text-[#1A5C3A] shadow-sm mb-6">
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
               Fresno, California · HVAC and plumbing
             </div>
-            <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
+            <h1 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               Contractor SEO in Fresno for{" "}
               <span className="font-serif text-[#1A5C3A]">Google Maps and AI search</span>
             </h1>
-            <p className="mt-6 text-xl leading-relaxed text-gray-600">
-              A Fresno homeowner with no cooling needs a repair today. A homeowner with a replacement quote wants a second opinion. Which one can find your shop?
+            <p className="mt-4 text-lg leading-7 text-gray-700 sm:text-xl">
+              Aaron Husak ran Balanced Comfort in Fresno for 13 years. He’ll check who appears for the jobs you want and email three priorities within two business days.
             </p>
-            <p className="mt-4 text-lg leading-relaxed text-gray-500">
-              Aaron Husak ran Balanced Comfort in Fresno for 13 years. He checks how your business appears in Google, ChatGPT and Gemini for the jobs your crews want. Get three priorities by email within two business days.
-            </p>
-            <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+            <div className="mt-5 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
-                href="/ai-search-assessment" data-analytics-source="fresno_contractor_snapshot"
+                href="/ai-search-assessment#assessment-form" data-analytics-source="fresno_contractor_snapshot"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
                 Get My Free AI Search Snapshot
@@ -111,7 +108,11 @@ export default function SeoAgencyFresnoPage() {
         </div>
       </section>
 
-      {/* Credibility bar */}
+      <div className="mx-auto max-w-4xl px-6 py-6 text-center text-[#14502f]">
+        <Link href="/research/sample-snapshot" className="font-semibold underline">Preview the five-question sample</Link>
+        <span className="mx-3" aria-hidden="true">·</span>
+        <Link href="/local-seo-fresno#map-evidence" className="font-semibold underline">See our Fresno map check</Link>
+      </div>
       <section className="bg-[#0D2318] py-16">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
@@ -119,7 +120,7 @@ export default function SeoAgencyFresnoPage() {
               What can a homeowner verify before calling?
             </h2>
             <p className="mt-4 text-lg text-[#C8EDD2]/80">
-              Two Fresno web searches on December 20, 2026 surfaced different kinds of evidence. These examples show what each page makes clear. They are not AI rankings or endorsements.
+              We checked two Fresno service pages on December 20, 2026. One homeowner needs dispatch today. The other needs a way to share a quote. The public pages show the next step. Only the contractor’s records can confirm a booking.
             </p>
           </div>
           <div className="mx-auto mt-10 grid max-w-4xl gap-5 sm:grid-cols-2">
@@ -173,7 +174,7 @@ export default function SeoAgencyFresnoPage() {
                 title: "AI search for home services",
                 body: "Compare the contractors recommended for repairs with those recommended for planned work and see which sources the answers cite.",
                 href: "/ai-search-for-home-services",
-                cta: "Explore AI search",
+                cta: "AI search",
               },
             ].map((item) => (
               <div key={item.cta} className="flex flex-col rounded-2xl border border-gray-200 bg-[#fafaf8] p-7">

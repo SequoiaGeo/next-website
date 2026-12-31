@@ -18,6 +18,7 @@ import FiremansChimneySweep from "@/app/case-studies/firemans-chimney-sweep/page
 import LumaExteriors from "@/app/case-studies/luma-exteriors/page";
 import WindowInsulationCompany from "@/app/case-studies/window-insulation-company/page";
 import AiSearchBookedJobs from "@/app/research/ai-search-booked-jobs/page";
+import FresnoMaps from "@/app/local-seo-fresno/page";
 import FresnoContractor from "@/app/seo-agency-fresno/page";
 import RestorationAi from "@/app/geo-for-restoration/page";
 import GarageAgencies from "@/app/best-garage-door-marketing-agencies/page";
@@ -69,6 +70,7 @@ const pages: Record<string, () => React.ReactNode> = {
   "plumbing-directories": () => ResearchStudy({ params: {study: "plumbing-directories"} }),
   "google-reviews-ai": () => ResearchStudy({ params: {study: "google-reviews-ai"} }),
   "sample-snapshot": () => ResearchStudy({ params: {study: "sample-snapshot"} }),
+  "local-seo-fresno": FresnoMaps,
   "seo-agency-fresno": FresnoContractor,
   "geo-for-restoration": RestorationAi,
   "best-garage-door-marketing-agencies": GarageAgencies,

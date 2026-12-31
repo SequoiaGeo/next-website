@@ -1,3 +1,4 @@
+import TradeProposalCheck from "@/components/TradeProposalCheck";
 import ComparisonSnapshot, { SnapshotLink } from "@/components/ComparisonSnapshot";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -55,6 +56,8 @@ export default function AgencyTable({keys: entries, title, path, question, descr
 }) {
   const url = "https://www.sequoiageo.com" + path;
   const guide = path.slice(1);
+  const hvac = guide === "best-hvac-marketing-agencies";
+  const tradeCheck = hvac || guide === "best-plumbing-marketing-agencies";
   const groups = [...new Set(entries.map(item => item.category))];
   const schema = {
     "@context": "https://schema.org", "@type": "ItemList", name: title,
@@ -76,6 +79,7 @@ export default function AgencyTable({keys: entries, title, path, question, descr
         <p className="mt-2 max-w-3xl text-base leading-6 text-[#c8edd2]">{description}</p>
         <nav aria-label="In this guide" className="mt-4 flex flex-wrap gap-x-6 gap-y-1 font-semibold text-[#f0cb79] underline underline-offset-4">
           <a href="#comparison" className="py-2">Compare prices</a>
+          {tradeCheck && <a href="#seo-check" className="py-2">{hvac ? "Compare HVAC SEO" : "Three-month costs"}</a>}
           <a href="#providers" className="py-2">Provider details</a>
           <a href="#how-to-choose" className="py-2">What to ask</a>
           <a href="#snapshot" className="py-2">What you’ll get</a>
@@ -114,6 +118,8 @@ export default function AgencyTable({keys: entries, title, path, question, descr
     </section>
 
     <div className={section + " pb-9"}><ComparisonSnapshot guide={guide} /></div>
+
+    {tradeCheck && <TradeProposalCheck hvac={hvac} />}
 
     <section id="how-to-choose" className="scroll-mt-36 bg-[#e8f1e9]">
       <div className={section + " grid gap-6 py-9 md:grid-cols-2 md:gap-12"}>
