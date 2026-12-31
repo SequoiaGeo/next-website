@@ -337,3 +337,14 @@ h1[class], h2[class] {
 .forest-navigation[data-homepage="true"] .brand-logo { width: 83.2px; height: 83.2px; }
 @media (max-width: 1023px) { .forest-navigation[data-homepage="true"] .brand-logo { width: 67.6px; height: 67.6px; } }
 @media (max-width: 1023px) { .forest-navigation[data-homepage="true"] #mobile-navigation { top: 84px; } }
+
+/* Keep the large link directory available to find-in-page and assistive tech.
+   Use its measured height on subsequent visits within the same document. */
+.forest-footer {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 880px;
+}
+@media (max-width: 767px) {
+  .forest-footer { contain-intrinsic-block-size: auto 2400px; }
+}
+@media print { .forest-footer { content-visibility: visible; } }

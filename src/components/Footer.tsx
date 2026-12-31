@@ -1,5 +1,4 @@
 import { officeLines, appointmentNote } from "@/lib/office-hours";
-import Link from "next/link";
 import Image from "next/image";
 
 const services = [
@@ -89,33 +88,33 @@ export default function Footer() {
             </p>
             <p className="mt-3 text-sm leading-relaxed text-gray-400">Headquarters: 9617 East Olive Avenue, Sanger, CA 93657</p>
             <div className="flex flex-col gap-2 text-sm">
-              <Link href="/card" className="font-semibold text-white hover:text-accent-green transition-colors">
+              <a href="/card" className="font-semibold text-white hover:text-accent-green transition-colors">
                 Save Aaron’s Contact Details
-              </Link>
-              <Link href="/contact#book" className="font-semibold text-white hover:text-accent-green transition-colors">
+              </a>
+              <a href="/contact#book" className="font-semibold text-white hover:text-accent-green transition-colors">
                 Choose a Time With Aaron
-              </Link>
+              </a>
               <a href="tel:5595213122" className="text-pale-green/70 hover:text-white transition-colors">
                 (559) 521-3122
               </a>
               <a href="mailto:Aaron@sequoiageo.com" className="text-pale-green/70 hover:text-white transition-colors">
                 Aaron@sequoiageo.com
               </a>
-              <Link href="/case-studies" className="text-pale-green/70 hover:text-white transition-colors mt-1">
+              <a href="/case-studies" className="text-pale-green/70 hover:text-white transition-colors mt-1">
                 Case Studies
-              </Link>
-              <Link href="/about-sequoia-geo" className="text-pale-green/70 hover:text-white transition-colors">
+              </a>
+              <a href="/about-sequoia-geo" className="text-pale-green/70 hover:text-white transition-colors">
                 About
-              </Link>
-              <Link href="/media" className="text-pale-green/70 hover:text-white transition-colors">
+              </a>
+              <a href="/media" className="text-pale-green/70 hover:text-white transition-colors">
                 Media and Writing
-              </Link>
-              <Link href="/blog" className="text-pale-green/70 hover:text-white transition-colors">
+              </a>
+              <a href="/blog" className="text-pale-green/70 hover:text-white transition-colors">
                 Blog
-              </Link>
-              <Link href="/podcast" className="text-pale-green/70 hover:text-white transition-colors">
+              </a>
+              <a href="/podcast" className="text-pale-green/70 hover:text-white transition-colors">
                 Podcast and Transcripts
-              </Link>
+              </a>
             </div>
           </div>
 
@@ -127,12 +126,12 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {services.map((link) => (
                 <li key={link.href}>
-                  <Link
+                  <a
                     href={link.href}
                     className="text-sm text-pale-green/70 hover:text-white transition-colors"
                   >
                     {link.label}
-                  </Link>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -146,12 +145,12 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {resources.map((link) => (
                 <li key={link.href}>
-                  <Link
+                  <a
                     href={link.href}
                     className="text-sm text-pale-green/70 hover:text-white transition-colors"
                   >
                     {link.label}
-                  </Link>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -165,12 +164,12 @@ export default function Footer() {
             <ul className="space-y-2.5">
               {markets.map((link) => (
                 <li key={link.href}>
-                  <Link
+                  <a
                     href={link.href}
                     className="text-sm text-pale-green/70 hover:text-white transition-colors"
                   >
                     {link.label}
-                  </Link>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -191,18 +190,18 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-white/10">
         <div className="container-narrow py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-pale-green/50">
+          <p className="text-sm text-pale-green/80">
             &copy; 2026 Sequoia GEO. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             {legalLinks.map((link) => (
-              <Link
+              <a
                 key={link.href}
                 href={link.href}
-                className="text-xs text-pale-green/50 hover:text-white transition-colors"
+                className="text-sm text-pale-green/80 hover:text-white transition-colors"
               >
                 {link.label}
-              </Link>
+              </a>
             ))}
           </div>
         </div>

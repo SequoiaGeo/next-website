@@ -34,14 +34,17 @@ function clearOptionalStorage() {
 }
 export default function CookieBanner({ gaId, clarityId }: { gaId?: string; clarityId?: string }) {
   const [accepted, setAccepted] = useState(false);
-  const [visible, setVisible] = useState(false);
+  const [visible, setVisible] = useState(true);
+  const [initial, setInitial] = useState(true);
   const acceptedRef = useRef(false);
   const reopened = useRef(false);
   const declineRef = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     const choice = readChoice();
+    setInitial(false);
+    setVisible(choice === null);
     if (choice === "accepted") { initializeGoogleConsent(); acceptedRef.current = true; setAccepted(true); }
-    else { clearOptionalStorage(); setVisible(choice !== "declined"); }
+    else { clearOptionalStorage(); }
     const sync = (event: StorageEvent) => {
       if (event.key !== CONSENT_KEY && event.key !== null) return;
       if (acceptedRef.current !== (readChoice() === "accepted")) window.location.reload();
@@ -64,10 +67,10 @@ export default function CookieBanner({ gaId, clarityId }: { gaId?: string; clari
   return <>
     {accepted && <ConsentTracking gaId={gaId} clarityId={clarityId} />}
     {!visible && <button type="button" onClick={() => { reopened.current = true; setVisible(true); }} className="self-center my-4 mb-28 lg:mb-4 min-h-11 rounded-full border border-gray-300 bg-white px-4 py-2 text-sm font-semibold text-[#0D2318] shadow-sm">Cookie settings</button>}
-    {visible && <section aria-label="Cookie consent" aria-describedby="cookie-banner-desc" className="order-first border-b-2 border-[#1A5C3A] bg-[#0D2318] px-5 py-3 text-white shadow-lg sm:px-8">
+    {visible && <section data-initial-consent={initial || undefined} aria-label="Cookie consent" aria-describedby="cookie-banner-desc" className="order-first border-b-2 border-[#1A5C3A] bg-[#0D2318] px-5 py-3 text-white shadow-lg sm:px-8">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3">
-        <div className="min-w-0 flex-1 basis-80"><h2 className="mb-2 text-lg font-semibold">Your cookie choice</h2>
-          <p id="cookie-banner-desc" className="text-sm leading-relaxed text-[#C8EDD2]">With your permission, we use Google Analytics and Microsoft Clarity to understand visits and interactions, plus Meta and ChatGPT advertising pixels for advertising measurement. Optional tracking stays off until you accept. You can change your choice in Cookie settings. <Link href="/cookies" className="underline underline-offset-4">Cookie Policy</Link></p>
+        <div className="min-w-0 flex-1 basis-80"><h2 className="sr-only">Your cookie choice</h2>
+          <p id="cookie-banner-desc" className="text-sm leading-snug text-[#C8EDD2]">Google Analytics and Microsoft Clarity measure visits. Meta and ChatGPT pixels measure ads. All stay off unless you accept. Change your choice in Cookie settings. <Link prefetch={false} href="/cookies" className="underline underline-offset-4">Cookie Policy</Link></p>
         </div>
         <div className="flex flex-wrap gap-3">
           <button ref={declineRef} type="button" onClick={() => choose("declined")} aria-label="Decline cookies" className="rounded-md border border-[#C8EDD2] px-6 py-3 text-sm font-semibold text-white">Decline</button>

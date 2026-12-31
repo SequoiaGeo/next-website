@@ -12,9 +12,9 @@ export default function Hero() {
         <p className="forest-hero-promise">When homeowners ask ChatGPT who to call, does it recommend you? See who shows up and what to fix first.</p>
         <p className="forest-hero-fit">We typically work with teams running 3 to 30 trucks.</p>
         <div className="forest-hero-actions">
-          <Link href="/ai-search-assessment" data-analytics-source="home_hero_snapshot" className="forest-button">Get My Free AI Search Snapshot <span aria-hidden="true">&#8599;</span></Link>
-          <Link href="#client-case-studies" className="forest-hero-proof-link">See client results <span aria-hidden="true">&#8595;</span></Link>
-          <Link href="/contact#book" data-analytics-source="home_hero_booking" className="forest-hero-proof-link forest-mobile-book">Talk to Aaron <span aria-hidden="true">&#8599;</span></Link>
+          <Link prefetch={false} href="/ai-search-assessment" data-analytics-source="home_hero_snapshot" className="forest-button">Get My Free AI Search Snapshot <span aria-hidden="true">&#8599;</span></Link>
+          <Link prefetch={false} href="#client-case-studies" className="forest-hero-proof-link">See client results <span aria-hidden="true">&#8595;</span></Link>
+          <Link prefetch={false} href="/contact#book" data-analytics-source="home_hero_booking" className="forest-hero-proof-link forest-mobile-book">Talk to Aaron <span aria-hidden="true">&#8599;</span></Link>
         </div>
         <ul className="forest-hero-evidence" aria-label="Why work with Aaron">
           <li>13 years running Balanced Comfort</li>
