@@ -14,8 +14,9 @@ test("Fresno and restoration have distinct scope and a tracked Snapshot path", (
     const s=html(slug);
     assert.ok(s.includes(label));
     assert.match(s,/two business days/);
-    assert.ok(s.includes('data-analytics-source="'+source+'"'));
-    assert.match(s,/href="\/ai-search-assessment"/);
+    const href = "/ai-search-assessment" + (slug==="seo-agency-fresno" ? "#assessment-form" : "");
+    const anchor = s.match(/<a\b[^>]+>/g).find(a=>a.includes('data-analytics-source="'+source+'"'));
+    assert.ok(anchor?.includes('href="'+href+'"'), slug);
     assert.ok(s.includes('$1,799'));
   }
 });

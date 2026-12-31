@@ -109,7 +109,7 @@ export default function PlumbingSeoPage() {
               <a href="#trade-snapshot" data-analytics-source="plumbing_seo_snapshot" className="inline-flex min-h-12 items-center rounded-lg bg-[#0D3828] px-5 py-3 font-bold text-white">Get my free AI Search Snapshot</a>
               <Link href="/contact#book" data-analytics-source="plumbing_seo_hero_review" className="inline-flex min-h-11 items-center font-semibold underline">Book a 15-minute call</Link>
             </div>
-            <FieldExpert job="sewer repairs" />
+            <FieldExpert job="sewer repairs" caseHref="/case-studies/kabam-plumbing" caseLabel="See KABAM’s plumbing case study" />
           </div>
         </div>
       </section>
@@ -118,6 +118,7 @@ export default function PlumbingSeoPage() {
         <p>At Sequoia GEO, AI Search Foundation costs $1,799 per month for one trade and location. We check 25 homeowner questions, work on two pages and publish four Google Business Profile posts each month. Core starts at $4,500 per month and adds Local Services Ads management. Ad spend is separate.</p>
         <p>For a plumbing and drain service, compare urgent stoppages with sewer estimates. Ask how often a second call about the same job gets counted twice.</p>
         <div className="flex flex-wrap gap-x-6 gap-y-3 font-semibold underline">
+          <Link href="/geo-for-plumbers#fresno-study">See how Fresno drain and sewer searches differed</Link>
           <Link href="/how-much-does-seo-cost-for-contractors#plumbing">Compare plumbing costs across branches</Link>
           <Link href="/research/ai-search-booked-jobs#servicetitan">Trace a call to a booked job</Link>
         </div>

@@ -1,4 +1,5 @@
 import { foundation } from "@/data/ai-scope";
+import FresnoPlumbingStudy from "@/components/FresnoPlumbingStudy";
 import JobSourceCheck from "@/components/JobSourceCheck";
 import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
@@ -110,6 +111,7 @@ export default function GeoForPlumbersPage() {
               <span className="text-[#1A5C3A]">Find and Choose Your Company</span>
             </h1>
             <p className="mx-auto mt-6 max-w-3xl text-xl leading-relaxed text-gray-700">Who can fix a leaking pipe, clear a blocked drain tonight or quote a tankless water heater installation? We test those searches, check your hours and follow the path to an estimate. No provider can guarantee an AI recommendation.</p>
+          <Link href="#fresno-study" className="mt-4 inline-block font-bold text-[#14502f] underline">See the Fresno drain and sewer study</Link>
           <FieldExpert job="water heater installations" />
           <div className="mx-auto max-w-3xl rounded-2xl border border-[#bed3c5] bg-white p-5 text-left text-[#0d3023] sm:p-7">
             <h2 className="font-serif text-2xl font-bold">What does AI search visibility cost for plumbing?</h2>
@@ -119,7 +121,7 @@ export default function GeoForPlumbersPage() {
           </div>
           <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
-                href="/ai-search-assessment"
+                href="/ai-search-assessment#assessment-form"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
                 Request a Free AI Search Snapshot
@@ -134,6 +136,7 @@ export default function GeoForPlumbersPage() {
           </div>
         </div>
       </section>
+      <FresnoPlumbingStudy />
 <section className="mx-auto max-w-4xl space-y-4 px-6 py-10 text-lg leading-8 text-[#0d3023]">
   <h2 id="los-angeles" className="scroll-mt-28 font-serif text-3xl font-bold">GEO for plumbers in Los Angeles</h2>
   <p>Would the plumber you call for a backed-up drain tonight also make your shortlist for a tankless water heater? We looked at two public web results on December 20, 2026. These examples illustrate the evidence a customer can check. They do not establish who ChatGPT recommends.</p>
@@ -423,7 +426,7 @@ export default function GeoForPlumbersPage() {
             honestly whether GEO work makes sense for you. No pitch, just data.
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-            <Link href="/ai-search-assessment" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">
+            <Link href="/ai-search-assessment#assessment-form" className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-4 text-base font-semibold text-[#1A5C3A] transition hover:bg-[#C8EDD2]">
               Get My Free AI Search Snapshot
             </Link>
             <a href="tel:5595213122" className="text-base font-medium text-[#C8EDD2] hover:text-white transition-colors">(559) 521-3122</a>

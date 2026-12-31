@@ -93,7 +93,7 @@ export default function HvacSeoPage() {
               <a href="#trade-snapshot" data-analytics-source="hvac_seo_snapshot" className="inline-flex min-h-12 items-center rounded-lg bg-[#0D3828] px-5 py-3 font-bold text-white">Get my free AI Search Snapshot</a>
               <Link href="/contact#book" data-analytics-source="hvac_seo_hero_review" className="inline-flex min-h-11 items-center font-semibold underline">Book a 15-minute call</Link>
             </div>
-            <FieldExpert job="system replacements" />
+            <FieldExpert job="system replacements" caseHref="/case-studies/amazing-air-solutions" caseLabel="See Amazing Air’s mobile booking example" />
           </div>
         </div>
       </section>
@@ -108,10 +108,15 @@ export default function HvacSeoPage() {
       </section>
       <section aria-labelledby="hvac-client-result" className="bg-[#eef5ef] py-10 sm:py-12">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-wide text-[#1A5C3A]">San Antonio HVAC · December 2026</p>
-          <h2 id="hvac-client-result" className="mt-3 text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Can the homeowner see the visit fee before calling?</h2>
-          <p className="mt-4 text-lg leading-relaxed text-gray-700">At Amazing Air Solutions, a no-heat visit and a replacement estimate follow different paths. We built and tested four mobile options so customers can check the applicable fee, call or request service.</p>
-          <Link href="/case-studies/amazing-air-solutions" className="mt-5 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4 hover:text-[#0D2318]">See Amazing Air&rsquo;s work and results</Link>
+          <p className="text-sm font-semibold uppercase tracking-wide text-[#1A5C3A]">San Antonio HVAC · Checked December 21, 2026</p>
+          <h2 id="hvac-client-result" className="scroll-mt-40 mt-3 text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Can the homeowner see the visit fee before calling?</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-700">For Amazing Air Solutions, we tested all four service choices on a 390-pixel mobile screen and checked the layout at six widths. Here’s what a homeowner could verify before calling.</p>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2">
+            <div className="rounded-xl bg-white p-5"><h3 className="text-xl font-bold">“My AC stopped cooling.”</h3><p className="mt-2 leading-7">The homeowner selects a visit time and sees the applicable diagnostic fee. Dispatch can check whether a service visit was scheduled.</p></div>
+            <div className="rounded-xl bg-white p-5"><h3 className="text-xl font-bold">“What would a new unit cost?”</h3><p className="mt-2 leading-7">The replacement path shows a free estimate. The office can track those estimate requests separately from repair calls.</p></div>
+          </div>
+          <p className="mt-5 leading-7">The test verified the fee display. For a separate look at discovery, our <Link href="/research/ai-search-booked-jobs#questions" className="font-semibold underline">San Antonio ChatGPT study</Link> named Davco Service Co. in 8 of 14 answers about reliable AC repair and 0 of 14 when the question also asked about pricing and reviews. Neither check measures jobs booked.</p>
+          <Link href="/case-studies/amazing-air-solutions" className="mt-5 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4 hover:text-[#0D2318]">See Amazing Air&rsquo;s work and results</Link><Link href="/best-hvac-marketing-agencies#seo-check" className="mt-4 block font-semibold text-[#1A5C3A] underline">Compare five HVAC agencies on SEO and tracking</Link>
         </div>
       </section>
       <section aria-labelledby="hvac-service-scope" className="bg-white py-16 sm:py-20">

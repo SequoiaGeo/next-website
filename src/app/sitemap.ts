@@ -41,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/chatgpt-ads`, lastModified: "2026-12-19", changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE_URL}/geo-agency`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/ai-search-assessment`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/geo-for-plumbers`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE_URL}/geo-for-plumbers`, lastModified: tradePageDate, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/geo-for-restoration`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/ai-seo-for-hvac`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/ai-seo-for-roofers`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.9 },
@@ -66,8 +66,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/hvac-marketing`, lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.8 },
 
     // Fresno local pages
-    { url: `${BASE_URL}/seo-agency-fresno`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/local-seo-fresno`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/seo-agency-fresno`, lastModified: tradePageDate, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE_URL}/local-seo-fresno`, lastModified: tradePageDate, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/google-ads-fresno`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/web-design-fresno`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.8 },
 

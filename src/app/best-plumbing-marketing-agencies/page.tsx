@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     "question": "Which plumbing marketing agencies publish their pricing?",
-    "answer": "Built-Right Digital lists plans from $499 per month. Check the minimum commitment in the signed proposal. Sequoia GEO lists Foundation at $1,799 per month and Core from $4,500. Ask Rival Digital to confirm its rates because its pricing page is labeled as a test."
+    "answer": "Built-Right Digital lists Local SEO from $299 per month and Essentials from $499 per month. Check the minimum commitment in the signed proposal. Sequoia GEO lists Foundation at $1,799 per month and Core from $4,500. Ask Rival Digital to confirm its rates because its pricing page is labeled as a test."
   },
   {
     "question": "Can a provider pay for a better position?",
@@ -44,7 +44,7 @@ const entries: ComparisonEntry[] = [
     name: "Built-Right Digital",
     category: "Marketing agencies",
     fit: "Smaller shops comparing flat monthly plans for their website, search and ads",
-    price: "Plans from $499/month. Ask for a quote for your scope.",
+    price: "Local SEO from $299/month. Essentials from $499/month. AI search by quote.",
     term: "Full service plans are advertised as month to month. Check the minimum term in the signed quote.",
     ask: "If we leave after four months, what fees remain and when do we get the site and ad accounts?",
     source: "https://builtrightdigital.com/pricing/",

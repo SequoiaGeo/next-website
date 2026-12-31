@@ -40,6 +40,7 @@ export const primaryPages = [
   { path: "/research/plumbing-directories", file: "plumbing-directories" },
   { path: "/research/google-reviews-ai", file: "google-reviews-ai" },
   { path: "/research/sample-snapshot", file: "sample-snapshot" },
+  { path: "/local-seo-fresno", file: "local-seo-fresno" },
   { path: "/seo-agency-fresno", file: "seo-agency-fresno" },
   { path: "/geo-for-restoration", file: "geo-for-restoration" },
   { path: "/best-garage-door-marketing-agencies", file: "best-garage-door-marketing-agencies" },

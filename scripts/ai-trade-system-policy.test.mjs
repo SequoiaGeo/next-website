@@ -55,7 +55,10 @@ test("AI trade discovery routes are available through public navigation and the 
 test("AI trade pages use the AI Search assessment path and avoid known recommendation promises", () => {
   const source = tradePages.map(read).join("\n");
 
-  for (const file of tradePages) assert.match(read(file), /href="\/ai-search-assessment"/);
+  for (const file of tradePages) {
+    const target=file.includes("geo-for-plumbers/") ? "/ai-search-assessment#assessment-form" : "/ai-search-assessment";
+    assert.ok(read(file).includes('href="'+target+'"'), file);
+  }
 
   for (const blocked of [
     /We make plumbers visible and recommendable/i,

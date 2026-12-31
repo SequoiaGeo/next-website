@@ -121,36 +121,43 @@ export default function LocalSeoFresnoPage() {
               Local SEO · Fresno, CA
             </div>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
-              Fresno Local SEO That{" "}
-              <span className="text-[#1A5C3A]">Brings In Customers</span>
+              Local SEO in Fresno for{" "}
+              <span className="text-[#1A5C3A]">home service companies</span>
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-gray-600">
               If your crews need more AC replacements in Fresno, a full calendar of repair calls can hide the problem.
               We check which services show up in Google Maps and which inquiries lead to estimates.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-gray-600">
-              Aaron Husak spent 13 years running Balanced Comfort. Bring one service and one neighborhood
-              you want to reach. We&rsquo;ll identify the first thing to check together. Learn more about our{" "}
-              <Link href="/seo-agency-fresno" className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]">
-                Fresno SEO agency
-              </Link>.
+              Tell us the job and neighborhood you want to reach. Aaron checks 10 to 20 local homeowner questions and emails three priorities within two business days.
             </p>
-            <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-              <Link
-                href="#book" data-analytics-source="fresno_hero_review"
-                className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
-              >
-                Book a 15-minute call
-                <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                </svg>
+            <div className="mt-7 flex flex-col items-center justify-center gap-4 sm:flex-row">
+              <Link href="/ai-search-assessment#assessment-form" data-analytics-source="fresno_maps_snapshot" className="inline-flex min-h-12 items-center justify-center rounded-lg bg-[#1A5C3A] px-6 py-4 text-base font-bold text-white hover:bg-[#0D2318]">
+                Get my free AI Search Snapshot
               </Link>
+              <Link href="/research/sample-snapshot" className="py-2 font-bold text-[#1A5C3A] underline">See a sample report</Link>
+            </div>
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[#14502f]">
+              <Link href="#book" data-analytics-source="fresno_hero_review" className="py-2 font-semibold underline">Book a 15-minute call</Link>
               <a href="tel:5595213122" className="text-base font-medium text-[#1A5C3A] hover:text-[#0D2318] transition-colors">
                 (559) 521-3122
               </a>
             </div>
           </div>
         </div>
+      </section>
+      <section aria-labelledby="map-evidence" className="mx-auto max-w-5xl px-6 py-10 text-[#0D3023]">
+        <p className="text-sm font-bold uppercase tracking-wider text-[#246443]">Fresno field check · December 30, 2026</p>
+        <h2 id="map-evidence" className="scroll-mt-40 mt-2 font-serif text-3xl font-bold">How to check whether a Maps call became a booked job</h2>
+        <p className="mt-4 text-lg leading-8">We checked our own business first. Ubersuggest’s U.S. results showed Sequoia GEO in the Google map listings for both “local SEO Fresno” and “Fresno SEO expert.” The first organic links were two different agency directories. Neither list named us when we checked.</p>
+        <ol className="mt-5 grid gap-4 md:grid-cols-3">
+          {[
+            ["1. Check the map", "Search for AC replacement in your neighborhood. Save the date, service and listing alongside the results for AC repair."],
+            ["2. Follow the call", "Keep the main number on file. If you use a tracking number, confirm that it rings dispatch and record the service requested."],
+            ["3. Check the calendar", "Match the call to the appointment record. A full day of repair visits can still leave an installation crew waiting."],
+          ].map(([label,body])=><li key={label} className="rounded-xl border border-[#bdd3c4] bg-[#eff6ee] p-5"><h3 className="text-lg font-bold">{label}</h3><p className="mt-2 leading-7">{body}</p></li>)}
+        </ol>
+        <p className="mt-4 leading-7">Those two searches show visibility only. Results vary by location. See the lists on <a href="https://www.socialappshq.com/seo/best-agencies/usa/fresno/" className="font-semibold underline">SocialAppsHQ</a> and <a href="https://localspark.com/top-seo-companies-in-fresno-ca/" className="font-semibold underline">LocalSpark</a>, or see <Link className="font-semibold underline" href="/seo-agency-fresno">what we check for Fresno contractors</Link>.</p>
       </section>
 
       {/* Credibility bar */}
