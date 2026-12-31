@@ -202,6 +202,8 @@ export default function RootLayout({
           Skip to main content
         </a>
 
+        {/* Stream the consent prompt before content so its height is known on slow connections. */}
+        <CookieBanner gaId={process.env.NEXT_PUBLIC_GA_ID} clarityId={process.env.NEXT_PUBLIC_CLARITY_ID} />
         <ChromeGate>
           <Navigation />
         </ChromeGate>
@@ -214,7 +216,6 @@ export default function RootLayout({
             landing pages that ship their own StickyCallBar. */}
         <StickyMobileCTA />
 
-        <CookieBanner gaId={process.env.NEXT_PUBLIC_GA_ID} clarityId={process.env.NEXT_PUBLIC_CLARITY_ID} />
         <SequoiaKnowledgeInterface />
 
       </body>
