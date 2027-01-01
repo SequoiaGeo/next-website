@@ -7,7 +7,7 @@ const html = `<!doctype html>
 <link rel="stylesheet" href="/scorecard-assets/check.css?v=3">
 <script src="/scorecard-assets/check.js?v=3" defer></script>
 <script src="/scorecard-assets/markets.js?v=3" defer></script>
-<script src="/scorecard-assets/local.js?v=3" defer></script>
+<script src="/scorecard-assets/local.js?v=4" defer></script>
 <script src="/scorecard-assets/site.js?v=3" defer></script></head>
 <body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/audit">Ask for a personal review</a></div></header>
 <main>

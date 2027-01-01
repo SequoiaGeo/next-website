@@ -82,6 +82,9 @@
       const mean=competing.reduce((n,row)=>n+row.n,0)/competing.length
       const diff=mine.n-mean
       body.append(el('p','Your listing has '+number(mine.n)+' reviews. The other '+competing.length+' listings average '+number(mean)+'. '+(diff===0?'Your count matches that average.':'That’s '+number(Math.abs(diff))+(diff<0?' fewer':' more')+' than their average.')+' Review count alone does not explain placement.'))
+    }else if(mine?.n && competing.length===1){
+      const peer=competing[0]
+      body.append(el('p','Your listing has '+number(mine.n)+' reviews. '+peer.name+' has '+number(peer.n)+'. Only one other count was confirmed, so we left out the market average.'))
     }else if(mine){
       body.append(el('p','We could not confirm enough individual profiles to calculate a fair review comparison. Unconfirmed counts are excluded.'))
     }

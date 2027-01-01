@@ -52,7 +52,7 @@ export default function Home() {
     <div className="forest-home">
       <PageUpdate path="/" modified="2026-12-31" />
       <Hero />
-      <section id="scorecard" aria-labelledby="scorecard-heading" className="bg-[#f7f3e9] text-[#11271f]">
+      <section id="scorecard" aria-labelledby="scorecard-heading" className="scroll-mt-28 bg-[#f7f3e9] text-[#11271f]">
         <div className="mx-auto max-w-6xl px-6 py-10 sm:py-14 lg:px-8">
           <div className="flex flex-wrap items-center justify-between gap-5">
             <div>
@@ -61,12 +61,12 @@ export default function Home() {
             </div>
             <a href="/scorecard" data-analytics-source="home_scorecard" className="forest-button">Check my website <span aria-hidden="true">↗</span></a>
           </div>
-          <p className="mt-5 max-w-3xl text-lg leading-relaxed">After 13 years running Balanced Comfort, Aaron Husak knows how a full dispatch board can hide an empty install calendar. Check one service in one city and see where a homeowner might choose another shop.</p>
+          <p className="mt-5 max-w-3xl text-lg leading-relaxed">Aaron Husak ran Balanced Comfort for 13 years. His advice for contractors? Before you buy more leads, check who homeowners find and how they can book a job.</p>
           <ol className="mt-7 grid gap-6 md:grid-cols-3">
             {[
-              ["See who shows up locally", "Compare Google Business Profile visibility and map position for a specific service and city where we have search data."],
-              ["See how your reviews compare", "Compare star ratings and review counts with the businesses a homeowner sees beside you."],
-              ["Find what could cost you calls", "Check your phone link, booking path and service area. Get up to three steps to take before you spend more on ads."],
+              ["See who shows up locally", "See which Google Business Profiles appeared for a service in a city we tracked, and in what order."],
+              ["Compare your reviews", "See how your star rating and review count stack up against nearby competitors."],
+              ["Find what could cost you calls", "Check phone links, booking options and service areas. Get up to three steps to take next."],
             ].map(([title,body],i)=><li key={title} className="border-t-2 border-[#b78b45] pt-4">
               <h3 className="text-xl font-bold"><span className="mr-2 text-[#376345]">0{i+1}</span>{title}</h3>
               <p className="mt-2 leading-relaxed">{body}</p>
