@@ -277,6 +277,10 @@ h1[class], h2[class] {
 .forest-home #inquiry button[type="submit"] { background: #d69b36; color: #11271f; border-radius: 999px; box-shadow: none; }
 .forest-results-note { padding: 0 24px 35px; text-align: center; font-size: 13px; line-height: 1.7; color: #536357; background: #f7f3e9; }
 .forest-footer { background: #11271f; }
+.forest-footer a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (min-width: 1024px) {
+  .forest-footer a { min-height: 28px; }
+}
 .forest-footer > div:first-child { border-top: 1px solid #d69b3640; }
 @media (min-width: 1440px) { .forest-hero-content { padding-top: 175px; padding-bottom: 86px; } }
 @media (max-width: 1023px) {

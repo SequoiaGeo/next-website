@@ -73,10 +73,10 @@ export default function Footer() {
             <div className="flex items-center gap-3 mb-4">
               <Image
                 src="/logo.png"
-                alt="Sequoia GEO logo"
+                alt=""
                 width={40}
                 height={40}
-                className="rounded-lg brightness-110"
+                className="rounded-lg brightness-0 invert"
               />
               <span className="text-xl font-bold tracking-tight">
                 Sequoia GEO
@@ -90,7 +90,7 @@ export default function Footer() {
               4x Inc 5000 (2021 to 2024) &middot; Serving Nationwide
             </p>
             <p className="mt-3 text-sm leading-relaxed text-gray-400">Headquarters: 9617 East Olive Avenue, Sanger, CA 93657</p>
-            <div className="flex flex-col gap-2 text-sm">
+            <div className="flex flex-col items-start text-sm lg:gap-1">
               <a href="/card" className="font-semibold text-white hover:text-accent-green transition-colors">
                 Save Aaron’s Contact Details
               </a>
@@ -131,7 +131,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="inline-flex min-h-11 items-center text-sm text-pale-green/70 transition-colors hover:text-white lg:min-h-7"
+                    className="text-sm text-pale-green/70 hover:text-white transition-colors"
                   >
                     {link.label}
                   </a>
@@ -150,7 +150,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="inline-flex min-h-11 items-center text-sm text-pale-green/70 transition-colors hover:text-white lg:min-h-7"
+                    className="text-sm text-pale-green/70 hover:text-white transition-colors"
                   >
                     {link.label}
                   </a>
@@ -169,7 +169,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="inline-flex min-h-11 items-center text-sm text-pale-green/70 transition-colors hover:text-white lg:min-h-7"
+                    className="text-sm text-pale-green/70 hover:text-white transition-colors"
                   >
                     {link.label}
                   </a>
@@ -201,7 +201,7 @@ export default function Footer() {
               <a
                 key={link.href}
                 href={link.href}
-                className="inline-flex min-h-11 items-center text-sm text-pale-green transition-colors hover:text-white lg:min-h-7"
+                className="text-sm text-pale-green hover:text-white transition-colors"
               >
                 {link.label}
               </a>
