@@ -57,12 +57,16 @@
       ['Follow a booking request','Send a labeled test and confirm it reaches the person who schedules work. Exclude it from lead counts.'],
       ['Check your service area','Ask someone outside your team to name your service and city after five seconds on the homepage.']
     ]
-    $('fixes').replaceChildren(...next.map(([title,detail]) => {
-      const li = make('li','')
-      li.append(make('strong',title),make('p',detail))
-      return li
-    }))
-    $('site-fixes').hidden=signals?.audience==='general'
+    const showFixes=general=>{
+      $('site-fixes').hidden=general
+      if(general){$('fixes').replaceChildren();return}
+      $('fixes').replaceChildren(...next.map(([title,detail]) => {
+        const li = make('li','')
+        li.append(make('strong',title),make('p',detail))
+        return li
+      }))
+    }
+    showFixes(signals?.audience==='general')
     $('home-evidence').hidden=false
     $('compare').hidden=false
     readiness(quality,signals?.evidence)
@@ -78,13 +82,21 @@
         signals.audience=choice.value
         const general=choice.value==='general'
         scan.readiness=general?null:{trade:!!e.service,market:!!e.market,phone:e.labeledCall,request:!!e.direct}
-        $('site-fixes').hidden=general
+        showFixes(general)
+        guidanceNote(general)
         readiness(scan.readiness,e)
         $('audience-status').textContent='Guidance updated. The homepage checks are unchanged.'
         window.scorePlan.show(scan)
       }
     }
     display()
+  }
+  const generalNote='We could not confirm a home service business. Starting with general website checks.'
+  function guidanceNote(general,initial=false){
+    const note=$('scan-note')
+    const base=note.textContent.replace(generalNote,'').replace('Showing general website checks.','').trim()
+    note.textContent=[base,general?(initial?generalNote:'Showing general website checks.'):''].filter(Boolean).join(' ')
+    note.hidden=!note.textContent
   }
   function display(){
     $('scan-start').hidden = true
@@ -184,7 +196,7 @@
       if(data.localePath)notes.push('Regional homepage checked at '+data.host+data.localePath+'.')
       if(!checks.some(([key])=>!data.checks[key]))notes.push('All seven signals appeared in the HTML. This does not verify that calls or bookings go through.')
       $('scan-note').textContent=notes.join(' ')
-      $('scan-note').hidden=!notes.length
+      guidanceNote(data.signals?.audience==='general',true)
     }catch{error=controller.signal.aborted?messages.timeout:'The check was interrupted. Check your connection and retry.'}
     finally{
       clearTimeout(progress);clearTimeout(timer)
