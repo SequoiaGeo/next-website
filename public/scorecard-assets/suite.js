@@ -84,6 +84,13 @@
       ['By day 30','Close one measurable gap',local,'A location mismatch or a missing contact option can take a shop out of consideration.',aim,'Repeat the same search, compare domains and check qualified calls against the previous 30 days.'],
       ['By day 90','Verify which inquiries booked',ai,'Visibility alone cannot tell you which work reached dispatch.','Use AI to compare cited sources for conflicting service details. Confirm corrections with your team and ask callers how they found you.','Match real inquiries to scheduled jobs. Report unmatched calls separately and repeat the same questions.']
     ]
+    if(data.scan.signals?.audience==='general'){
+      tasks=[
+        ['First 7 days',priority,detail,'The right action depends on the site’s purpose.','Verify the finding in the browser and identify the intended visitor action.','Record how often that action is completed before changing the page.'],
+        ['By day 30','Check visibility',data.market?local:'No service or city has been selected.','Search results vary by query and location.',data.market?'Verify the relevant listing and compare the pages customers see.':'Choose relevant search terms and verify the intended pages in Search Console.','Repeat the same searches and compare the same pages.'],
+        ['By day 90','Review outcomes',ai,'Search visibility and completed actions are different measures.','Compare the same page and traffic source before and after each change.','Count verified outcomes separately from visits and exclude tests.']
+      ]
+    }
     const out=$('schedule');out.replaceChildren()
     for(const [day,title,...items] of tasks){
       const block=el('div')
@@ -280,7 +287,7 @@
     }catch{if(!signal.aborted){button.disabled=false;status.textContent='We couldn’t confirm your request. Check your details or contact us directly.';$('schedule-link').hidden=false}}
   }
   function paper(){
-    if(!data)return
+    if(!data?.scan.checks)return
     const out=$('paper')
     out.replaceChildren()
     const page=title=>{
@@ -291,6 +298,7 @@
       return sheet
     }
     const a=page('Visibility and customer access')
+    if($('scan-note').textContent)a.append(el('p',$('scan-note').textContent))
     for(const s of summary)a.append(el('div',s,'line'))
     if(data.scan.checks){
       a.append(el('h3','What we checked'))
@@ -312,7 +320,7 @@
   }
   window.addEventListener('beforeprint',paper)
   window.addEventListener('afterprint',()=>$('paper').replaceChildren())
-  function refresh(){facts();roadmap();trend()}
+  function refresh(){if(data?.scan.checks){facts();roadmap();trend()}}
   function clearArea(){
     areaJob.abort();areaJob=new AbortController()
     cells=[];peers=[];automatic=null

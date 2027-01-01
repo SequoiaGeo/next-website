@@ -1,4 +1,5 @@
 import { resolve4 } from 'node:dns/promises'
+import { createBrotliDecompress,createGunzip,createInflate } from 'node:zlib'
 import { get } from 'node:https'
 import ipaddr from 'ipaddr.js'
 import { parse } from 'tldts'
@@ -21,46 +22,90 @@ export function publicAddress(addresses: string[]) {
   return addresses[0]
 }
 
-export function redirectHost(host: string, location: string) {
-  const to = new URL(location, 'https://' + host + '/')
-  if (to.protocol !== 'https:' || to.pathname !== '/' || to.search || to.hash || to.username || to.password ||
-      to.port || to.hostname === host || (to.hostname !== 'www.' + host && host !== 'www.' + to.hostname)) throw Error()
-  return domain(to.hostname)
+export class HomepageError extends Error {
+  reason:string
+  status?:number
+  constructor(reason:string,status?:number){
+    super(reason)
+    this.reason=reason
+    this.status=status
+  }
 }
 
-const maxSize = 1_500_000
-async function readHome(host: string, signal: AbortSignal): Promise<{html:string} | {target:string}> {
+// Every hop is HTTPS, website root only, revalidated and separately pinned.
+// Allow one permanent migration to a different public domain. Never run page scripts.
+export function redirectHost(host:string,location:string,status=302) {
+  if(!location.trim()||/[\s\\@?#]/.test(location))throw new HomepageError('redirect')
+  let to:URL
+  try {to=new URL(location,'https://'+host+'/')}catch{throw new HomepageError('redirect')}
+  if(to.protocol!=='https:'||to.port||to.username||to.password||to.pathname!=='/'||to.search||to.hash)
+    throw new HomepageError('redirect')
+  if(to.hostname===host)throw new HomepageError('loop')
+  const migration=bare(host)!==bare(to.hostname)
+  if(migration&&status!==301&&status!==308)throw new HomepageError('redirect')
+  try{return domain(to.hostname)}catch{throw new HomepageError('redirect')}
+}
+const bare=(host:string)=>host.replace(/^www\./,'')
+export function failureInfo(error:unknown){
+  if(error instanceof HomepageError)return {reason:error.reason,status:error.status}
+  const code=String((error as NodeJS.ErrnoException)?.code||'')
+  if(['ENOTFOUND','ENODATA','ENONAME'].includes(code))return {reason:'dns'}
+  if(['ETIMEOUT','ETIMEDOUT','ABORT_ERR'].includes(code))return {reason:'timeout'}
+  if(/TLS|SSL|CERT|SELF_SIGNED|UNABLE_TO_VERIFY/.test(code))return {reason:'tls'}
+  if(['ECONNRESET','ECONNREFUSED','EHOSTUNREACH','ENETUNREACH','EPIPE'].includes(code))return {reason:'connection'}
+  return {reason:'unreadable'}
+}
+export function responseFailure(code:number,challenge=false){
+  if(challenge||[401,403,407,429,451].includes(code))return 'restricted'
+  if(code>=500)return 'server'
+  if(code>=300&&code<400)return 'redirect'
+  if(code===404||code===410)return 'missing'
+  if(code!==200)return 'response'
+  return null
+}
+
+const maxSize=1_500_000
+type Page={html:string}|{target:string,status:number}
+async function readHome(host:string,signal:AbortSignal):Promise<Page>{
   signal.throwIfAborted()
-  // Pin the public IPv4 destination through TLS, with the actual domain as SNI and Host.
-  const address = publicAddress(await resolve4(host))
+  const addresses=await resolve4(host)
   signal.throwIfAborted()
-  return new Promise((resolve, reject) => {
-    const req = get({ hostname: address, servername: host, agent: false, port:443, path:'/', signal,
-      rejectUnauthorized:true, maxHeaderSize:32768,
-      headers: {Host: host, Accept:'text/html', 'Accept-Encoding':'identity', 'User-Agent':'SequoiaGEO-HomepageCheck/1.0 (+https://www.sequoiageo.com/scorecard)'}
-    }, res => {
-      res.on('error', reject)
-      const code = res.statusCode ?? 0
-      if ([301,302,303,307,308].includes(code) && res.headers.location) {
-        resolve({target:res.headers.location})
+  let address:string
+  try{address=publicAddress(addresses)}catch{throw new HomepageError('unsupported')}
+  return new Promise((resolve,reject)=>{
+    const req=get({hostname:address,servername:host,agent:false,port:443,path:'/',signal,
+      rejectUnauthorized:true,maxHeaderSize:32768,
+      headers:{Host:host,Accept:'text/html','Accept-Encoding':'gzip, br, deflate, identity','User-Agent':'SequoiaGEO-HomepageCheck/1.0 (+https://www.sequoiageo.com/scorecard)'}
+    },res=>{
+      res.on('error',reject)
+      const status=res.statusCode??0
+      const stop=(reason:string)=>{reject(new HomepageError(reason,status));res.destroy()}
+      if([301,302,303,307,308].includes(status)&&res.headers.location){
+        resolve({target:res.headers.location,status})
         res.destroy()
         return
       }
-      if (code !== 200 || !/^text\/html(?:;|$)/i.test(res.headers['content-type'] || '') ||
-          (res.headers['content-encoding'] || 'identity') !== 'identity' ||
-          Number(res.headers['content-length']) > maxSize || res.headers['cf-mitigated']) {
-        reject(Error())
-        res.destroy()
-        return
-      }
-      let n=0
+      const reason=responseFailure(status,!!res.headers['cf-mitigated'])
+      if(reason)return stop(reason)
+      if(!/^(?:text\/html|application\/xhtml\+xml)(?:;|$)/i.test(res.headers['content-type']||''))return stop('format')
+      if(Number(res.headers['content-length'])>maxSize)return stop('size')
+      const encoding=(res.headers['content-encoding']||'identity').toLowerCase()
+      if(!['identity','gzip','br','deflate'].includes(encoding))return stop('format')
+      const decoder=encoding==='gzip'?createGunzip():encoding==='br'?createBrotliDecompress():encoding==='deflate'?createInflate():null
+      let raw=0,n=0
       const chunks:Buffer[]=[]
-      res.on('data', (chunk:Buffer) => {
+      if(decoder){
+        res.on('data',(chunk:Buffer)=>{raw+=chunk.length;if(raw>maxSize)stop('size')})
+        res.on('close',()=>{if(!res.complete)decoder.destroy()})
+        decoder.on('error',()=>stop('format'))
+      }
+      const stream=decoder?res.pipe(decoder):res
+      stream.on('data',(chunk:Buffer)=>{
         n+=chunk.length
-        if (n>maxSize) { res.destroy(Error()); return }
+        if(n>maxSize){decoder?.destroy();stop('size');return}
         chunks.push(chunk)
       })
-      res.on('end', () => res.complete && n<=maxSize ? resolve({html:Buffer.concat(chunks).toString('utf8')}) : reject(Error()))
+      stream.on('end',()=>res.complete&&n<=maxSize?resolve({html:Buffer.concat(chunks).toString('utf8')}):reject(new HomepageError('connection')))
     })
     req.on('error',reject)
   })
@@ -68,7 +113,7 @@ async function readHome(host: string, signal: AbortSignal): Promise<{html:string
 
 type Review = { stars:number, count:number }
 type Booking = {schedule:boolean, inquiry:boolean, embedded:boolean, callback:boolean}
-type Signals = { googleLink:boolean, rating:Review|null, booking?:Booking }
+type Signals = { audience?:'contractor'|'general', googleLink:boolean, rating:Review|null, booking?:Booking }
 
 function intent(value:string,booking:Booking){
   const words=value.replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[_-]/g,' ')
@@ -93,7 +138,7 @@ export function inspectHome(html:string, signals?:Signals) {
   let mobile=false, call=false, address=false, indexBlock=false, structured=false, anchor=false
   const booking:Booking={schedule:false,inquiry:false,embedded:false,callback:false}
   let anchorText=''
-  let json='', schema=false
+  let json='', schema=false,tradeSchema=false, refresh=false
   const skip = new Set(['script','style','template','svg','noscript'])
   const parser = new Parser({
     onopentag(tag,a) {
@@ -104,6 +149,7 @@ export function inspectHome(html:string, signals?:Signals) {
       if (tag==='title') inTitle=true
       if (tag==='h1') inHeading=true
       if (tag==='meta') {
+        if(a['http-equiv']?.toLowerCase()==='refresh'&&/url\s*=/i.test(a.content))refresh=true
         if (a.name?.toLowerCase()==='viewport' && /width\s*=\s*device-width/i.test(a.content)) mobile=true
         if (/^(robots|googlebot)$/i.test(a.name) && /\b(noindex|none)\b/i.test(a.content)) indexBlock=true
       }
@@ -145,6 +191,7 @@ export function inspectHome(html:string, signals?:Signals) {
           JSON.parse(json, (key, v) => {
             if (signals && v && typeof v==='object' && [v['@type']].flat().some(t=>
               typeof t==='string' && /^(Organization|LocalBusiness|HomeAndConstructionBusiness|HVACBusiness|Plumber|RoofingContractor|Electrician|ProfessionalService|GeneralContractor)$/i.test(t))) {
+              if ([v['@type']].flat().some(t=>typeof t==='string'&&/^(HomeAndConstructionBusiness|HVACBusiness|Plumber|RoofingContractor|Electrician|GeneralContractor)$/i.test(t)))tradeSchema=true
               if ([v.hasMap,v.sameAs].flat().some(link=>typeof link==='string' && mapsLink(link))) signals.googleLink=true
               const r=v.aggregateRating
               if (r && typeof r==='object' && Number(r.bestRating??5)===5) {
@@ -168,24 +215,46 @@ export function inspectHome(html:string, signals?:Signals) {
   })
   parser.end(html)
   if (signals && ratings.length && ratings.every(r=>r.stars===ratings[0].stars && r.count===ratings[0].count)) signals.rating=ratings[0]
-  if (copy.trim().length<100 || /just a moment|access denied|attention required|captcha|verify you are human/i.test(title)) throw Error()
+  if (/just a moment|access denied|attention required|captcha|verify you are human|robot check|security check/i.test(title)||
+      (copy.length<3000&&/enter the characters you see below|verify (?:that )?you(?:'re| are) (?:a )?human|click the button below to continue shopping|automated access to amazon/i.test(copy)))throw new HomepageError('restricted')
+  if(refresh||copy.trim().length<100&&/(?:window\.|document\.)?location(?:\.href\s*=|\s*=|\.(?:assign|replace)\s*\()/i.test(html))throw new HomepageError('clientRedirect')
+  if(copy.trim().length<100)throw new HomepageError('empty')
+  if(signals){
+    const primary=title+' '+heading
+    const trades=/\b(?:plumb(?:ing|er|ers)|hvac|air conditioning|heating (?:and|&) (?:cooling|air)|furnace repair|ac repair|drain clean(?:er|ing)|roof(?:ing|er|ers)|electricians?|electrical (?:service|contractor)s?|water damage|restoration|garage door|pest control|landscap(?:e|ing)|home (?:repair|services?)|general contractors?)\b/i
+    const publisher=/\b(?:marketing|seo|lead generation|ai search|software|directory|marketplace|encyclopedia)\b/i
+    signals.audience=!publisher.test(primary)&&(tradeSchema||trades.test(primary)||((call||booking.schedule)&&trades.test(copy.slice(0,650))))?'contractor':'general'
+  }
   if(signals?.booking) signals.booking=booking
   return { call, contact:booking.inquiry||booking.schedule, area:address || /\b(service areas?|areas we serve|cities we serve|serving [a-z]{3,}|we serve [a-z]{3,})\b/i.test(copy),
     heading:!!heading.trim(), title:!!title.trim(), mobile, structured, indexBlock }
 }
 
-export async function checkHome(host: string) {
+export async function followHomepage(start:string,read:(host:string)=>Promise<Page>){
+  let host=domain(start),migrated=false
+  const visited=new Set<string>()
+  for(let i=0;i<4;i++){
+    if(visited.has(host))throw new HomepageError('loop')
+    visited.add(host)
+    const page=await read(host)
+    if('html' in page)return {host,html:page.html}
+    const next=redirectHost(host,page.target,page.status)
+    if(bare(host)!==bare(next)){
+      if(migrated)throw new HomepageError('redirect')
+      migrated=true
+    }
+    host=next
+  }
+  throw new HomepageError('loop')
+}
+
+export async function checkHome(input:string){
   const signals:Signals={googleLink:false,rating:null,booking:{schedule:false,inquiry:false,embedded:false,callback:false}}
   const signal=AbortSignal.timeout(8000)
-  const timeout=new Promise<never>((_,reject)=>signal.addEventListener('abort',()=>reject(Error()),{once:true}))
+  const timeout=new Promise<never>((_,reject)=>signal.addEventListener('abort',()=>reject(new HomepageError('timeout')),{once:true}))
   const started=performance.now()
-  const performanceSample=(html:string)=>({elapsedMs:Math.round(performance.now()-started),bytes:Buffer.byteLength(html),at:new Date().toISOString()})
-  const first=await Promise.race([readHome(host,signal),timeout])
-  if ('target' in first) {
-    host=redirectHost(host,first.target)
-    const second=await Promise.race([readHome(host,signal),timeout])
-    if ('target' in second) throw Error()
-    return {host, speed:performanceSample(second.html),checks:inspectHome(second.html,signals),signals}
-  }
-  return {host, speed:performanceSample(first.html),checks:inspectHome(first.html,signals),signals}
+  const {host,html}=await Promise.race([followHomepage(input,h=>readHome(h,signal)),timeout])
+  const speed={elapsedMs:Math.round(performance.now()-started),bytes:Buffer.byteLength(html),at:new Date().toISOString()}
+  const checks=inspectHome(html,signals)
+  return {host,requestedHost:input,speed,checks,signals}
 }

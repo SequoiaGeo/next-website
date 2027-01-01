@@ -1,4 +1,4 @@
-import {checkHome,domain} from '@/lib/homepage-check'
+import {checkHome,domain,failureInfo} from '@/lib/homepage-check'
 import {authorized,grant,lookup,marketQuery,neighborhood,zipQuery,withMaps} from '@/lib/scorecard-maps'
 // GEOID -> [INTPTLAT, INTPTLONG] rounded to 5 decimals, 2026 Census Gazetteer.
 // https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip
@@ -96,6 +96,6 @@ export async function POST(req:NextRequest) {
     if(req.headers.get('x-scorecard-peer')!=='1'&&req.headers.get('x-scorecard-test')!=='1') console.info(JSON.stringify({event:'scorecard_scan_completed',at:new Date().toISOString()}))
     return reply(withMaps({...data,liveAI:!!process.env.OPENAI_API_KEY&&process.env.SCORECARD_LIVE_AI==='enabled'},key,ip),200)
   }
-  catch {return query?reply({error:'unavailable'},503):reply({error:'unreadable',maps:grant(key,host,ip)},422)}
+  catch (error) {return query?reply({error:'unavailable'},503):reply({error:'unreadable',...failureInfo(error),maps:grant(key,host,ip)},422)}
   finally {active--}
 }

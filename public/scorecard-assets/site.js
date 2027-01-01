@@ -18,7 +18,7 @@
     $('score').textContent = (checks.length - missing.length) + ' of 7 homepage signals found'
     $('warning').hidden = !flags.indexBlock
     $('signals').replaceChildren(...checks.map(([key,label]) => {
-      const li = make('li',label), status = make('b', flags[key] ? 'Found' : 'Check')
+      const li = make('li',label), status = make('b', flags[key] ? 'Found' : 'Not detected')
       if (!flags[key]) status.className='review'
       li.append(status)
       return li
@@ -34,6 +34,8 @@
       li.append(make('strong',title),make('p',detail))
       return li
     }))
+    $('site-fixes').hidden=signals?.audience==='general'
+    if($('site-fixes').hidden)$('fixes').replaceChildren()
     $('home-evidence').hidden=false
     $('compare').hidden=false
     window.sequoiaLocal?.show({host,checks:flags,signals,maps,liveAI,speed},checks)
@@ -45,50 +47,108 @@
     $('score').focus({preventScroll:true})
     window.scrollTo(0,0)
   }
-  const invalid = 'Enter a public business domain like yourcompany.com or www.yourcompany.com.'
-  const failed = 'We couldn’t read that homepage. Check the address or use the eight questions below. No score was assigned.'
-  $('scan').onsubmit = async event => {
+  function parseSite(value){
+    const raw=value.trim()
+    if(!raw)throw Error('Enter your website address to run the check.')
+    if(/\s|\\/.test(raw)||!raw.includes('.')&&!raw.includes(':'))throw Error('Enter a public business domain, such as example.com. A business name or search phrase won’t work.')
+    if(/^[a-z][a-z0-9+.-]*:/i.test(raw)&&!/^https?:\/\//i.test(raw))throw Error('Use an HTTP or HTTPS website address. Other protocols are unsupported.')
+    let url
+    try{url=new URL(/^https?:\/\//i.test(raw)?raw:'https://'+raw)}catch{throw Error('Check the format of your address. For example, enter www.example.com.')}
+    const host=url.hostname
+    if(url.port||url.username||url.password||!host.includes('.')||/^[0-9.]+$/.test(host)||host.includes(':')||host.endsWith('.')||host.includes('..'))
+      throw Error('Use a public website domain without credentials, a port or an IP address.')
+    return {host,rootOnly:url.pathname!=='/'||!!url.search||!!url.hash}
+  }
+  const messages={
+    dns:'We couldn’t find a public web address for this domain. Check the spelling or ask your host to confirm its DNS records.',
+    tls:'The secure connection could not be verified. Check the site’s HTTPS certificate.',
+    timeout:'The homepage did not respond in time. Try again later or check the address in your browser.',
+    restricted:'The site restricted automated access or showed a verification screen. Try a manual review.',
+    server:'The website server returned an error. Try again later or check with your host.',
+    missing:'The server could not find this homepage. Verify the website address.',
+    response:'The server did not return a standard homepage. Try opening the address in a browser.',
+    redirect:'The address redirects outside the supported homepage rules. Check the destination and enter its main domain directly.',
+    clientRedirect:'This page sends visitors elsewhere using a script or page refresh. Check the destination and enter its main domain.',
+    loop:'The address loops or redirects too many times. Enter the final homepage directly.',
+    empty:'The initial HTML has too little readable content to score. The site may load its content later.',
+    unsupported:'This address is outside the supported public website range.',
+    connection:'The connection ended before the homepage arrived. Check that the website is reachable.',
+    format:'This address didn’t return a supported HTML page. Enter the main website address.',
+    size:'The homepage exceeded the scan size limit. A manual review is needed.',
+    unreadable:'We couldn’t verify this homepage. Check the address or request a manual review.'
+  }
+  function explain(data){
+    const text=Object.hasOwn(messages,data.reason)?messages[data.reason]:messages.unreadable
+    return text+(Number.isInteger(data.status)&&data.status>=300?' (HTTP '+data.status+')':'')
+  }
+  window.scoreInput={parseSite,explain}
+  const status=$('scan-status'),field=$('site')
+  function notify(message,invalid=false){
+    status.textContent=message
+    status.classList.toggle('input-error',invalid)
+    field.setAttribute('aria-invalid',String(invalid))
+    if(invalid)field.focus()
+  }
+  function panels(available){
+    for(const id of ['grades','report-nav','mobile','tools','save','review','home-evidence','compare'])$(id).hidden=!available
+    $('scan-recovery').hidden=available
+    $('scan-note').hidden=true
+    $('scan-note').textContent=''
+  }
+  field.oninput=()=>notify('')
+  $('scan').onsubmit=async event=>{
     event.preventDefault()
-    if ($('run').disabled) return
-    const raw = $('site').value.trim()
-    let website
-    try {
-      if (!raw || /[\s\\]/.test(raw)) throw Error()
-      const url = new URL(/^https?:\/\//i.test(raw) ? raw : 'https://' + raw)
-      if (url.port || url.password || url.username || !url.hostname.includes('.')) throw Error()
-      website = url.hostname
-    } catch { $('scan-status').textContent = invalid; return }
-    $('run').disabled = $('manual').disabled = $('site').disabled = true
-    $('scan-status').textContent = 'Checking your public homepage…'
-    const controller = new AbortController()
-    const timer = setTimeout(() => controller.abort(), 13500)
-    try {
-      const response = await fetch('/api/scorecard',{method:'POST',mode:'same-origin',credentials:'omit',redirect:'error',
-        headers:{'Content-Type':'application/json'}, body:JSON.stringify({website}),signal:controller.signal})
-      if (!response.ok) {
-        const maps=response.status===422?(await response.json()).maps:null
-        if (response.status===422 && window.sequoiaLocal && (maps||window.sequoiaMarkets.some(m=>m.rows.some(r=>r.host===website.replace(/^www\./,''))))) {
-          $('site-name').textContent=website
-          $('score').textContent='Local results only'
-          $('warning').textContent='We couldn’t read your homepage. No website score was assigned.'
-          $('warning').hidden=false
-          $('home-evidence').hidden=$('compare').hidden=true
-          window.sequoiaLocal.show({host:website,maps},checks)
-          $('scan-status').textContent=''
-          display()
-          return
-        }
-        $('scan-status').textContent = response.status===400 ? invalid : response.status===429 ?
-          'Too many checks. Please wait a minute and try again.' : failed
+    if($('run').disabled)return
+    let website,rootOnly
+    try{({host:website,rootOnly}=parseSite(field.value))}
+    catch(error){notify(error.message,true);return}
+    $('run').disabled=$('manual').disabled=field.disabled=true
+    notify(rootOnly?'Checking the main homepage only…':'Checking your public homepage…')
+    const controller=new AbortController()
+    const progress=setTimeout(()=>notify('Still waiting for the homepage. We’ll stop after 12 seconds.'),3000)
+    const timer=setTimeout(()=>controller.abort(),12000)
+    let error='',invalid=false
+    try{
+      const response=await fetch('/api/scorecard',{method:'POST',mode:'same-origin',credentials:'omit',redirect:'error',
+        headers:{'Content-Type':'application/json'},body:JSON.stringify({website}),signal:controller.signal})
+      const data=await response.json()
+      if(response.status===422){
+        panels(false)
+        $('site-name').textContent=website
+        $('score').textContent='No website score available'
+        $('warning').textContent=explain(data)
+        $('warning').hidden=false
+        window.sequoiaLocal.show({host:website,maps:data.maps},checks)
+        display()
         return
       }
-      render(await response.json())
-      $('scan-status').textContent = ''
-    } catch { $('scan-status').textContent = failed }
-    finally {
-      clearTimeout(timer)
-      $('run').disabled = $('manual').disabled = $('site').disabled = false
+      if(!response.ok){
+        invalid=response.status===400
+        error=invalid?'Only the main domain and www are supported. For example, use example.com instead of blog.example.com. Check the domain ending too.':
+          response.status===429?'Too many checks. Wait a minute before trying again.':'The Scorecard service is unavailable. Please retry later.'
+        return
+      }
+      panels(true)
+      render(data)
+      const notes=[]
+      if(rootOnly)notes.push('Only the homepage was checked. The submitted path or query was excluded.')
+      if(website!==data.host)notes.push(website+' redirected to '+data.host+'. The score and domain matches use the destination.')
+      if(data.signals?.audience==='general')notes.push('We couldn’t confirm a home-service contractor from this homepage. These are general website checks. Local search comparisons are optional.')
+      if(!checks.some(([key])=>!data.checks[key]))notes.push('All seven signals appeared in the HTML. This does not verify that calls or bookings go through.')
+      $('scan-note').textContent=notes.join(' ')
+      $('scan-note').hidden=!notes.length
+    }catch{error=controller.signal.aborted?messages.timeout:'The check was interrupted. Check your connection and retry.'}
+    finally{
+      clearTimeout(progress);clearTimeout(timer)
+      $('run').disabled=$('manual').disabled=field.disabled=false
+      notify(error,invalid)
     }
+  }
+  $('correct-site').onclick=()=>{
+    const address=field.value
+    $('again').click()
+    field.value=address
+    field.select()
   }
   $('save').onclick = () => window.print()
   $('again').onclick = () => {
@@ -97,6 +157,7 @@
     $('site-results').hidden = true
     $('scan-start').hidden = false
     $('site-name').textContent = $('score').textContent = $('site').value = ''
+    notify('')
     $('signals').replaceChildren()
     $('fixes').replaceChildren()
     $('site').focus()

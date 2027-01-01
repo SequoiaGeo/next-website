@@ -18,13 +18,26 @@
   function plan(){
     if(!scan)return
     const c=scan.checks, b=scan.signals?.booking
+    if(!c){
+      $('action-plan').hidden=true
+      $('plan-steps').replaceChildren()
+      window.suite?.update({scan,market,cityRows,answers,areas,steps:[]})
+      return
+    }
     const work=[]
     const add=(title,detail)=>{const li=el('li');li.append(el('strong',title),el('p',detail));work.push(li)}
+    if(scan.signals?.audience==='general'){
+      const absent=[!c.heading&&'a main heading',!c.title&&'a page title',!c.mobile&&'a mobile viewport'].filter(Boolean)
+      if(c.indexBlock)add('Verify indexing preferences','The homepage has a noindex instruction. Confirm whether this page should appear in public search.')
+      if(absent.length)add('Verify the homepage structure','We couldn’t detect '+absent.join(', ')+'. Check the rendered page before making changes.')
+      if(cityRows?.length)add('Confirm the local search result',focus()+' · '+(places(cityRows)||'No domain match in '+cityRows.length+' listings')+'. Verify the listing and its website link before comparing results.')
+      if(!work.length)add('Verify the visitor path',c.contact?'A contact or scheduling path appears in the HTML. Test it on a phone and verify delivery.':'We couldn’t detect a contact or scheduling path. Confirm whether visitors are meant to contact this business online.')
+      add('Choose a measurable outcome','Use the primary action this site is built for. Record the starting count before changing the page and compare the same time periods.')
+    }else{
     if(c?.indexBlock)add('Check the search restriction first','We found a noindex instruction. We’d confirm the page should be public, correct the instruction if needed and check indexing in Search Console.')
     if(c&&!c.call)add('Give mobile visitors a direct line','No tap-to-call link was detected. We’d add a call button beside the main service, then place a test call and verify it reaches dispatch.')
     else if(c&&!c.contact)add('Give after-hours visitors a way to request service','We didn’t detect a request path. We’d add a short form beside the phone number and confirm a test request reaches the person who schedules jobs.')
     else if(c&&b&&!b.schedule)add('Check what happens after a request','We found a contact path but no clear scheduling link. We’d explain the callback window and track a test request through to a confirmed appointment.')
-    if(!c)add('Verify the homepage by hand','The automated reader could not load this site. We’d open it on a phone and test the call and request paths before recommending a redesign.')
     const gaps=usable().filter(a=>!places(a.rows))
     const found=cityRows?.filter(own)
     if(gaps.length)add('Check coverage in '+gaps.map(a=>a.zip).join(', '),'We couldn’t match this domain in those ZIP searches. We’d verify the profile link, add a real local job with photos to the relevant service page and repeat the same ZIP searches.')
@@ -44,6 +57,7 @@
     if(answers?.length&&!lead)add('Check why '+answers[0].name+' appeared','The pasted list didn’t match your domain. We’d check the sources behind the answer, use AI to draft a missing service answer from a real job, verify it with your technician and repeat the question.')
     else if(lead)add('Verify the details behind your AI mention','The pasted list includes your website. We’d verify the services, city and contact details in the sources, use AI to identify conflicting descriptions and repeat the question in fresh chats.')
     else add('Use AI to turn fieldwork into local evidence','For '+focus()+', we’d use AI to draft a service answer from a completed job. Your technician verifies the facts before we publish it with approved photos. Then we repeat the search and measure qualified calls and booked jobs separately.')
+    }
     const steps=work.length<=3?work:[work[0],work[1],work.at(-1)]
     $('plan-context').textContent=scan.host+(market?' · '+focus():'')+(market?'':' · Add a market below to tailor these steps.')
     $('plan-steps').replaceChildren(...steps)
@@ -52,6 +66,7 @@
   }
 
   function jump(){
+    if(!scan?.checks)return document.createTextNode('')
     const link=el('a','See the updated priorities ↑','plan-link')
     link.href='#action-plan'
     return link
@@ -61,13 +76,13 @@
     const c=scan.checks,b=scan.signals?.booking
     $('booking-check').hidden=!c
     if(!c)return
-    const rows=[['Tap to call',c.call],['Request or contact',b?b.inquiry:c.contact],['Scheduling clue',b?.schedule],['Text link',b?.callback]]
+    const rows=[['Tap to call',c.call],['Contact or booking',c.contact],['Scheduling (extra)',b?.schedule],['Text link (extra)',b?.callback]]
     $('booking-facts').replaceChildren(...rows.map(([name,yes])=>{
       const card=el('div')
       card.append(el('span',name),el('strong',yes?'Found':yes===false?'Not detected':'Unchecked',yes?'found':'verify'))
       return card
     }))
-    $('booking-test').textContent=!c.call?'Try calling from the first screen on a phone. Can you reach dispatch without copying a number?':
+    $('booking-test').textContent=scan.signals?.audience==='general'?'Only use these checks if the site is designed to accept calls or online inquiries.':!c.call?'Try calling from the first screen on a phone. Can you reach dispatch without copying a number?':
       !c.contact?'Try requesting service when the office is closed. Can you leave the job details and a callback number?':
       b?.schedule?'Follow the scheduling link. Does it confirm an appointment or leave a request waiting for a callback?':
       'Check whether the request path explains when someone will call back and who confirms the visit.'
