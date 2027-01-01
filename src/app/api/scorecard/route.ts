@@ -1,4 +1,5 @@
 import {checkHome,domain} from '@/lib/homepage-check'
+import {authorized,grant,lookup,marketQuery} from '@/lib/scorecard-maps'
 import {type NextRequest} from 'next/server'
 
 export const runtime='nodejs'
@@ -30,16 +31,27 @@ export async function POST(req:NextRequest) {
     req.headers.get('content-type')!=='application/json') return reply({error:'unavailable'},403)
   const size=Number(req.headers.get('content-length'))
   if (!(size>0 && size<=1024)) return reply({error:'invalid'},400)
-  let host:string
+  let host:string, query:string|null=null, token:unknown
+  const key=process.env.SERPER_API_KEY?.trim()||''
   try {
     const body=await req.json()
-    if (Object.keys(body).length!==1) throw Error()
+    if (Object.keys(body).length!==1) {
+      if(Object.keys(body).length!==5 || !(query=marketQuery(body.service,body.city,body.state))) throw Error()
+      token=body.token
+    }
     host=domain(body.website)
   } catch {return reply({error:'invalid'},400)}
   const ip=process.env.VERCEL ? (req.headers.get('x-vercel-forwarded-for') || req.headers.get('x-real-ip') || 'unknown') : 'local'
-  if (!admit(ip,host)) return reply({error:'wait'},429)
+  if(query && !authorized(key,host,ip,token))return reply({error:'expired'},403)
+  if (!admit(ip,query?'maps:'+host:host)) return reply({error:'wait'},429)
   active++
-  try {return reply(await checkHome(host),200)}
-  catch {return reply({error:'unreadable'},422)}
+  try {
+    if(query){
+      const result=await lookup(query,key,ip)
+      return result?reply(result,200):reply({error:'wait'},429)
+    }
+    return reply({...await checkHome(host),maps:grant(key,host,ip)},200)
+  }
+  catch {return query?reply({error:'unavailable'},503):reply({error:'unreadable',maps:grant(key,host,ip)},422)}
   finally {active--}
 }
