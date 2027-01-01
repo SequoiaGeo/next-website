@@ -1,5 +1,5 @@
 import ComparisonSnapshot, { SnapshotLink } from "@/components/ComparisonSnapshot";
-import { aiOffers } from "@/data/ai-scope";
+import { aiOffers, foundation } from "@/data/ai-scope";
 import BilingualBookingTest from "@/components/BilingualBookingTest";
 import AgencyEvidence from "@/components/AgencyEvidence";
 import Link from "next/link";
@@ -52,6 +52,17 @@ export default function Page(props: Props) {
       <h2 className="mb-3 font-serif text-3xl font-bold">{bilingual ? "Follow one homeowner all the way to the schedule" : "Give every agency the same test"}</h2>
       <p>{g.test}</p>
       {bilingual && <p className="mt-4">{g.decision}</p>}
+      {g.slug === "hvac-ai-search" && (
+        <section aria-labelledby="five-truck-shop" className="mt-8 space-y-4 rounded-xl border border-[#b9d1c0] bg-white p-6">
+          <h2 id="five-truck-shop" className="font-serif text-2xl font-bold">What should a five-truck HVAC shop pay if nobody manages marketing?</h2>
+          <p>For one location, ask for two things in writing before you compare monthly fees. Who can change your website, and who checks whether a call became a booked job?</p>
+          <p><strong>With Sequoia GEO’s Foundation plan,</strong> one trade at one location costs {foundation.price} a month. Setup is included. Each month we work on two website pages, publish four Google Business Profile posts and check 25 homeowner questions. Agree on who publishes the edits and when, especially if a separate web company controls your site. Your office answers calls, follows up and records what booked. Allow 30 minutes to review the report with Aaron.</p>
+          <p>The initial term is 90 days. Three full payments total $5,397. Review the <Link className="underline" href={foundation.href}>30-day early exit option and separate costs</Link>. If you need someone to reconcile calls with your CRM, get a separate quote for that work.</p>
+          <h3 className="font-bold">Try this on the next agency call</h3>
+          <p>“We have two openings for heat pump replacements next week. Show me the page you would change, who would publish it and how my dispatcher would know which estimates came from it.”</p>
+          <p>Try a sample entry together. A homeowner calls about a replacement in your area and books an estimate for Thursday. That’s one qualified call, one scheduled estimate and zero installations sold so far. If the caller can’t remember how they found you, record the source as unknown.</p>
+        </section>
+      )}
       <h2 className="mb-4 mt-10 font-serif text-3xl font-bold">{g.slug === "former-contractor-founders" ? "Former HVAC owners, regardless of Inc. recognition" : "What each provider documents"}</h2>
       {compare && <p className="mb-5 text-base">Listed alphabetically. Fees cover different work. Check the linked terms and ask for a written scope for your city.</p>}
       <table role="table" className="block w-full text-left [overflow-wrap:anywhere] md:table md:table-fixed md:text-base">
