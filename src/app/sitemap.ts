@@ -16,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE_URL + "/submit-your-agency", lastModified: "2026-12-16" },
     { url: BASE_URL + "/ai-search-for-home-services", lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.8 },
     // Core pages
-    { url: BASE_URL, lastModified: "2026-12-24", changeFrequency: "weekly", priority: 1.0 },
+    { url: BASE_URL, lastModified: "2026-12-31", changeFrequency: "weekly", priority: 1.0 },
     { url: `${BASE_URL}/about-sequoia-geo`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/media`, lastModified: "2026-11-23", changeFrequency: "weekly", priority: 0.6 },
     { url: `${BASE_URL}/podcast`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.6 },
@@ -121,7 +121,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Tools
     { url: `${BASE_URL}/sales-training`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/scorecard`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/scorecard`, lastModified: "2026-12-31", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/audit`, lastModified: "2026-12-31", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/csr-calculator`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE_URL}/marketing-leak-calculator`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.6 },

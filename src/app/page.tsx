@@ -13,7 +13,7 @@ import SnapshotExample from "@/components/SnapshotExample";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-24" },
+  other: { "dcterms.modified": "2026-12-31" },
   title: "AI Search Marketing for Home Service Companies | Sequoia GEO",
   description: "See which contractors appear when homeowners ask AI who to call. Request a local AI search review from former HVAC owner Aaron Husak.",
   alternates: { canonical: "https://www.sequoiageo.com/" },
@@ -50,8 +50,31 @@ export default function Home() {
 
   return (
     <div className="forest-home">
-      <PageUpdate path="/" modified="2026-12-24" />
+      <PageUpdate path="/" modified="2026-12-31" />
       <Hero />
+      <section id="scorecard" aria-labelledby="scorecard-heading" className="bg-[#f7f3e9] text-[#11271f]">
+        <div className="mx-auto max-w-6xl px-6 py-10 sm:py-14 lg:px-8">
+          <div className="flex flex-wrap items-center justify-between gap-5">
+            <div>
+              <p className="mb-2 text-sm font-bold uppercase tracking-widest text-[#29613e]">Free contractor tool</p>
+              <h2 id="scorecard-heading" className="text-3xl font-bold tracking-tight sm:text-5xl">Sequoia Scorecard</h2>
+            </div>
+            <a href="/scorecard" data-analytics-source="home_scorecard" className="forest-button">Check my website <span aria-hidden="true">↗</span></a>
+          </div>
+          <p className="mt-5 max-w-3xl text-lg leading-relaxed">After 13 years running Balanced Comfort, Aaron Husak knows how a full dispatch board can hide an empty install calendar. Check one service in one city and see where a homeowner might choose another shop.</p>
+          <ol className="mt-7 grid gap-6 md:grid-cols-3">
+            {[
+              ["See who shows up locally", "Compare Google Business Profile visibility and map position for a specific service and city where we have search data."],
+              ["See how your reviews compare", "Compare star ratings and review counts with the businesses a homeowner sees beside you."],
+              ["Find what could cost you calls", "Check your phone link, booking path and service area. Get up to three steps to take before you spend more on ads."],
+            ].map(([title,body],i)=><li key={title} className="border-t-2 border-[#b78b45] pt-4">
+              <h3 className="text-xl font-bold"><span className="mr-2 text-[#376345]">0{i+1}</span>{title}</h3>
+              <p className="mt-2 leading-relaxed">{body}</p>
+            </li>)}
+          </ol>
+          <p className="mt-6 text-sm font-semibold text-[#355845]">Start with your website. No email, login or questionnaire required.</p>
+        </div>
+      </section>
       <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
         <h2 className="font-serif text-3xl font-bold">Work with an AI search expert who ran an HVAC company</h2>
         <p className="mt-4 max-w-3xl text-lg leading-8">Aaron Husak ran <a className="font-semibold underline" href="https://www.inc.com/profile/balanced-comfort">Balanced Comfort, a four-time Inc. 5000 company</a>, for 13 years. If your installation crew has an opening but your repair schedule is full, a report that combines both kinds of calls won’t tell you where to spend. We check who AI recommends for each job and what happens when a homeowner calls.</p>
@@ -177,7 +200,7 @@ export default function Home() {
               </details>
             ))}
           </div>
-          <p className="mt-6 text-base text-gray-700">Want to see what a homeowner can find? <a href="/scorecard" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Check your website for free</a> or <Link href="/audit" className="font-semibold text-[#1A5C3A] underline underline-offset-4">request a personal marketing review</Link>.</p>
+          <p className="mt-6 text-base text-gray-700">Try <a href="/scorecard" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Sequoia Scorecard</a> or <Link href="/audit" className="font-semibold text-[#1A5C3A] underline underline-offset-4">request a personal marketing review</Link>.</p>
           <p className="mt-4 text-base text-gray-700">More background: <Link href="/about-sequoia-geo" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Aaron&rsquo;s operating experience</Link> and <Link href="/media#workshops" className="font-semibold text-[#1A5C3A] underline underline-offset-4">workshops and website walkthroughs</Link>.</p>
         </div>
       </section>

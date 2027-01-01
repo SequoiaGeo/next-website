@@ -20,6 +20,15 @@ test('redirects can only switch www over HTTPS',()=>{
   for(const path of ['https://example.org','https://portal.example.com','http://www.example.com','https://www.example.com/login','/'])
     assert.throws(()=>redirectHost('example.com',path))
 })
+test('separate website evidence does not promote reviews or links to independent Google results',()=>{
+  const stub='<body>'+ 'This company offers plumbing and electrical service. '.repeat(3)
+  const review=(n)=>'<script type="application/ld+json">'+JSON.stringify({'@type':'Plumber',aggregateRating:{ratingValue:4.7,reviewCount:n}})+'</script>'
+  const hints={googleLink:false,rating:null}
+  inspectHome(stub+'<a href="https://maps.google.com.example.org">Maps</a>'+review(48)+review(123)+'</body>',hints)
+  assert.deepEqual(hints,{googleLink:false,rating:null})
+  inspectHome(stub+'<a href="https://www.google.com/maps/place/demo">Find us</a>'+review(48)+'</body>',hints)
+  assert.deepEqual(hints,{googleLink:true,rating:{stars:4.7,count:48}})
+})
 test('only boolean flags leave the parser, ignoring scripts and comments',()=>{
   const text='A service company providing repair and installation. '.repeat(3)
   const empty=inspectHome('<html><body>'+text+'<!-- <h1>Hi</h1> --><script>Serving Seattle. <a href="tel:5555555555"></a></script></body></html>')

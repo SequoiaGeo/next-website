@@ -11,7 +11,7 @@
     ['title','Page title','Give the page a clear title','Include your primary service, city and business name in the homepage title.'],
     ['structured','Business data (JSON-LD)','Describe your business to search engines','Add business markup matching the name, website and phone number on your public profiles.']
   ]
-  function render({host, checks: flags}) {
+  function render({host, checks: flags, signals}) {
     if (!host || !checks.every(([key]) => typeof flags?.[key] === 'boolean')) throw Error()
     const missing = checks.filter(([key]) => !flags[key])
     $('site-name').textContent = host
@@ -34,6 +34,12 @@
       li.append(make('strong',title),make('p',detail))
       return li
     }))
+    $('home-evidence').hidden=false
+    $('compare').hidden=false
+    window.sequoiaLocal?.show({host,checks:flags,signals},checks)
+    display()
+  }
+  function display(){
     $('scan-start').hidden = true
     $('site-results').hidden = false
     $('score').focus({preventScroll:true})
@@ -60,6 +66,17 @@
       const response = await fetch('/api/scorecard',{method:'POST',mode:'same-origin',credentials:'omit',redirect:'error',
         headers:{'Content-Type':'application/json'}, body:JSON.stringify({website}),signal:controller.signal})
       if (!response.ok) {
+        if (response.status===422 && window.sequoiaLocal && window.sequoiaMarkets.some(m=>m.rows.some(r=>r.host===website.replace(/^www\./,'')))) {
+          $('site-name').textContent=website
+          $('score').textContent='Local results only'
+          $('warning').textContent='We couldn’t read your homepage. No website score was assigned.'
+          $('warning').hidden=false
+          $('home-evidence').hidden=$('compare').hidden=true
+          window.sequoiaLocal.show({host:website},checks)
+          $('scan-status').textContent=''
+          display()
+          return
+        }
         $('scan-status').textContent = response.status===400 ? invalid : response.status===429 ?
           'Too many checks. Please wait a minute and try again.' : failed
         return
@@ -74,6 +91,8 @@
   }
   $('save').onclick = () => window.print()
   $('again').onclick = () => {
+    window.sequoiaLocal?.reset()
+    $('warning').textContent='We found a noindex instruction. Check whether this homepage should appear in search before you remove it.'
     $('site-results').hidden = true
     $('scan-start').hidden = false
     $('site-name').textContent = $('score').textContent = $('site').value = ''
