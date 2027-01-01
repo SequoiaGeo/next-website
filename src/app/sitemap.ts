@@ -121,7 +121,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Tools
     { url: `${BASE_URL}/sales-training`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/audit`, lastModified: "2026-08-30", changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/scorecard`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/audit`, lastModified: "2026-12-31", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/csr-calculator`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE_URL}/marketing-leak-calculator`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.6 },
 

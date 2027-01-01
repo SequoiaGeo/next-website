@@ -1,0 +1,45 @@
+import {checkHome,domain} from '@/lib/homepage-check'
+import {type NextRequest} from 'next/server'
+
+export const runtime='nodejs'
+export const maxDuration=15
+
+// Per-instance backstop, with hard bounds on memory and concurrent outbound requests.
+const counts=new Map<string,number>()
+let windowStart=0, active=0
+function admit(ip:string,host:string) {
+  if (Date.now()-windowStart>=60_000) { counts.clear(); windowStart=Date.now() }
+  const keys=['total','client:'+ip,'target:'+host.replace(/^www\./,'')]
+  if (active>=5 || keys.some((k,i)=>(counts.get(k)||0)>=[60,12,8][i])) return false
+  for (const k of keys) counts.set(k,(counts.get(k)||0)+1)
+  return true
+}
+
+function reply(body:object,status:number) {
+  return Response.json(body,{status, headers:{
+    'Cache-Control':'private, no-store, max-age=0', 'X-Robots-Tag':'noindex',
+    'X-Content-Type-Options':'nosniff','Cross-Origin-Resource-Policy':'same-origin'
+  }})
+}
+
+export async function POST(req:NextRequest) {
+  const origin=req.headers.get('origin')
+  const allowed=process.env.VERCEL ? ['https://www.sequoiageo.com','https://sequoiageo.com',
+    'https://'+process.env.VERCEL_URL] : [req.nextUrl.origin, 'http://127.0.0.1:'+req.nextUrl.port]
+  if (!origin || !allowed.includes(origin) || req.headers.get('sec-fetch-site')!=='same-origin' ||
+    req.headers.get('content-type')!=='application/json') return reply({error:'unavailable'},403)
+  const size=Number(req.headers.get('content-length'))
+  if (!(size>0 && size<=1024)) return reply({error:'invalid'},400)
+  let host:string
+  try {
+    const body=await req.json()
+    if (Object.keys(body).length!==1) throw Error()
+    host=domain(body.website)
+  } catch {return reply({error:'invalid'},400)}
+  const ip=process.env.VERCEL ? (req.headers.get('x-vercel-forwarded-for') || req.headers.get('x-real-ip') || 'unknown') : 'local'
+  if (!admit(ip,host)) return reply({error:'wait'},429)
+  active++
+  try {return reply(await checkHome(host),200)}
+  catch {return reply({error:'unreadable'},422)}
+  finally {active--}
+}

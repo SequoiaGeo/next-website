@@ -82,6 +82,8 @@ export default function AuditPage() {
               and conversion path that a prospective customer can see. Every finding includes its
               source and confidence so you can decide what deserves deeper verification.
             </p>
+            <a href="/scorecard" className="mt-6 inline-flex rounded-lg bg-[#efc773] px-5 py-3 font-bold text-[#0D2318]">Check my website for free</a>
+            <p className="mt-3 text-base text-white">Enter your website for seven automated homepage checks. No email needed. Use the form for a separate personal review.</p>
             <ul className="mt-8 space-y-4 text-sm leading-relaxed text-[#C8EDD2]/75">
               <li><strong className="text-white">Public first:</strong> no advertising, CRM, or analytics access is needed to begin.</li>
               <li><strong className="text-white">Hand reviewed:</strong> the scorecard is not generated from one automated scan.</li>
