@@ -22,7 +22,7 @@ const services = [
 ];
 
 const resources = [
-  { label: "Free website scorecard", href: "/scorecard" },
+  { label: "Sequoia Scorecard", href: "/scorecard" },
   ...(process.env.NEXT_PUBLIC_SCOREBOARD_LOGIN === "enabled"
     ? [{ label: "Client Scoreboard login", href: "https://portal.sequoiageo.com/" }] : []),
   { label: "Fractional CMO Directory", href: "/resources/fractional-cmos-home-services" },

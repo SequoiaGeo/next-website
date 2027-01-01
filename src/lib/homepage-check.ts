@@ -66,8 +66,22 @@ async function readHome(host: string, signal: AbortSignal): Promise<{html:string
   })
 }
 
-// Fixed flags only. Do not return page text, links, embedded data, addresses or response headers.
-export function inspectHome(html:string) {
+type Review = { stars:number, count:number }
+type Signals = { googleLink:boolean, rating:Review|null }
+
+// Website evidence is separate from independently observed listings.
+function mapsLink(href:string) {
+  try {
+    const {hostname, pathname,protocol} = new URL(href)
+    return protocol==='https:' && (
+      ['maps.app.goo.gl','maps.google.com','g.page'].includes(hostname) ||
+      (['www.google.com','google.com','goo.gl'].includes(hostname) && /^\/maps(\/|$)/.test(pathname)) ||
+      (hostname==='search.google.com' && /^\/local\/(reviews|writereview)/.test(pathname)))
+  } catch {return false}
+}
+
+export function inspectHome(html:string, signals?:Signals) {
+  const ratings: Review[]=[]
   let ignore=0, inTitle=false, inHeading=false, body=false, title='', heading='', copy=''
   let mobile=false, call=false, contact=false, address=false, indexBlock=false, structured=false
   let json='', schema=false
@@ -86,6 +100,7 @@ export function inspectHome(html:string) {
       }
       if (tag==='a') {
         const href=a.href?.trim() || ''
+        if (signals && /^https:/i.test(href) && mapsLink(href)) signals.googleLink=true
         if (/^tel:/i.test(href) && href.replace(/\D/g,'').length>=7) call=true
         if (/^(https?:|\/|#|\.\/)/i.test(href) && /contact|book|schedul|appointment|request|estimate|quote/i.test(href)) contact=true
       }
@@ -105,6 +120,15 @@ export function inspectHome(html:string) {
         schema=false
         try {
           JSON.parse(json, (key, v) => {
+            if (signals && v && typeof v==='object' && [v['@type']].flat().some(t=>
+              typeof t==='string' && /^(Organization|LocalBusiness|HomeAndConstructionBusiness|HVACBusiness|Plumber|RoofingContractor|Electrician|ProfessionalService|GeneralContractor)$/i.test(t))) {
+              if ([v.hasMap,v.sameAs].flat().some(link=>typeof link==='string' && mapsLink(link))) signals.googleLink=true
+              const r=v.aggregateRating
+              if (r && typeof r==='object' && Number(r.bestRating??5)===5) {
+                const stars=Number(r.ratingValue), count=Number(r.reviewCount??r.ratingCount)
+                if (stars>=1 && stars<=5 && Number.isSafeInteger(count) && count>0) ratings.push({stars,count})
+              }
+            }
             if (key==='@type' && [v].flat().some(x=>typeof x==='string' &&
               /^(Organization|LocalBusiness|HomeAndConstructionBusiness|HVACBusiness|Plumber|RoofingContractor|Electrician|ProfessionalService|GeneralContractor)$/i.test(x))) structured=true
             if (['addressLocality','areaServed'].includes(key) && v && (typeof v==='string'? v.trim():v.name || v[0])) address=true
@@ -119,12 +143,14 @@ export function inspectHome(html:string) {
     }
   })
   parser.end(html)
+  if (signals && ratings.length && ratings.every(r=>r.stars===ratings[0].stars && r.count===ratings[0].count)) signals.rating=ratings[0]
   if (copy.trim().length<100 || /just a moment|access denied|attention required|captcha|verify you are human/i.test(title)) throw Error()
   return { call, contact, area:address || /\b(service areas?|areas we serve|cities we serve|serving [a-z]{3,}|we serve [a-z]{3,})\b/i.test(copy),
     heading:!!heading.trim(), title:!!title.trim(), mobile, structured, indexBlock }
 }
 
 export async function checkHome(host: string) {
+  const signals:Signals={googleLink:false,rating:null}
   const signal=AbortSignal.timeout(8000)
   const timeout=new Promise<never>((_,reject)=>signal.addEventListener('abort',()=>reject(Error()),{once:true}))
   const first=await Promise.race([readHome(host,signal),timeout])
@@ -132,7 +158,7 @@ export async function checkHome(host: string) {
     host=redirectHost(host,first.target)
     const second=await Promise.race([readHome(host,signal),timeout])
     if ('target' in second) throw Error()
-    return {host, checks:inspectHome(second.html)}
+    return {host, checks:inspectHome(second.html,signals),signals}
   }
-  return {host, checks:inspectHome(first.html)}
+  return {host, checks:inspectHome(first.html,signals),signals}
 }
