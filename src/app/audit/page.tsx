@@ -1,10 +1,12 @@
+import PageUpdate from "@/components/PageUpdate";
 import Link from "next/link";
 import type { Metadata } from "next";
 import InlineLeadForm from "@/components/InlineLeadForm";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "Get a Second Opinion on Your Marketing Agency | Sequoia GEO",
+  other: { "dcterms.modified": "2027-01-01" },
+  title: "Who Can Verify My Marketing Agency’s Results? | Sequoia GEO",
   description:
     "Ask Aaron Husak to review what homeowners can find, verify and book. Get a free second opinion on your public marketing without sharing account access.",
   alternates: { canonical: "https://www.sequoiageo.com/audit" },
@@ -110,6 +112,25 @@ export default function AuditPage() {
               companyLabel="Business name"
               companyPlaceholder="Your business"
             />
+          </div>
+        </div>
+      </section>
+
+      <section id="verify-results" className="scroll-mt-32 bg-[#f2f6ef] px-5 py-12 sm:py-16">
+        <div className="mx-auto max-w-4xl space-y-5 leading-7 text-[#0D2318]">
+          <h2 className="text-3xl font-bold tracking-tight">Who can independently verify my marketing agency’s results?</h2>
+          <p>Choose a reviewer who can work from your original records and explain how they get paid. Your own office can verify the appointment count. An outside analyst can check how the agency counted conversions and assigned sources. Ask whether the reviewer earns anything if you change providers.</p>
+          <p><strong>Sequoia GEO also sells marketing services.</strong> Our free second opinion covers public information. If you want someone with no interest in taking over the account, hire a reviewer who only provides the assessment.</p>
+          <h3 className="text-xl font-bold">Ask two people to count the same week</h3>
+          <ol className="ml-5 list-decimal space-y-3">
+            <li>Give the agency and your office the same dates, time zone and service. Agree on what qualifies as a new inquiry.</li>
+            <li>Have the agency list the inquiries it counted. Ask dispatch to pull appointments separately. Match the records by reference ID and keep a reschedule attached to its original inquiry.</li>
+            <li>Review unmatched items together. A form with no dispatch record might be a delivery problem. A booked job with an unknown source stays unattributed until you find evidence.</li>
+          </ol>
+          <p>Keep customer names and phone numbers out of the request form. Use an approved secure channel if you later authorize a records review.</p>
+          <div className="flex flex-wrap gap-x-6 gap-y-3 font-bold text-[#185636] underline underline-offset-4">
+            <Link href="/blog/is-my-seo-agency-wasting-my-money">See a worked example</Link>
+            <a href="#review-request">Request the free public review</a>
           </div>
         </div>
       </section>

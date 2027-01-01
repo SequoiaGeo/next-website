@@ -8,7 +8,7 @@ export default function CallsDiagnostic() {
   const [submitted,setSubmitted]=useState(false); const [example,setExample]=useState(false);
   const result=diagnoseCalls(before,after,comparable,linked);
   function reset(){setBefore({});setAfter({});setComparable(false);setLinked(false);setSubmitted(false);setExample(false);}
-  return <section id="diagnostic" className="my-12 border border-[#cbd5ce] bg-white p-5 sm:p-8 rounded-xl" data-clarity-mask="true" data-private="true">
+  return <section id="diagnostic" className="scroll-mt-32 my-12 border border-[#cbd5ce] bg-white p-5 sm:p-8 rounded-xl" data-clarity-mask="true" data-private="true">
     <h2 className="text-2xl font-bold">Compare two periods</h2>
     <p className="mt-3 text-gray-700">Use two complete periods of equal length, such as two 28-day windows. Keep the service area, sources and definitions consistent. Leave anything you do not know blank.</p>
     <p className="mt-3 text-sm text-gray-700">This calculator processes entries in your browser without submitting them or storing them for later. Site analytics may still record page activity. Do not enter names, credentials or customer details.</p>

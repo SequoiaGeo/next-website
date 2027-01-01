@@ -1,5 +1,61 @@
 [
   {
+    "slug": "is-my-seo-agency-wasting-my-money",
+    "title": "How do I know if my SEO agency is wasting my money?",
+    "description": "Check one service, one market and one invoice against qualified inquiries and booked jobs. See how to decide what to keep, change or cut.",
+    "body": [
+      [
+        "Ask your SEO agency to walk you through the last five inquiries about the work you hired them to promote. Use reference numbers so customer details stay private. Then ask your dispatcher which appointments made it onto the board. If those two lists disagree, you’ve found the first thing to investigate."
+      ],
+      [
+        "A report can be accurate and still lead you to the wrong decision. A roofer buying more replacement estimates might get a lot of calls after a storm. If most callers want a tarp tonight, the office gets busier while the estimator still has an empty Thursday."
+      ],
+      [
+        "## Start with one line on the invoice",
+        "Pick one service and one territory. Say you paid for AC replacement work in Fresno. Ask for the dated change, the page a homeowner sees, the searches it appeared for and the next action a homeowner can take. Check a real number on the page with your office. Does the person answering know which appointment to book?",
+        "Compare complete periods with similar weather, service coverage and appointment capacity. Separate searches for your company name from people looking for a service. Flag any period when the number, form or tracking changed."
+      ],
+      [
+        "## How 24 conversions can become four appointments",
+        "Here’s a fictional monthly report for a shop paying $2,400 for one service in one market. The agency dashboard shows 24 conversions. The owner opens the call log, form receipts and dispatch calendar."
+      ],
+      [
+        "1. Six events are phone taps with no matched call. Set those aside as unverified.",
+        "2. Four more events are repeat contacts about the same requests. Fourteen distinct inquiries remain.",
+        "3. Five are existing customers scheduling maintenance. Three are outside the service area. That leaves six qualified new inquiries for replacements.",
+        "4. Four of the six booked estimates. The office couldn’t reach one homeowner and the other chose an earlier appointment elsewhere."
+      ],
+      [
+        "Dividing $2,400 by 24 gives $100 per event. Dividing by six gives $400 per qualified inquiry. Dividing by four gives $600 per booked estimate. Each number answers a different question. None tells you how many installations sold.",
+        "This example assumes all four bookings trace to the work under review. In your own records, keep unknown sources separate. A homeowner can hear your name from a neighbor and still search for you on Google. A tracking record alone can’t establish how many extra jobs SEO created."
+      ],
+      [
+        "## Which line would you cut?",
+        "Keep work that brings in the jobs your crews can take at a cost you can support. If relevant inquiries are arriving but your first opening is ten days away, look at availability before buying more traffic.",
+        "Change the assignment if visitors keep asking for a service you don’t sell. Give the agency one page to fix and a date to show whether the mix of inquiries changed.",
+        "Question a recurring charge when the agency cannot show what it delivered or when another provider already did the same work. Ask for the missing records and a correction date before deciding whether to renew."
+      ],
+      [
+        "## Ask this at the next review",
+        "“Which page did we pay you to improve, what changed for the homeowner and which booked estimates can we trace back to it? If we can’t tell, what will you put in place this month so we can?”"
+      ]
+    ],
+    "links": [
+      {
+        "text": "See what turned up in actual contractor account reviews",
+        "href": "/blog/what-we-find-inside-contractor-marketing-accounts"
+      },
+      {
+        "text": "Get a second opinion on the public evidence",
+        "href": "/audit#review-request"
+      },
+      {
+        "text": "Decide whether to keep your current agency",
+        "href": "/leaving-my-marketing-agency#decision"
+      }
+    ]
+  },
+  {
     "slug": "one-agency-local-seo-google-profile-ai-search",
     "title": "Can one agency handle local SEO, Google Business Profile and AI search?",
     "description": "Ask an agency to walk one job through all three services. Here is what to look for in the proposal and what 144 test answers tell us about shortlists.",

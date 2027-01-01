@@ -1,10 +1,12 @@
+import PageUpdate from "@/components/PageUpdate";
 import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Thinking About Leaving Your Marketing Agency? | Sequoia GEO",
+  other: { "dcterms.modified": "2027-01-01" },
+  title: "Should I Fire My Marketing Agency? | Sequoia GEO",
   description:
-    "If your marketing agency keeps cycling reps, running meetings that go nowhere, and delivering nothing, here is exactly what switching looks like and what you actually own right now.",
+    "Compare three options for your home service business. See when to keep your agency, ask for a correction or prepare a handoff that protects your calls and bookings.",
   alternates: {
     canonical: "https://www.sequoiageo.com/leaving-my-marketing-agency",
   },
@@ -60,45 +62,49 @@ const timeline = [
     title: "Audit and access recovery",
     steps: [
       "Full audit of what you own vs. what they control",
-      "Recover ownership of GBP, Ads accounts, and Search Console",
+      "Confirm access to your Google Business Profile, Ads and Search Console",
       "Site backup and transfer if needed",
       "Baseline performance snapshot across all channels",
     ],
   },
   {
     week: "Week 2",
-    title: "Clean slate setup",
+    title: "Protect the systems that work",
     steps: [
       "GBP optimization and photo refresh",
-      "Google Ads account restructure and ad account review",
-      "LSA profile review and dispute backlog cleared",
-      "Tracking setup: call tracking, form tracking, GA4 audit",
+      "Review Ads history and agree on changes before editing",
+      "Review Local Services Ads and document unresolved issues",
+      "Test calls and forms against dispatch records",
     ],
   },
   {
     week: "Week 3",
     title: "Active and reporting",
     steps: [
-      "Ads live and optimized",
-      "First real reporting call: booked jobs, cost per lead, cost per booked job",
+      "Check campaign delivery and call routing",
+      "Compare qualified inquiries, booked jobs and cost per booking",
       "SEO baseline set with 90-day roadmap",
-      "You know exactly what is happening and why",
+      "Assign the next change and set a review date",
     ],
   },
 ];
 
 const faqs = [
   {
+    q: "Should I fire my marketing agency after a slow month?",
+    a: "A slow month deserves a review. Compare qualified inquiries, answered calls and appointments for the same work and market. If the agency repeatedly misses an agreed deliverable and a documented opportunity to fix it, weigh a transition. Protect your account access and call routing first.",
+  },
+  {
     q: "Will I lose my Google rankings if I switch?",
-    a: "Your rankings live on your domain and in your Google Business Profile, not inside your agency's account. If they built your site on their infrastructure and you don't own the domain, that's a real risk worth auditing before you leave. If you own your domain and hosting, switching agencies does not affect your organic rankings.",
+    a: "Before a switch, inventory your strongest pages and keep a record of queries, impressions and clicks. Ask the incoming team how it will preserve working URLs, page content and access to local profiles. Check the same pages again after the handoff.",
   },
   {
     q: "What happens to my Google Ads history if I switch?",
-    a: "Ad history lives inside the account, not the agency. If your campaigns are running inside an account you own (under your MCC), all campaign history transfers with you. If they run your ads inside their own account, you lose that history. This is one of the most common ways contractors get locked in without realizing it.",
+    a: "Record the account ID and verify that you can open campaign history from your own login. Ask both agencies whether they will keep that same account. Export the reports you rely on before changing access.",
   },
   {
     q: "Do I have to wait for my contract to expire?",
-    a: "That depends on your contract terms. Some agencies will release you for cause if you can document performance failures. Others have buyout clauses. Some simply ignore the contract when you push hard enough. We can help you understand what you're actually dealing with before you make any moves.",
+    a: "Read the signed agreement for the initial term, notice method and any opportunity to correct problems. Confirm the handoff date in writing before changing services.",
   },
   {
     q: "Do you require a contract?",
@@ -106,7 +112,7 @@ const faqs = [
   },
   {
     q: "How fast can you take over my accounts?",
-    a: "Access recovery and audit can happen in the first week. Depending on what shape things are in, we're typically running full operations within 10 to 14 days of getting started.",
+    a: "Timing depends on who controls the accounts and whether the website or tracking numbers need to move. Start with a list of dependencies, a named owner and a test date for each system.",
   },
   {
     q: "What if my current agency built my site and I'm not sure who owns it?",
@@ -114,17 +120,18 @@ const faqs = [
   },
   {
     q: "Will my Local Services Ads be impacted?",
-    a: "LSA profiles are tied to the business, not the agency. As long as you have login access to your LSA account, there is no disruption when switching management. If your agency has locked you out of your own LSA profile, that's a serious problem we've dealt with before and can help resolve.",
+    a: "Check who can manage your profile, verify billing and confirm where calls go. Have the incoming team test routing with your office before and after the change.",
   },
   {
     q: "How is this different from just switching to another big agency?",
-    a: "Most contractors who leave one big agency end up at another one and repeat the same cycle. The difference with us is that you work directly with Aaron, not a rotating cast of account reps. Aaron ran a home services company for 13 years and is a 4x Inc 5000 honoree. He understands what a booked job is worth, what a real lead looks like, and what your overhead actually means. You get someone who's operated a trade business, not someone who read a case study about one.",
+    a: "The difference with us is that you work directly with Aaron, not a rotating cast of account reps. Aaron ran a home services company for 13 years and is a 4x Inc 5000 honoree. He understands what a booked job is worth, what a real lead looks like, and what your overhead actually means. You get someone who's operated a trade business, not someone who read a case study about one.",
   },
 ];
 
 export default function LeavingMyMarketingAgencyPage() {
   return (
     <>
+      <PageUpdate path="/leaving-my-marketing-agency" modified="2027-01-01" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -152,19 +159,17 @@ export default function LeavingMyMarketingAgencyPage() {
               Switching Marketing Agencies
             </div>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
-              If You&rsquo;re Already Thinking About Leaving,{" "}
-              <span className="text-[#1A5C3A]">Here&rsquo;s What the Switch Actually Looks Like</span>
+              Should I fire my marketing agency?
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-gray-600">
-              Most contractors stay too long. They&rsquo;ve already paid for results that never came, they&rsquo;re not sure what they own,
-              and they worry about losing rankings or starting over. This page is for you if you&rsquo;re done waiting for things to change.
+              Before you give notice, pick a service you need more of. Ask your agency to show what it promised, what went live and which qualified inquiries followed. Ask your office what happened to those inquiries. The first gap tells you who needs to act.
             </p>
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
-                href="/contact"
+                href="#decision"
                 className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
               >
-                Discuss your transition
+                Compare your three options
                 <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
@@ -177,6 +182,23 @@ export default function LeavingMyMarketingAgencyPage() {
         </div>
       </section>
 
+      <section id="decision" className="scroll-mt-32 bg-white px-5 py-12 sm:py-16">
+        <div className="mx-auto max-w-5xl text-[#0D2318]">
+          <h2 className="text-3xl font-bold tracking-tight">Keep them, ask for a fix or prepare to switch?</h2>
+          <div className="mt-6 grid gap-5 md:grid-cols-3">
+            {[
+              ["Keep the agency", "Qualified calls held steady, but homeowners waited longer for an appointment. Review staffing and the first available slot with dispatch before changing agencies.", "/resources/where-are-my-calls-going#diagnostic", "Check your booking rates"],
+              ["Ask for a correction", "The report shows more leads, but nobody can match them to calls. Agree on one correction, a person responsible and a review date. Verify it together with an actual inquiry.", "/blog/is-my-seo-agency-wasting-my-money", "Check the numbers"],
+              ["Plan a handoff", "The same commitments keep slipping after you agreed on a fix. Check the agreement, confirm which accounts you control and test every booking route before ending access.", "#marketing-ownership-checklist", "Print the ownership checklist"],
+            ].map(([heading,body,href,label]) => <div key={heading} className="flex flex-col rounded-xl border border-[#c6d8ca] bg-[#f4f7f2] p-5">
+              <h3 className="text-xl font-bold">{heading}</h3><p className="my-4 leading-7">{body}</p>
+              <Link href={href} className="mt-auto font-bold text-[#185636] underline underline-offset-4">{label}</Link>
+            </div>)}
+          </div>
+          <p className="mt-6 leading-7">If the immediate issue is a dead number or a broken form, restore that route first. If the only missing service is AI search, <Link href="/resources/ai-search-with-your-current-agency#specialist" className="font-bold underline">see how a specialist can work with your agency</Link>.</p>
+        </div>
+      </section>
+
       {/* Sound familiar */}
       <section className="bg-[#0D2318] py-20">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -185,7 +207,7 @@ export default function LeavingMyMarketingAgencyPage() {
               Sound Familiar?
             </h2>
             <p className="mt-4 text-lg text-[#C8EDD2]/80">
-              Contractors across every trade are sharing the same story. If any of these hit close to home, you&rsquo;re not alone and you&rsquo;re not stuck.
+              Check these concerns against your agreement and the work you can verify. Bring one dated example to the next meeting.
             </p>
           </div>
           <div className="mx-auto grid max-w-5xl grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -242,22 +264,22 @@ export default function LeavingMyMarketingAgencyPage() {
           <div className="mx-auto max-w-4xl">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-extrabold text-[#1a1a1a] sm:text-4xl">
-                Why Contractors Stay Too Long
+                Three concerns to resolve before switching
               </h2>
             </div>
             <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
               {[
                 {
                   title: "Sunk cost",
-                  body: "You&rsquo;ve already put tens of thousands into it. Leaving feels like admitting it was wasted. But every month you stay is more money on the same outcome.",
+                  body: "List the pages, accounts and campaigns that still bring in the right jobs. Compare what each provider would do with that work next month.",
                 },
                 {
                   title: "Fear of losing rankings",
-                  body: "Agencies know this fear and use it. Your organic rankings live on your domain and in your GBP. They don&rsquo;t disappear because you changed agencies.",
+                  body: "Ask the incoming team which URLs it plans to keep. Save a list of your top landing pages and check them after the handoff.",
                 },
                 {
                   title: "Not sure what to move to",
-                  body: "If you&rsquo;ve been burned once, it&rsquo;s hard to trust again. The difference is knowing what questions to ask before you sign anything.",
+                  body: "Give both teams the same problem and ask who will do the work, what access they need and how you will know it helped.",
                 },
               ].map((card) => (
                 <div key={card.title} className="rounded-xl bg-white border border-gray-200 p-7 shadow-sm">
@@ -275,10 +297,10 @@ export default function LeavingMyMarketingAgencyPage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-14">
             <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
-              What the Transition Actually Looks Like
+              An example transition plan
             </h2>
             <p className="mt-4 text-lg text-[#C8EDD2]/80">
-              No downtime. No starting over. Three weeks to fully operational.
+              Use this as a sample three-week plan. Confirm who controls each asset first. Account recovery, phone number transfers and website migrations can take longer.
             </p>
           </div>
           <div className="mx-auto max-w-4xl grid grid-cols-1 gap-6 md:grid-cols-3">
@@ -320,24 +342,24 @@ export default function LeavingMyMarketingAgencyPage() {
                 body: "The initial term is 90 days, then the engagement continues month to month. The work still has to justify the fee.",
               },
               {
-                title: "You own everything",
-                body: "Your domain, your ad accounts, your GBP, your website. From day one. If you ever leave us, you walk out with everything intact.",
+                title: "Account control",
+                body: "We identify who controls the domain, website and profiles, then document access and any third-party dependencies.",
               },
               {
                 title: "You work with Aaron directly",
-                body: "Not an account rep. Not a junior strategist. Aaron ran a home services company for 13 years and is a 4x Inc 5000 honoree. He understands what a real lead and a booked job are worth.",
+                body: "Aaron Husak ran Balanced Comfort for 13 years. You can ask him how to separate a call volume problem from a scheduling problem.",
               },
               {
-                title: "Reporting that means something",
-                body: "We report on booked jobs and cost per job, not impressions and traffic. If we can&rsquo;t connect the marketing to revenue, that&rsquo;s on us to fix.",
+                title: "Booked job reporting",
+                body: "When dispatch records are available, we match inquiries to booked jobs. We identify unknown sources and unmatched calls separately.",
               },
               {
                 title: "No black-box systems",
-                body: "You can see every campaign, every keyword, every ad. We explain what we&rsquo;re doing and why. You&rsquo;re never dependent on us to understand your own marketing.",
+                body: "Ask to see the campaign, what changed and who approved it. Keep copies of the reports you need for comparisons.",
               },
               {
                 title: "Performance accountability",
-                body: "We set targets upfront. If we&rsquo;re not hitting them, we tell you and we have a plan. We don&rsquo;t blame the market and wait for you to give up.",
+                body: "Agree on a target and a review date. If results fall short, ask what changed, what remains unknown and who owns the next test.",
               },
             ].map((item) => (
               <div key={item.title} className="rounded-xl border border-gray-200 p-6 shadow-sm">
@@ -408,63 +430,12 @@ export default function LeavingMyMarketingAgencyPage() {
         </div>
       </section>
 
-      {/* What leaving your marketing agency actually looks like */}
-      <section className="bg-[#fafaf8] py-20">
-        <div className="mx-auto max-w-5xl px-6 lg:px-8">
-          <h2 className="text-2xl font-extrabold text-[#1a1a1a] mb-10">
-            Leaving My Marketing Agency: What the Transition Actually Looks Like
-          </h2>
-          <div className="space-y-5 text-base text-gray-600 leading-relaxed max-w-3xl">
-            <p>
-              Most contractors who find this page are already searching &ldquo;leaving my marketing agency&rdquo; and
-              have been thinking about it for months. The pattern is the same across every trade and every market: a
-              contractor signs with a marketing firm expecting growth, the firm delivers reports instead of revenue, and
-              the contractor eventually decides that leaving their current vendor is the only way to stop the bleeding.
-              Getting out cleanly is where most clients need help.
-            </p>
-            <p>
-              When a contractor is leaving their marketing agency, the first two weeks reveal how the previous agency
-              operated. Most agencies keep client accounts inside their own systems. A contractor who has been paying for
-              marketing services for 18 months may discover their Google Ads account, their LSA profile, and their
-              ad history are all locked inside the vendor&rsquo;s platform. This is not an accident.
-              Most agencies build client relationships this way intentionally. It is harder to leave a marketing
-              agency when leaving means starting over.
-            </p>
-            <p>
-              Our team handles the access recovery process for every contractor in transition. We contact prior vendors,
-              document what exists, and transfer ownership of every account directly to the business. The contractor owns
-              the ad history, the account data, and the account standing. If a contractor has been running Google
-              advertising for two years, that history has real value. Our team makes sure every client leaves with it
-              intact rather than leaving it behind with the old firm.
-            </p>
-            <p>
-              The most common reason contractors stay too long with the wrong marketing firm is not confidence in the
-              vendor. It is fear of disruption. Most contractors have heard that switching vendors is complicated, that
-              their ads will go dark, or that other agencies cannot pick up where the current one left off.
-              This is rarely true. A client who works with a firm that operates transparently can transition their
-              account to a new agency in two weeks without meaningful disruption to lead flow. The two weeks of
-              transition planning we do with every contractor is designed specifically to prevent any gap in coverage.
-            </p>
-            <p>
-              Leaving your marketing agency does not require a perfect plan. It requires honest answers to a few key
-              questions: what do you own, what do they control, and what will the transition cost in time and
-              disruption. Our team has done this with clients across HVAC, plumbing, electrical, roofing, and other
-              trades. The strategy is the same every time. Recover the accounts, document the ad history,
-              build a clean foundation, and focus the budget on qualified leads and booked jobs rather than activity.
-              The first 90 days are an implementation and evaluation window, not a promised result date. The company
-              should be able to see what changed, which inquiries were valid, what booked, and what remains uncertain.
-            </p>
-            <p>
-              The founder of Sequoia GEO hired marketing firms for 13 years while operating a home services
-              business. As a founder who built a home service company to the Inc 5000 four years running, he knows
-              what it feels like to sit across from an account rep who cannot explain why the phone is not ringing.
-              As a founder and operator who has been on the contractor side of the vendor relationship, he built
-              Sequoia GEO specifically because this industry has no real accountability to the businesses it serves.
-              Every client we work with gets direct access to the same founder. No account managers cycling
-              in and out. No strategy that exists in a deck and not in the market. Revenue reporting that connects
-              advertising spend to actual booked jobs, every month.
-            </p>
-          </div>
+      <section className="bg-[#fafaf8] py-14">
+        <div className="mx-auto max-w-3xl space-y-5 px-6 leading-7 text-[#0D2318]">
+          <h2 className="text-3xl font-bold">Before the handoff, follow one test inquiry</h2>
+          <p>Pick a service and town you actually cover. Have a team member find the service page on a phone and call the published number. Confirm the office receives the call and can identify the source. If a tracking number belongs to a vendor, confirm in writing how the number will be kept or replaced.</p>
+          <p>Have your team submit a clearly labeled test through the same form a homeowner would use. Check that the right person gets the alert and that the request appears once in your customer system. Exclude the test from lead counts.</p>
+          <p>Repeat both checks after the handoff. If either fails, you now know which route broke and who should fix it. Use the worksheet below to assign a name and a test date to each account.</p>
         </div>
       </section>
 
@@ -516,7 +487,7 @@ export default function LeavingMyMarketingAgencyPage() {
               </a>
             </div>
             <p className="mt-6 text-sm text-[#C8EDD2]/50">
-              90-day initial term. Month to month after. You own everything from day one.
+              90-day initial term. Month to month after. Confirm the scope and account access in writing.
             </p>
           </div>
         </div>
