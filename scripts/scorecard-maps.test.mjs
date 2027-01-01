@@ -1,6 +1,19 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {marketQuery,grant,authorized,listings,lookup,states} from '../src/lib/scorecard-maps.ts'
+import {marketQuery,grant,authorized,listings,lookup,states,zipQuery} from '../src/lib/scorecard-maps.ts'
+import points from '../src/lib/zcta-2026.json' with {type:'json'}
+
+test('ZIP queries preserve leading zeros and only use Census areas and allowlisted services',()=>{
+  assert.equal(Object.keys(points).length,33791)
+  for(const [zip,[lat,lng]] of Object.entries(points)){
+    assert.match(zip,/^\d{5}$/)
+    assert.ok(Math.abs(lat)<90&&Math.abs(lng)<180)
+  }
+  assert.deepEqual(zipQuery('Plumber','02108',points),{term:'Plumber in 02108, USA',zip:'02108',point:[42.3551,-71.06574]})
+  for(const z of [12345,null,'__proto__','00000','93711, 02108',' 02108','999999'])
+    assert.equal(zipQuery('Plumber',z,points),null)
+  assert.equal(zipQuery('whatever','93711',points),null)
+})
 
 test('covers 50 states plus DC, restricts service and location inputs',()=>{
   assert.equal(new Set(states).size,51)

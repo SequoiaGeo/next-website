@@ -64,9 +64,9 @@ export default function Home() {
           <p className="mt-5 max-w-3xl text-lg leading-relaxed">Aaron Husak ran Balanced Comfort for 13 years. His advice for contractors? Before you buy more leads, check who homeowners find and how they can book a job.</p>
           <ol className="mt-7 grid gap-6 md:grid-cols-3">
             {[
-              ["See who shows up locally", "Choose a service and a U.S. city. See which businesses appear in the first 10 Google Maps results."],
-              ["Compare your reviews", "When a listing links to your website, see how its rating and review count compare with nearby competitors."],
-              ["Find what could cost you calls", "Check phone links, booking options and service areas. Get up to three steps to take next."],
+              ["See where you show up", "Compare Google Maps listings and reviews in your city. Check up to five ZIP codes your crews serve."],
+              ["Check who ChatGPT names", "Use our question, paste the answer and compare the recommended companies with your local Maps results."],
+              ["Find the first fix", "Check how homeowners can call or request service. See what we’d change first and how we’d test it."],
             ].map(([title,body],i)=><li key={title} className="border-t-2 border-[#b78b45] pt-4">
               <h3 className="text-xl font-bold"><span className="mr-2 text-[#376345]">0{i+1}</span>{title}</h3>
               <p className="mt-2 leading-relaxed">{body}</p>

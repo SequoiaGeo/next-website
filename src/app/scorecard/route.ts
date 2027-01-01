@@ -7,10 +7,12 @@ const html = `<!doctype html>
 <title>Sequoia Scorecard</title>
 <meta name="description" content="Check a contractor website for call and booking gaps. Compare Google listings, local search positions and reviews in covered markets. No email required.">
 <link rel="canonical" href="https://www.sequoiageo.com/scorecard">
-<link rel="stylesheet" href="/scorecard-assets/check.css?v=4">
+<link rel="stylesheet" href="/scorecard-assets/check.css?v=5">
+<link rel="stylesheet" href="/scorecard-assets/plan.css?v=1">
 <script src="/scorecard-assets/check.js?v=3" defer></script>
 <script src="/scorecard-assets/markets.js?v=3" defer></script>
-<script src="/scorecard-assets/local.js?v=5" defer></script>
+<script src="/scorecard-assets/plan.js?v=1" defer></script>
+<script src="/scorecard-assets/local.js?v=6" defer></script>
 <script src="/scorecard-assets/site.js?v=4" defer></script></head>
 <body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/audit">Ask for a personal review</a></div></header>
 <main>
@@ -18,7 +20,8 @@ const html = `<!doctype html>
 <section aria-label="Website scorecard" id="scan-start">
 <div class="intro"><p class="cap">Free for home service contractors</p>
 <h1>Sequoia Scorecard</h1>
-<p>Can homeowners find your shop, trust it and book a visit? Check your website and compare Google listings and reviews in covered markets.</p>
+<p>Can a homeowner find your shop and book a visit? Check your website, compare visibility by ZIP code and see where we’d start.</p>
+<p class="fine">Bring a ChatGPT answer to see which companies it names alongside your local competitors.</p>
 <p class="fine">Built by Aaron Husak, who ran Balanced Comfort for 13 years. Start with the issues that could cost your team a call.</p></div>
 <div class="card scan-card">
 <form id="scan">
@@ -34,9 +37,23 @@ const html = `<!doctype html>
 <div hidden id="site-results">
 <p class="cap" id="site-name"></p><h1 id="score" tabindex="-1"></h1>
 <div id="warning" hidden>We found a noindex instruction. Check whether this homepage should appear in search before you remove it.</div>
+<section id="action-plan" class="card" aria-labelledby="action-title" hidden>
+<p class="cap">Sequoia GEO · Your next steps</p>
+<h2 id="action-title">Where we’d start</h2>
+<p id="plan-context"></p>
+<ol id="plan-steps"></ol>
+<a href="/audit" class="plan-link">Review these priorities with Aaron ↗</a>
+<p class="fine">Automated guidance based on this check. A personal review is separate.</p>
+</section>
+<section id="booking-check" aria-labelledby="booking-title" hidden>
+<h2 id="booking-title">How could a homeowner reach you?</h2>
+<div id="booking-facts"></div>
+<p id="booking-test"></p>
+<p class="fine">We checked the initial homepage HTML. A widget may load later. We did not place calls, submit forms or measure lost jobs.</p>
+</section>
 <section id="maps" class="card" hidden aria-labelledby="maps-title">
 <h2 id="maps-title">Who shows up on Google Maps?</h2>
-<p>Pick a service and a U.S. city. We’ll look for your website among the first 10 listings and compare reviews.</p>
+<p>Choose a service and U.S. city to see up to 10 listings and compare reviews. Then map individual ZIP codes and check a ChatGPT answer.</p>
 <form id="maps-form">
 <div><label for="service">Service</label><select id="service" required><option value="">Choose a service</option>${services.map(s=>'<option>'+s+'</option>').join('')}</select></div>
 <div><label for="city">City</label><input id="city" required maxlength="60" placeholder="Fresno" autocomplete="address-level2"></div>
@@ -44,7 +61,28 @@ const html = `<!doctype html>
 <button id="maps-run">Check Maps</button>
 </form>
 <p class="fine" id="maps-info">Enter a city name only. We send the service, city and state to Serper. Results can vary from one search to the next and may be reused for 10 minutes.</p>
-<div id="maps-status" role="status"></div><div id="maps-result"></div>
+<div id="maps-status" role="status"></div>
+<div id="deep-checks" hidden>
+<details id="zip-check">
+<summary>Map your visibility by ZIP code</summary>
+<p id="zip-guide">Enter up to five ZIP codes you serve, separated by commas. Each search uses the selected service and ZIP code instead of the city. Only enter business service areas.</p>
+<form id="zip-form"><label for="zips">Service ZIP codes</label><div class="zip-line"><input id="zips" maxlength="40" placeholder="93711, 93720, 93722" required aria-describedby="zip-guide"><button id="zip-run">Map these ZIPs</button></div></form>
+<p id="zip-status" role="status"></p><div id="zip-output"></div>
+</details>
+<details id="ai-check">
+<summary>Compare a ChatGPT answer with Maps</summary>
+<p>Copy this question into a new ChatGPT conversation. Leave your company name out so the question doesn’t give it a head start.</p>
+<blockquote id="ai-prompt"></blockquote>
+<div class="copy-row"><button type="button" id="copy-prompt">Copy question</button><a href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">Open ChatGPT ↗</a></div>
+<p id="copy-status" role="status"></p>
+<form id="ai-form"><label for="ai-answer">Paste the recommended companies and their websites</label>
+<textarea id="ai-answer" required maxlength="12000" rows="4" autocomplete="off" spellcheck="false" aria-describedby="ai-help" placeholder="One company | website per line"></textarea>
+<p class="fine" id="ai-help">Use the list only. Leave out private details and source citations. The pasted text stays in this browser.</p>
+<button>Compare recommendations</button></form>
+<div id="ai-output" role="status"></div>
+</details>
+</div>
+<div id="maps-result"></div>
 </section>
 <div id="home-evidence"><div class="result-grid"><article><h2 id="next-title">What to check first</h2><ol id="fixes"></ol></article>
 <aside><h2>Homepage checks</h2><ul id="signals"></ul></aside></div>
