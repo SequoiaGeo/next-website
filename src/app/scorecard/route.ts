@@ -12,7 +12,7 @@ const html = `<!doctype html>
 <script src="/scorecard-assets/check.js?v=3" defer></script>
 <script src="/scorecard-assets/markets.js?v=3" defer></script>
 <link rel="stylesheet" href="/scorecard-assets/suite.css?v=1">
-<script src="/scorecard-assets/suite.js?v=1" defer></script>
+<script src="/scorecard-assets/suite.js?v=2" defer></script>
 <script src="/scorecard-assets/plan.js?v=2" defer></script>
 <script src="/scorecard-assets/local.js?v=7" defer></script>
 <script src="/scorecard-assets/site.js?v=5" defer></script></head>
@@ -34,7 +34,7 @@ const html = `<!doctype html>
 <p class="fine" id="scope">No email or login. We check your public homepage and match your domain to dated local search results.</p>
 <details id="coverage"><summary>See archived local searches</summary><p class="fine">These dated examples are available even when live searches are offline.</p><ul id="coverage-list"></ul></details>
 </form>
-<noscript>Turn on JavaScript to run the website check or <a href="/audit">request a review</a>.</noscript>
+<noscript>Turn on JavaScript to run the website check or <a href="/contact#book">request a review</a>.</noscript>
 </div></section>
 <div hidden id="site-results">
 <p class="cap" id="site-name"></p><h1 id="score" tabindex="-1"></h1>
@@ -142,7 +142,7 @@ const html = `<!doctype html>
 <div class="meter"><div class="line"><span id="counter">Question 1 of 8</span><span id="area"></span></div><progress aria-label="Question" max="8" value="1"></progress></div>
 <p class="fine">Your answers stay in this tab. No email required. This is a self-assessment based on your answers.</p></div>
 <div class="card">
-<noscript>Turn on JavaScript for the interactive check or <a href="/audit">request a review</a>.</noscript>
+<noscript>Turn on JavaScript for the interactive check or <a href="/contact#book">request a review</a>.</noscript>
 <div id="step"></div>
 <div class="actions" hidden id="controls"><button class="plain" id="back">Back</button><button id="next" disabled>Next question ↗</button></div>
 </div></section>
@@ -151,7 +151,7 @@ const html = `<!doctype html>
 <div class="result-grid"><article><h2 id="priorityTitle">Where to start</h2><ol id="priorities"></ol></article>
 <aside><h2>All eight checks</h2><ul id="answers"></ul></aside></div>
 <div class="actions"><button id="edit" class="plain">Edit answers</button><button id="clear" class="plain">Start over</button><button id="print">Print or save PDF</button></div>
-<div class="offer"><div><h2>Want a second opinion?</h2><p>Aaron can review your website and public profiles. Your answers here stay private.</p></div><a href="/audit">Request a free review ↗</a></div></section></main>
+<div class="offer"><div><h2>Want a second opinion?</h2><p>Aaron can review your website and public profiles. Your answers here stay private.</p></div><a href="/contact#book">Schedule a conversation ↗</a></div></section></main>
 <footer><a href="/privacy-policy">Privacy</a> &nbsp; / &nbsp; Sequoia GEO &nbsp; / &nbsp; For home service owners</footer></body></html>`;
 
 export function GET() {

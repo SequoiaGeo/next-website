@@ -184,12 +184,13 @@
     }catch{if(signal.aborted)return}
     if(signal.aborted)return
     button.disabled=$('center').disabled=false
-    status.textContent=good().length?metric(zip,good().filter(c=>rank(c.rows)).length+' domain matches in '+good().length+' usable searches. '+(cells.length-good().length)+' unknown. '+date(stamp)):'No usable results. Verify the center ZIP or try again later.'
+    status.textContent=good().length?metric(zip,good().filter(c=>rank(c.rows)).length+' domain matches in '+good().length+' usable searches. '+(cells.length-good().length)+' unknown. '+date(good()[0].at||stamp)):'No usable results. Verify the center ZIP or try again later.'
     refresh()
   }
   $('center').oninput=()=>{cells=[];$('grid-out').replaceChildren();$('grid-status').textContent='';refresh()}
   $('mobile-test').onclick=async()=>{
     const signal=lifetime.signal,button=$('mobile-test'),state=$('mobile-state')
+    if(!state.dataset.prior)state.dataset.prior=state.textContent
     button.disabled=true;state.textContent='Waiting for Google’s mobile lab test…'
     try{
       const r=await post({mode:'mobile',website:data.scan.host,token:data.scan.maps},signal)
@@ -197,8 +198,9 @@
       if(!Number.isFinite(r.score))throw Error()
       mobile=r
       state.textContent=['Lighthouse mobile '+r.score+'/100',r.lcp!=null?'Largest Contentful Paint '+(r.lcp/1000).toFixed(2)+' s':'',r.cls!=null?'Layout shift '+r.cls.toFixed(3):'',r.tbt!=null?'Blocking time '+Math.round(r.tbt)+' ms':'',date(r.at)].filter(Boolean).join(' · ')
+      state.dataset.prior=state.textContent
       refresh()
-    }catch{if(!signal.aborted)state.textContent='Mobile test unavailable. Use the Google link to run it directly.'}
+    }catch{if(!signal.aborted)state.textContent=(state.dataset.prior||'')+' Mobile test unavailable. Use the Google link to run it directly.'}
     finally{if(!signal.aborted)button.disabled=false}
   }
   const storeKey=()=> 'sequoia.check.v1:'+norm(data.scan.host)
@@ -301,7 +303,7 @@
     data=null;mobile=null;scope='';stamp=null
     $('review-form').reset();$('review-form').hidden=false;$('schedule-link').hidden=true
     $('review-status').textContent='';$('send-report').disabled=false
-    $('mobile-state').textContent='';$('mobile-test').disabled=false
+    $('mobile-state').textContent='';delete $('mobile-state').dataset.prior;$('mobile-test').disabled=false
     $('mobile').open=$('roadmap').open=false
     for(const id of ['trend','paper','grades','schedule','sharing','server-speed','mobile-hints'])$(id).replaceChildren()
   }
