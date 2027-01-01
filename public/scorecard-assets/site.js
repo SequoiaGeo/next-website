@@ -11,7 +11,7 @@
     ['title','Page title','Give the page a clear title','Include your primary service, city and business name in the homepage title.'],
     ['structured','Business data (JSON-LD)','Describe your business to search engines','Add business markup matching the name, website and phone number on your public profiles.']
   ]
-  function render({host, checks: flags, signals}) {
+  function render({host, checks: flags, signals, maps}) {
     if (!host || !checks.every(([key]) => typeof flags?.[key] === 'boolean')) throw Error()
     const missing = checks.filter(([key]) => !flags[key])
     $('site-name').textContent = host
@@ -36,7 +36,7 @@
     }))
     $('home-evidence').hidden=false
     $('compare').hidden=false
-    window.sequoiaLocal?.show({host,checks:flags,signals},checks)
+    window.sequoiaLocal?.show({host,checks:flags,signals,maps},checks)
     display()
   }
   function display(){
@@ -66,13 +66,14 @@
       const response = await fetch('/api/scorecard',{method:'POST',mode:'same-origin',credentials:'omit',redirect:'error',
         headers:{'Content-Type':'application/json'}, body:JSON.stringify({website}),signal:controller.signal})
       if (!response.ok) {
-        if (response.status===422 && window.sequoiaLocal && window.sequoiaMarkets.some(m=>m.rows.some(r=>r.host===website.replace(/^www\./,'')))) {
+        const maps=response.status===422?(await response.json()).maps:null
+        if (response.status===422 && window.sequoiaLocal && (maps||window.sequoiaMarkets.some(m=>m.rows.some(r=>r.host===website.replace(/^www\./,''))))) {
           $('site-name').textContent=website
           $('score').textContent='Local results only'
           $('warning').textContent='We couldn’t read your homepage. No website score was assigned.'
           $('warning').hidden=false
           $('home-evidence').hidden=$('compare').hidden=true
-          window.sequoiaLocal.show({host:website},checks)
+          window.sequoiaLocal.show({host:website,maps},checks)
           $('scan-status').textContent=''
           display()
           return

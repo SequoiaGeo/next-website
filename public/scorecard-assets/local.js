@@ -62,6 +62,10 @@
     const panel=markets.find(s=>s.term===picker.value)
     body.replaceChildren()
     if(!panel){
+      if(current.maps){
+        body.append(el('p','Select a past search to see the three map listings we recorded on that date.','fine'))
+        return
+      }
       body.append(el('p','No automatic match for this domain in our dated local searches. Select a relevant search above or compare a competitor website below.'),
         facts([['Homepage links',linkStatus(current.signals)],['Website-reported rating',siteReview(current.signals)],['Google position','Unconfirmed']]),
         el('p','A website link or self-reported rating cannot verify a Google Business Profile. No ranking or Google review count has been assigned.','fine'))
@@ -105,9 +109,75 @@
     body.append(guidance,el('p','Source: Ubersuggest US Google results for this exact search. Place is the order within the three map listings. Ratings and counts were checked separately on '+date(panel.profiles)+' UTC. Profile links open Google Maps. Results vary by searcher, time and location.','fine'))
   }
 
+  let mapsTask
+  const live=byId('maps-result'),status=byId('maps-status'),run=byId('maps-run')
+  function clearMaps(){
+    mapsTask?.abort()
+    mapsTask=null
+    run.disabled=false
+    live.replaceChildren()
+    status.textContent=''
+  }
+  function liveReviews(row){
+    const score=row.stars===null?'Rating unavailable':row.stars.toFixed(1)+' / 5'
+    return score+' · '+(row.n===null?'Count unavailable':number(row.n)+(row.n===1?' review':' reviews'))
+  }
+  function renderMaps({at,term,rows}){
+    const matches=rows.filter(owner)
+    status.textContent=term+' · '+new Date(at).toLocaleString('en-US',{timeZoneName:'short'})
+    if(!rows.length){
+      live.append(el('p','No usable listings returned. Check the spelling and service. We couldn’t determine your position.'))
+      return
+    }
+    const lead=matches.length?'Your website matched '+matches.map(r=>'#'+r.position).join(', ')+'.':
+      'No website match among the '+rows.length+' listings returned. A missing link or a different domain can hide a match.'
+    live.append(el('h3',lead))
+    if(matches.length>1)live.append(el('p','Several locations link to this domain. Check each listing before comparing branches.'))
+    const peers=rows.filter(r=>!owner(r)&&r.host&&r.n!==null)
+    if(matches.length===1 && matches[0].n!==null && peers.length>=2){
+      const mean=peers.reduce((sum,r)=>sum+r.n,0)/peers.length
+      live.append(el('p','Your review count is '+number(matches[0].n)+'. The '+peers.length+' other listings with a different website and a known count average '+number(Math.round(mean))+' reviews.'))
+    }
+    const comparison=table(['Google listing','Place','Reviews'],rows.map(r=>{
+      const label=el('span')
+      label.append(profile(r))
+      if(owner(r))label.append(el('small','Your domain'))
+      return [label,'#'+r.position,liveReviews(r)]
+    }),'Google Maps results')
+    rows.forEach((r,i)=>{if(owner(r))comparison.tBodies[0].rows[i].classList.add('own')})
+    const advice=el('p','','guidance')
+    advice.append(el('strong','Aaron’s field check. '),matches.length?
+      'Open the listing on a phone. Can a homeowner reach the team that books this service in this city?':
+      'Open your Google Business Profile. Check the website address and make sure the linked page names this service and the area you cover.')
+    live.append(advice,comparison,el('p','Source: Google Maps via Serper. Positions reflect this search only. Results vary by location and time. We match the website domain, which can be shared by several branches.','fine'))
+  }
+  byId('maps-form').oninput=clearMaps
+  byId('maps-form').onsubmit=async e=>{
+    e.preventDefault()
+    if(!current?.maps||mapsTask)return
+    clearMaps()
+    const job=mapsTask=new AbortController()
+    const timeout=setTimeout(()=>job.abort(),12000)
+    run.disabled=true
+    status.textContent='Checking Google Maps…'
+    try{
+      const response=await fetch('/api/scorecard',{method:'POST',mode:'same-origin',credentials:'omit',redirect:'error',
+        headers:{'Content-Type':'application/json'}, signal:job.signal,
+        body:JSON.stringify({website:current.host,token:current.maps,service:byId('service').value,city:byId('city').value,state:byId('state').value})})
+      const data=await response.json()
+      if(job!==mapsTask)return
+      if(response.ok)renderMaps(data)
+      else status.textContent=({400:'Enter a city name without a street or ZIP code.',403:'This check expired. Run the website check again.',429:'Search limit reached. Try again later or use the archive below.'})[response.status]||'Live results unavailable. The dated searches below are still available.'
+    }catch{if(job===mapsTask)status.textContent='We couldn’t check Maps. Try again later or use the archive below.'}
+    finally{
+      clearTimeout(timeout)
+      if(job===mapsTask){mapsTask=null;run.disabled=false}
+    }
+  }
   function show(data,checks){
     reset()
     current=data
+    byId('maps').hidden=!data.maps
     checklist=checks
     // For domains in multiple packs, default to the most recent observation, never the best position.
     const matches=markets.filter(m=>m.rows.some(owner)).sort((a,b)=>b.day.localeCompare(a.day))
@@ -120,6 +190,9 @@
     byId('local').hidden=false
   }
   function reset(){
+    clearMaps()
+    byId('maps-form').reset()
+    byId('maps').hidden=true
     controller?.abort()
     controller=null
     current=null
