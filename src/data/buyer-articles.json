@@ -135,5 +135,58 @@
         "href": "/agency-guides/hvac-ai-search#five-truck-shop"
       }
     ]
+  },
+  {
+    "slug": "roofing-agency-ai-search-faqs",
+    "title": "My roofing agency added FAQs. What am I paying for?",
+    "description": "Use a tile roof repair example to check an AI search invoice, spot duplicate SEO charges and ask for evidence before approving next month’s work.",
+    "body": [
+      [
+        "The invoice says “AI search optimization.” The only change you can find is a new FAQ section. Before you approve another month, pull up the last roofing call your office had to turn away. Could the homeowner have figured out you were the wrong fit before calling?"
+      ],
+      [
+        "That’s a useful first test of the new copy. Then check whether the agency did the research and follow-up you agreed to pay for."
+      ],
+      [
+        "## A question your estimator can answer better than a writer",
+        "Imagine a homeowner asks, “Can you replace six broken concrete tiles if I don’t have any spares?” A reply that says “We repair all types of roofs” leaves the office to sort out the details.",
+        "Ask the estimator what usually holds up that job. Does the crew take small repairs? How do they check the tile profile? What happens if the original color is no longer available?"
+      ],
+      [
+        "For a shop that actually follows this process, a useful answer might read like this."
+      ],
+      [
+        "“We take small concrete tile repairs in Fresno. If you have a spare tile or a photo from the ground, send it with your request. We’ll check whether we can source the same profile and explain any color difference before you approve the repair.”"
+      ],
+      [
+        "If your shop only takes full replacements, say so where the homeowner is about to request an estimate. A drop in repair inquiries could be a good result. Check whether your estimators spent more time on the jobs you wanted."
+      ],
+      [
+        "## Three things to ask for before renewing an AI search add-on",
+        "1. Show me what my existing SEO agreement already covers. If it includes service page updates, identify the extra work on this invoice.",
+        "2. Send me the original question, who verified the answer and the live page. Show me where a homeowner lands after choosing the repair option.",
+        "3. Bring the dated AI answers from before and after publication, including the ones that left us out. Mark each company named and each source linked separately."
+      ],
+      [
+        "## What would change my decision?",
+        "If the agency promised a page update and delivered an accurate one, that part is done. If you also paid for testing and got one screenshot, ask for the missing runs. If there was no baseline, start one today and repeat the same questions in two weeks.",
+        "Have your office mark tile repairs, full replacements and out-of-area calls separately. Count qualified inquiries and appointments booked for each. A homeowner might say they heard about you through ChatGPT and still dial from Maps. Save both facts on the same inquiry.",
+        "At the next meeting, decide whether the FAQ helped a homeowner choose the right service, whether AI answers changed and whether your team booked more of the work it wanted. Each question needs its own evidence."
+      ]
+    ],
+    "links": [
+      {
+        "text": "Print the agency responsibility worksheet",
+        "href": "/resources/ai-search-with-your-current-agency"
+      },
+      {
+        "text": "Compare storm work and planned roofing estimates",
+        "href": "/ai-seo-for-roofers"
+      },
+      {
+        "text": "Request a second opinion on your public marketing",
+        "href": "/audit#review-request"
+      }
+    ]
   }
 ]

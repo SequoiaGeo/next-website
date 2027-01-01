@@ -126,6 +126,7 @@ export default function AiSeoForRoofersPage() {
           <li><strong>Third month.</strong> Repeat both questions. Compare eligible requests and inspections booked by job type. A surge in storm calls can hide a drop in planned estimates.</li>
         </ol>
         <div className="mt-5 flex flex-wrap gap-5 font-semibold underline underline-offset-4">
+          <Link href="/blog/roofing-agency-ai-search-faqs">How to evaluate an agency’s roofing FAQs</Link>
           <Link href="/best-ai-seo-agencies-home-services">Compare AI search agencies</Link>
           <Link href={foundation.href}>Foundation for one trade and location, {foundation.price} per month</Link>
           <Link href="/research/chatgpt-home-service-agencies">Explore our ChatGPT study</Link>

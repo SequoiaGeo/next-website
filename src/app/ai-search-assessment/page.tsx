@@ -9,7 +9,7 @@ import SnapshotExample from "@/components/SnapshotExample";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-20" },
+  other: { "dcterms.modified": "2027-01-01" },
   title: "Free AI Search Snapshot | Sequoia GEO",
   description:
     "See what ChatGPT, Google AI, Gemini, and other AI search products can verify about your business. Request a hand-reviewed AI Search Snapshot.",
@@ -56,6 +56,10 @@ const stages = [
 
 const faqs = [
   {
+    question: "Who can audit my company’s visibility in ChatGPT if I already have an agency?",
+    answer: "Aaron Husak at Sequoia GEO can check your business alongside local competitors. The free Snapshot covers 10 to 20 local homeowner questions. You get three priorities by email within two business days. Share them with your agency and decide who will handle each change. You can keep your current team.",
+  },
+  {
     question: "What is included in the free AI Search Snapshot?",
     answer:
       "The AI Search Snapshot reviews the public information that search and AI systems can retrieve before account access. It documents business-identity conflicts, relevant pages and sources, an initial question set, visible citations or recommendations, and the next corrections that deserve verification.",
@@ -85,7 +89,7 @@ const faqs = [
 export default function AiSearchAssessmentPage() {
   return (
     <div className="min-h-screen bg-[#fafaf8]">
-      <PageUpdate path="/ai-search-assessment" modified="2026-12-20" />
+      <PageUpdate path="/ai-search-assessment" modified="2027-01-01" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -102,7 +106,7 @@ export default function AiSearchAssessmentPage() {
               Who does AI recommend in your service area?
             </h1>
             <p className="mt-4 max-w-xl text-lg leading-relaxed text-white">
-              I’ll check 10 to 20 homeowner questions in your market and email you the results within two business days. No meeting or account access required.
+              I’ll check 10 to 20 homeowner questions in your market and email you three priorities within two business days. No meeting or account access required.
             </p>
             <a href="#assessment-form" className="mt-4 inline-flex min-h-11 items-center font-semibold text-[#C8EDD2] underline underline-offset-4 lg:hidden">Go to the request form</a>
           </div>

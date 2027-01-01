@@ -344,3 +344,32 @@ h1[class], h2[class] {
     contain-intrinsic-block-size: auto 13000px;
   }
 }
+
+/* Print the standalone worksheet without navigation, consent controls or marketing content. */
+@media print {
+  body:has(.owner-guide) > :not(#main-content) { display: none !important; }
+  body:has(.owner-guide), body:has(.owner-guide) #main-content,
+  .owner-guide, .owner-guide .owner-worksheet {
+    display: block !important;
+    min-height: 0;
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    color: #102719;
+    background: white;
+  }
+  .owner-guide .owner-worksheet::before {
+    content: "SEQUOIA GEO    /    OWNER WORKSHEET";
+    font-size: 11pt;
+    font-weight: bold;
+    letter-spacing: .08em;
+  }
+  .owner-guide .owner-worksheet h2 { font-size: 20pt; line-height: 1.2; margin: 6pt 0; }
+  .owner-guide .owner-worksheet p { font-size: 11pt; line-height: 1.35; margin: 4pt 0 0; }
+  .owner-guide .owner-worksheet h3 { font-size: 12pt; line-height: 1.25; }
+  .owner-guide .owner-worksheet ol { margin-top: 10pt; }
+  .owner-guide .owner-worksheet li { break-inside: avoid; padding: 8pt; margin: 8pt 0; }
+  .owner-guide .owner-worksheet li > div { margin-top: 0; height: 23pt; }
+  .owner-guide .owner-worksheet > div { margin-top: 12pt; }
+  .owner-guide .owner-worksheet > div > div { break-inside: avoid; margin: 8pt 0; }
+}

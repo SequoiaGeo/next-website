@@ -40,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/marketing-agents`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/chatgpt-ads`, lastModified: "2026-12-19", changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE_URL}/geo-agency`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/ai-search-assessment`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE_URL}/ai-search-assessment`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/geo-for-plumbers`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/geo-for-restoration`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/ai-seo-for-hvac`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.9 },
@@ -72,7 +72,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/web-design-fresno`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.8 },
 
     // Trade-specific comparison pages
-    { url: `${BASE_URL}/best-hvac-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/best-hvac-marketing-agencies`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-plumbing-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-roofing-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-garage-door-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
@@ -91,10 +91,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Guides and resources
     { url: `${BASE_URL}/clovis`, lastModified: "2026-09-25", changeFrequency: "monthly", priority: 0.5 },
     { url: `${BASE_URL}/resources/will-chatgpt-choose-your-estimate`, lastModified: "2026-09-25", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/resources`, lastModified: "2026-09-24", changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/resources`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/resources/where-are-my-calls-going`, lastModified: "2026-09-24", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/resources/ai-search-with-your-current-agency`, lastModified: "2026-09-24", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/resources/ai-recommendation-comparison`, lastModified: "2026-09-24", changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/resources/ai-search-with-your-current-agency`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/resources/ai-recommendation-comparison`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/lsa-guide`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/ai-website-seo-guide`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/contractors-guide-ai-search`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
@@ -122,7 +122,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Tools
     { url: `${BASE_URL}/sales-training`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/scorecard`, lastModified: "2026-12-31", changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/audit`, lastModified: "2026-12-31", changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/audit`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/csr-calculator`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE_URL}/marketing-leak-calculator`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.6 },
 
