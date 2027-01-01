@@ -2,6 +2,18 @@ import test from "node:test"
 import assert from "node:assert/strict"
 import {domain,publicAddress,redirectHost,inspectHome} from "../src/lib/homepage-check.ts"
 
+test('separate request, scheduling and text paths, ignore tracking strings and Facebook',()=>{
+  const hints={googleLink:false,rating:null,booking:{}}
+  const check=markup=>inspectHome('<body>'+'Useful home service information. '.repeat(5)+markup+'</body>',hints)
+  assert.equal(check('<a href="https://facebook.com/shop">Facebook</a><a href="/?source=booking">Home</a><script>book</script>').contact,false)
+  assert.equal(check('<a href="/service">Schedule <strong>now</strong></a><a href="sms:+15555555555">Text</a>').contact,true)
+  assert.deepEqual(hints.booking,{schedule:true,inquiry:false,embedded:false,callback:true})
+  assert.equal(check('<form id="request_quote"></form>').contact,true)
+  assert.deepEqual(hints.booking,{schedule:false,inquiry:true,embedded:true,callback:false})
+  assert.equal(check('<a href="/contact">Reach our team</a>').contact,true)
+  assert.equal(hints.booking.schedule,false)
+})
+
 test('public business domains only, no account selection', () => {
   assert.equal(domain('https://www.Example.com/'),'www.example.com')
   assert.equal(domain('example.co.uk'),'example.co.uk')

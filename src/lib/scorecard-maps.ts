@@ -3,6 +3,13 @@ import {createHmac,timingSafeEqual} from 'node:crypto'
 export const services=['AC repair','HVAC contractor','Furnace repair','Plumber','Drain cleaning','Roofing contractor','Electrician','Water damage restoration','Garage door repair','Pest control','Landscaping','Local SEO']
 export const states='AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' ')
 
+// ZIP is a search term. Its representative point is only used to draw the diagram.
+export function zipQuery(service:unknown,zip:unknown,points:Record<string,number[]>) {
+  if(typeof service!=='string'|| !services.includes(service) || typeof zip!=='string' ||
+    !/^\d{5}$/.test(zip) || !Object.hasOwn(points,zip)) return null
+  return {term:service+' in '+zip+', USA',zip,point:points[zip]}
+}
+
 export function marketQuery(service:unknown,city:unknown,state:unknown) {
   if (typeof service!=='string'||!services.includes(service)||typeof state!=='string'||!states.includes(state)||typeof city!=='string') return null
   const name=city.normalize('NFC').trim().replace(/\s+/g,' ')

@@ -67,7 +67,14 @@ async function readHome(host: string, signal: AbortSignal): Promise<{html:string
 }
 
 type Review = { stars:number, count:number }
-type Signals = { googleLink:boolean, rating:Review|null }
+type Booking = {schedule:boolean, inquiry:boolean, embedded:boolean, callback:boolean}
+type Signals = { googleLink:boolean, rating:Review|null, booking?:Booking }
+
+function intent(value:string,booking:Booking){
+  const words=value.replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[_-]/g,' ')
+  if(/\b(?:book(?:ing|ings|now|online)?|schedul(?:e|ing|er)|appointments?|calendly|housecallpro)\b/i.test(words)) booking.schedule=true
+  if(/\b(?:contact(?:us)?|request|estimate|quote|enquiry|inquiry|service request)s?\b/i.test(words)) booking.inquiry=true
+}
 
 // Website evidence is separate from independently observed listings.
 function mapsLink(href:string) {
@@ -83,7 +90,9 @@ function mapsLink(href:string) {
 export function inspectHome(html:string, signals?:Signals) {
   const ratings: Review[]=[]
   let ignore=0, inTitle=false, inHeading=false, body=false, title='', heading='', copy=''
-  let mobile=false, call=false, contact=false, address=false, indexBlock=false, structured=false
+  let mobile=false, call=false, address=false, indexBlock=false, structured=false, anchor=false
+  const booking:Booking={schedule:false,inquiry:false,embedded:false,callback:false}
+  let anchorText=''
   let json='', schema=false
   const skip = new Set(['script','style','template','svg','noscript'])
   const parser = new Parser({
@@ -102,15 +111,29 @@ export function inspectHome(html:string, signals?:Signals) {
         const href=a.href?.trim() || ''
         if (signals && /^https:/i.test(href) && mapsLink(href)) signals.googleLink=true
         if (/^tel:/i.test(href) && href.replace(/\D/g,'').length>=7) call=true
-        if (/^(https?:|\/|#|\.\/)/i.test(href) && /contact|book|schedul|appointment|request|estimate|quote/i.test(href)) contact=true
+        anchor=!!href && href!=='#' && !/^(?:javascript:|data:|tel:|mailto:|sms:)/i.test(href)
+        anchorText=''
+        if(anchor)try{
+          const url=new URL(href,'https://example.org')
+          if(/^https?:$/.test(url.protocol)){
+            intent(url.pathname+' '+url.hash,booking)
+            if(/(^|\.)(calendly\.com|book\.housecallpro\.com|schedule\.servicetitan\.com)$/.test(url.hostname)) booking.schedule=true
+          }else anchor=false
+        }catch{anchor=false}
       }
       if (tag==='form' && !/search|newsletter/i.test([a.role,a.action,a.id].join(' '))) {
-        if (/contact|book|schedul|appointment|request|estimate|quote/i.test([a.action,a.id,a.name].join(' '))) contact=true
+        const form={schedule:false,inquiry:false,embedded:false,callback:false}
+        intent([a.action,a.id,a.name,a['aria-label']].join(' '),form)
+        if(form.schedule||form.inquiry)booking.embedded=true
+        if(form.schedule)booking.schedule=true
+        if(form.inquiry)booking.inquiry=true
       }
+      if(tag==='a' && /^sms:\+?[\d .()-]{7,}/i.test(a.href||''))booking.callback=true
     },
     ontext(t) {
       if (schema) json+=t
       if (ignore) return
+      if(anchor)anchorText+=t
       if (inTitle) title+=t
       if (inHeading) heading+=t
       if (body) copy+=t+' '
@@ -137,6 +160,7 @@ export function inspectHome(html:string, signals?:Signals) {
         } catch { /* Invalid markup provides no evidence. */ }
       }
       if (skip.has(tag) && ignore) ignore--
+      if(tag==='a'&&anchor&&!ignore){intent(anchorText,booking);anchor=false}
       if (tag==='title') inTitle=false
       if (tag==='h1') inHeading=false
       if (tag==='body') body=false
@@ -145,12 +169,13 @@ export function inspectHome(html:string, signals?:Signals) {
   parser.end(html)
   if (signals && ratings.length && ratings.every(r=>r.stars===ratings[0].stars && r.count===ratings[0].count)) signals.rating=ratings[0]
   if (copy.trim().length<100 || /just a moment|access denied|attention required|captcha|verify you are human/i.test(title)) throw Error()
-  return { call, contact, area:address || /\b(service areas?|areas we serve|cities we serve|serving [a-z]{3,}|we serve [a-z]{3,})\b/i.test(copy),
+  if(signals?.booking) signals.booking=booking
+  return { call, contact:booking.inquiry||booking.schedule, area:address || /\b(service areas?|areas we serve|cities we serve|serving [a-z]{3,}|we serve [a-z]{3,})\b/i.test(copy),
     heading:!!heading.trim(), title:!!title.trim(), mobile, structured, indexBlock }
 }
 
 export async function checkHome(host: string) {
-  const signals:Signals={googleLink:false,rating:null}
+  const signals:Signals={googleLink:false,rating:null,booking:{schedule:false,inquiry:false,embedded:false,callback:false}}
   const signal=AbortSignal.timeout(8000)
   const timeout=new Promise<never>((_,reject)=>signal.addEventListener('abort',()=>reject(Error()),{once:true}))
   const first=await Promise.race([readHome(host,signal),timeout])

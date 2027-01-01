@@ -112,6 +112,7 @@
   let mapsTask
   const live=byId('maps-result'),status=byId('maps-status'),run=byId('maps-run')
   function clearMaps(){
+    window.scorePlan.clearMarket()
     mapsTask?.abort()
     mapsTask=null
     run.disabled=false
@@ -157,6 +158,7 @@
     if(!current?.maps||mapsTask)return
     clearMaps()
     const job=mapsTask=new AbortController()
+    window.scorePlan.startMarket(byId('service').value,byId('city').value.trim(),byId('state').value)
     const timeout=setTimeout(()=>job.abort(),12000)
     run.disabled=true
     status.textContent='Checking Google Maps…'
@@ -166,7 +168,7 @@
         body:JSON.stringify({website:current.host,token:current.maps,service:byId('service').value,city:byId('city').value,state:byId('state').value})})
       const data=await response.json()
       if(job!==mapsTask)return
-      if(response.ok)renderMaps(data)
+      if(response.ok){renderMaps(data);window.scorePlan.cityResults(data.rows)}
       else status.textContent=({400:'Enter a city name without a street or ZIP code.',403:'This check expired. Run the website check again.',429:'Search limit reached. Try again later or use the archive below.'})[response.status]||'Live results unavailable. The dated searches below are still available.'
     }catch{if(job===mapsTask)status.textContent='We couldn’t check Maps. Try again later or use the archive below.'}
     finally{
@@ -177,6 +179,7 @@
   function show(data,checks){
     reset()
     current=data
+    window.scorePlan.show(data)
     byId('maps').hidden=!data.maps
     checklist=checks
     // For domains in multiple packs, default to the most recent observation, never the best position.
@@ -190,6 +193,7 @@
     byId('local').hidden=false
   }
   function reset(){
+    window.scorePlan.reset()
     clearMaps()
     byId('maps-form').reset()
     byId('maps').hidden=true

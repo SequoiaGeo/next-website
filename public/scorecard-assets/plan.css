@@ -1,0 +1,32 @@
+#action-plan,#booking-check{display:block;margin:22px 0 32px}
+#action-plan{border-top:5px solid #be8a2d}
+#action-plan .cap{margin:0 0 9px}
+#plan-context{overflow-wrap:anywhere}
+#plan-steps{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0;counter-reset:step}
+#plan-steps li{counter-increment:step;border-top:1px solid #c3d4c9;padding:18px 0 0;overflow-wrap:anywhere}
+#plan-steps li:before{content:'0' counter(step);font-weight:700;color:#32724a;display:block;margin-bottom:6px}
+#plan-steps p,#booking-test,#deep-checks p{font-size:16px}
+#action-plan p:last-child{margin-bottom:0}
+.plan-link,.copy-row a{color:#174b36;font-weight:700;text-underline-offset:4px}
+#booking-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+#booking-facts div{border-left:3px solid #a5baaf;padding:4px 12px}
+#booking-facts span{font-size:15px}
+#booking-facts strong{display:block}
+.found{color:#15543a}.verify{color:#805004}
+#deep-checks details{background:white;border-radius:12px;padding:16px 20px;border:1px solid #b8cdbf;margin:12px 0;overflow-wrap:anywhere}
+#deep-checks summary{line-height:1.5;font-size:18px}
+#deep-checks label{background:none;border:0;padding:0;margin:12px 0 6px;font-size:16px;cursor:default}
+#ai-prompt{margin:12px 0 16px;padding:12px 18px;border-left:4px solid #b78530;background:#f8f5eb;font-size:16px;user-select:all}
+.copy-row,.zip-line{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#ai-answer,#zips{color:inherit;border:1px solid #72887c;border-radius:8px;font:inherit;font-size:16px;padding:12px;width:100%;min-height:52px;resize:vertical}
+#zips{min-width:0;flex:1 1 230px}
+#deep-checks :focus-visible{outline:3px solid #2183b9;outline-offset:3px}
+#deep-checks [role=status]:empty{display:none}
+#ai-output li,#maps .zip-plot li{display:block;overflow-wrap:anywhere}
+#zips{font-variant-numeric:tabular-nums}
+.zip-plot{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.zip-plot svg{display:block;width:100%;background:#eff6f1;border:1px solid #b8cdbf;border-radius:12px;background-image:linear-gradient(#dfe9e1 1px,transparent 1px),linear-gradient(90deg,#dfe9e1 1px,transparent 1px);background-size:10% 16.667%}
+.zip-plot li{padding:9px 0;border-bottom:1px solid #dce2d7}
+.zip-plot li p{margin:0}
+@media(max-width:800px){#plan-steps,.zip-plot{grid-template-columns:1fr;gap:6px}#booking-facts{grid-template-columns:1fr 1fr}#plan-steps p{margin-bottom:8px}#plan-steps li{padding-top:10px}#deep-checks details{padding:14px}#plan-steps li:before{display:inline;margin-right:10px}#deep-checks button{width:100%}}
+@media print{#deep-checks details:not([open]),#deep-checks form,.copy-row,#copy-status,.plan-link{display:none}#action-plan,#deep-checks details{box-shadow:none;padding:12px}#booking-check,.zip-plot{break-inside:avoid}#plan-steps{grid-template-columns:repeat(3,1fr)}#plan-steps p,#booking-test,#deep-checks p{font-size:11pt}}
