@@ -49,16 +49,38 @@
     const peer=peers.find(p=>p.gaps?.length)
     const target=marketName()
     const checks=c?Object.keys(signalNames).filter(k=>!c[k]).map(k=>signalNames[k]):[]
-    const lead=c?.indexBlock?'Homepage has a noindex instruction.':!c?'The homepage could not be read.':checks.length?'Homepage checks to verify include '+checks.join(', ')+'.':'All seven homepage signals appeared in the HTML.'
+    let lead=c?.indexBlock?'Homepage has a noindex instruction.':!c?'The homepage could not be read.':checks.length?'Homepage checks to verify include '+checks.join(', ')+'.':'All seven homepage signals appeared in the HTML.'
     const priority=first?.querySelector('strong')?.textContent
-    const detail=first?.querySelector('p')?.textContent
-    const local=missing.length?'No domain match in '+missing.slice(0,4).join(', ')+'.':rows?.length?target+' returned '+coverage(rows)+'.':'We need a baseline search for the service you want to grow.'
+    let detail=first?.querySelector('p')?.textContent
+    const local=missing.length?'No domain match in '+missing.slice(0,5).join(', ')+(missing.length>5?' and '+(missing.length-5)+' other ZIP areas.':'.'):rows?.length?target+' returned '+coverage(rows)+'.':'We need a baseline search for the service you want to grow.'
+    let why='A search visit is only useful when the customer can reach the right person.'
+    let proof='Trace a labeled test from the website to your office and exclude it from real leads.'
+    if(c?.indexBlock){
+      why='A noindex directive can keep this page out of search.'
+      proof='Inspect the correct canonical URL in Search Console and verify its indexing status after a recrawl.'
+    }else if(priority==='Build a review request into job closeout'){
+      const counts=rows.filter(r=>r.host&&!domainMatch(r)&&Number.isFinite(r.n)).map(r=>r.n).sort((a,b)=>a-b)
+      const median=(counts[Math.floor((counts.length-1)/2)]+counts[Math.floor(counts.length/2)])/2
+      lead='Your listing has '+rows.find(domainMatch).n+' reviews. Across '+counts.length+' other listings the median is '+median+' and the range is '+counts[0]+' to '+counts.at(-1)+'.'
+      why='Recent feedback can help a customer choose. Review counts alone do not explain position.'
+      detail='Ask every customer for honest feedback when work is complete. Send the correct profile link without incentives.'
+      proof='Count completed jobs, requests sent and new reviews separately over the next 30 days.'
+    }else if(/^Check coverage|^Check the listing|^Show where crews/.test(priority)){
+      lead=priority.startsWith('Show')?'We couldn’t confirm the service area.':local
+      why='A customer may see a different set of listings across town.'
+      proof='Verify the public profile link and recheck the exact same searches. Record how often your domain appears.'
+    }else if(priority==='Make the business and service clear'){
+      why='Clear page titles, headings and business details help people identify the right shop.'
+      proof='Check the published page and re-run the missing homepage checks.'
+    }else if(priority==='Check what happens after a request'){
+      lead='A contact path appeared in the HTML. We couldn’t confirm a direct scheduling link.'
+    }
     const aim=peer?peer.name+' shows a '+peer.gaps[0]+' that we couldn’t find on your homepage. Verify that gap and test the change on a phone.':
       mobile?.lcp>2500?'Review the largest mobile element, reduce the image or script delay and repeat the lab test.':
       'Check the service and area on your Google profile. Use a real completed job to answer one homeowner question about '+(data.market?target:'your highest-priority service')+'.'
-    const ai=automatic?automatic.label+' '+(automatic.rows.some(domainMatch)?'included your domain.':'didn’t include your domain.'):'AI recommendations can change with the question and the source.'
+    const ai=automatic?automatic.label+'. '+(automatic.rows.some(domainMatch)?'Your domain appears.':'Your domain does not appear.'):'AI recommendations can change with the question and the source.'
     tasks=[
-      ['First 7 days',priority||'Verify the call path',lead,'A search visit is only useful when the customer can reach the right person.',detail||'Test the main number and booking path on a phone.','Trace a labeled test from the website to your office and exclude it from real leads.'],
+      ['First 7 days',priority||'Verify the call path',lead,why,detail||'Test the main number and booking path on a phone.',proof],
       ['By day 30','Close one measurable gap',local,'A location mismatch or a missing contact option can take a shop out of consideration.',aim,'Repeat the same search, compare domains and check qualified calls against the previous 30 days.'],
       ['By day 90','Verify which inquiries booked',ai,'Visibility alone cannot tell you which work reached dispatch.','Use AI to compare cited sources for conflicting service details. Confirm corrections with your team and ask callers how they found you.','Match real inquiries to scheduled jobs. Report unmatched calls separately and repeat the same questions.']
     ]
@@ -94,7 +116,7 @@
       }catch{if(signal.aborted)return}
     }
     if(!automatic&&sample&&Date.now()<Date.parse('2027-02-01T00:00:00Z')){
-      automatic={label:'ChatGPT research sample · Jan 1, 2027',rows:sample.map(([name,host])=>({name,host}))}
+      automatic={label:'ChatGPT research sample · Jan 1, 2027 · editor-selected',rows:sample.map(([name,host])=>({name,host}))}
     }
     out.replaceChildren()
     if(!automatic){out.textContent='No automatic AI result is available for this search. Use the ChatGPT comparison below to check a fresh answer.';return}
@@ -274,7 +296,7 @@
       a.append(el('h3','What we checked'))
       for(const k of Object.keys(signalNames))a.append(el('div',metric(signalNames[k],data.scan.checks[k]?'Detected':'Review'),'line'))
     }
-    a.append(el('p',$('server-speed').textContent),el('p',mobile?$('mobile-state').textContent:'Mobile lab score unavailable.'),
+    a.append(el('p',$('server-speed').textContent),el('p',mobile||$('mobile-state').textContent.startsWith('Archived')?$('mobile-state').textContent:'Mobile lab score unavailable.'),
       el('p','Checks use the initial homepage HTML. Domain matches describe the returned listings. Neither proves that a customer called or booked.'))
     const b=page('Your action plan')
     b.append($('schedule').cloneNode(true))
@@ -284,7 +306,7 @@
       const c=page('Local search evidence')
       for(const r of data.cityRows||[])c.append(el('div','#'+r.position+' · '+r.name+' · '+(r.host||'No domain')+' · '+(r.n??'Unknown')+' reviews','line'))
       for(const p of peers)c.append(el('p',p.name+' · '+p.line))
-      if(automatic)c.append(el('p',automatic.label+' · '+automatic.rows.map(r=>r.host).join(', ')+'. One unranked research sample.'))
+      if(automatic)c.append(el('p',automatic.label+' · '+automatic.rows.map(r=>r.host).join(', ')+'. One unranked research sample. Editorial inclusion does not establish an independent recommendation.'))
       if(group().length)c.append(el('p','ZIP domain matches · '+group().map(x=>x.zip+' '+(rank(x.rows)?'#'+rank(x.rows):'no match')).join(', ')+'. Unavailable searches excluded.'))
     }
   }
