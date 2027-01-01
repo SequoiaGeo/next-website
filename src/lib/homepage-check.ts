@@ -6,7 +6,7 @@ import ipaddr from 'ipaddr.js'
 import { parse } from 'tldts'
 import { Parser } from 'htmlparser2'
 
-// Accept a public business domain only. Never request paths, query strings, ports or credentials.
+// Accept a public business domain only. User input remains root-only. Regional paths are accepted only on redirects.
 export function domain(input: unknown): string {
   if (typeof input !== 'string' || input.length > 512 || /[\s\\@%?#:]/.test(input.trim().replace(/^https?:\/\//i, ''))) throw Error()
   const url = new URL(/^https?:\/\//i.test(input) ? input.trim() : 'https://' + input.trim())
@@ -33,18 +33,22 @@ export class HomepageError extends Error {
   }
 }
 
-// Every hop is HTTPS, website root only, revalidated and separately pinned.
-// Allow one permanent migration to a different public domain. Never run page scripts.
-export function redirectHost(host:string,location:string,status=302) {
-  if(!location.trim()||/[\s\\@?#]/.test(location))throw new HomepageError('redirect')
+// Only common country/language landing pages can follow a redirect off the root.
+// This is an allowlist, never a user-provided path or an arbitrary two-letter slug.
+const localeHome=/^\/(?:(?:us|ca|uk|gb|au|nz|ie|in|mx|es|fr|de|it|br)\/(?:en|es|fr|de|pt|it)|(?:en|es|fr|de|pt|it)(?:-(?:us|ca|uk|gb|au|nz|ie|in|mx|es|fr|de|it|br))?)\/?$/i
+function redirectDestination(host:string,path:string,location:string,status:number){
+  if(!location.trim()||/[\s\\@?#%]|(?:^|\/)\.{1,2}(?:\/|$)/.test(location))throw new HomepageError('redirect')
   let to:URL
-  try {to=new URL(location,'https://'+host+'/')}catch{throw new HomepageError('redirect')}
-  if(to.protocol!=='https:'||to.port||to.username||to.password||to.pathname!=='/'||to.search||to.hash)
-    throw new HomepageError('redirect')
-  if(to.hostname===host)throw new HomepageError('loop')
+  try {to=new URL(location,'https://'+host+path)}catch{throw new HomepageError('redirect')}
   const migration=bare(host)!==bare(to.hostname)
-  if(migration&&status!==301&&status!==308)throw new HomepageError('redirect')
-  try{return domain(to.hostname)}catch{throw new HomepageError('redirect')}
+  if(to.protocol!=='https:'||to.port||to.username||to.password||to.search||to.hash||
+    (to.pathname!=='/'&&(migration||!localeHome.test(to.pathname)))||
+    (migration&&(path!=='/'||![301,308].includes(status))))throw new HomepageError('redirect')
+  if(to.hostname===host&&to.pathname===path)throw new HomepageError('loop')
+  try{return {host:domain(to.hostname),path:to.pathname}}catch{throw new HomepageError('redirect')}
+}
+export function redirectHost(host:string,location:string,status=302){
+  return redirectDestination(host,'/',location,status).host
 }
 const bare=(host:string)=>host.replace(/^www\./,'')
 export function failureInfo(error:unknown){
@@ -67,14 +71,14 @@ export function responseFailure(code:number,challenge=false){
 
 const maxSize=1_500_000
 type Page={html:string}|{target:string,status:number}
-async function readHome(host:string,signal:AbortSignal):Promise<Page>{
+async function readHome(host:string,path:string,signal:AbortSignal):Promise<Page>{
   signal.throwIfAborted()
   const addresses=await resolve4(host)
   signal.throwIfAborted()
   let address:string
   try{address=publicAddress(addresses)}catch{throw new HomepageError('unsupported')}
   return new Promise((resolve,reject)=>{
-    const req=get({hostname:address,servername:host,agent:false,port:443,path:'/',signal,
+    const req=get({hostname:address,servername:host,agent:false,port:443,path,signal,
       rejectUnauthorized:true,maxHeaderSize:32768,
       headers:{Host:host,Accept:'text/html','Accept-Encoding':'gzip, br, deflate, identity','User-Agent':'SequoiaGEO-HomepageCheck/1.0 (+https://www.sequoiageo.com/scorecard)'}
     },res=>{
@@ -117,12 +121,13 @@ type Booking = {schedule:boolean, inquiry:boolean, embedded:boolean, callback:bo
 type Source = 'button'|'link'|'form'|'widget'
 type Evidence = {
   service:string|null, market:string|null, schemaMarket:string|null, locator:boolean,
+  phoneIssue?:'placeholder'|'mismatch', candidate?:'schedule'|'request', regions?:string[], marketSource?:'heading'|'copy',
   labeledCall:boolean, direct:Source|null, scheduler:Source|null
 }
 type Signals = { audience?:'contractor'|'general', googleLink:boolean, rating:Review|null, booking?:Booking, evidence?:Evidence }
 
-const trades=/\b(?:plumb(?:ing|er|ers)|hvac|air conditioning|heating (?:and|&) (?:cooling|air)|furnace repair|ac repair|drain clean(?:er|ing)|roof(?:ing|er|ers)|electricians?|electrical (?:service|contractor)s?|water damage|restoration|garage door|pest control|landscap(?:e|ing)|home (?:repair|services?)|general contractors?|gutter(?:s| guards?| installation| repair| cleaning)?)\b/i
-const otherBusiness=/\b(?:marketing|seo|lead generation|ai search|software|directory|marketplace|encyclopedia|industrial equipment|industrial drying|air knife|drying systems|manufacturing|equipment supplier)\b/i
+const trades=/\b(?:appliance (?:repair|service)s?|(?:house|residential|home|carpet|window|commercial|maid|air duct|pool) cleaning(?: services?)?|maid services?|junk removal|chimney sweep(?:ing)?|pool services?|locksmiths?|septic (?:service|pumping)|handyman|tree (?:care|service|removal)s?|plumb(?:ing|er|ers)|hvac|air conditioning|heating (?:and|&) (?:cooling|air)|furnace repair|ac repair|drain clean(?:er|ing)|roof(?:ing|er|ers)|electricians?|electrical (?:service|contractor)s?|water damage|restoration|garage door|pest control|landscap(?:e|ing)|home (?:repair|services?)|general contractors?|gutter(?:s| guards?| installation| repair| cleaning)?)\b/i
+const otherBusiness=/\b(?:publication|magazine|trade journal|newsroom|industry news|news site|podcast|manufacturer|manufacturers|distributor|wholesaler|marketing|seo|lead generation|ai search|software|directory|marketplace|encyclopedia|industrial equipment|industrial drying|air knife|drying systems|manufacturing|equipment supplier)\b/i
 const provider=/^(?:[\w-]+\.)?(?:calendly\.com|book\.housecallpro\.com|schedule\.servicetitan\.com|scheduler\.servicetitan\.com|scheduleengine\.net|scheduleengine\.com|clienthub\.getjobber\.com)$/
 const states=new Set('alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming|district of columbia'.split('|'))
 
@@ -136,6 +141,26 @@ function placeName(text:string){
     words.pop()
   }
   return null
+}
+
+// A trade and a place may be adjacent in a title. Limit that looser match
+// to headings to avoid treating unrelated footer words as service areas.
+function headlineMarket(text:string){
+  const phrase=text.slice(0,500).replace(/\s+/g,' ')
+  const match=new RegExp(trades.source,'gi')
+  while(match.exec(phrase)){
+    const next=phrase.slice(match.lastIndex).replace(/^[\s|:,-]+/,'').replace(/^(?:in|near|serving)\s+/i,'')
+    const name=placeName(next)
+    if(name)return name
+  }
+  return null
+}
+
+const stateCodes=new Set('AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' '))
+function regionList(text:string){
+  const list=text.slice(0,700).match(/\b(?:in|serving|we serve|service areas?)\s*:?\s+([A-Z]{2}(?:(?:,\s*(?:and\s+)?|\s+(?:and|&)\s+)[A-Z]{2})+)\b/i)
+  const codes=list?.[1].match(/\b[A-Z]{2}\b/g)||[]
+  return codes.length>=2&&codes.every(code=>stateCodes.has(code))?[...new Set(codes)].slice(0,8):[]
 }
 
 function namedMarket(text:string){
@@ -157,30 +182,59 @@ function parseUrl(value:string){
 
 const scheduler=/\b(?:book(?:ing|ings|now|online)?|schedul(?:e|ing|er)|appointments?|reserve (?:a |an )?(?:visit|service|time))\b/i
 const request=/\b(?:request|estimate|quote|enquiry|inquiry|service request)s?\b/i
-const excluded=/\b(?:features?|blogs?|posts?|products?|software|guides?|templates?|downloads?|resources?|articles?|careers?|jobs|tutorials?|webinars?|playbook|ebook|news|login|newsletter|search|polic(?:y|ies)|cancel|manage|tracking|how to|what is|learn about|book reviews?|book more|contact center|contact centre|press|support tickets?)\b|\.(?:pdf|docx?|xlsx?|zip)\b/i
+const excluded=/\b(?:privacy|data request|personal data|information request|request (?:a |an )?(?:copy|refund|receipt|invoice|record|records|interview|transcript|deletion|access|support|payment|password)|public records?|records? request|invoice|receipts?|interviews?|recruiting|employment|applicants?|reschedule|cancellation|my appointments?|appointment (?:times|policy|policies|history|details|status|login|reminders?)|manage (?:a |your )?booking|past bookings?|donations?|media request|unsubscribe|opt out|do not sell|features?|blogs?|posts?|products?|software|guides?|templates?|downloads?|resources?|articles?|careers?|jobs|tutorials?|webinars?|playbook|ebook|news|login|newsletter|search|polic(?:y|ies)|cancel|manage|tracking|how to|what is|learn about|book reviews?|book more|contact center|contact centre|press|support tickets?)\b|\.(?:pdf|docx?|xlsx?|zip)\b/i
 type Control = {kind:Source, label:string, href:string, hint:string, text:string}
+function dialDigits(raw:string){
+  const digits=raw.split(/(?:[;,?]|(?:ext\.?|x)\s*\d+$)/i)[0].replace(/\D/g,'')
+  return digits.length===11&&digits[0]==='1'?digits.slice(1):digits
+}
+
+function phoneLink(href:string, label:string,e:Evidence){
+  const target=href.slice(4).trim()
+  if(!/^\+?[\d\s().-]+(?:(?:;ext=|[,;]|ext\.?|x)\s*\d+)?$/i.test(target))return false
+  const dial=dialDigits(target)
+  if(dial.length<7||dial.length>15)return false
+  if(/^(\d)\1+$|^(?:1234567890|0123456789|9876543210|1234567|5555555)$/.test(dial)){
+    e.phoneIssue??='placeholder'
+    return false
+  }
+  // Only compare phone-like labels. A tracking number can legitimately differ.
+  const shown=label.match(/(?:\+?\d{1,3}[\s.-]*)?(?:\(\d{3}\)|\d{3})[\s.-]*\d{3}[\s.-]*\d{4}\b|\b\d{3}[-. ]\d{4}\b/g)||[]
+  if(shown.some(value=>{
+    const d=dialDigits(value)
+    return d.length===7||dial.length===7?!d.endsWith(dial)&&!dial.endsWith(d):d!==dial
+  })){
+    e.phoneIssue='mismatch'
+    return true
+  }
+  if(shown.length||/\b(?:phone|call|tel|reach|talk|dial|speak)\b/i.test(label))e.labeledCall=true
+  return true
+}
+
 function control(c:Control, b:Booking,e:Evidence){
   const label=(c.label+' '+c.text).replace(/\s+/g,' ').trim()
   const href=c.href
-  if(c.kind==='link' && /^tel:/i.test(href)){
-    if(href.replace(/\D/g,'').length<7)return false
-    if(/\b(?:phone|call|tel|reach|talk|dial|speak)\b/i.test(label)||label.replace(/\D/g,'').length>=7)e.labeledCall=true
-    return true
-  }
+  if(/^tel:/i.test(href))return phoneLink(href,label,e)
   if(/^sms:\+?[\d .()-]{7,}/i.test(href))b.callback=true
   const url=href?parseUrl(href):undefined
-  if(c.kind==='link' && (!url||href==='#'))return false
+  const scriptOnly=c.kind==='link'&&(!href||href==='#'||/^javascript:/i.test(href))
+  if(c.kind==='link'&&!url&&!scriptOnly)return false
   const known=url && provider.test(url.hostname)
   if(c.kind==='widget'&&!known)return false
   const words=[url?.pathname,url?.hash,label,c.hint].join(' ').replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[_-]/g,' ')
   if(excluded.test(words))return false
-  if(/\b(?:locations?|service areas?|areas we serve|cities we serve|find (?:a |your |my )?local|store locator)\b/i.test(words))e.locator=true
+  if(/\b(?:locations?|service areas?|areas we serve|cities we serve|find (?:a |your |my )?local|(?:store|office|branch) locator|find (?:a |your |my )?branch|search zip code)\b/i.test(words))e.locator=true
   const path=[url?.pathname,url?.hash,c.hint].join(' ').replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[_-]/g,' ')
   const action=label.replace(/^[^a-z0-9]+/i,'').replace(/^(?:click (?:here )?to |ready to |please |let.s |start now )/i,'')
   const demo=/\bdemo\b/i.test(words)
   const scheduling=!demo&&(!!known||scheduler.test(path)||/^(?:book(?:ing|now|online)?|schedule|appointments?|reserve (?:a |an )?(?:visit|service|time|appointment)|(?:get|make|request|set up) (?:a |an |your )?appointment|(?:online|easy online) booking)\b/i.test(action))
   const direct=request.test(path)||/^(?:(?:get|start|send|receive|request|ask for) (?:a |your |an )?(?:free |online |instant )?)?(?:request|estimate|quote|enquiry|inquiry|service request)\b/i.test(action)
   const inquiry=direct||(demo&&/^(?:book|schedule|request|get)\b/i.test(action))||/\bcontact(?:us)?\b/i.test(path)||/^(?:contact(?: us)?|get in touch|reach out)\b/i.test(action)
+  if(scriptOnly){
+    if(scheduling)e.candidate='schedule'
+    else if(direct)e.candidate??='request'
+    return false
+  }
   if(scheduling){ b.schedule=true; e.scheduler??=c.kind }
   if(inquiry)b.inquiry=true
   if(scheduling||direct)e.direct??=c.kind
@@ -311,7 +365,17 @@ export function inspectHome(html:string, signals?:Signals, host?:string) {
   if(copy.trim().length<100)throw new HomepageError('empty')
   const primary=title+' '+firstHeading
   evidence.service=primary.match(trades)?.[0]||null
-  evidence.market=namedMarket(copy.replace(/\s+/g,' '))||namedMarket(primary)
+  evidence.market=namedMarket(copy.replace(/\s+/g,' '))||namedMarket(firstHeading)||headlineMarket(firstHeading)
+  if(evidence.market)evidence.marketSource='copy'
+  else{
+    evidence.market=namedMarket(title)||headlineMarket(title)
+    if(evidence.market)evidence.marketSource='heading'
+    else{
+      const regions=regionList(primary)
+      if(regions.length>=2){evidence.regions=regions;evidence.market=regions.join(', ');evidence.marketSource='heading'}
+    }
+  }
+  if(evidence.phoneIssue==='mismatch')evidence.labeledCall=false
   if(signals){
     signals.audience=!otherBusiness.test(primary)&&(tradeSchema||evidence.service||((call||booking.schedule)&&trades.test(copy.slice(0,650))))?'contractor':'general'
     if(signals.booking){
@@ -323,20 +387,21 @@ export function inspectHome(html:string, signals?:Signals, host?:string) {
     heading:!!firstHeading, title:!!title.trim(), mobile, structured, indexBlock }
 }
 
-export async function followHomepage(start:string,read:(host:string)=>Promise<Page>){
-  let host=domain(start),migrated=false
+export async function followHomepage(start:string,read:(host:string,path:string)=>Promise<Page>){
+  let host=domain(start),path='/',migrated=false
   const visited=new Set<string>()
   for(let i=0;i<4;i++){
-    if(visited.has(host))throw new HomepageError('loop')
-    visited.add(host)
-    const page=await read(host)
-    if('html' in page)return {host,html:page.html}
-    const next=redirectHost(host,page.target,page.status)
-    if(bare(host)!==bare(next)){
+    if(visited.has(host+path))throw new HomepageError('loop')
+    visited.add(host+path)
+    const page=await read(host,path)
+    if('html' in page)return {host,html:page.html,...(path!=='/'?{localePath:path}:{})}
+    const next=redirectDestination(host,path,page.target,page.status)
+    if(bare(host)!==bare(next.host)){
       if(migrated)throw new HomepageError('redirect')
       migrated=true
     }
-    host=next
+    host=next.host
+    path=next.path
   }
   throw new HomepageError('loop')
 }
@@ -346,12 +411,12 @@ export async function checkHome(input:string){
   const signal=AbortSignal.timeout(8000)
   const timeout=new Promise<never>((_,reject)=>signal.addEventListener('abort',()=>reject(new HomepageError('timeout')),{once:true}))
   const started=performance.now()
-  const {host,html}=await Promise.race([followHomepage(input,h=>readHome(h,signal)),timeout])
+  const {host,html,localePath}=await Promise.race([followHomepage(input,(h,path)=>readHome(h,path,signal)),timeout])
   const speed={elapsedMs:Math.round(performance.now()-started),bytes:Buffer.byteLength(html),at:new Date().toISOString()}
   const checks=inspectHome(html,signals,host)
   const e=signals.evidence
   const readiness=e && signals.audience==='contractor'
     ? {trade:!!e.service,market:!!e.market,phone:e.labeledCall,request:!!e.direct}
     : null
-  return {host,requestedHost:input,speed,checks,signals,readiness}
+  return {host,localePath,requestedHost:input,speed,checks,signals,readiness}
 }

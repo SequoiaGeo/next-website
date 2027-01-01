@@ -39,11 +39,11 @@ test('hidden controls and descriptive links cannot establish a contact path',()=
     '<iframe src="https://book.housecallpro.com.example.org"></iframe>',
     '<button>Capture leads by booking every lead</button>'
   ])assert.equal(inspect(item).flags.contact,false,item)
-  const a=inspect('<div style="display: none!important"><a href="tel:5555555555">Call</a></div><button>Schedule now</button>')
+  const a=inspect('<div style="display: none!important"><a href="tel:2025550100">Call</a></div><button>Schedule now</button>')
   assert.equal(a.flags.call,false)
   assert.equal(a.booking.schedule,true)
-  assert.equal(inspect('<a href="tel:5555555555"></a>').evidence.labeledCall,false)
-  assert.equal(inspect('<a href="tel:5555555555" aria-label="Call us"></a>').evidence.labeledCall,true)
+  assert.equal(inspect('<a href="tel:2025550100"></a>').evidence.labeledCall,false)
+  assert.equal(inspect('<a href="tel:2025550100" aria-label="Call us"></a>').evidence.labeledCall,true)
 })
 
 test('a named market, a locator and a postal address are different signals',()=>{

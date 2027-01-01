@@ -45,7 +45,7 @@ test('only boolean flags leave the parser, ignoring scripts and comments',()=>{
   const text='A service company providing repair and installation. '.repeat(3)
   const empty=inspectHome('<html><body>'+text+'<!-- <h1>Hi</h1> --><script>Serving Seattle. <a href="tel:5555555555"></a></script></body></html>')
   assert.ok(Object.values(empty).every(v=>v===false))
-  const complete=inspectHome('<html><head><title>Example</title><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><script type="application/ld+json">{"@type":"Plumber","areaServed":"Seattle"}</script></head><body><h1>Hello</h1>'+text+'<a href="tel:5555555555">Call</a><a href="/book">Schedule</a></body></html>')
+  const complete=inspectHome('<html><head><title>Example</title><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><script type="application/ld+json">{"@type":"Plumber","areaServed":"Seattle"}</script></head><body><h1>Hello</h1>'+text+'<a href="tel:2025550100">Call</a><a href="/book">Schedule</a></body></html>')
   assert.equal(Object.keys(complete).length,8)
   assert.ok(Object.values(complete).every(v=>v===true))
   assert.throws(()=>inspectHome('<body></body>'))
