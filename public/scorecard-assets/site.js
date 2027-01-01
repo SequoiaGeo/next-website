@@ -4,14 +4,36 @@
   const make = (tag, text) => { const el = document.createElement(tag); el.textContent = text; return el }
   const checks = [
     ['call','Tap-to-call link','Make the phone number tappable','Add a phone link near the top of the mobile homepage. Tap it on a phone and confirm it reaches dispatch.'],
-    ['contact','Contact or booking path','Give visitors a way to request service','Link to contact or booking from the first screen. Test a request from a phone and verify the confirmation.'],
-    ['area','Service area wording or data','Tell homeowners where you work','Name your main city near the service you provide. Link to a list of the communities you actually serve.'],
+    ['contact','Contact or booking path','Give visitors a way to request service','Look for a form or booking widget after the page loads. If it is missing, add a request option and verify delivery.'],
+    ['area','Named service area','Tell homeowners where you work','Name your main city near the service you provide. Link to a list of the communities you actually serve.'],
     ['heading','Main heading (H1)','State your main service in a heading','Use a descriptive H1 so visitors can tell what you fix before they scroll.'],
     ['mobile','Mobile viewport setting','Check the mobile layout','Set the viewport to device width. Confirm the phone number and service button fit on a narrow screen.'],
     ['title','Page title','Give the page a clear title','Include your primary service, city and business name in the homepage title.'],
     ['structured','Business data (JSON-LD)','Describe your business to search engines','Add business markup matching the name, website and phone number on your public profiles.']
   ]
-  function render({host, checks: flags, signals, maps,liveAI,speed}) {
+  function readiness(r,e) {
+    $('readiness').hidden=!r||!e
+    $('ready-list').replaceChildren()
+    $('ready-count').textContent=$('ready-next').textContent=''
+    if(!r||!e)return
+    const channels={link:'Link',form:'Form',button:'Button',widget:'widget'}
+    const rows=[
+      ['Trade in title or H1',r.trade,e.service,'Name your trade in the page title or first heading.'],
+      ['Area in page text',r.market,e.market,e.locator?'We found a location link. Check that visitors can see a city or county you serve next to your main service.':'Name a city or county you serve near your main service.'],
+      ['Tap to call',r.phone,'Labeled link','Give the phone link a clear label and test it on mobile.'],
+      ['Online request',r.request,(e.scheduler?'Scheduling ':'Request ')+(channels[e.scheduler||e.direct]||'').toLowerCase(),'Check for a booking or quote option after the page loads.']
+    ]
+    const gap=rows.find(row=>!row[1])
+    $('ready-count').textContent=rows.filter(row=>row[1]).length+' / 4'
+    $('ready-next').textContent=gap?gap[3]:'All four signals found. Try a test request on your phone and confirm who receives it.'
+    for(const [name,found,detail] of rows){
+      const li=make('li','')
+      li.append(make('span',name),make('strong',found?detail:'Check manually'))
+      if(!found)li.className='ready-gap'
+      $('ready-list').append(li)
+    }
+  }
+  function render({host, checks: flags, signals, maps,liveAI,speed,readiness:quality}) {
     if (!host || !checks.every(([key]) => typeof flags?.[key] === 'boolean')) throw Error()
     const missing = checks.filter(([key]) => !flags[key])
     $('site-name').textContent = host
@@ -38,7 +60,8 @@
     if($('site-fixes').hidden)$('fixes').replaceChildren()
     $('home-evidence').hidden=false
     $('compare').hidden=false
-    window.sequoiaLocal?.show({host,checks:flags,signals,maps,liveAI,speed},checks)
+    readiness(quality,signals?.evidence)
+    window.sequoiaLocal?.show({host,checks:flags,signals,maps,liveAI,speed,readiness:quality},checks)
     display()
   }
   function display(){
@@ -90,6 +113,7 @@
     if(invalid)field.focus()
   }
   function panels(available){
+    readiness(null)
     for(const id of ['grades','report-nav','mobile','tools','save','review','home-evidence','compare'])$(id).hidden=!available
     $('scan-recovery').hidden=available
     $('scan-note').hidden=true
@@ -152,6 +176,7 @@
   }
   $('save').onclick = () => window.print()
   $('again').onclick = () => {
+    readiness(null)
     window.sequoiaLocal?.reset()
     $('warning').textContent='We found a noindex instruction. Check whether this homepage should appear in search before you remove it.'
     $('site-results').hidden = true

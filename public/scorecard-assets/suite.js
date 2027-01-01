@@ -8,18 +8,19 @@
   const rank=rows=>rows?.find(domainMatch)?.position
   const metric=(label,val)=>label+' · '+val
   let data,scope='',lifetime=new AbortController(),areaJob=new AbortController(),mobile,automatic,cells=[],peers=[],stamp,summary,grades,tasks
-  const scores=[['Search basics',['heading','title','structured']],['Phone & contact',['call','contact']],['Mobile setup',['mobile']],['Service area',['area']]]
+  const scores=[['Search basics',['heading','title','structured']],['Phone & contact',['call','contact']],['Mobile setup',['mobile']],['Named area',['area']]]
   const coverage=rows=>rows?.length?rank(rows)?'#'+rank(rows)+' of '+rows.length:'No match in '+rows.length:'Unchecked'
   const marketName=()=>data.market?data.market.service+' in '+data.market.city+', '+data.market.state:'Homepage only'
   const good=()=>cells.filter(c=>c.rows?.length)
   const group=()=>good().length?good():data.areas.filter(c=>c.rows?.length)
-  const signalNames={call:'tap-to-call link',contact:'contact or booking path',area:'service area',heading:'main heading',title:'page title',mobile:'mobile viewport',structured:'business markup'}
+  const signalNames={call:'tap-to-call link',contact:'contact or booking path',area:'named service area',heading:'main heading',title:'page title',mobile:'mobile viewport',structured:'business markup'}
   async function post(payload,signal,peer=false){
     const response=await fetch('/api/scorecard',{method:'POST',credentials:'omit',mode:'same-origin',redirect:'error',signal,
       headers:{'Content-Type':'application/json',...(peer?{'X-Scorecard-Peer':'1'}:{})},body:JSON.stringify(payload)})
     if(!response.ok)throw Error()
     return await response.json()
   }
+  const readinessLabel=scan=>scan.readiness?Object.values(scan.readiness).filter(Boolean).length+'/4':''
   function facts(){
     const {scan,cityRows}=data, checks=scan.checks
     grades=scores.map(([label,keys])=>[label,checks?keys.filter(k=>checks[k]).length:null,keys.length])
@@ -38,6 +39,10 @@
     const local=group()
     summary=[...grades.map(([label,n,t])=>metric(label,n===null?'Unknown':n+'/'+t)),
       ...(checks?.indexBlock?['Homepage noindex detected']:[]),metric('Maps domain',coverage(cityRows))]
+    if(scan.readiness){
+      const missing=Object.entries(scan.readiness).filter(([,ok])=>!ok).map(([key])=>key)
+      summary.push(metric('Conversion readiness',readinessLabel(scan)+(missing.length?' · Check '+missing.join(', '):' · Test delivery')))
+    }
     if(local.length)summary.push(metric('ZIP matches',local.filter(r=>rank(r.rows)).length+' of '+local.length+' checked'))
     if(mobile)summary.push(metric('Mobile Lighthouse',mobile.score+'/100'))
     if(automatic)summary.push(metric(automatic.label,automatic.rows.some(domainMatch)?'Domain matched':'No domain match in '+automatic.rows.length+' choices'))
@@ -73,7 +78,7 @@
       why='Clear page titles, headings and business details help people identify the right shop.'
       proof='Check the published page and re-run the missing homepage checks.'
     }else if(priority==='Check what happens after a request'){
-      lead='A contact path appeared in the HTML. We couldn’t confirm a direct scheduling link.'
+      lead='A contact path appeared in the HTML. Verify whether a customer can choose a time or request a callback.'
     }
     const aim=peer?peer.name+' shows a '+peer.gaps[0]+' that we couldn’t find on your homepage. Verify that gap and test the change on a phone.':
       mobile?.lcp>2500?'Review the largest mobile element, reduce the image or script delay and repeat the lab test.':
@@ -242,9 +247,9 @@
       if(!rows.length)return
       out.append(el('h3','Saved on this device · '+marketName()))
       const list=el('ul')
-      for(const r of rows.slice(-6).reverse())list.append(el('li',date(r.stamp)+' · '+r.grade+' · Maps '+r.rank+(r.mobile!=null?' · Mobile '+r.mobile+'/100':'')))
+      for(const r of rows.slice(-6).reverse())list.append(el('li',date(r.stamp)+' · '+r.grade+(r.version!==2?' (earlier rules)':'')+(r.ready?' · Readiness '+r.ready:'')+' · Maps '+r.rank+(r.mobile!=null?' · Mobile '+r.mobile+'/100':'')))
       out.append(list)
-      const prev=rows.filter(r=>r.stamp!==stamp&&r.grade!=='Unavailable').at(-1)
+      const prev=rows.filter(r=>r.version===2&&r.stamp!==stamp&&r.grade!=='Unavailable').at(-1)
       if(prev&&data.scan.checks){
         const before=new Set(prev.found)
         const changed=Object.keys(signalNames).filter(k=>before.has(k)!==data.scan.checks[k])
@@ -257,7 +262,7 @@
       const found=Object.keys(signalNames).filter(k=>data.scan.checks?.[k])
       const grade=data.scan.checks?found.length+'/7 signals':'Unavailable'
       const rows=history().filter(r=>r.scope!==scope||r.stamp!==stamp)
-      rows.push({scope,stamp,grade,found,rank:coverage(data.cityRows),mobile:mobile?.score})
+      rows.push({scope,stamp,grade,found,version:2,ready:readinessLabel(data.scan),rank:coverage(data.cityRows),mobile:mobile?.score})
       localStorage.setItem(storeKey(),JSON.stringify(rows.slice(-50)))
       $('history-status').textContent='Saved on this device. We keep the last 50 checks per website.'
       trend()

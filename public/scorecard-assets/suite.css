@@ -1,3 +1,15 @@
+#readiness{display:block;background:#103828;color:#fff;border-radius:16px;padding:clamp(18px,3vw,32px);margin:16px 0 24px;overflow-wrap:anywhere}
+#readiness .ready-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#readiness h2{margin:0;color:white;font-size:clamp(20px,3.4vw,30px)}
+#ready-count{color:#ffda87;white-space:nowrap;font-size:24px}
+#readiness p{color:#f2f7f4;margin:10px 0}
+#ready-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px;margin:12px 0 16px}
+#ready-list li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px;border-color:#ffffff45}
+#ready-list strong{color:#b9f3cb}
+#ready-list .ready-gap strong{color:#ffda87}
+#readiness summary{cursor:pointer;font-size:16px;color:white;text-decoration:underline;text-underline-offset:4px;padding:6px 0}
+#readiness summary:focus-visible{outline:3px solid #ffda87;outline-offset:3px}
+@media(max-width:880px){#ready-list{grid-template-columns:1fr}}
 #grades,.cells{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0 16px}
 #grades>div,.cells>div{border-radius:14px;background:white;border:1px solid #c5d5cb;padding:clamp(12px,2vw,22px);display:flex;flex-direction:column;min-width:0;gap:6px}
 #grades span{font-weight:600;font-size:15px}#grades strong{font-size:clamp(19px,2.1vw,30px);margin-top:auto}

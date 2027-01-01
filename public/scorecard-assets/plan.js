@@ -36,13 +36,14 @@
     }else{
     if(c?.indexBlock)add('Check the search restriction first','We found a noindex instruction. We’d confirm the page should be public, correct the instruction if needed and check indexing in Search Console.')
     if(c&&!c.call)add('Give mobile visitors a direct line','No tap-to-call link was detected. We’d add a call button beside the main service, then place a test call and verify it reaches dispatch.')
-    else if(c&&!c.contact)add('Give after-hours visitors a way to request service','We didn’t detect a request path. We’d add a short form beside the phone number and confirm a test request reaches the person who schedules jobs.')
-    else if(c&&b&&!b.schedule)add('Check what happens after a request','We found a contact path but no clear scheduling link. We’d explain the callback window and track a test request through to a confirmed appointment.')
+    else if(c&&!c.contact)add('Give after-hours visitors a way to request service','We didn’t detect a request path in the initial page. Check for a widget on a phone first. If none appears, add a short form and confirm who receives it.')
+    else if(c&&b&&!b.schedule)add('Check what happens after a request','We found a contact option. Check whether a scheduler loads later, explain the callback window and follow a test request to the office.')
+    else if(b?.schedule)add('Verify the scheduling option','We found a scheduling '+({button:'button',link:'link',form:'form',widget:'widget'}[scan.signals.evidence?.scheduler]||'option')+'. Open it on a phone. Check that it loads, then verify whether it confirms a time or requests a callback.')
     const gaps=usable().filter(a=>!places(a.rows))
     const found=cityRows?.filter(own)
     if(gaps.length)add('Check coverage in '+gaps.map(a=>a.zip).join(', '),'We couldn’t match this domain in those ZIP searches. We’d verify the profile link, add a real local job with photos to the relevant service page and repeat the same ZIP searches.')
     else if(cityRows?.length&&!found.length)add('Check the listing for '+focus(),'No website match in the city sample. We’d confirm the profile category and website link, then compare the linked page with '+cityRows[0].name+' for service details and local proof.')
-    else if(c&&!c.area)add('Show where crews actually work','We didn’t find clear service-area wording or business data. We’d name the communities served, link to relevant completed projects and check the updated page in search.')
+    else if(c&&(!c.area||scan.readiness?.market===false))add('Show where crews actually work',(scan.signals?.evidence?.schemaMarket?'We found a place in business markup only. ':scan.signals?.evidence?.locator?'A location or service area link appeared. ':'')+'We couldn’t confirm a named service area in the page copy. Check the page before adding a city or county and a relevant local job.')
     const lead=answers?.find(own)
     if(found?.length===1 && found[0].n!==null){
       const peers=cityRows.filter(r=>r.host&&!own(r)&&r.n!==null)
@@ -84,7 +85,7 @@
     }))
     $('booking-test').textContent=scan.signals?.audience==='general'?'Only use these checks if the site is designed to accept calls or online inquiries.':!c.call?'Try calling from the first screen on a phone. Can you reach dispatch without copying a number?':
       !c.contact?'Try requesting service when the office is closed. Can you leave the job details and a callback number?':
-      b?.schedule?'Follow the scheduling link. Does it confirm an appointment or leave a request waiting for a callback?':
+      b?.schedule?'Open the scheduling option on a phone. Does it confirm an appointment or leave a request waiting for a callback?':
       'Check whether the request path explains when someone will call back and who confirms the visit.'
   }
 
