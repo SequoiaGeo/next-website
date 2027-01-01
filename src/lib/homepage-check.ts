@@ -178,12 +178,14 @@ export async function checkHome(host: string) {
   const signals:Signals={googleLink:false,rating:null,booking:{schedule:false,inquiry:false,embedded:false,callback:false}}
   const signal=AbortSignal.timeout(8000)
   const timeout=new Promise<never>((_,reject)=>signal.addEventListener('abort',()=>reject(Error()),{once:true}))
+  const started=performance.now()
+  const performanceSample=(html:string)=>({elapsedMs:Math.round(performance.now()-started),bytes:Buffer.byteLength(html),at:new Date().toISOString()})
   const first=await Promise.race([readHome(host,signal),timeout])
   if ('target' in first) {
     host=redirectHost(host,first.target)
     const second=await Promise.race([readHome(host,signal),timeout])
     if ('target' in second) throw Error()
-    return {host, checks:inspectHome(second.html,signals),signals}
+    return {host, speed:performanceSample(second.html),checks:inspectHome(second.html,signals),signals}
   }
-  return {host, checks:inspectHome(first.html,signals),signals}
+  return {host, speed:performanceSample(first.html),checks:inspectHome(first.html,signals),signals}
 }

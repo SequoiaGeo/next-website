@@ -11,7 +11,7 @@
     ['title','Page title','Give the page a clear title','Include your primary service, city and business name in the homepage title.'],
     ['structured','Business data (JSON-LD)','Describe your business to search engines','Add business markup matching the name, website and phone number on your public profiles.']
   ]
-  function render({host, checks: flags, signals, maps}) {
+  function render({host, checks: flags, signals, maps,liveAI,speed}) {
     if (!host || !checks.every(([key]) => typeof flags?.[key] === 'boolean')) throw Error()
     const missing = checks.filter(([key]) => !flags[key])
     $('site-name').textContent = host
@@ -36,7 +36,7 @@
     }))
     $('home-evidence').hidden=false
     $('compare').hidden=false
-    window.sequoiaLocal?.show({host,checks:flags,signals,maps},checks)
+    window.sequoiaLocal?.show({host,checks:flags,signals,maps,liveAI,speed},checks)
     display()
   }
   function display(){

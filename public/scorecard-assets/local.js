@@ -226,7 +226,7 @@
     byId('peer-run').disabled=true
     try{
       const r=await fetch('/api/scorecard',{method:'POST',mode:'same-origin',credentials:'omit',redirect:'error',
-        headers:{'Content-Type':'application/json'},body:JSON.stringify({website:host}),signal:job.signal})
+        headers:{'Content-Type':'application/json','X-Scorecard-Peer':'1'},body:JSON.stringify({website:host}),signal:job.signal})
       if(!r.ok)throw Error()
       const peer=await r.json()
       if(job!==controller)return

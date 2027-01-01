@@ -138,6 +138,28 @@ test("matches by exact normalized email and fills only blank standard fields", a
   assert.ok(!calls.some((call) => call.url === "https://legacy.invalid/lead"));
 });
 
+test("a consented Scorecard review carries evidence on its own source, without creating a booked job", async () => {
+  let note="";
+  const result = await captureWebsiteLead({...BASE_INPUT,source:"scorecard_review",businessWebsite:"https://example.com",scorecardSummary:"Search basics 2/3. Verify the title.",smsConsent:false}, {
+    env:DIRECT_ENV,
+    fetchImpl:async(url,init={})=>{
+      const path=new URL(url).pathname;
+      if(path==="/contacts/"&&!init.method)return jsonResponse({contacts:[]});
+      if(path==="/contacts/"&&init.method==="POST")return jsonResponse({contact:{id:"created_1"}},201);
+      if(path==="/contacts/created_1/notes"&&!init.method)return jsonResponse({notes:[]});
+      if(path==="/contacts/created_1/notes"&&init.method==="POST"){
+        note=JSON.parse(init.body).body;
+        return jsonResponse({note:{id:"note_1"}},201);
+      }
+      throw Error("Unexpected CRM operation");
+    }
+  });
+  assert.equal(result.durable,true);
+  assert.match(note,/form_source: scorecard_review/);
+  assert.match(note,/scorecard_review: Search basics 2\/3/);
+  assert.match(note,/sms_consent: not_granted/);
+});
+
 test("creates a standard contact without tags, DND changes, opportunities, or raw lead details in the note", async () => {
   const calls = [];
   const fetchImpl = async (url, init = {}) => {
