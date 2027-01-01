@@ -345,6 +345,35 @@ h1[class], h2[class] {
   }
 }
 
+/* Mobile homepage. Reserve the measured content heights (padding is separate)
+   until each section renders. "auto" then reuses the actual height. */
+@media screen and (max-width: 767px) {
+  .forest-home > #client-case-studies { --home-reserve: clamp(1240px, 3200px - 380vw, 2000px); }
+  .forest-home > [aria-labelledby="homepage-testimonials-heading"] { --home-reserve: clamp(940px, 1620px - 125vw, 1220px); }
+  .forest-home > #pricing-plans { --home-reserve: clamp(1800px, 3970px - 460vw, 2520px); }
+  .forest-home > #how-it-works { --home-reserve: clamp(510px, 1330px - 140vw, 920px); }
+  .forest-home > #search-everywhere { --home-reserve: clamp(1170px, 3280px - 430vw, 1920px); }
+  .forest-home > #proof { --home-reserve: clamp(1140px, 3090px - 390vw, 1830px); }
+  .forest-home > #services { --home-reserve: clamp(630px, 1000px - 60vw, 850px); }
+  .forest-home > [aria-labelledby="operator-story-heading"] { --home-reserve: clamp(1030px, 1440px - 60vw, 1210px); }
+  .forest-home > #snapshot-details { --home-reserve: clamp(850px, 2050px - 240vw, 1290px); }
+  .forest-home > #questions { --home-reserve: clamp(620px, 1260px - 125vw, 860px); }
+  .forest-home > #contact { --home-reserve: clamp(245px, 550px - 45vw, 370px); }
+  #main-content:has(> .forest-home) ~ .forest-footer { --home-reserve: 3240px; }
+
+  /* The hero, Scorecard, navigation and inquiry form remain fully rendered.
+     Reveal focused elements and deep links immediately, including nested targets. */
+  .forest-home > :is(#client-case-studies, #client-case-studies ~ section):not(:focus-within, :target, :has(:target)),
+  #main-content:has(> .forest-home) ~ .forest-footer:not(:focus-within, :target, :has(:target)) {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto var(--home-reserve, 1000px);
+  }
+}
+@media screen and (min-width: 640px) and (max-width: 767px) {
+  /* The plans switch to a grid here. */
+  .forest-home > #pricing-plans { --home-reserve: 1190px; }
+}
+
 /* Print the standalone worksheet without navigation, consent controls or marketing content. */
 @media print {
   body:has(.owner-guide) > :not(#main-content) { display: none !important; }
