@@ -12,7 +12,7 @@ const html = `<!doctype html>
 <script src="/scorecard-assets/check.js?v=3" defer></script>
 <script src="/scorecard-assets/markets.js?v=3" defer></script>
 <link rel="stylesheet" href="/scorecard-assets/suite.css?v=1">
-<script src="/scorecard-assets/suite.js?v=2" defer></script>
+<script src="/scorecard-assets/suite.js?v=3" defer></script>
 <script src="/scorecard-assets/plan.js?v=2" defer></script>
 <script src="/scorecard-assets/local.js?v=7" defer></script>
 <script src="/scorecard-assets/site.js?v=5" defer></script></head>
