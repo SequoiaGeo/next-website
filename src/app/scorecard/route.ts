@@ -7,15 +7,15 @@ const html = `<!doctype html>
 <title>Sequoia Scorecard</title>
 <meta name="description" content="Check a contractor website for call and booking gaps. Compare Google listings, local search positions and reviews in covered markets. No email required.">
 <link rel="canonical" href="https://www.sequoiageo.com/scorecard">
-<link rel="stylesheet" href="/scorecard-assets/check.css?v=5">
+<link rel="stylesheet" href="/scorecard-assets/check.css?v=6">
 <link rel="stylesheet" href="/scorecard-assets/plan.css?v=1">
 <script src="/scorecard-assets/check.js?v=3" defer></script>
 <script src="/scorecard-assets/markets.js?v=3" defer></script>
 <link rel="stylesheet" href="/scorecard-assets/suite.css?v=1">
-<script src="/scorecard-assets/suite.js?v=3" defer></script>
-<script src="/scorecard-assets/plan.js?v=2" defer></script>
-<script src="/scorecard-assets/local.js?v=7" defer></script>
-<script src="/scorecard-assets/site.js?v=5" defer></script></head>
+<script src="/scorecard-assets/suite.js?v=4" defer></script>
+<script src="/scorecard-assets/plan.js?v=3" defer></script>
+<script src="/scorecard-assets/local.js?v=8" defer></script>
+<script src="/scorecard-assets/site.js?v=6" defer></script></head>
 <body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/contact#book">Talk to Aaron</a></div></header>
 <main>
 <div id="scanner">
@@ -26,12 +26,12 @@ const html = `<!doctype html>
 <p class="fine">Get a 30-day plan and a printable report. Compare a ChatGPT answer or see a dated research sample in select markets.</p>
 <p class="fine">Built by Aaron Husak, who ran Balanced Comfort for 13 years. Start with the issues that could cost your team a call.</p></div>
 <div class="card scan-card">
-<form id="scan">
+<form id="scan" novalidate>
 <label for="site">Your website</label>
-<input type="text" inputmode="url" autocomplete="url" spellcheck="false" autocapitalize="none" id="site" placeholder="yourcompany.com" maxlength="512" required aria-describedby="scope">
+<input type="text" inputmode="url" autocomplete="url" spellcheck="false" autocapitalize="none" id="site" placeholder="yourcompany.com" maxlength="512" required aria-describedby="scope scan-status">
 <button id="run" type="submit">Check my website <span aria-hidden="true">→</span></button>
-<div id="scan-status" role="status"></div>
-<p class="fine" id="scope">No email or login. We check your public homepage and match your domain to dated local search results.</p>
+<div id="scan-status" role="status" aria-live="polite"></div>
+<p class="fine" id="scope">Enter a homepage such as example.com or www.example.com. For longer URLs we check the homepage only. No email or login. We check your public homepage and match your domain to dated local search results.</p>
 <details id="coverage"><summary>See archived local searches</summary><p class="fine">These dated examples are available even when live searches are offline.</p><ul id="coverage-list"></ul></details>
 </form>
 <noscript>Turn on JavaScript to run the website check or <a href="/contact#book">request a review</a>.</noscript>
@@ -39,8 +39,10 @@ const html = `<!doctype html>
 <div hidden id="site-results">
 <p class="cap" id="site-name"></p><h1 id="score" tabindex="-1"></h1>
 <div id="warning" hidden>We found a noindex instruction. Check whether this homepage should appear in search before you remove it.</div>
+<p id="scan-note" hidden></p>
+<div id="scan-recovery" hidden><button id="correct-site">Edit website and retry</button> <a href="/contact#book">Ask Aaron to check it</a></div>
 <div id="grades" aria-label="Signals by category"></div>
-<nav class="jumpbar" aria-label="Report shortcuts"><a href="#action-plan">Your plan</a><a href="#tools">PDF &amp; history</a><a href="#review">Review with Aaron</a></nav>
+<nav id="report-nav" class="jumpbar" aria-label="Report shortcuts"><a href="#action-plan">Your plan</a><a href="#tools">PDF &amp; history</a><a href="#review">Review with Aaron</a></nav>
 <section id="action-plan" class="card" aria-labelledby="action-title" hidden>
 <p class="cap">Sequoia GEO · Your next steps</p>
 <h2 id="action-title">Where we’d start</h2>
@@ -51,10 +53,10 @@ const html = `<!doctype html>
 <p class="fine">Automated guidance based on this check. A personal review is separate.</p>
 </section>
 <section id="booking-check" aria-labelledby="booking-title" hidden>
-<h2 id="booking-title">How could a homeowner reach you?</h2>
+<h2 id="booking-title">How can visitors reach you?</h2>
 <div id="booking-facts"></div>
 <p id="booking-test"></p>
-<p class="fine">We checked the initial homepage HTML. A widget may load later. We did not place calls, submit forms or measure lost jobs.</p>
+<p class="fine">Contact or booking earns one point if either path is detected. Scheduling and text links are extra details outside the seven-point score. A widget may load later. We did not place calls, submit forms or measure lost jobs.</p>
 </section>
 <details class="extra" id="mobile"><summary>Speed and mobile experience</summary>
 <p id="server-speed"></p><p id="mobile-hints"></p>
@@ -98,12 +100,13 @@ const html = `<!doctype html>
 </div>
 <div id="maps-result"></div>
 </section>
-<div id="home-evidence"><div class="result-grid"><article><h2 id="next-title">What to check first</h2><ol id="fixes"></ol></article>
+<div id="home-evidence"><div class="result-grid"><article id="site-fixes"><h2 id="next-title">What to check first</h2><ol id="fixes"></ol></article>
 <aside><h2>Homepage checks</h2><ul id="signals"></ul></aside></div>
 <p class="fine">One point per signal in the initial homepage HTML. Some items may load later. This score measures presence only. Test the phone and booking paths with your team.</p></div>
 <section id="local" aria-labelledby="local-title" hidden>
 <div class="line local-head"><h2 id="local-title">Archived local results</h2>
 <div class="picker"><label for="market">Compare a dated search</label><select id="market"></select></div></div>
+<p class="fine">Past Google Maps samples only. Each date is shown in UTC. Positions and review counts may have changed. Unconfirmed means a value could not be verified.</p>
 <div id="market-body" aria-live="polite"></div>
 <p class="fine">Local results are separate from your homepage score. They cannot tell us who called or booked a job.</p>
 </section>
@@ -120,7 +123,7 @@ const html = `<!doctype html>
 <p id="history-status" role="status"></p><div id="trend"></div></div>
 <div class="actions"><button id="again" class="plain">← Check another website</button><button id="save">Print or save branded PDF</button></div>
 <section class="card" id="review">
-<p class="cap">Free consultation</p><h2>Which fix would help you book more calls?</h2>
+<p class="cap">Free consultation</p><h2>Which fix would help customers reach you?</h2>
 <p>Aaron Husak ran Balanced Comfort for 13 years. Ask him to review your results and identify the first change he’d test with your team.</p>
 <form id="review-form">
 <details><summary>See what will be shared</summary><p id="sharing"></p></details>

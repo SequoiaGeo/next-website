@@ -27,7 +27,7 @@ test('address policy fails closed for mixed and nonpublic DNS answers',()=>{
     assert.throws(()=>publicAddress(['93.184.216.34',ip]))
   }
 })
-test('redirects can only switch www over HTTPS',()=>{
+test('temporary redirects can only switch www over HTTPS',()=>{
   assert.equal(redirectHost('example.com','https://www.example.com/'),'www.example.com')
   for(const path of ['https://example.org','https://portal.example.com','http://www.example.com','https://www.example.com/login','/'])
     assert.throws(()=>redirectHost('example.com',path))
@@ -37,9 +37,9 @@ test('separate website evidence does not promote reviews or links to independent
   const review=(n)=>'<script type="application/ld+json">'+JSON.stringify({'@type':'Plumber',aggregateRating:{ratingValue:4.7,reviewCount:n}})+'</script>'
   const hints={googleLink:false,rating:null}
   inspectHome(stub+'<a href="https://maps.google.com.example.org">Maps</a>'+review(48)+review(123)+'</body>',hints)
-  assert.deepEqual(hints,{googleLink:false,rating:null})
+  assert.deepEqual(hints,{googleLink:false,rating:null,audience:'contractor'})
   inspectHome(stub+'<a href="https://www.google.com/maps/place/demo">Find us</a>'+review(48)+'</body>',hints)
-  assert.deepEqual(hints,{googleLink:true,rating:{stars:4.7,count:48}})
+  assert.deepEqual(hints,{googleLink:true,rating:{stars:4.7,count:48},audience:'contractor'})
 })
 test('only boolean flags leave the parser, ignoring scripts and comments',()=>{
   const text='A service company providing repair and installation. '.repeat(3)

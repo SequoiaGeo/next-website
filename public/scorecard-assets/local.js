@@ -62,6 +62,7 @@
     const panel=markets.find(s=>s.term===picker.value)
     body.replaceChildren()
     if(!panel){
+      if(!current.checks||current.maps){body.append(el('p','Choose a search above to view the three listings recorded on that date.','fine'));return}
       if(current.maps){
         body.append(el('p','Select a past search to see the three map listings we recorded on that date.','fine'))
         return
@@ -102,6 +103,7 @@
     if(i>=0) comparison.tBodies[0].rows[i].classList.add('own')
     body.append(comparison)
     if(another && !mine)body.append(el('p','Another available search matches your domain. Choose a search marked “Your domain” above to see it.','fine'))
+    if(!current.checks||current.signals?.audience==='general')return
     const guidance=el('p','','guidance')
     guidance.append(el('strong','Aaron’s field check. '),mine?
       'Call the number on your Google listing from a mobile phone. Ask for the service in this search and check whether your team can book that job in that city.':
@@ -150,7 +152,8 @@
     advice.append(el('strong','Aaron’s field check. '),matches.length?
       'Open the listing on a phone. Can a homeowner reach the team that books this service in this city?':
       'Open your Google Business Profile. Check the website address and make sure the linked page names this service and the area you cover.')
-    live.append(advice,comparison,el('p','Source: Google Maps via Serper. Positions reflect this search only. Results vary by location and time. We match the website domain, which can be shared by several branches.','fine'))
+    if(current.checks&&current.signals?.audience!=='general')live.append(advice)
+    live.append(comparison,el('p','Source: Google Maps via Serper. Positions reflect this search only. Results vary by location and time. We match the website domain, which can be shared by several branches.','fine'))
   }
   byId('maps-form').oninput=clearMaps
   byId('maps-form').onsubmit=async e=>{
@@ -182,13 +185,13 @@
     window.scorePlan.show(data)
     byId('maps').hidden=!data.maps
     checklist=checks
-    // For domains in multiple packs, default to the most recent observation, never the best position.
+    // Put relevant archives first, but let visitors choose a dated sample.
     const matches=markets.filter(m=>m.rows.some(owner)).sort((a,b)=>b.day.localeCompare(a.day))
     picker.replaceChildren(new Option('Select a search',''))
     for(const m of [...matches,...markets.filter(x=>!matches.includes(x))]){
       picker.add(new Option(m.term+(matches.includes(m)?' · Your domain':''),m.term))
     }
-    picker.value=matches[0]?.term || ''
+    picker.value=''
     renderMarket()
     byId('local').hidden=false
   }
@@ -216,10 +219,9 @@
     const raw=byId('peer').value.trim()
     let host
     try{
-      const u=new URL(/^https?:\/\//i.test(raw)?raw:'https://'+raw)
-      if(!u.hostname.includes('.') || u.port || u.password || u.username || clean(u.hostname)===clean(current.host))throw Error()
-      host=u.hostname
-    }catch{output.textContent='Enter a different public website.';return}
+      host=window.scoreInput.parseSite(raw).host
+      if(clean(host)===clean(current.host))throw Error('Enter a different public website.')
+    }catch(error){output.textContent=error.message;return}
     output.textContent='Checking the second homepage…'
     const job=controller=new AbortController()
     const timeout=setTimeout(()=>job.abort(),13500)
@@ -227,12 +229,13 @@
     try{
       const r=await fetch('/api/scorecard',{method:'POST',mode:'same-origin',credentials:'omit',redirect:'error',
         headers:{'Content-Type':'application/json','X-Scorecard-Peer':'1'},body:JSON.stringify({website:host}),signal:job.signal})
-      if(!r.ok)throw Error()
       const peer=await r.json()
       if(job!==controller)return
+      if(!r.ok){output.textContent=r.status===400?'Use the main domain or www.':r.status===429?'Check limit reached. Retry later.':window.scoreInput.explain(peer);return}
+      if(clean(peer.host)===clean(current.host)){output.textContent='That domain redirects to your own website. Choose another site.';return}
       if(!checklist.every(([key])=>typeof peer.checks?.[key]==='boolean'))throw Error()
-      const lines=checklist.map(([key,label])=>[label,...[current,peer].map(d=>d.checks[key]?'Found':'Check')])
-      lines.push(['Google link',...[current,peer].map(d=>d.signals?.googleLink?'Found':'Check')])
+      const lines=checklist.map(([key,label])=>[label,...[current,peer].map(d=>d.checks[key]?'Found':'Not detected')])
+      lines.push(['Google link',...[current,peer].map(d=>d.signals?.googleLink?'Found':'Not detected')])
       lines.push(['Website rating',...[current,peer].map(d=>siteReview(d.signals))])
       output.replaceChildren(table(['Check',clean(current.host),clean(peer.host)],lines,'Homepage comparison'),
         el('p','Website ratings come from each site’s own business markup. They may differ from Google reviews.','fine'))
