@@ -48,6 +48,7 @@
     $('plan-context').textContent=scan.host+(market?' · '+focus():'')+(market?'':' · Add a market below to tailor these steps.')
     $('plan-steps').replaceChildren(...steps)
     $('action-plan').hidden=false
+    window.suite?.update({scan,market,cityRows,answers,areas,steps})
   }
 
   function jump(){
@@ -233,6 +234,7 @@
     plan()
   }
   function reset(){
+    window.suite?.reset()
     scan=null
     clearMarket()
     $('action-plan').hidden=$('booking-check').hidden=true

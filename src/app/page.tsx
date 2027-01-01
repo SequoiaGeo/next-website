@@ -50,7 +50,7 @@ export default function Home() {
 
   return (
     <div className="forest-home">
-      <PageUpdate path="/" modified="2026-12-31" />
+      <PageUpdate path="/" modified="2027-01-01" />
       <Hero />
       <section id="scorecard" aria-labelledby="scorecard-heading" className="scroll-mt-28 bg-[#f7f3e9] text-[#11271f]">
         <div className="mx-auto max-w-6xl px-6 py-10 sm:py-14 lg:px-8">
@@ -64,9 +64,9 @@ export default function Home() {
           <p className="mt-5 max-w-3xl text-lg leading-relaxed">Aaron Husak ran Balanced Comfort for 13 years. His advice for contractors? Before you buy more leads, check who homeowners find and how they can book a job.</p>
           <ol className="mt-7 grid gap-6 md:grid-cols-3">
             {[
-              ["See where you show up", "Compare Google Maps listings and reviews in your city. Check up to five ZIP codes your crews serve."],
-              ["Check who ChatGPT names", "Use our question, paste the answer and compare the recommended companies with your local Maps results."],
-              ["Find the first fix", "Check how homeowners can call or request service. See what we’d change first and how we’d test it."],
+              ["See where you show up", "Compare Google Maps listings and reviews in your city. Check up to 25 nearby ZIP codes for your service."],
+              ["See what competitors do differently", "Compare three competing websites and check which local businesses appear in a ChatGPT answer you provide."],
+              ["Take home a 30-day plan", "See what could cost you a call, what to change first and how to verify it. Save your report as a PDF."],
             ].map(([title,body],i)=><li key={title} className="border-t-2 border-[#b78b45] pt-4">
               <h3 className="text-xl font-bold"><span className="mr-2 text-[#376345]">0{i+1}</span>{title}</h3>
               <p className="mt-2 leading-relaxed">{body}</p>

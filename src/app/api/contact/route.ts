@@ -57,6 +57,7 @@ const REPORTED_AI_ASSISTANTS = new Set([
 ]);
 
 const FORM_SOURCES = new Set([
+  "scorecard_review",
   "chatgpt_profile_help",
   "estimate_review",
   "contact_form",
@@ -196,7 +197,14 @@ export async function POST(req: Request) {
     }
     const isPaidSnapshot = ["paid_snapshot_google", "paid_snapshot_chatgpt"].includes(body.source);
     const qualificationText = (value: unknown) => typeof value === "string" ? value.replace(/[\u0000-\u001F\u007F]/g, " ").replace(/\s+/g, " ").trim().slice(0, 160) : "";
-    const marketForm = tradeSnapshot || ["homepage_top", "agent_snapshot", "ai_search_assessment_page", "contact_form", "sequoia_knowledge_interface"].includes(body.source);
+    const scorecard = body.source === "scorecard_review";
+    if (scorecard) {
+      if (body.reviewConsent !== true || !normalizeAssessmentWebsite(body.businessWebsite) || typeof body.message !== "string" || !body.message.trim() || body.message.length > 1500)
+        return NextResponse.json({error:"Confirm the report and permission to contact you."},{status:400});
+      body.smsConsent = false;
+      body.message = "Scorecard consultation requested by email. Visitor-provided summary.\n" + body.message.trim();
+    }
+    const marketForm = scorecard || tradeSnapshot || ["homepage_top", "agent_snapshot", "ai_search_assessment_page", "contact_form", "sequoia_knowledge_interface"].includes(body.source);
     const snapshotQualification = isPaidSnapshot || marketForm ? {
       trade: qualificationText(body.snapshotTrade),
       serviceArea: qualificationText(body.snapshotServiceArea),
@@ -215,7 +223,7 @@ export async function POST(req: Request) {
       ? emailCheck.ok
         ? { ok: true as const, clean: { ...emailCheck.clean, phone: "", company: "", smsConsent: false, message: isProfileHelp ? profileMessage : "Free AI search assessment requested for: " + businessWebsite + (snapshotQualification?.trade ? " | Trade: " + snapshotQualification.trade : "") + (snapshotQualification?.serviceArea ? " | Service area: " + snapshotQualification.serviceArea : "") } }
         : emailCheck
-      : checkLead(body, isSnapshotRequest);
+      : checkLead(body, isSnapshotRequest || scorecard);
     if (!spam.ok) {
       if (spam.silentDrop) {
         // Looks like a bot. Return a 200 so it gets no signal, but send nothing.
@@ -247,6 +255,8 @@ export async function POST(req: Request) {
       String(body.source || "contact_form")
         .replace(/[^a-zA-Z0-9 _-]/g, "")
         .slice(0, 60) || "contact_form";
+    if (requestedSource === "scorecard_review" && !scorecard)
+      return NextResponse.json({error:"Invalid review source."},{status:400});
     const source = FORM_SOURCES.has(requestedSource) ? requestedSource : "contact_form";
     const campaignAttribution = readCampaignAttribution(body.campaignAttribution);
     const aiAttribution = readAiAttribution(body.aiAttribution);
@@ -435,6 +445,7 @@ export async function POST(req: Request) {
         captureKind: "contact",
         analyticsState,
         profileHelpContext: isProfileHelp ? message : undefined,
+        scorecardSummary: scorecard ? message : undefined,
         estimateAiConsent: source === "estimate_review" && body.estimateAiConsent === true,
         firstName: legacyWebhookPayload.firstName,
         lastName: legacyWebhookPayload.lastName,
@@ -462,6 +473,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "Failed to send message" }, { status: 500 });
     }
 
+    if (scorecard && !isSyntheticTest) console.info(JSON.stringify({event:"scorecard_review_requested",crm:crmCapture.durable,at:new Date().toISOString()}));
     return NextResponse.json({
       success: true,
       captured: true,

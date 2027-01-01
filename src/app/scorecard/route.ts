@@ -11,17 +11,19 @@ const html = `<!doctype html>
 <link rel="stylesheet" href="/scorecard-assets/plan.css?v=1">
 <script src="/scorecard-assets/check.js?v=3" defer></script>
 <script src="/scorecard-assets/markets.js?v=3" defer></script>
-<script src="/scorecard-assets/plan.js?v=1" defer></script>
-<script src="/scorecard-assets/local.js?v=6" defer></script>
-<script src="/scorecard-assets/site.js?v=4" defer></script></head>
-<body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/audit">Ask for a personal review</a></div></header>
+<link rel="stylesheet" href="/scorecard-assets/suite.css?v=1">
+<script src="/scorecard-assets/suite.js?v=2" defer></script>
+<script src="/scorecard-assets/plan.js?v=2" defer></script>
+<script src="/scorecard-assets/local.js?v=7" defer></script>
+<script src="/scorecard-assets/site.js?v=5" defer></script></head>
+<body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/contact#book">Talk to Aaron</a></div></header>
 <main>
 <div id="scanner">
 <section aria-label="Website scorecard" id="scan-start">
 <div class="intro"><p class="cap">Free for home service contractors</p>
 <h1>Sequoia Scorecard</h1>
 <p>Can a homeowner find your shop and book a visit? Check your website, compare visibility by ZIP code and see where we’d start.</p>
-<p class="fine">Bring a ChatGPT answer to see which companies it names alongside your local competitors.</p>
+<p class="fine">Get a 30-day plan and a printable report. Compare a ChatGPT answer or see a dated research sample in select markets.</p>
 <p class="fine">Built by Aaron Husak, who ran Balanced Comfort for 13 years. Start with the issues that could cost your team a call.</p></div>
 <div class="card scan-card">
 <form id="scan">
@@ -32,17 +34,20 @@ const html = `<!doctype html>
 <p class="fine" id="scope">No email or login. We check your public homepage and match your domain to dated local search results.</p>
 <details id="coverage"><summary>See archived local searches</summary><p class="fine">These dated examples are available even when live searches are offline.</p><ul id="coverage-list"></ul></details>
 </form>
-<noscript>Turn on JavaScript to run the website check or <a href="/audit">request a review</a>.</noscript>
+<noscript>Turn on JavaScript to run the website check or <a href="/contact#book">request a review</a>.</noscript>
 </div></section>
 <div hidden id="site-results">
 <p class="cap" id="site-name"></p><h1 id="score" tabindex="-1"></h1>
 <div id="warning" hidden>We found a noindex instruction. Check whether this homepage should appear in search before you remove it.</div>
+<div id="grades" aria-label="Signals by category"></div>
+<nav class="jumpbar" aria-label="Report shortcuts"><a href="#action-plan">Your plan</a><a href="#tools">PDF &amp; history</a><a href="#review">Review with Aaron</a></nav>
 <section id="action-plan" class="card" aria-labelledby="action-title" hidden>
 <p class="cap">Sequoia GEO · Your next steps</p>
 <h2 id="action-title">Where we’d start</h2>
 <p id="plan-context"></p>
 <ol id="plan-steps"></ol>
-<a href="/audit" class="plan-link">Review these priorities with Aaron ↗</a>
+<details class="extra" id="roadmap"><summary>Your 7, 30 and 90-day plan</summary><div id="schedule"></div></details>
+<a href="#review" class="plan-link">Review my results with Aaron ↓</a>
 <p class="fine">Automated guidance based on this check. A personal review is separate.</p>
 </section>
 <section id="booking-check" aria-labelledby="booking-title" hidden>
@@ -51,6 +56,10 @@ const html = `<!doctype html>
 <p id="booking-test"></p>
 <p class="fine">We checked the initial homepage HTML. A widget may load later. We did not place calls, submit forms or measure lost jobs.</p>
 </section>
+<details class="extra" id="mobile"><summary>Speed and mobile experience</summary>
+<p id="server-speed"></p><p id="mobile-hints"></p>
+<p class="fine">Run a separate mobile lab test with Google PageSpeed Insights. Google receives the public URL. Lab tests vary by run.</p>
+<button id="mobile-test">Measure mobile performance</button> <a id="psi" target="_blank" rel="noreferrer">Open PageSpeed Insights ↗</a><p role="status" id="mobile-state"></p></details>
 <section id="maps" class="card" hidden aria-labelledby="maps-title">
 <h2 id="maps-title">Who shows up on Google Maps?</h2>
 <p>Choose a service and U.S. city to see up to 10 listings and compare reviews. Then map individual ZIP codes and check a ChatGPT answer.</p>
@@ -60,14 +69,19 @@ const html = `<!doctype html>
 <div><label for="state">State</label><select id="state" required><option value="">State</option>${states.map(s=>'<option>'+s+'</option>').join('')}</select></div>
 <button id="maps-run">Check Maps</button>
 </form>
-<p class="fine" id="maps-info">Enter a city name only. We send the service, city and state to Serper. Results can vary from one search to the next and may be reused for 10 minutes.</p>
+<p class="fine" id="maps-info">Enter a city name only. We send the service, city and state to Serper. Where enabled we also use this unbranded search with OpenAI. Results can vary from one search to the next and may be reused for 10 minutes.</p>
 <div id="maps-status" role="status"></div>
 <div id="deep-checks" hidden>
+<div id="ai-auto" role="status"></div>
+<div id="rivals" hidden><h3>What do other shops make visible?</h3><button id="rival-run">Check the top competing sites</button><div id="peer-facts" role="status"></div></div>
 <details id="zip-check">
 <summary>Map your visibility by ZIP code</summary>
 <p id="zip-guide">Enter up to five ZIP codes you serve, separated by commas. Each search uses the selected service and ZIP code instead of the city. Only enter business service areas.</p>
 <form id="zip-form"><label for="zips">Service ZIP codes</label><div class="zip-line"><input id="zips" maxlength="40" placeholder="93711, 93720, 93722" required aria-describedby="zip-guide"><button id="zip-run">Map these ZIPs</button></div></form>
 <p id="zip-status" role="status"></p><div id="zip-output"></div>
+<h3>Expand to 25 nearby ZIP codes</h3>
+<p class="fine">Choose one center ZIP. We search up to 25 distinct Census ZIP areas within about 50 miles, including areas outside city limits. Results use ZIP terms, with approximate locations. They don’t simulate a phone at a street address.</p>
+<form id="grid-form"><label for="center">Center ZIP code</label><div class="zip-line"><input id="center" maxlength="5" inputmode="numeric" pattern="[0-9]{5}" required><button id="grid-go">Run area map</button></div></form><p role="status" id="grid-status"></p><div id="grid-out"></div>
 </details>
 <details id="ai-check">
 <summary>Compare a ChatGPT answer with Maps</summary>
@@ -99,8 +113,24 @@ const html = `<!doctype html>
 <div class="peer-line"><input id="peer" type="text" inputmode="url" autocapitalize="none" spellcheck="false" maxlength="512" required placeholder="competitor.com">
 <button id="peer-run">Compare sites</button></div></form>
 <div id="peer-result" role="status"></div></details>
-<div class="actions"><button id="again" class="plain">← Check another website</button><button id="save">Print or save PDF</button></div>
-<div class="offer"><div><h2>Which gap is worth fixing first?</h2><p>Ask Aaron to review one service in one city with you.</p></div><a href="/audit">Request a free review ↗</a></div>
+<div id="tools" class="card">
+<p class="cap">Your benchmark</p><h2>Did the changes help?</h2>
+<p>Save a dated copy on this device to compare the same website, service and city next time. Only save on a private device. No contact details or pasted answers are saved.</p>
+<div class="toolrow"><button id="record">Save this check</button><button id="forget" class="plain">Clear this site’s history</button></div>
+<p id="history-status" role="status"></p><div id="trend"></div></div>
+<div class="actions"><button id="again" class="plain">← Check another website</button><button id="save">Print or save branded PDF</button></div>
+<section class="card" id="review">
+<p class="cap">Free consultation</p><h2>Which fix would help you book more calls?</h2>
+<p>Aaron Husak ran Balanced Comfort for 13 years. Ask him to review your results and identify the first change he’d test with your team.</p>
+<form id="review-form">
+<details><summary>See what will be shared</summary><p id="sharing"></p></details>
+<label for="owner">Name (required)</label><input id="owner" autocomplete="name" minlength="2" maxlength="80" required>
+<label for="reply">Email (required)</label><input id="reply" type="email" autocomplete="email" maxlength="120" required>
+<input id="trap" hidden tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="permission"><input type="checkbox" id="share" required>Send these results to Sequoia GEO and contact me by email about this review. Required to request a review.</label>
+<button id="send-report">Review My Results With Aaron</button>
+</form><p id="review-status" role="status"></p><a id="schedule-link" href="/contact#book" hidden>Choose an appointment time →</a></section>
+<div id="paper"></div>
 </div>
 <div class="switch"><button class="plain" id="manual">Prefer to check your marketing yourself? Answer eight questions</button></div>
 </div>
@@ -112,7 +142,7 @@ const html = `<!doctype html>
 <div class="meter"><div class="line"><span id="counter">Question 1 of 8</span><span id="area"></span></div><progress aria-label="Question" max="8" value="1"></progress></div>
 <p class="fine">Your answers stay in this tab. No email required. This is a self-assessment based on your answers.</p></div>
 <div class="card">
-<noscript>Turn on JavaScript for the interactive check or <a href="/audit">request a review</a>.</noscript>
+<noscript>Turn on JavaScript for the interactive check or <a href="/contact#book">request a review</a>.</noscript>
 <div id="step"></div>
 <div class="actions" hidden id="controls"><button class="plain" id="back">Back</button><button id="next" disabled>Next question ↗</button></div>
 </div></section>
@@ -121,7 +151,7 @@ const html = `<!doctype html>
 <div class="result-grid"><article><h2 id="priorityTitle">Where to start</h2><ol id="priorities"></ol></article>
 <aside><h2>All eight checks</h2><ul id="answers"></ul></aside></div>
 <div class="actions"><button id="edit" class="plain">Edit answers</button><button id="clear" class="plain">Start over</button><button id="print">Print or save PDF</button></div>
-<div class="offer"><div><h2>Want a second opinion?</h2><p>Aaron can review your website and public profiles. Your answers here stay private.</p></div><a href="/audit">Request a free review ↗</a></div></section></main>
+<div class="offer"><div><h2>Want a second opinion?</h2><p>Aaron can review your website and public profiles. Your answers here stay private.</p></div><a href="/contact#book">Schedule a conversation ↗</a></div></section></main>
 <footer><a href="/privacy-policy">Privacy</a> &nbsp; / &nbsp; Sequoia GEO &nbsp; / &nbsp; For home service owners</footer></body></html>`;
 
 export function GET() {

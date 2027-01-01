@@ -5,6 +5,7 @@ const REQUEST_TIMEOUT_MS = 4500;
 
 const CAPTURE_KINDS = new Set(["contact", "guide", "calculator"]);
 const FORM_SOURCES = new Set([
+  "scorecard_review",
   "chatgpt_profile_help",
   "estimate_review",
   "contact_form",
@@ -126,6 +127,9 @@ function evidenceNote(input, now) {
     .replace(/\s+/g, " ");
   if (reportedQuestion) lines.push(`reported_ai_question: ${reportedQuestion}`);
 
+  if (input.source === "scorecard_review") {
+    lines.push("scorecard_review: " + cleanText(input.scorecardSummary, 2000).replace(/[\r\n]+/g, " "));
+  }
   if (input.source === "chatgpt_profile_help") {
     lines.push("profile_help_context: " + cleanText(input.profileHelpContext, 2000).replace(/[\r\n]+/g, " "));
     lines.push("marketing_email_consent: not_granted");

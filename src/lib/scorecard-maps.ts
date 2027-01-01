@@ -34,6 +34,15 @@ export function authorized(key:string,host:string,ip:string,token:unknown) {
   return expires>Date.now() && timingSafeEqual(Buffer.from(token),Buffer.from(grant(key,host,ip,expires)!))
 }
 
+// Keep search locations inside 50 miles. A sparse market gets fewer points.
+export function neighborhood(zip:string,points:Record<string,number[]>) {
+  const [lat,lng]=points[zip]
+  const scale=Math.cos(lat*Math.PI/180)
+  return Object.entries(points).filter(([,p])=>Math.abs(p[0]-lat)<1)
+    .map(([code,point])=>({zip:code,point,miles:69*Math.hypot(point[0]-lat,(point[1]-lng)*scale)}))
+    .filter(r=>r.miles<=50).sort((a,b)=>a.miles-b.miles||a.zip.localeCompare(b.zip)).slice(0,25)
+}
+
 function website(value:unknown) {
   if(typeof value==='string') try {
     const url=new URL(value)
@@ -76,14 +85,15 @@ async function requestMaps(q:string,key:string){
 const cache=new Map<string,{expires:number,pending:ReturnType<typeof requestMaps>}>()
 const requests=new Map<string,number>()
 let since=0
-export async function lookup(term:string,key:string,ip:string){
+export async function lookup(term:string,key:string,ip:string,grid=false){
   const now=Date.now(),id=term.toLowerCase()
   const hit=cache.get(id)
   if(hit && hit.expires>now)return hit.pending
   if(now-since>=3600000){requests.clear();since=now}
-  const count=requests.get('ip:'+ip)||0,total=requests.get('total')||0
-  if(count>=10||total>=60)return null
-  requests.set('ip:'+ip,count+1)
+  const lane=(grid?'grid:':'ip:')+ip
+  const count=requests.get(lane)||0,total=requests.get('total')||0
+  if(count>=(grid?30:10)||total>=60)return null
+  requests.set(lane,count+1)
   requests.set('total',total+1)
   const pending=requestMaps(term,key)
   if(cache.size>=80)cache.delete(cache.keys().next().value!)

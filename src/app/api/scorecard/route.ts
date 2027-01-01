@@ -1,12 +1,12 @@
 import {checkHome,domain} from '@/lib/homepage-check'
-import {authorized,grant,lookup,marketQuery,zipQuery,withMaps} from '@/lib/scorecard-maps'
+import {authorized,grant,lookup,marketQuery,neighborhood,zipQuery,withMaps} from '@/lib/scorecard-maps'
 // GEOID -> [INTPTLAT, INTPTLONG] rounded to 5 decimals, 2026 Census Gazetteer.
 // https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip
 import points from '@/lib/zcta-2026.json'
 import {type NextRequest} from 'next/server'
 
 export const runtime='nodejs'
-export const maxDuration=15
+export const maxDuration=60
 
 // Per-instance backstop, with hard bounds on memory and concurrent outbound requests.
 const counts=new Map<string,number>()
@@ -35,11 +35,28 @@ export async function POST(req:NextRequest) {
   const size=Number(req.headers.get('content-length'))
   if (!(size>0 && size<=1024)) return reply({error:'invalid'},400)
   let host:string, query:string|null=null, token:unknown
+  let mode="",batch=0
   let area:ReturnType<typeof zipQuery>=null
   const key=process.env.SERPER_API_KEY?.trim()||''
   try {
     const body=await req.json()
-    if (Object.keys(body).length===4 && 'zip' in body) {
+    if (body.mode==='grid' && Object.keys(body).length===6) {
+      area=zipQuery(body.service,body.zip,points)
+      if(!area||!Number.isInteger(body.batch)||body.batch<0||body.batch>4)throw Error()
+      batch=body.batch
+      mode='grid'
+      query=area.term
+      token=body.token
+    } else if(body.mode==='mobile' && Object.keys(body).length===3) {
+      mode='mobile'
+      query='mobile'
+      token=body.token
+    } else if(body.mode==='ai' && Object.keys(body).length===6) {
+      mode='ai'
+      query=marketQuery(body.service,body.city,body.state)
+      if(!query)throw Error()
+      token=body.token
+    } else if (Object.keys(body).length===4 && 'zip' in body) {
       area=zipQuery(body.service,body.zip,points)
       if(!area)return reply({error:'zip'},400)
       query=area.term
@@ -52,14 +69,32 @@ export async function POST(req:NextRequest) {
   } catch {return reply({error:'invalid'},400)}
   const ip=process.env.VERCEL ? (req.headers.get('x-vercel-forwarded-for') || req.headers.get('x-real-ip') || 'unknown') : 'local'
   if(query && !authorized(key,host,ip,token))return reply({error:'expired'},403)
-  if (!admit(ip,query?'maps:'+host:host)) return reply({error:'wait'},429)
+  if (!admit((mode==='grid'?'grid:':'')+ip,mode==='grid'?'grid:'+host:query?'maps:'+host:host)) return reply({error:'wait'},429)
   active++
   try {
+    if(mode==='grid' && area) {
+      const nearby=neighborhood(area.zip,points)
+      const cells=await Promise.all(nearby.slice(batch*5,batch*5+5).map(async cell=>{
+        try{
+          const result=await lookup(area!.term.replace(area!.zip,cell.zip),key,ip,true)
+          if(result?.rows.length)return {...cell,...result}
+        }catch{ /* Unknown cells never count as misses. */ }
+        return {...cell,rows:null}
+      }))
+      return reply({cells,total:nearby.length},200)
+    }
+    if(mode==='mobile'||mode==='ai'){
+      const {mobileTest,aiTest}=await import('@/lib/scorecard-tests')
+      const data=mode==='mobile'?await mobileTest(host,ip):await aiTest(query!,ip)
+      return data?reply(data,200):reply({error:'unavailable'},503)
+    }
     if(query){
       const result=await lookup(query,key,ip)
       return result?reply(area?{...result,zip:area.zip,point:area.point}:result,200):reply({error:'wait'},429)
     }
-    return reply(withMaps(await checkHome(host),key,ip),200)
+    const data=await checkHome(host)
+    if(req.headers.get('x-scorecard-peer')!=='1'&&req.headers.get('x-scorecard-test')!=='1') console.info(JSON.stringify({event:'scorecard_scan_completed',at:new Date().toISOString()}))
+    return reply(withMaps({...data,liveAI:!!process.env.OPENAI_API_KEY&&process.env.SCORECARD_LIVE_AI==='enabled'},key,ip),200)
   }
   catch {return query?reply({error:'unavailable'},503):reply({error:'unreadable',maps:grant(key,host,ip)},422)}
   finally {active--}
