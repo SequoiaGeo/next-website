@@ -1,5 +1,5 @@
 import {checkHome,domain} from '@/lib/homepage-check'
-import {authorized,grant,lookup,marketQuery,zipQuery} from '@/lib/scorecard-maps'
+import {authorized,grant,lookup,marketQuery,zipQuery,withMaps} from '@/lib/scorecard-maps'
 // GEOID -> [INTPTLAT, INTPTLONG] rounded to 5 decimals, 2026 Census Gazetteer.
 // https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_zcta_national.zip
 import points from '@/lib/zcta-2026.json'
@@ -59,7 +59,7 @@ export async function POST(req:NextRequest) {
       const result=await lookup(query,key,ip)
       return result?reply(area?{...result,zip:area.zip,point:area.point}:result,200):reply({error:'wait'},429)
     }
-    return reply({...await checkHome(host),maps:grant(key,host,ip)},200)
+    return reply(withMaps(await checkHome(host),key,ip),200)
   }
   catch {return query?reply({error:'unavailable'},503):reply({error:'unreadable',maps:grant(key,host,ip)},422)}
   finally {active--}

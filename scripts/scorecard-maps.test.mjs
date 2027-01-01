@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {marketQuery,grant,authorized,listings,lookup,states,zipQuery} from '../src/lib/scorecard-maps.ts'
+import {marketQuery,grant,authorized,listings,lookup,states,zipQuery,withMaps} from '../src/lib/scorecard-maps.ts'
+import {redirectHost} from '../src/lib/homepage-check.ts'
 import points from '../src/lib/zcta-2026.json' with {type:'json'}
 
 test('ZIP queries preserve leading zeros and only use Census areas and allowlisted services',()=>{
@@ -21,6 +22,15 @@ test('covers 50 states plus DC, restricts service and location inputs',()=>{
   assert.ok(marketQuery('AC repair',"O'Fallon",'MO'))
   for(const v of [['Other','Fresno','CA'],['Plumber','123 Main St','CA'],['Plumber','city','XX'],['Plumber','site:example.com','TX']])
     assert.equal(marketQuery(...v),null)
+})
+test('city and ZIP follow-ups use the effective domain in both redirect directions',()=>{
+  for(const [entered,final] of [['example.org','www.example.org'],['www.example.org','example.org']]){
+    const scan=withMaps({host:redirectHost(entered,'https://'+final+'/')},'test','local')
+    assert.equal(scan.host,final)
+    assert.equal(authorized('test',scan.host,'local',scan.maps),true)
+    assert.equal(authorized('test',entered,'local',scan.maps),false)
+    assert.equal(authorized('test',final,'another',scan.maps),false)
+  }
 })
 test('access follows this scan and expires',()=>{
   const grantFor=grant('sample','example.com','test')

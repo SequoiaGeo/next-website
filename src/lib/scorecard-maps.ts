@@ -22,6 +22,12 @@ export function grant(key:string,host:string,ip:string,expires=Date.now()+900000
   return expires+'.'+createHmac('sha256',key).update(JSON.stringify(['maps-v1',host,ip,expires])).digest('hex')
 }
 
+// checkHome may follow an apex/www redirect. Bind every follow-up to the exact
+// hostname shown to the browser, even when the original input was different.
+export function withMaps<T extends {host:string}>(scan:T,key:string,ip:string){
+  return {...scan,maps:grant(key,scan.host,ip)}
+}
+
 export function authorized(key:string,host:string,ip:string,token:unknown) {
   if (!key || typeof token!=='string'|| !/^\d{13}\.[a-f0-9]{64}$/.test(token)) return false
   const expires=Number(token.split('.')[0])
