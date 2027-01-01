@@ -277,6 +277,10 @@ h1[class], h2[class] {
 .forest-home #inquiry button[type="submit"] { background: #d69b36; color: #11271f; border-radius: 999px; box-shadow: none; }
 .forest-results-note { padding: 0 24px 35px; text-align: center; font-size: 13px; line-height: 1.7; color: #536357; background: #f7f3e9; }
 .forest-footer { background: #11271f; }
+.forest-footer a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (min-width: 1024px) {
+  .forest-footer a { min-height: 28px; }
+}
 .forest-footer > div:first-child { border-top: 1px solid #d69b3640; }
 @media (min-width: 1440px) { .forest-hero-content { padding-top: 175px; padding-bottom: 86px; } }
 @media (max-width: 1023px) {
@@ -332,12 +336,11 @@ h1[class], h2[class] {
 @media (max-width: 1023px) { .forest-navigation[data-homepage="true"] .brand-logo { width: 67.6px; height: 67.6px; } }
 @media (max-width: 1023px) { .forest-navigation[data-homepage="true"] #mobile-navigation { top: 84px; } }
 
-/* One off-screen layout boundary per long page. Preserve actual sizing
-   for keyboard focus, fragment navigation and printing. */
+/* Only opt in on pages with a predictable mobile height. An undersized
+   placeholder can position the footer over links in deferred sections. */
 @media screen and (max-width: 767px) {
   .mobile-details:not(:focus-within):not(:has(:target)) {
     content-visibility: auto;
     contain-intrinsic-block-size: auto 13000px;
   }
-  .forest-home .mobile-details { contain-intrinsic-block-size: auto 18000px; }
 }
