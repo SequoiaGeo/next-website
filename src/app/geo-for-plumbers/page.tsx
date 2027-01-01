@@ -196,11 +196,12 @@ export default function GeoForPlumbersPage() {
       {/* What GEO for plumbers covers */}
       <section className="mx-auto max-w-4xl px-5 py-10 text-[#0D2318]">
         <h2 className="text-3xl font-bold">How we check local plumbing recommendations</h2>
-        <p className="my-4">We add your city to questions like these and record which businesses and sources appear. These examples show the checks we make before drawing conclusions.</p>
+        <p className="my-4">Try two questions in the same town. Save the date, the platform, who appeared and which pages the answer cited. Open each link and ask the dispatcher or installer to verify the promise.</p>
         <table className="w-full table-fixed text-left text-base">
           <thead className="bg-[#0D2318] text-white"><tr><th scope="col" className="p-3">Homeowner question</th><th scope="col" className="p-3">What we verify</th></tr></thead>
-          <tbody>{[["Who can stop a leak tonight?", "Emergency coverage, service radius and the after-hours phone route."], ["Who replaces gas water heaters nearby?", "Installation scope, local project examples and estimate availability."]].map(([q,v])=><tr key={q} className="border-b border-gray-300 align-top"><th scope="row" className="p-3">{q}</th><td className="p-3">{v}</td></tr>)}</tbody>
+          <tbody>{[["Who clears kitchen drains in my town today?", "Check who can dispatch today. Compare the visit fee in the directory, the booking form and the office script."], ["Who replaces a gas water heater here and removes the old tank?", "Check a completed local installation and ask when haul-away costs extra. A general plumbing listing may leave that open."]].map(([q,v])=><tr key={q} className="border-b border-gray-300 align-top"><th scope="row" className="p-3">{q}</th><td className="p-3">{v}</td></tr>)}</tbody>
         </table>
+        <p className="mt-4">For the next ten inquiries, separate drain visits, water heater estimates and booked installations. If the heater page gets cited but estimates stay flat, test who receives the estimate request and how the office follows up.</p>
         <div className="mt-5 flex flex-wrap gap-5 font-semibold underline underline-offset-4">
           <Link href="/best-ai-seo-agencies-home-services">Compare AI search agencies</Link>
           <Link href="/pricing">Check the scope and pricing</Link>

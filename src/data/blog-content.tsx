@@ -25,7 +25,10 @@ import { searchEverywherePost, searchEverywhereSlug } from "@/data/search-everyw
 
 import { aiDiscoveryPost, aiDiscoverySlug, recommendationPost, recommendationSlug } from "@/data/ai-discovery-posts";
 
+import { buyerPosts } from "./buyer-articles";
+
 export const posts: Record<string, Post> = {
+  ...buyerPosts,
   ...contractorGuides,
   [homeServiceLocalSeoSlug]: homeServiceLocalSeoPost,
   [paidAdsLeadQualitySlug]: paidAdsLeadQualityPost,

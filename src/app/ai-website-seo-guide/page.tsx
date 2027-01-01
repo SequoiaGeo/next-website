@@ -37,7 +37,7 @@ export default function AIWebsiteSEOGuidePage() {
               "name": "Sequoia GEO",
               "url": "https://www.sequoiageo.com"
             },
-            "dateModified": "2026-08-20",
+            "dateModified": "2027-01-01",
             "mainEntityOfPage": "https://www.sequoiageo.com/ai-website-seo-guide"
           })
         }}
@@ -312,6 +312,7 @@ export default function AIWebsiteSEOGuidePage() {
                   <span className="text-3xl font-black text-[#1A5C3A]/12 leading-none">06</span>
                   <h2 className="text-2xl font-extrabold text-[#1a1a1a]">The 30-Day AI Search Foundation Checklist</h2>
                 </div>
+                <p className="mb-5 leading-7">Save the current answer before the first website edit. <Link href="/blog/measure-ai-search-hvac-plumbing#change-log" className="font-semibold underline">Compare the results two weeks after publication</Link> and keep a second question unchanged for comparison.</p>
                 <div className="space-y-5">
                   {[
                     {
@@ -319,7 +320,7 @@ export default function AIWebsiteSEOGuidePage() {
                       label: "Crawl, index, and entity foundation",
                       color: "bg-[#F5FAF7] border-[#C8EDD2]",
                       items: [
-                        "Verify that Google, Bing, and permitted AI search crawlers can fetch the important pages",
+                        "Check the exact service URL against robots.txt. Review server logs for successful requests, blocks and challenges. Verify the response contains the service details a visitor sees.",
                         "Inspect index coverage in Google Search Console and Bing Webmaster Tools",
                         "Compare the business name, contact details, services, operator, and geography across the website and major profiles",
                         "Validate Organization or LocalBusiness structured data against the visible page",

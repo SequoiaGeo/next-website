@@ -1,3 +1,5 @@
+import articles from "./buyer-articles.json";
+
 // Blog post metadata used by sitemap.ts and potentially other listings.
 // When adding a new blog post, add its slug and dateISO here as well.
 
@@ -8,12 +10,13 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
-  { slug: "measure-ai-search-hvac-plumbing", dateISO: "2026-12-14" },
+  ...articles.map(({ slug }) => ({ slug, dateISO: "2027-01-01" })),
+  { slug: "measure-ai-search-hvac-plumbing", dateISO: "2026-12-14", modifiedDateISO: "2027-01-01" },
   { slug: "contractor-website-inquiries-estimates", dateISO: "2026-12-14" },
   { slug: "seo-local-search-visibility-home-service-businesses", dateISO: "2026-12-07", modifiedDateISO: "2026-12-14" },
   { slug: "paid-advertising-lead-quality-home-services", dateISO: "2026-12-04" },
   { slug: "how-to-edit-chatgpt-business-profile", dateISO: "2026-11-13" },
-  { slug: "how-to-claim-business-on-chatgpt", dateISO: "2026-11-12" },
+  { slug: "how-to-claim-business-on-chatgpt", dateISO: "2026-11-12", modifiedDateISO: "2027-01-01" },
   { slug: "ai-search-visibility-tools-contractors", dateISO: "2026-10-30" },
   { slug: "how-to-use-geo-tools-contractors", dateISO: "2026-10-30" },
   { slug: "get-business-mentioned-ai-search-contractors", dateISO: "2026-10-30" },

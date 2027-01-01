@@ -13,7 +13,7 @@ const readTime = "Walkthrough + full transcript";
 export const businessWalkthroughCard = { slug: businessWalkthroughSlug, title, excerpt: description, date, category, readTime };
 
 export const businessWalkthroughPost = {
-  title, description, date, dateISO, category, readTime,
+  title, description, date, dateISO, category, readTime, modifiedDate: "January 1, 2027", modifiedDateISO: "2027-01-01",
   image: "/images/chatgpt-business-thumbnail.png",
   content: <>
     <p>Follow along as I walk through setting up Sequoia GEO&apos;s business profile on ChatGPT. Below the video, you will find the steps I followed, what to have ready, and guidance for common setup problems. This guide is for business owners managing their own company&apos;s information.</p>
@@ -68,6 +68,14 @@ export const businessWalkthroughPost = {
     <p>Check your verification status and the business you are managing. Feature availability and interface labels may differ. Agent Builder was unavailable in my account during the first recording, and the products section later requested separate domain verification. Neither step should be assumed complete just because the business claim was accepted.</p>
     <h2>What to check after your details save</h2>
     <ul><li>Confirm your category and description accurately explain your services.</li><li>Check your website, phone, email, location, hours, and time zone.</li><li>Review which changes saved and which still show a pending action.</li><li>Track website visits and inquiries separately from profile views or mentions. A completed profile does not guarantee recommendations.</li></ul>
+    <h3 id="approved-profile" className="scroll-mt-32">My profile is approved. Why am I missing from local answers?</h3>
+    <p>Approval tells you about your account. To check what a homeowner can find, try two fresh conversations and save the date, the answers and the links.</p>
+    <ol>
+      <li><strong>Check identity.</strong> Ask “What services does [company] provide in [city]?” Compare the phone, website and coverage with the details you saved. Look for a similarly named shop.</li>
+      <li><strong>Check discovery.</strong> Ask “Who installs heat pumps in [city]?” Leave your name out. Record the businesses mentioned and any reasons given.</li>
+      <li><strong>Check the evidence.</strong> Open the linked pages. Do they confirm both the installation service and the city? Correct a wrong number where it appears. If your page only covers repairs, document a verified installation with permission.</li>
+    </ol>
+    <p>If the facts already agree, repeat the test on another day. One missing answer cannot tell you whether verification failed.</p>
     <h2 id="profile-help">Having trouble getting your profile set up?</h2>
     <p>Tell me where you are stuck, and I will let you know how I can help. If you need hands-on assistance, we can discuss the scope and cost before any work begins.</p>
     <ProfileHelpForm />
