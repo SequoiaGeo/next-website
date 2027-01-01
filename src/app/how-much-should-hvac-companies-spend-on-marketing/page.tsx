@@ -1,3 +1,5 @@
+import HvacBookingBudget from "@/components/HvacBookingBudget";
+import PageUpdate from "@/components/PageUpdate";
 import Link from "next/link";
 import type { Metadata } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -5,16 +7,17 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 import InlineLeadForm from "@/components/InlineLeadForm";
 
 export const metadata: Metadata = {
+  other: { "dcterms.modified": "2027-01-01" },
   title: "How Much Should HVAC Companies Spend on Marketing?",
   description:
-    "The working band is 6 to 10 percent of gross revenue. I ran an HVAC company to $17M with low seven figures in annual ad spend. Here is the real math.",
+    "Estimate what it would cost to fill your open appointments. Use a 15-truck HVAC example and a calculator based on your own spend and booking rate.",
   alternates: {
     canonical: "https://www.sequoiageo.com/how-much-should-hvac-companies-spend-on-marketing",
   },
   openGraph: {
     title: "How Much Should HVAC Companies Spend on Marketing?",
     description:
-      "The working band is 6 to 10 percent of gross revenue. I ran an HVAC company to $17M with low seven figures in annual ad spend. Here is the real math.",
+      "Estimate what it would cost to fill your open appointments. Use a 15-truck HVAC example and a calculator based on your own spend and booking rate.",
     url: "https://www.sequoiageo.com/how-much-should-hvac-companies-spend-on-marketing",
     type: "website",
   },
@@ -22,30 +25,27 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    question: "Is the 6 to 10 percent band based on gross or net revenue?",
-    answer:
-      "Gross. Budget from top-line revenue, then judge the spend by what it books. A percent of net punishes you for growing payroll and rewards you for shrinking. Top-line keeps the math honest and comparable year to year.",
+    question: "How much should a 15-truck HVAC company spend on marketing?",
+    answer: "Start with the appointments you need to fill. In our example, a shop with 24 open service slots and a past cost of $75 per booking would model $1,800 in additional channel spend. The shop would budget separately for existing commitments. Your cost depends on your own booking history.",
   },
   {
-    question: "Should a new HVAC company spend more than 10 percent?",
-    answer:
-      "Sometimes, and briefly. When nobody knows your name, awareness costs more than it returns for a while. What I watch is not only the percent. It is how much spend can be reconciled to calls, qualified inquiries, and jobs booked without filling data gaps by assumption.",
+    question: "Should I include agency fees in the calculation?",
+    answer: "When comparing channels, include the share of fees each channel uses. When deciding how much more to spend next month, include only costs that rise with volume. Keep fixed fees in the total plan and count each cost once.",
   },
   {
-    question: "What do HVAC leads cost right now?",
-    answer:
-      "From client accounts I manage, pulled August 2026: an HVAC contractor in a Texas metro averaged $63.16 per charged lead on Google Local Services Ads over the life of the account. Those are charged prices, not estimates. Your market and lead mix will land differently.",
+    question: "What if no inquiries became appointments?",
+    answer: "Check which calls were eligible, who answered them and what the office offered. With zero bookings you have no observed cost per booking. Use a comparable period with verified appointments before projecting spend.",
   },
   {
-    question: "What is the most common HVAC marketing budget mistake?",
-    answer:
-      "Untracked lead-seller spend. A full-picture audit matches recurring lead-platform invoices to qualified calls and booked-job results by trade. Close that blind spot before you change the budget.",
+    question: "Can I combine repairs and replacement estimates?",
+    answer: "Run them separately. A repair uses technician time. A replacement estimate uses sales capacity and may lead to an installation later. Count those events separately so you can see which calendar is actually filling.",
   },
 ];
 
 export default function HvacMarketingBudgetPage() {
   return (
     <>
+      <PageUpdate path="/how-much-should-hvac-companies-spend-on-marketing" modified="2027-01-01" />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", url: "https://www.sequoiageo.com/" },
@@ -57,156 +57,43 @@ export default function HvacMarketingBudgetPage() {
       />
       <FaqJsonLd faqs={faqs} />
 
-      {/* Hero: the direct answer, number first */}
-      <section className="bg-[#fafaf8] py-20 sm:py-28">
-        <div className="mx-auto max-w-3xl px-6 lg:px-8">
-          <p className="section-overline mb-4">Marketing Budgets</p>
-          <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl leading-tight">
-            How Much Should HVAC Companies Spend on Marketing?
-          </h1>
-          <p className="mt-6 text-xl leading-relaxed text-gray-700">
-            Budget 6 to 10 percent of gross revenue. That band is not from a survey. I ran
-            Balanced Comfort, a Fresno home services company, for 13 years. We built it past
-            $17 million in annual revenue with 133 employees, and our annual ad
-            spend ran in the low seven figures. Low seven figures against $17 million lands
-            in the 6 to 10 percent band. That spend rate carried the company onto the Inc
-            5000 list four years straight, 2021 through 2024.
-          </p>
-          <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-            <Link
-              href="/ai-search-assessment"
-              className="inline-flex items-center justify-center rounded-lg bg-[#1A5C3A] px-8 py-4 text-base font-semibold text-white shadow-lg shadow-[#1A5C3A]/25 transition hover:bg-[#0D2318]"
-            >
-              Get My Free AI Search Snapshot
-            </Link>
-            <a
-              href="tel:5595213122"
-              className="text-base font-medium text-[#1A5C3A] hover:text-[#0D2318] transition-colors"
-            >
-              (559) 521-3122
-            </a>
-          </div>
+      <section className="bg-[#f7f3e9] py-14 sm:py-20">
+        <div className="mx-auto max-w-3xl px-5 text-[#0D2318] sm:px-8">
+          <p className="section-overline mb-4">HVAC marketing budgets</p>
+          <h1 className="text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">How much should HVAC companies spend on marketing?</h1>
+          <p className="mt-5 text-xl leading-8">Start with next month’s dispatch board. Count the appointments you still need after maintenance work, referrals and existing campaigns. Multiply those openings by what it has cost you to book the same kind of work.</p>
+          <a className="mt-6 inline-block rounded-lg bg-[#184c32] px-5 py-3 font-bold text-white" href="#budget-calculator">Calculate my budget</a>
+          <p className="mt-5 leading-7">Aaron Husak ran Balanced Comfort for 13 years. His rough annual planning range of 6 to 10 percent of gross revenue reflects that experience. Use your own costs and open capacity to decide whether another dollar of advertising makes sense this month.</p>
         </div>
       </section>
-
-      {/* Where the band comes from */}
-      <section className="bg-white py-20">
-        <div className="mx-auto max-w-3xl px-6 lg:px-8">
-          <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a]">
-            Where the 6 to 10 Percent Band Comes From
-          </h2>
-          <div className="mt-6 space-y-5">
-            <p className="text-base leading-relaxed text-gray-600">
-              Most budget advice for HVAC companies comes from people who never signed the
-              front of a paycheck in the trades. Industry guides commonly cite
-              percent-of-revenue ranges for home services. Treat those as directional. Mine
-              is not a citation. It is what I actually spent, year after year, while I held
-              California contractor licenses, including C-20 HVAC, and ran the company that
-              spent it.
-            </p>
-            <p className="text-base leading-relaxed text-gray-600">
-              A band beats a fixed dollar figure because marketing has to scale with
-              capacity. The right spend for a company depends on how many trucks it can
-              dispatch, how many calls its CSRs can answer, and how much of the market
-              already knows its name. A percent of revenue moves with all three. A flat
-              monthly number set once in January does not.
-            </p>
-            <p className="text-base leading-relaxed text-gray-600">
-              The other reason I trust the band: it survived contact with growth. We did not
-              spend 6 to 10 percent in a good year and cut it in a slow one. The spend rate
-              held while revenue climbed, which is the only test of a marketing budget that
-              matters.
-            </p>
-          </div>
+      <section id="fifteen-trucks" className="scroll-mt-32 bg-white py-12">
+        <div className="mx-auto max-w-3xl space-y-6 px-5 text-[#0D2318] sm:px-8">
+          <h2 className="text-3xl font-bold">How much should a 15-truck HVAC company spend on marketing?</h2>
+          <p className="leading-7">Imagine a shop with 15 trucks and 40 repair slots still open after the work already scheduled for next month. The office expects another 16 bookings from current campaigns and referrals. That leaves 24 slots. If the office can already fill them from a callback list, start there.</p>
+          <table className="w-full text-left text-base">
+            <caption className="pb-3 text-left font-bold">Illustrative example for one repair campaign</caption>
+            <thead className="bg-[#0D2318] text-white"><tr><th className="p-3" scope="col">Planning question</th><th className="p-3" scope="col">Calculation</th></tr></thead>
+            <tbody>{[
+              ["How much work booked last month?", "48 of 80 qualified inquiries (60%)"],
+              ["What did each booking cost?", "$3,600 divided by 48 = $75"],
+              ["How many inquiries fill the gap at that rate?", "24 divided by 60% = 40"],
+              ["What would the extra bookings cost?", "24 times $75 = $1,800"],
+            ].map(([label,value]) => <tr key={label} className="border-b border-[#cbd9ce] align-top"><th scope="row" className="p-3 font-medium">{label}</th><td className="p-3">{value}</td></tr>)}</tbody>
+          </table>
+          <p className="leading-7"><strong>$1,800 is the extra spend in this example.</strong> If the shop keeps the same $3,600 campaign running, that puts this channel at $5,400 for the month. Add any separate fees and other channels once to get the full marketing budget.</p>
+          <HvacBookingBudget />
         </div>
       </section>
-
-      {/* What changes by stage */}
-      <section className="bg-[#fafaf8] py-20">
-        <div className="mx-auto max-w-5xl px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a]">
-              What Changes by Revenue Stage
-            </h2>
-            <p className="mt-4 text-lg text-gray-600">
-              The band holds. Where you sit inside it depends on where the company sits.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
-            {[
-              {
-                title: "Nobody knows your name yet",
-                body: "Plan for the top of the band and expect it to feel heavy. Awareness is bought before it pays. The discipline that protects the budget is staged measurement: spend, calls, qualified inquiries, and jobs booked, with missing joins reported honestly.",
-              },
-              {
-                title: "Referrals carry the trucks",
-                body: "You can run nearer the bottom of the band, but the mistake I see is cutting to zero because the phone already rings. Companies that go dark in search hand the next heat wave to whoever kept spending. Defend the base: reviews, rankings, and a profile that stays active.",
-              },
-              {
-                title: "Adding trucks or territory",
-                body: "A new territory buys its own awareness. Budget the push like a launch, not a line item, and accept that the new market will run above the band while the home market holds it down. Blending the two on one report hides what each is doing.",
-              },
-            ].map((item) => (
-              <div key={item.title} className="rounded-2xl border border-gray-200 bg-white p-7">
-                <h3 className="text-base font-bold text-[#1A5C3A] mb-3">{item.title}</h3>
-                <p className="text-sm leading-relaxed text-gray-600">{item.body}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Where the money goes wrong */}
-      <section className="bg-white py-20">
-        <div className="mx-auto max-w-3xl px-6 lg:px-8">
-          <h2 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a]">
-            Where HVAC Marketing Budgets Go Wrong
-          </h2>
-          <div className="mt-6 space-y-5">
-            <p className="text-base leading-relaxed text-gray-600">
-              The percent question gets the attention. The leak question decides the
-              outcome. A full-picture audit matches recurring lead-platform spend to booked-job
-              results by trade, then separates new-customer calls from repeat and nonlead activity.
-              Without that reconciliation, the gap can persist while each channel report looks
-              healthy. That blind spot
-              exists in HVAC companies at every revenue size, and it makes any budget
-              percentage meaningless until it is closed.
-            </p>
-            <p className="text-base leading-relaxed text-gray-600">
-              For contrast, here is what tracked spend looks like. From client accounts I
-              manage, pulled August 2026: an HVAC contractor in a Texas metro has paid
-              $63.16 average per charged lead on Google{" "}
-              <Link
-                href="/lsa-management"
-                className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]"
-              >
-                Local Services Ads
-              </Link>{" "}
-              over the life of the account. Phone leads averaged $68.00, message leads
-              $60.35. Every one of those leads is a line item I can defend, because the
-              account is watched and the numbers are pulled from what Google actually
-              charged.
-            </p>
-            <p className="text-base leading-relaxed text-gray-600">
-              So the honest answer to the budget question has two parts. Set the band at 6
-              to 10 percent of gross revenue. Then make sure the dollars inside it are
-              accountable, whether they go to{" "}
-              <Link
-                href="/hvac-seo"
-                className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]"
-              >
-                HVAC SEO
-              </Link>
-              , Local Services Ads, or anything else. I published the full charged-price
-              breakdown on{" "}
-              <Link
-                href="/how-much-do-hvac-plumbing-leads-cost"
-                className="font-medium text-[#1A5C3A] underline hover:text-[#0D2318]"
-              >
-                what HVAC and plumbing leads cost
-              </Link>
-              .
-            </p>
+      <section className="bg-[#eff4ee] py-14">
+        <div className="mx-auto max-w-3xl space-y-5 px-5 leading-7 text-[#0D2318] sm:px-8">
+          <h2 className="text-3xl font-bold">What if you can fill the board without more ads?</h2>
+          <p>In that same example, moving from 48 to 56 appointments from 80 qualified inquiries would fill eight of the open slots. Review the 32 unbooked inquiries first. Were homeowners waiting on a callback? Did the service fee surprise them? Were they outside your coverage area?</p>
+          <p>If the office recovers eight appointments, recalculate with 16 open slots. Keep the historical $75 cost for planning until your new booking rate holds up. That brings the extra spend estimate down to $1,200.</p>
+          <p>Track repair calls separately from replacement estimates. If your installers need work, look at unsold proposals before buying another batch of emergency repair calls.</p>
+          <div className="flex flex-wrap gap-5 font-bold underline underline-offset-4">
+            <Link href="/resources/where-are-my-calls-going#diagnostic">Compare calls with bookings</Link>
+            <Link href="/blog/is-my-seo-agency-wasting-my-money">Check an SEO invoice</Link>
+            <Link href="/lsa-management">Review Local Services Ads</Link>
           </div>
         </div>
       </section>
@@ -215,7 +102,7 @@ export default function HvacMarketingBudgetPage() {
       <InlineLeadForm
         source="how_much_should_hvac_companies_spend_on_marketing"
         heading="Get a free HVAC marketing budget review"
-        subtext="Tell me where to send it. I will look at what you spend now, what it produces, and where the band says you should be. No pitch deck."
+        subtext="Tell me how to reach you. We can compare your open appointments with the work you’re paying to bring in. Your calculator entries stay on this page."
       />
 
       {/* FAQ */}

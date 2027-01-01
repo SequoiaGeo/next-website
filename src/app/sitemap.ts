@@ -92,7 +92,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/clovis`, lastModified: "2026-09-25", changeFrequency: "monthly", priority: 0.5 },
     { url: `${BASE_URL}/resources/will-chatgpt-choose-your-estimate`, lastModified: "2026-09-25", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/resources`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/resources/where-are-my-calls-going`, lastModified: "2026-09-24", changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/resources/where-are-my-calls-going`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/resources/ai-search-with-your-current-agency`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/resources/ai-recommendation-comparison`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/lsa-guide`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.7 },
@@ -101,10 +101,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/proof-system`, lastModified: "2026-08-29", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/ai-search-methodology`, lastModified: "2026-08-30", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/ai-and-client-data-policy`, lastModified: "2026-08-30", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/leaving-my-marketing-agency`, lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.6 },
+    { url: `${BASE_URL}/leaving-my-marketing-agency`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.6 },
 
     // Question pages (answer-first, built for the queries contractors type into ChatGPT and Google)
-    { url: `${BASE_URL}/how-much-should-hvac-companies-spend-on-marketing`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/how-much-should-hvac-companies-spend-on-marketing`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/how-much-should-plumbers-spend-on-marketing`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/how-much-do-hvac-plumbing-leads-cost`, lastModified: "2026-08-03", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/how-much-does-seo-cost-for-contractors`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
