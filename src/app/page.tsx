@@ -177,7 +177,7 @@ export default function Home() {
               </details>
             ))}
           </div>
-          <p className="mt-6 text-base text-gray-700">Looking beyond AI search? <Link href="/audit" className="font-semibold text-[#1A5C3A] underline underline-offset-4">See the separate Free Marketing Scorecard</Link>.</p>
+          <p className="mt-6 text-base text-gray-700">Want to see what a homeowner can find? <a href="/scorecard" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Check your website for free</a> or <Link href="/audit" className="font-semibold text-[#1A5C3A] underline underline-offset-4">request a personal marketing review</Link>.</p>
           <p className="mt-4 text-base text-gray-700">More background: <Link href="/about-sequoia-geo" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Aaron&rsquo;s operating experience</Link> and <Link href="/media#workshops" className="font-semibold text-[#1A5C3A] underline underline-offset-4">workshops and website walkthroughs</Link>.</p>
         </div>
       </section>

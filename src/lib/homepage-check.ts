@@ -1,0 +1,138 @@
+import { resolve4 } from 'node:dns/promises'
+import { get } from 'node:https'
+import ipaddr from 'ipaddr.js'
+import { parse } from 'tldts'
+import { Parser } from 'htmlparser2'
+
+// Accept a public business domain only. Never request paths, query strings, ports or credentials.
+export function domain(input: unknown): string {
+  if (typeof input !== 'string' || input.length > 512 || /[\s\\@%?#:]/.test(input.trim().replace(/^https?:\/\//i, ''))) throw Error()
+  const url = new URL(/^https?:\/\//i.test(input) ? input.trim() : 'https://' + input.trim())
+  const host = url.hostname
+  const parts = parse(host, { allowPrivateDomains: true, validateHostname: true })
+  if (url.pathname !== '/' || !parts.isIcann || !parts.domain || !['', 'www'].includes(parts.subdomain ?? '') ||
+      host !== (parts.subdomain ? 'www.' : '') + parts.domain || host.length > 253) throw Error()
+  return host
+}
+
+export function publicAddress(addresses: string[]) {
+  if (!addresses.length || addresses.some(a => !ipaddr.IPv4.isValidFourPartDecimal(a) ||
+      ipaddr.IPv4.parse(a).range() !== 'unicast' || a === '168.63.129.16')) throw Error()
+  return addresses[0]
+}
+
+export function redirectHost(host: string, location: string) {
+  const to = new URL(location, 'https://' + host + '/')
+  if (to.protocol !== 'https:' || to.pathname !== '/' || to.search || to.hash || to.username || to.password ||
+      to.port || to.hostname === host || (to.hostname !== 'www.' + host && host !== 'www.' + to.hostname)) throw Error()
+  return domain(to.hostname)
+}
+
+const maxSize = 1_500_000
+async function readHome(host: string, signal: AbortSignal): Promise<{html:string} | {target:string}> {
+  signal.throwIfAborted()
+  // Pin the public IPv4 destination through TLS, with the actual domain as SNI and Host.
+  const address = publicAddress(await resolve4(host))
+  signal.throwIfAborted()
+  return new Promise((resolve, reject) => {
+    const req = get({ hostname: address, servername: host, agent: false, port:443, path:'/', signal,
+      rejectUnauthorized:true, maxHeaderSize:32768,
+      headers: {Host: host, Accept:'text/html', 'Accept-Encoding':'identity', 'User-Agent':'SequoiaGEO-HomepageCheck/1.0 (+https://www.sequoiageo.com/scorecard)'}
+    }, res => {
+      res.on('error', reject)
+      const code = res.statusCode ?? 0
+      if ([301,302,303,307,308].includes(code) && res.headers.location) {
+        resolve({target:res.headers.location})
+        res.destroy()
+        return
+      }
+      if (code !== 200 || !/^text\/html(?:;|$)/i.test(res.headers['content-type'] || '') ||
+          (res.headers['content-encoding'] || 'identity') !== 'identity' ||
+          Number(res.headers['content-length']) > maxSize || res.headers['cf-mitigated']) {
+        reject(Error())
+        res.destroy()
+        return
+      }
+      let n=0
+      const chunks:Buffer[]=[]
+      res.on('data', (chunk:Buffer) => {
+        n+=chunk.length
+        if (n>maxSize) { res.destroy(Error()); return }
+        chunks.push(chunk)
+      })
+      res.on('end', () => res.complete && n<=maxSize ? resolve({html:Buffer.concat(chunks).toString('utf8')}) : reject(Error()))
+    })
+    req.on('error',reject)
+  })
+}
+
+// Fixed flags only. Do not return page text, links, embedded data, addresses or response headers.
+export function inspectHome(html:string) {
+  let ignore=0, inTitle=false, inHeading=false, body=false, title='', heading='', copy=''
+  let mobile=false, call=false, contact=false, address=false, indexBlock=false, structured=false
+  let json='', schema=false
+  const skip = new Set(['script','style','template','svg','noscript'])
+  const parser = new Parser({
+    onopentag(tag,a) {
+      if (tag==='script' && !ignore && a.type?.toLowerCase()==='application/ld+json') {schema=true;json=''}
+      if (skip.has(tag)) ignore++
+      if (ignore) return
+      if (tag==='body') body=true
+      if (tag==='title') inTitle=true
+      if (tag==='h1') inHeading=true
+      if (tag==='meta') {
+        if (a.name?.toLowerCase()==='viewport' && /width\s*=\s*device-width/i.test(a.content)) mobile=true
+        if (/^(robots|googlebot)$/i.test(a.name) && /\b(noindex|none)\b/i.test(a.content)) indexBlock=true
+      }
+      if (tag==='a') {
+        const href=a.href?.trim() || ''
+        if (/^tel:/i.test(href) && href.replace(/\D/g,'').length>=7) call=true
+        if (/^(https?:|\/|#|\.\/)/i.test(href) && /contact|book|schedul|appointment|request|estimate|quote/i.test(href)) contact=true
+      }
+      if (tag==='form' && !/search|newsletter/i.test([a.role,a.action,a.id].join(' '))) {
+        if (/contact|book|schedul|appointment|request|estimate|quote/i.test([a.action,a.id,a.name].join(' '))) contact=true
+      }
+    },
+    ontext(t) {
+      if (schema) json+=t
+      if (ignore) return
+      if (inTitle) title+=t
+      if (inHeading) heading+=t
+      if (body) copy+=t+' '
+    },
+    onclosetag(tag) {
+      if (tag==='script' && schema) {
+        schema=false
+        try {
+          JSON.parse(json, (key, v) => {
+            if (key==='@type' && [v].flat().some(x=>typeof x==='string' &&
+              /^(Organization|LocalBusiness|HomeAndConstructionBusiness|HVACBusiness|Plumber|RoofingContractor|Electrician|ProfessionalService|GeneralContractor)$/i.test(x))) structured=true
+            if (['addressLocality','areaServed'].includes(key) && v && (typeof v==='string'? v.trim():v.name || v[0])) address=true
+            return v
+          })
+        } catch { /* Invalid markup provides no evidence. */ }
+      }
+      if (skip.has(tag) && ignore) ignore--
+      if (tag==='title') inTitle=false
+      if (tag==='h1') inHeading=false
+      if (tag==='body') body=false
+    }
+  })
+  parser.end(html)
+  if (copy.trim().length<100 || /just a moment|access denied|attention required|captcha|verify you are human/i.test(title)) throw Error()
+  return { call, contact, area:address || /\b(service areas?|areas we serve|cities we serve|serving [a-z]{3,}|we serve [a-z]{3,})\b/i.test(copy),
+    heading:!!heading.trim(), title:!!title.trim(), mobile, structured, indexBlock }
+}
+
+export async function checkHome(host: string) {
+  const signal=AbortSignal.timeout(8000)
+  const timeout=new Promise<never>((_,reject)=>signal.addEventListener('abort',()=>reject(Error()),{once:true}))
+  const first=await Promise.race([readHome(host,signal),timeout])
+  if ('target' in first) {
+    host=redirectHost(host,first.target)
+    const second=await Promise.race([readHome(host,signal),timeout])
+    if ('target' in second) throw Error()
+    return {host, checks:inspectHome(second.html)}
+  }
+  return {host, checks:inspectHome(first.html)}
+}

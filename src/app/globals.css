@@ -14,7 +14,7 @@ body {
 }
 
 /* Typography */
-/* Display serif and warm forest palette shared across the site. Body and form text remain sans-serif. */
+/* Inter variable supplies body and display weights. */
 
 p, li, span, a, label, input, textarea, button {
   font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -133,12 +133,12 @@ button:focus-visible {
 
 .prose h2 {
   @apply text-2xl font-extrabold text-[#1a1a1a] mt-10 mb-4;
-  font-family: var(--font-fraunces), ui-serif, Georgia, serif;
+  font-family: var(--font-inter), system-ui, sans-serif;
   letter-spacing: -0.02em;
 }
 .prose h3 {
   @apply text-xl font-bold text-[#1a1a1a] mt-8 mb-3;
-  font-family: var(--font-fraunces), ui-serif, Georgia, serif;
+  font-family: var(--font-inter), system-ui, sans-serif;
   letter-spacing: -0.02em;
 }
 .prose p {
@@ -166,26 +166,20 @@ button:focus-visible {
   src: url("/fonts/sequoia-inter-latin.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
-  font-display: optional;
-}
-@font-face {
-  font-family: "Sequoia Fraunces";
-  src: url("/fonts/sequoia-fraunces-latin.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: optional;
+  font-display: swap;
 }
 :root {
   --font-inter: "Sequoia Inter", Arial;
-  --font-fraunces: "Sequoia Fraunces", Georgia;
   --forest-ink: #11271f;
   --forest-ivory: #f7f3e9;
   --forest-amber: #d69b36;
 }
 h1[class], h2[class] {
-  font-family: var(--font-fraunces), Georgia, serif;
-  font-weight: 400;
-  letter-spacing: -0.035em;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-weight: 675;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
 }
 .forest-button {
   display: inline-flex;
@@ -216,11 +210,11 @@ h1[class], h2[class] {
 .forest-navigation[data-homepage="true"] { height: 100px; margin-bottom: -100px; }
 .forest-navigation[data-over-hero="true"] { background: transparent; border-color: transparent; box-shadow: none; }
 .brand-wordmark {
-  font-family: var(--font-fraunces), Georgia, serif;
+  font-family: var(--font-inter), system-ui, sans-serif;
   font-size: 22px;
-  font-weight: 400;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.055em;
   color: var(--forest-ink);
   white-space: nowrap;
 }
@@ -246,8 +240,8 @@ h1[class], h2[class] {
 }
 .forest-hero-content { max-width: 1440px; margin: 0 auto; padding: 160px 64px 70px; }
 .forest-eyebrow { font-size: 12px; line-height: 1.8; letter-spacing: .16em; text-transform: uppercase; color: #ece7d8; }
-.forest-hero h1 { max-width: 940px; margin-top: 24px; font-family: var(--font-fraunces), Georgia, serif; font-size: clamp(40px, 4.6vw, 64px); font-weight: 400; line-height: 1.08; letter-spacing: -.045em; text-wrap: balance; }
-.forest-hero-promise { margin-top: 26px; max-width: 760px; font-family: var(--font-fraunces), Georgia, serif; font-size: clamp(20px, 2vw, 27px); line-height: 1.5; }
+.forest-hero h1 { max-width: 940px; margin-top: 24px; font-family: var(--font-inter), system-ui, sans-serif; font-size: clamp(40px, 4.6vw, 64px); font-weight: 700; line-height: 1.12; letter-spacing: -.032em; text-wrap: balance; }
+.forest-hero-promise { margin-top: 26px; max-width: 760px; font-family: var(--font-inter), system-ui, sans-serif; font-size: clamp(19px, 1.8vw, 24px); line-height: 1.5; }
 .forest-hero-context { max-width: 490px; margin-top: 15px; font-size: 16px; line-height: 1.8; color: #e3e8e1; }
 .forest-hero-fit { margin-top: 14px; color: #e2f4e6; font-size: 16px; font-weight: 600; }
 .forest-hero-evidence { display: flex; flex-wrap: wrap; gap: 14px 28px; max-width: 830px; margin-top: 24px; padding: 0; list-style: none; }
@@ -270,7 +264,7 @@ h1[class], h2[class] {
 .forest-home #proof article { border-radius: 5px; box-shadow: none; }
 .forest-home #proof [aria-label="Dated client results"] { gap: 22px; }
 .forest-home #proof [aria-label="Dated client results"] article { border: 0; border-top: 2px solid #bd8c39; background: #fffdf7; padding: 30px 26px; }
-.forest-home #proof [aria-label="Dated client results"] h3 { font-family: var(--font-fraunces), Georgia, serif; font-size: 44px; font-weight: 400; letter-spacing: -.04em; }
+.forest-home #proof [aria-label="Dated client results"] h3 { font-family: var(--font-inter), system-ui, sans-serif; font-size: 42px; font-weight: 675; letter-spacing: -.025em; }
 .forest-home #services { background: #eee9dd; }
 .forest-home #services article { border-color: #ab8b54; }
 .forest-home #how-it-works { background: #11271f; }
@@ -296,7 +290,7 @@ h1[class], h2[class] {
   .founder-story-link { display: none; }
 }
 @media (max-width: 639px) {
-  .brand-wordmark { font-size: 19px; letter-spacing: .11em; }
+  .brand-wordmark { font-size: 18px; letter-spacing: .045em; }
   .forest-navigation nav { padding-inline: 20px; }
   .forest-hero-content { padding: 102px clamp(16px, 5vw, 28px) 28px; }
   .forest-hero-image { object-position: 75% center; }

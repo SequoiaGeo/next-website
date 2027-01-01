@@ -1,0 +1,32 @@
+import test from "node:test"
+import assert from "node:assert/strict"
+import {domain,publicAddress,redirectHost,inspectHome} from "../src/lib/homepage-check.ts"
+
+test('public business domains only, no account selection', () => {
+  assert.equal(domain('https://www.Example.com/'),'www.example.com')
+  assert.equal(domain('example.co.uk'),'example.co.uk')
+  for(const input of [null, [], {}, '127.0.0.1','intranet','portal.example.com','example.com/?org=1','example.com/private',
+    'user@example.com','example.com:8080','local.invalid','ftp://example.com']) assert.throws(()=>domain(input))
+})
+test('address policy fails closed for mixed and nonpublic DNS answers',()=>{
+  assert.equal(publicAddress(['93.184.216.34']),'93.184.216.34')
+  assert.throws(()=>publicAddress([]))
+  for(const ip of ['127.0.0.1','10.0.0.1','192.168.0.1','169.254.0.1','100.64.0.1','172.16.1.1','0.0.0.0','::1','192.0.2.1','::ffff:127.0.0.1','224.0.0.1']){
+    assert.throws(()=>publicAddress(['93.184.216.34',ip]))
+  }
+})
+test('redirects can only switch www over HTTPS',()=>{
+  assert.equal(redirectHost('example.com','https://www.example.com/'),'www.example.com')
+  for(const path of ['https://example.org','https://portal.example.com','http://www.example.com','https://www.example.com/login','/'])
+    assert.throws(()=>redirectHost('example.com',path))
+})
+test('only boolean flags leave the parser, ignoring scripts and comments',()=>{
+  const text='A service company providing repair and installation. '.repeat(3)
+  const empty=inspectHome('<html><body>'+text+'<!-- <h1>Hi</h1> --><script>Serving Seattle. <a href="tel:5555555555"></a></script></body></html>')
+  assert.ok(Object.values(empty).every(v=>v===false))
+  const complete=inspectHome('<html><head><title>Example</title><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><script type="application/ld+json">{"@type":"Plumber","areaServed":"Seattle"}</script></head><body><h1>Hello</h1>'+text+'<a href="tel:5555555555">Call</a><a href="/book">Schedule</a></body></html>')
+  assert.equal(Object.keys(complete).length,8)
+  assert.ok(Object.values(complete).every(v=>v===true))
+  assert.throws(()=>inspectHome('<body></body>'))
+  assert.throws(()=>inspectHome('<title>Access denied</title><body>'+text+'</body>'))
+})
