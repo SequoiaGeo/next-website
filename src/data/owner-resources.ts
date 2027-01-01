@@ -1,9 +1,9 @@
 export const ownerResources = [
   {
-    slug: 'ai-search-with-your-current-agency', title: 'Improve AI visibility without replacing your agency',
-    answer: 'Keep your current agency if responsibilities, access and reporting are clear. A second provider should fill an evidenced gap, not bill twice for SEO work.',
+    slug: 'ai-search-with-your-current-agency', title: 'Is my marketing agency doing anything for AI search?',
+    answer: 'Ask for one homeowner question, the page your agency changed and the dated answers it checked afterward. Then compare the inquiries with the appointments your team booked.',
     tool: 'Agency Responsibility Planner',
-    instructions: 'For each row, write the current owner, evidence of completion, next action and review date. Unknown means you need an answer, not that the work has failed.',
+    instructions: 'For each row, write the current owner, evidence of completion, next action and review date. Mark unknowns for follow-up at your next meeting.',
     rows: [
       ['Website access and crawlability','Who checks indexing, redirects, canonical URLs and crawler access? Ask for a dated check, not a blanket assurance.'],
       ['Service and location information','Who verifies service coverage, business details, ownership and public contradictions?'],
@@ -13,9 +13,9 @@ export const ownerResources = [
       ['Reporting and decisions','Who separates visibility from qualified inquiries and booked appointments? Who decides what changes next?'],
     ],
     sections: [
-      ['Keep the current arrangement when','The work is covered, evidence is available and there is an accountable owner. You may need a better reporting agreement rather than a new vendor.'],
-      ['Consider a focused addition when','There is a defined gap your current agency will not address, both providers agree on scope, and one person controls website changes. Start with a bounded engagement and a shared baseline.'],
-      ['Pause changes when','Two providers plan to edit the same pages, nobody owns measurement, or the proposed scope duplicates existing work. Resolve those issues before adding spend.'],
+      ['When to keep your agency','The work is covered, evidence is available and there is an accountable owner. You may need a better reporting agreement rather than a new vendor.'],
+      ['When to bring in a specialist','There is a defined gap your current agency will not address, both providers agree on scope, and one person controls website changes. Start with a bounded engagement and a shared baseline.'],
+      ['When to pause changes','Two providers plan to edit the same pages, nobody owns measurement, or the proposed scope duplicates existing work. Resolve those issues before adding spend.'],
       ['Questions for the joint meeting','What will change? Who approves it? Which URLs are in scope? What will stay stable? What evidence would make us continue, adjust or stop?'],
     ], related: '/geo-agency', relatedLabel: 'Our GEO approach',
   },
@@ -61,8 +61,8 @@ export const ownerResources = [
     ],related:'/fractional-cmo',relatedLabel:'Fractional marketing leadership',
   },
   {
-    slug:'ai-recommendation-comparison',title:'A competitor appears in AI. What should you compare?',
-    answer:'A higher Google position or more reviews does not establish how an AI answer will recommend companies. Record repeated answers and their sources first.',
+    slug:'ai-recommendation-comparison',title:'Why does ChatGPT recommend my competitors instead of me?',
+    answer:'The shortlist can change with the job, the city and even the wording. Repeat the same question, then open the sources to see which details a homeowner can verify about each company.',
     tool:'AI Recommendation Comparison Worksheet',
     instructions:'Create one row per prompt, platform and independent run. Keep repeat appearances across different prompts. Use a separate fresh chat for each run and keep model settings, location wording and prompt wording consistent. Do not include private customer information.',
     rows:[

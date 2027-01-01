@@ -4,9 +4,9 @@ import InlineLeadForm from "@/components/InlineLeadForm";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "Free Marketing Scorecard for Home Services | Sequoia GEO",
+  title: "Get a Second Opinion on Your Marketing Agency | Sequoia GEO",
   description:
-    "Request a hand-reviewed public marketing scorecard covering positioning, website conversion, SEO, content, local identity, reputation, and distribution.",
+    "Ask Aaron Husak to review what homeowners can find, verify and book. Get a free second opinion on your public marketing without sharing account access.",
   alternates: { canonical: "https://www.sequoiageo.com/audit" },
 };
 
@@ -75,38 +75,37 @@ export default function AuditPage() {
           <div>
             <p className="section-overline on-dark mb-4 text-[#3A9E6A]">Free Marketing Scorecard</p>
             <h1 className="font-serif text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl">
-              See what your public marketing says before sharing account access.
+              Get a second opinion on your marketing agency.
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-[#C8EDD2]/80">
-              Sequoia reviews the website, search presence, public profiles, reputation, positioning,
-              and conversion path that a prospective customer can see. Every finding includes its
-              source and confidence so you can decide what deserves deeper verification.
+              I’m Aaron Husak. I ran Balanced Comfort for 13 years. I’ll check whether a homeowner
+              can find your service, verify your work and request an appointment. You’ll get
+              evidence you can take back to your agency without sharing account access.
             </p>
-            <a href="/scorecard" className="mt-6 inline-flex rounded-lg bg-[#efc773] px-5 py-3 font-bold text-[#0D2318]">Run Sequoia Scorecard</a>
-            <p className="mt-3 text-base text-white">Get seven homepage checks and compare local listings where we have data. No email needed. Use the form for a separate personal review.</p>
+            <a href="#review-request" className="mt-6 inline-flex rounded-lg bg-[#efc773] px-5 py-3 font-bold text-[#0D2318] lg:hidden">Request my free second opinion</a>
+            <p className="mt-3 text-base text-white">Want an automated check first? <Link href="/scorecard" className="font-bold text-white underline">Run Sequoia Scorecard</Link> for seven homepage checks and local listing comparisons where available. No email needed.</p>
             <ul className="mt-8 space-y-4 text-sm leading-relaxed text-[#C8EDD2]/75">
-              <li><strong className="text-white">Public first:</strong> no advertising, CRM, or analytics access is needed to begin.</li>
-              <li><strong className="text-white">Hand reviewed:</strong> the scorecard is not generated from one automated scan.</li>
-              <li><strong className="text-white">Operator led:</strong> you work with me, not an account manager.</li>
+              <li>For this review, no advertising, CRM, or analytics access is needed to begin.</li>
+              <li>I’ll show you which page or listing supports each finding.</li>
+              <li>To verify booked jobs, we’d need to check your dispatch records separately.</li>
             </ul>
             <div className="mt-8 rounded-xl border border-white/10 bg-white/5 p-5">
               <p className="font-bold text-white">Looking specifically at ChatGPT, Gemini, or Google AI?</p>
               <p className="mt-2 text-sm leading-relaxed text-[#C8EDD2]/70">
-                The AI Search Assessment examines recommendation questions, citations, retrieval,
-                public contradictions, and how AI visibility is measured.
+                The free AI Search Snapshot checks who comes up for 10 to 20 local homeowner questions.
               </p>
               <Link href="/ai-search-assessment" className="mt-3 inline-flex font-semibold text-[#C8EDD2] underline underline-offset-4">
-                Request the AI Search Assessment
+                Request the free AI Search Snapshot
               </Link>
             </div>
           </div>
 
-          <div className="[&>section]:bg-transparent [&>section]:py-0 [&>section>div]:max-w-none [&>section>div]:px-0">
+          <div id="review-request" className="scroll-mt-32 [&>section]:bg-transparent [&>section]:py-0 [&>section>div]:max-w-none [&>section>div]:px-0">
             <InlineLeadForm
               source="audit_page"
-              heading="Request your marketing scorecard"
-              subtext="Tell me which business to review. I examine the public surface personally before requesting access to anything else."
-              buttonText="Request My Marketing Scorecard"
+              heading="Request your free second opinion"
+              subtext="Tell me which business to review. I’ll check eight areas and send a marketing scorecard with the evidence behind each finding."
+              buttonText="Request My Free Review"
               collectCompany
               companyLabel="Business name"
               companyPlaceholder="Your business"
@@ -148,7 +147,7 @@ export default function AuditPage() {
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <div className="text-center">
             <p className="section-overline mb-4">What Comes Back</p>
-            <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">A decision document, not a dashboard screenshot</h2>
+            <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">What you can take back to your agency</h2>
           </div>
           <div className="mt-12 grid gap-6 md:grid-cols-3">
             {deliverables.map((item, index) => (
@@ -200,21 +199,20 @@ export default function AuditPage() {
           <div className="grid gap-6 md:grid-cols-2">
             <div className="rounded-2xl border border-[#3A9E6A]/25 bg-[#C8EDD2]/30 p-8">
               <p className="section-overline mb-3">Good Fit</p>
-              <h2 className="text-2xl font-extrabold text-[#0D2318]">You need one reliable starting point.</h2>
+              <h2 className="text-2xl font-extrabold text-[#0D2318]">What should I ask at our next meeting?</h2>
               <p className="mt-4 text-sm leading-relaxed text-[#0D2318]/75">
-                The scorecard is designed for an established service business that has active public
-                marketing and wants to understand what is true before approving broader work.
+                Ask your agency to show one change, the customer question behind it and what happened when someone tried to book. Check the appointment in your own system.
               </p>
+              <Link href="/resources/ai-search-with-your-current-agency" className="mt-5 inline-flex font-semibold text-[#1A5C3A] underline">Use the agency responsibility worksheet</Link>
             </div>
             <div className="rounded-2xl border border-gray-200 bg-[#fafaf8] p-8">
-              <p className="section-overline mb-3">Not The Same Offer</p>
-              <h2 className="text-2xl font-extrabold text-[#0D2318]">AI Search has its own assessment.</h2>
+              <p className="section-overline mb-3">AI recommendations</p>
+              <h2 className="text-2xl font-extrabold text-[#0D2318]">Who gets recommended in your city?</h2>
               <p className="mt-4 text-sm leading-relaxed text-gray-600">
-                If your primary question is why AI products do or do not mention, cite, or recommend
-                the company, use the dedicated AI Search path so the review begins with the right evidence.
+                See which companies appear when homeowners ask about your services. Get three priorities by email within two business days.
               </p>
               <Link href="/ai-search-assessment" className="mt-5 inline-flex font-semibold text-[#1A5C3A] underline underline-offset-4">
-                Go to the AI Search Assessment
+                Go to the free AI Search Snapshot
               </Link>
             </div>
           </div>
@@ -225,11 +223,10 @@ export default function AuditPage() {
         <div className="mx-auto max-w-4xl px-6 text-center lg:px-8">
           <h2 className="font-serif text-3xl font-extrabold text-white">Start with the public evidence.</h2>
           <p className="mx-auto mt-4 max-w-2xl text-[#C8EDD2]/80">
-            Request the scorecard. You will hear from me personally about the business, the public
-            findings, and whether deeper verification is warranted.
+            I’ll review the public evidence and identify which questions you can answer with your agency or dispatch team.
           </p>
-          <a href="#audit-form" className="mt-7 inline-flex rounded-lg bg-white px-7 py-3.5 font-semibold text-[#1A5C3A]">
-            Request My Marketing Scorecard
+          <a href="#review-request" className="mt-7 inline-flex rounded-lg bg-white px-7 py-3.5 font-semibold text-[#1A5C3A]">
+            Request My Free Review
           </a>
         </div>
       </section>

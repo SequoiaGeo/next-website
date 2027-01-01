@@ -3,19 +3,27 @@ import Link from "next/link";
 import { providers } from "@/data/agency-providers";
 import AgencyTable, { sequoia, type ComparisonEntry } from "@/components/AgencyTable";
 import AgencyGuides from "@/components/AgencyGuides";
-import { comparisonDate } from "@/data/comparison-date";
+import { buyerStudyDate } from "@/data/comparison-date";
 
 const title = "Best HVAC Marketing Agencies in 2027";
 const path = "/best-hvac-marketing-agencies";
-const description = "Compare five marketing agencies, then see when an online quoting tool or a follow-up platform makes more sense.";
+const description = "Compare five HVAC marketing agencies on price and scope. See when a consultant, a local crew for jobsite content or a follow-up tool could fill the gap.";
 export const metadata = {
   title, description,
-  other: { "dcterms.modified": comparisonDate },
+  other: { "dcterms.modified": buyerStudyDate },
   alternates: { canonical: "https://www.sequoiageo.com" + path },
-  openGraph: { type: "article", title, description, modifiedTime: comparisonDate, url: path, images: ["/og-image.png"] },
+  openGraph: { type: "article", title, description, modifiedTime: buyerStudyDate, url: path, images: ["/og-image.png"] },
 };
 
 const faqs = [
+  {
+    question: "Should I hire an HVAC marketing consultant or an agency?",
+    answer: "If your team can change the website, run ads and check dispatch records, a consultant can help decide where to spend next. If those tasks keep landing on the owner, ask an agency to name the people who will do them. Give both the same test. You have two open install slots next week. Who will follow up on unsold estimates, who will adjust the ads and who will check which jobs booked?",
+  },
+  {
+    question: "Do I need an HVAC marketing agency near me?",
+    answer: "Local access matters when you need someone to film a changeout, interview a homeowner or ride along with a technician. Ask who visits, how often and what travel costs. For search and ads, ask each firm to map the ZIP codes your crews can reach profitably and explain how it will spot leads outside that area.",
+  },
   {
     "question": "How did you compare the providers?",
     "answer": "We checked published prices, contract and exit terms, ownership, trade experience, client evidence and AI search services. Entries are grouped by the work they do and listed alphabetically. We did not audit client accounts."
@@ -132,7 +140,7 @@ const entries: ComparisonEntry[] = [
 export default function Guide() {
   return (
     <>
-      <AgencyTable keys={entries} title={title} path={path}
+      <AgencyTable keys={entries} modified={buyerStudyDate} title={title} path={path}
         question="If your repair board is full but your install crews have openings, who can bring in more replacement estimates?"
         description={description}
         tip="Ask for two reports from the same ZIP code. One should show emergency repairs booked. The other should show replacement estimates scheduled and how many sold."
@@ -142,6 +150,9 @@ export default function Guide() {
           <h2 className="text-xl font-extrabold text-[#1a1a1a] mb-6">Related Resources</h2>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
+              { label: "Check what your current agency handles", href: "/resources/ai-search-with-your-current-agency" },
+              { label: "Compare ChatGPT recommendations", href: "/resources/ai-recommendation-comparison" },
+              { label: "Get a second opinion", href: "/audit" },
               { label: "HVAC SEO Services", href: "/hvac-seo" },
               { label: "HVAC Industry Statistics", href: "/hvac-statistics" },
               { label: "LSA Statistics 2026", href: "/local-services-ads-statistics" },
