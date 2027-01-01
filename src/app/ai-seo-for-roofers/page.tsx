@@ -1,3 +1,4 @@
+import { foundation } from "@/data/ai-scope";
 import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -112,14 +113,21 @@ export default function AiSeoForRoofersPage() {
 
       <section className="mx-auto max-w-4xl px-5 py-10 text-[#0D2318]">
         <h2 className="text-3xl font-bold">How we check local roofing recommendations</h2>
-        <p className="my-4">We add your city to questions like these and record which businesses and sources appear. These examples show the checks we make before drawing conclusions.</p>
+        <h3 className="mt-5 text-xl font-bold">How do I evaluate an answer engine optimization agency for roofing?</h3>
+        <p className="my-4">Ask each agency to run these two searches in the same town. Have them bring the dated answers and show which source supports each claim. Sequoia GEO checks both the emergency contact path and the estimate path.</p>
         <table className="w-full table-fixed text-left text-base">
-          <thead className="bg-[#0D2318] text-white"><tr><th className="p-3">Homeowner question</th><th className="p-3">What we verify</th></tr></thead>
+          <thead className="bg-[#0D2318] text-white"><tr><th scope="col" className="p-3">Homeowner question</th><th scope="col" className="p-3">What we verify</th></tr></thead>
           <tbody>{[["Who can tarp a leaking roof after a storm?", "Verified emergency availability and actual response area."], ["Which roofer installs tile roofs here?", "Material-specific projects, licensing records and estimate options."]].map(([q,v])=><tr key={q} className="border-b border-gray-300 align-top"><th scope="row" className="p-3">{q}</th><td className="p-3">{v}</td></tr>)}</tbody>
         </table>
+        <h3 className="mt-6 text-xl font-bold">A 90-day test for storm work and planned replacements</h3>
+        <ol className="mt-3 list-decimal space-y-3 pl-6 leading-7">
+          <li><strong>First month.</strong> Record which companies appear. Separate emergency calls from planned estimates. Mark storm dates and days when crews were fully booked.</li>
+          <li><strong>Second month.</strong> Confirm dispatch limits with the office. With permission, document a local tile project and the condition that changed its scope.</li>
+          <li><strong>Third month.</strong> Repeat both questions. Compare eligible requests and inspections booked by job type. A surge in storm calls can hide a drop in planned estimates.</li>
+        </ol>
         <div className="mt-5 flex flex-wrap gap-5 font-semibold underline underline-offset-4">
           <Link href="/best-ai-seo-agencies-home-services">Compare AI search agencies</Link>
-          <Link href="/pricing">Check the scope and pricing</Link>
+          <Link href={foundation.href}>Foundation for one trade and location, {foundation.price} per month</Link>
           <Link href="/research/chatgpt-home-service-agencies">Explore our ChatGPT study</Link>
         </div>
       </section>

@@ -159,7 +159,14 @@ export default function GeoForRestorationPage() {
   <h2 className="font-serif text-3xl font-bold">What does restoration AI SEO cost?</h2>
   <p><Link className="font-semibold underline" href={foundation.href}>AI Search Foundation</Link> costs {foundation.price} a month for one location and one trade. Each month we check {foundation.monitoring}, compare five competitors, work on two pages and publish four Google Business Profile posts.</p>
   <p>{foundation.term} <Link href="/pricing#guarantee" className="underline">Check notice and payment terms</Link>.</p>
-  <p>In the monthly review, ask which services earned a recommendation, which pages supported it and which callers mentioned AI. Keep actual dispatches separate. <Link href="/research/ai-search-booked-jobs#intake" className="font-semibold underline">Use these two questions at intake</Link>.</p>
+  <h3 className="pt-3 text-2xl font-bold">Can a crew reach this address tonight?</h3>
+  <p>Choose one town with routine overnight coverage and one where dispatch is limited. Ask the same water removal question for each. Save the answer, date and cited page. Compare those claims with the dispatch lead’s actual coverage rules.</p>
+  <ul className="list-disc space-y-2 pl-6">
+    <li><strong>Availability.</strong> Who answers, who accepts the loss and who can send a crew if the first team is already out? Flag any arrival time the office cannot confirm.</li>
+    <li><strong>Qualifications.</strong> If an answer cites a certification, check the name, scope and current status on the record. A technician’s credential alone cannot confirm the whole company holds it.</li>
+    <li><strong>Outcome.</strong> Keep calls answered, losses accepted and crews dispatched separate. If dispatches fell, check which towns and job types the office declined.</li>
+  </ul>
+  <p><Link href="/research/ai-search-booked-jobs#intake" className="font-semibold underline">Use these two questions at intake</Link> and repeat the same town checks at your next review.</p>
 </section>
 <TradeAiSearchNav currentHref="/geo-for-restoration" />
       <section className="bg-white py-20">

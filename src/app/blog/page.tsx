@@ -22,7 +22,10 @@ import { searchEverywhereCard } from "@/data/search-everywhere-post";
 
 import { aiDiscoveryCard, recommendationCard } from "@/data/ai-discovery-posts";
 
+import { buyerCards } from "@/data/buyer-articles";
+
 const posts = [
+  ...buyerCards,
   visibilityGuide,
   websiteGuide,
   homeServiceLocalSeoCard,

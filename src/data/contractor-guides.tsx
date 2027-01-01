@@ -52,7 +52,7 @@ export const contractorGuides = {
     </>,
   },
   [visibilityGuide.slug]: {
-    ...visibilityGuide, description: visibilityGuide.excerpt,
+    ...visibilityGuide, description: visibilityGuide.excerpt, modifiedDateISO: "2027-01-01", modifiedDate: "January 1, 2027",
     content: <>
       <p>Try asking an AI assistant two questions. First, ask whether your company replaces water heaters. Then, in a fresh conversation, ask who replaces water heaters in your town. The first checks what the assistant knows about you. The second checks whether a homeowner who has never heard of you might discover your business.</p>
       <h2>Start with the jobs you have room to take</h2>
@@ -75,6 +75,15 @@ export const contractorGuides = {
         <li><strong>Inquiries.</strong> Match accepted forms and actual calls to unique prospects. Keep button taps separate. Ask callers how they found you and preserve their answer alongside the tracked source.</li>
         <li><strong>Bookings.</strong> Check the schedule for those prospects. Record estimates, completed jobs and lost opportunities separately. Leave the source unknown if the records do not support a match.</li>
       </ol>
+      <h2 id="change-log" className="scroll-mt-32">Did the answer change after you edited the page?</h2>
+      <p>Imagine a Clovis shop adds a verified heat pump installation to its repair page. Before publishing, save the answers to “Who installs heat pumps in Clovis, California?” Keep a second question about a service you leave alone, such as furnace repair in Fresno.</p>
+      <ol>
+        <li><strong>Before the edit.</strong> Record each question, platform, city, date, repetitions, names and cited URLs. Save missing answers separately.</li>
+        <li><strong>On release.</strong> Log what changed, who verified it and when the new page went live. Test the estimate request from a phone.</li>
+        <li><strong>Two weeks later.</strong> Repeat the same questions under the same conditions. Check the appointment calendar for qualified inquiries and scheduled estimates in each market.</li>
+      </ol>
+      <p>If the answer links to the new page but still describes only repairs, record a new citation and an unresolved service error. Open the other cited pages. If both questions changed, investigate broader variation before crediting the edit.</p>
+      <p><a href="/research/ai-search-change-log.csv">Download the change log and comparison worksheet (CSV)</a></p>
       <h2>What should an AI search agency actually do?</h2>
       <p>Sequoia GEO reviews the questions customers ask, checks the sources behind answers and identifies gaps in service pages, business profiles and third-party listings. This is part of our <Link href="/geo-agency">AI search visibility work</Link>. It complements <Link href="/hvac-seo">HVAC SEO</Link> and <Link href="/plumbing-seo">plumbing SEO</Link>. The work to improve a page or correct a listing should have a named owner and a review date.</p>
       <p>Ask a prospective provider to show you an answer that omits your business. Which source did the assistant use? What exactly would the provider change? How will they report a week when visibility rises but qualified inquiries fall?</p>

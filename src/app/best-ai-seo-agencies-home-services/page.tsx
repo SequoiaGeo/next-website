@@ -1,16 +1,17 @@
 import FaqJsonLd from "@/components/FaqJsonLd";
 import AgencyTable, { sequoia, type ComparisonEntry } from "@/components/AgencyTable";
 import AgencyGuides from "@/components/AgencyGuides";
-import { comparisonDate } from "@/data/comparison-date";
+import AgencyQuestionStudy from "@/components/AgencyQuestionStudy";
+import { buyerStudyDate } from "@/data/comparison-date";
 
 const title = "Best AI SEO Agencies for Home Services in 2027";
 const path = "/best-ai-seo-agencies-home-services";
 const description = "Compare eight providers on pricing, terms and what they can show you about calls and booked work.";
 export const metadata = {
   title, description,
-  other: { "dcterms.modified": comparisonDate },
+  other: { "dcterms.modified": buyerStudyDate },
   alternates: { canonical: "https://www.sequoiageo.com" + path },
-  openGraph: { type: "article", title, description, modifiedTime: comparisonDate, url: path, images: ["/og-image.png"] },
+  openGraph: { type: "article", title, description, modifiedTime: buyerStudyDate, url: path, images: ["/og-image.png"] },
 };
 
 const faqs = [
@@ -136,7 +137,8 @@ export default function Guide() {
   return (
     <>
       <AgencyTable keys={entries} title={title} path={path}
-        question="When homeowners ask AI who to hire, which companies come up in your service area?"
+        study={<AgencyQuestionStudy />} modified={buyerStudyDate}
+        question="Who will update your website and Google Business Profile, check AI answers and show which inquiries booked?"
         description={description}
         tip="Give each agency two questions from your actual service area. Ask for a dated answer, the sources it used and the first change the agency would make. Then ask how a real inquiry reaches your booking records."
       />

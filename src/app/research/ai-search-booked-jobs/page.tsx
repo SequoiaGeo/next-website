@@ -7,7 +7,7 @@ const url = "https://www.sequoiageo.com/research/ai-search-booked-jobs";
 export const metadata = {
   title: "How to track AI search leads and booked jobs in HVAC and plumbing",
   description, alternates: { canonical: url },
-  openGraph: { title, description, url, type: "article", publishedTime: "2026-12-20" },
+  openGraph: { title, description, url, type: "article", publishedTime: "2026-12-20", modifiedTime: "2027-01-01" },
 };
 const link = "font-semibold text-[#17583a] underline decoration-2 underline-offset-4";
 const heading = "mb-5 font-serif text-3xl font-bold leading-tight sm:text-4xl";
@@ -22,7 +22,7 @@ export default function BookingStudy() {
   return <article className="bg-[#faf9f4] text-[#0d3023]">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
       "@context":"https://schema.org", "@type":"Report", headline:title, description,
-      datePublished:"2026-12-20", dateModified:"2026-12-20", mainEntityOfPage:url,
+      datePublished:"2026-12-20", dateModified:"2027-01-01", mainEntityOfPage:url,
       author:{"@type":"Organization",name:"Sequoia GEO",url:"https://www.sequoiageo.com/"},
     })}} />
     <header className="bg-[#0d3023] px-5 py-12 text-white sm:py-16">
@@ -30,7 +30,7 @@ export default function BookingStudy() {
         <Link href="/research" className="font-bold uppercase tracking-widest text-[#f0cb79] underline">Sequoia GEO field notes</Link>
         <h1 className="mb-5 mt-6 max-w-3xl font-serif text-4xl font-bold leading-tight sm:text-6xl">{title}</h1>
         <p className="max-w-3xl text-xl leading-8">A homeowner asks ChatGPT for a contractor, looks up the name on Google Maps and taps Call. Your phone report says Google. What would you ask the caller?</p>
-        <p className="mt-5 text-base text-[#cee5d6]">Sequoia GEO research team · <time dateTime="2026-12-20">December 20, 2026</time></p>
+        <p className="mt-5 text-base text-[#cee5d6]">Sequoia GEO research team · <time dateTime="2026-12-20">December 20, 2026</time> · Updated <time dateTime="2027-01-01">January 1, 2027</time></p>
         <nav aria-label="Field guide sections" className="mt-7 flex flex-wrap gap-x-6 gap-y-3 font-semibold text-[#f0cb79] underline underline-offset-4">
           <a href="#questions">70 answers</a><a href="#intake">Two questions for dispatch</a><a href="#servicetitan">ServiceTitan setup</a><a href="#log">Booking worksheet</a><a href="#method">Method</a>
         </nav>
@@ -78,6 +78,11 @@ export default function BookingStudy() {
           <tbody>{rows.map(([label,a,b])=><tr className="border-b border-[#bed0c3] align-top even:bg-white" key={label}><th className="p-2 sm:p-4" scope="row">{label}</th><td className="p-2 sm:p-4">{a}</td><td className="p-2 sm:p-4">{b}</td></tr>)}</tbody>
         </table>
         <p className="mt-5">Both callers used AI. Only the first credits it with finding the shop. The second booked an estimate. Count the installation only if it is later booked, and check the job record before marking it complete.</p>
+        <aside id="rescheduled-call" className="mt-6 scroll-mt-32 space-y-3 rounded-2xl border border-[#bed0c3] bg-white p-5 text-[#0d3023]">
+          <h3 className="text-xl font-bold">What if the homeowner calls twice?</h3>
+          <p>In this fictional example, the homeowner says ChatGPT suggested the shop for a leaking water heater. They dial from Google Maps. Save both facts on inquiry W17 and link it to the diagnostic visit, J42.</p>
+          <p>The customer calls back to move the visit to Friday. Keep the same references. That gives the office two calls, one inquiry and one booking. If the technician quotes a replacement, leave the estimate open until the homeowner schedules the installation or declines.</p>
+        </aside>
       </section>
 <section id="servicetitan" className="scroll-mt-28 space-y-5">
   <h2 className={heading}>How to track ChatGPT leads in ServiceTitan</h2>

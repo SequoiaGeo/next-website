@@ -46,13 +46,15 @@ const link = "font-semibold text-[#14502f] underline underline-offset-4 hover:te
 const heading = "font-serif text-3xl font-bold leading-tight text-[#0d2318] sm:text-4xl";
 const section = "mx-auto max-w-6xl scroll-mt-36 px-5 sm:px-8";
 
-export default function AgencyTable({keys: entries, title, path, question, description, tip}: {
+export default function AgencyTable({keys: entries, title, path, question, description, tip, study, modified = comparisonDate}: {
   keys: ComparisonEntry[];
   title: string;
   path: string;
   question: string;
   description: string;
   tip: string;
+  study?: React.ReactNode;
+  modified?: string;
 }) {
   const url = "https://www.sequoiageo.com" + path;
   const guide = path.slice(1);
@@ -68,7 +70,7 @@ export default function AgencyTable({keys: entries, title, path, question, descr
     })),
   };
   return <article className="bg-[#fafaf8] text-[#0d2318] [overflow-wrap:anywhere]" aria-labelledby="guide-title">
-    <PageUpdate modified={comparisonDate} path={path} />
+    <PageUpdate modified={modified} path={path} />
     <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:title,url}]} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(schema).replace(/</g,"\\u003c")}} />
     <header className="bg-[#0d2318] text-white">
@@ -80,6 +82,7 @@ export default function AgencyTable({keys: entries, title, path, question, descr
         <nav aria-label="In this guide" className="mt-4 flex flex-wrap gap-x-6 gap-y-1 font-semibold text-[#f0cb79] underline underline-offset-4">
           <a href="#comparison" className="py-2">Compare prices</a>
           {tradeCheck && <a href="#seo-check" className="py-2">{hvac ? "Compare HVAC SEO" : "Three-month costs"}</a>}
+          {study && <a href="#buyer-questions" className="py-2">144 AI answers</a>}
           <a href="#providers" className="py-2">Provider details</a>
           <a href="#how-to-choose" className="py-2">What to ask</a>
           <a href="#snapshot" className="py-2">What you’ll get</a>
@@ -119,6 +122,7 @@ export default function AgencyTable({keys: entries, title, path, question, descr
 
     <div className={section + " pb-9"}><ComparisonSnapshot guide={guide} /></div>
 
+    {study}
     {tradeCheck && <TradeProposalCheck hvac={hvac} />}
 
     <section id="how-to-choose" className="scroll-mt-36 bg-[#e8f1e9]">
@@ -164,7 +168,7 @@ export default function AgencyTable({keys: entries, title, path, question, descr
     </section>
     <section id="sources" className={section + " pb-10"}>
       <h2 id="sources-title" className="font-serif text-2xl font-bold">How we compared offers</h2>
-      <p id="how-we-scored" className="mt-3 max-w-4xl leading-7">Updated <time dateTime={comparisonDate}>December 30, 2026</time>. Providers are not assigned a universal score or rank. We reviewed public information about prices, cancellation, ownership, trade experience, client evidence and AI search services. A missing figure means we could not confirm it in the cited material. Ask for current written terms. We did not independently audit each company’s results.</p>
+      <p id="how-we-scored" className="mt-3 max-w-4xl leading-7">Offers reviewed <time dateTime={comparisonDate}>December 30, 2026</time>. Providers are not assigned a universal score or rank. We reviewed public information about prices, cancellation, ownership, trade experience, client evidence and AI search services. A missing figure means we could not confirm it in the cited material. Ask for current written terms. We did not independently audit each company’s results.</p>
       <p id="buying-in-2027" className="mt-3 max-w-4xl leading-7">Our <Link className={link} href="/research/chatgpt-home-service-agencies">60 US ChatGPT answers</Link> from November 16 to December 15, 2026 measure how often names appeared. “Unmeasured” means we did not count that company. An appearance does not establish a recommendation, inquiry or booked job.</p>
     </section>
     <section className="bg-[#0d2318] text-white">

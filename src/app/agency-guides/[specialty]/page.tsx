@@ -54,10 +54,10 @@ export default function Page(props: Props) {
       {bilingual && <p className="mt-4">{g.decision}</p>}
       {g.slug === "hvac-ai-search" && (
         <section aria-labelledby="five-truck-shop" className="mt-8 space-y-4 rounded-xl border border-[#b9d1c0] bg-white p-6">
-          <h2 id="five-truck-shop" className="font-serif text-2xl font-bold">What should a five-truck HVAC shop pay if nobody manages marketing?</h2>
+          <h2 id="five-truck-shop" className="scroll-mt-32 font-serif text-2xl font-bold">What should a five-truck HVAC shop pay if nobody manages marketing?</h2>
           <p>For one location, ask for two things in writing before you compare monthly fees. Who can change your website, and who checks whether a call became a booked job?</p>
           <p><strong>With Sequoia GEO’s Foundation plan,</strong> one trade at one location costs {foundation.price} a month. Setup is included. Each month we work on two website pages, publish four Google Business Profile posts and check 25 homeowner questions. Agree on who publishes the edits and when, especially if a separate web company controls your site. Your office answers calls, follows up and records what booked. Allow 30 minutes to review the report with Aaron.</p>
-          <p>The initial term is 90 days. Three full payments total $5,397. Review the <Link className="underline" href={foundation.href}>30-day early exit option and separate costs</Link>. If you need someone to reconcile calls with your CRM, get a separate quote for that work.</p>
+          <p>The initial term is 90 days. Three full payments total $5,397. <Link className="underline" href="/how-much-does-seo-cost-for-contractors#hvac">Compare first-quarter costs</Link> and check the <Link className="underline" href="/pricing#guarantee">early exit terms</Link>. Foundation uses booking records you provide. Core includes call review and matching jobs to revenue for one compatible CRM when records permit.</p>
           <h3 className="font-bold">Try this on the next agency call</h3>
           <p>“We have two openings for heat pump replacements next week. Show me the page you would change, who would publish it and how my dispatcher would know which estimates came from it.”</p>
           <p>Try a sample entry together. A homeowner calls about a replacement in your area and books an estimate for Thursday. That’s one qualified call, one scheduled estimate and zero installations sold so far. If the caller can’t remember how they found you, record the source as unknown.</p>

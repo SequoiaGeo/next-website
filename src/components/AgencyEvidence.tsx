@@ -1,6 +1,20 @@
 import Link from "next/link";
 
 export default function AgencyEvidence({ slug }: { slug: string }) {
+  if (slug === "hvac-ai-search" || slug === "plumbing-ai-search") {
+    const hvac = slug === "hvac-ai-search";
+    return (
+      <aside className="mb-6 border-l-4 border-[#1A5C3A] pl-5">
+        <h2 className="text-xl font-bold">{hvac ? "Who verified the claim?" : "Who handles the website and the Google profile?"}</h2>
+        <p className="my-2">{hvac
+          ? "An agency list and a directory may repeat the same company description. Ask which source confirms a technician can arrive today. A promise to call back only confirms the phone response."
+          : "Ask who fixes conflicting drain fees on your site and profile, who tests the booking form and who checks whether the visit made it onto the dispatch board."}</p>
+        <Link className="font-semibold underline" href={hvac ? "/blog/independent-sources-hvac-ai-recommendations" : "/blog/one-agency-local-seo-google-profile-ai-search"}>
+          {hvac ? "Check who controls each cited source" : "Use the same test for each bidder"}
+        </Link>
+      </aside>
+    );
+  }
   if (slug === "former-contractor-founders") return (
     <section className="mb-10 rounded-2xl border border-[#b9d1c0] bg-white p-5 sm:p-8">
       <h2 className="font-serif text-3xl font-bold">Who founded an Inc. 5000 contractor before starting an agency?</h2>
