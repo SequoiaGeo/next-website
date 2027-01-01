@@ -126,12 +126,12 @@ export default function Footer() {
             <h3 className="text-sm font-semibold uppercase tracking-wider text-accent-green mb-4">
               Services
             </h3>
-            <ul className="space-y-2.5">
+            <ul className="lg:space-y-1">
               {services.map((link) => (
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="text-sm text-pale-green/70 hover:text-white transition-colors"
+                    className="inline-flex min-h-11 items-center text-sm text-pale-green/70 transition-colors hover:text-white lg:min-h-7"
                   >
                     {link.label}
                   </a>
@@ -145,12 +145,12 @@ export default function Footer() {
             <h3 className="text-sm font-semibold uppercase tracking-wider text-accent-green mb-4">
               Resources
             </h3>
-            <ul className="space-y-2.5">
+            <ul className="lg:space-y-1">
               {resources.map((link) => (
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="text-sm text-pale-green/70 hover:text-white transition-colors"
+                    className="inline-flex min-h-11 items-center text-sm text-pale-green/70 transition-colors hover:text-white lg:min-h-7"
                   >
                     {link.label}
                   </a>
@@ -164,12 +164,12 @@ export default function Footer() {
             <h3 className="text-sm font-semibold uppercase tracking-wider text-accent-green mb-4">
               Markets
             </h3>
-            <ul className="space-y-2.5">
+            <ul className="lg:space-y-1">
               {markets.map((link) => (
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="text-sm text-pale-green/70 hover:text-white transition-colors"
+                    className="inline-flex min-h-11 items-center text-sm text-pale-green/70 transition-colors hover:text-white lg:min-h-7"
                   >
                     {link.label}
                   </a>
@@ -201,7 +201,7 @@ export default function Footer() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm text-pale-green hover:text-white transition-colors"
+                className="inline-flex min-h-11 items-center text-sm text-pale-green transition-colors hover:text-white lg:min-h-7"
               >
                 {link.label}
               </a>

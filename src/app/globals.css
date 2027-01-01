@@ -332,12 +332,11 @@ h1[class], h2[class] {
 @media (max-width: 1023px) { .forest-navigation[data-homepage="true"] .brand-logo { width: 67.6px; height: 67.6px; } }
 @media (max-width: 1023px) { .forest-navigation[data-homepage="true"] #mobile-navigation { top: 84px; } }
 
-/* One off-screen layout boundary per long page. Preserve actual sizing
-   for keyboard focus, fragment navigation and printing. */
+/* Only opt in on pages with a predictable mobile height. An undersized
+   placeholder can position the footer over links in deferred sections. */
 @media screen and (max-width: 767px) {
   .mobile-details:not(:focus-within):not(:has(:target)) {
     content-visibility: auto;
     contain-intrinsic-block-size: auto 13000px;
   }
-  .forest-home .mobile-details { contain-intrinsic-block-size: auto 18000px; }
 }
