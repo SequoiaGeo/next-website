@@ -1,3 +1,8 @@
+#business-view{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin:16px 0}
+#business-view label{font-size:16px;font-weight:650;padding:0;border:0;background:transparent}
+#business-view select{font:inherit;font-size:16px;color:#103828;background:#fff;max-width:100%;min-width:0;border:1px solid #607769;border-radius:9px;min-height:44px;padding:8px 10px}
+#business-view select:focus-visible{outline:3px solid #136343;outline-offset:3px}
+#business-view .fine{font-size:15px;color:#354c40}
 #readiness{display:block;background:#103828;color:#fff;border-radius:16px;padding:clamp(18px,3vw,32px);margin:16px 0 24px;overflow-wrap:anywhere}
 #readiness .ready-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 #readiness h2{margin:0;color:white;font-size:clamp(20px,3.4vw,30px)}

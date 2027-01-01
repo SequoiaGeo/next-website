@@ -17,7 +17,7 @@
 
   function plan(){
     if(!scan)return
-    const c=scan.checks, b=scan.signals?.booking
+    const c=scan.checks, b=scan.signals?.booking, e=scan.signals?.evidence
     if(!c){
       $('action-plan').hidden=true
       $('plan-steps').replaceChildren()
@@ -35,7 +35,10 @@
       add('Choose a measurable outcome','Use the primary action this site is built for. Record the starting count before changing the page and compare the same time periods.')
     }else{
     if(c?.indexBlock)add('Check the search restriction first','We found a noindex instruction. We’d confirm the page should be public, correct the instruction if needed and check indexing in Search Console.')
-    if(c&&!c.call)add('Give mobile visitors a direct line','No tap-to-call link was detected. We’d add a call button beside the main service, then place a test call and verify it reaches dispatch.')
+    if(e?.phoneIssue)add('Verify the phone number',(e.phoneIssue==='mismatch'?'A displayed number differs from its dial link. This can be intentional call tracking. ':'A dial link looks like a placeholder. ')+'Compare the rendered number and dial target on a phone. Confirm where the call goes.')
+    else if(c&&!c.call)add('Give mobile visitors a direct line','No tap-to-call link was detected. We’d add a call button beside the main service, then place a test call and verify it reaches dispatch.')
+    if(e?.candidate&&!e.direct)add('Try the possible booking control','A request or scheduling control may need JavaScript. Test it on a phone before adding another form. Confirm who receives the request.')
+    else if(!c.contact&&e?.locator)add('Test the location finder','Choose a branch or enter a ZIP code. Check whether the right local office offers a request form or scheduling.')
     else if(c&&!c.contact)add('Give after-hours visitors a way to request service','We didn’t detect a request path in the initial page. Check for a widget on a phone first. If none appears, add a short form and confirm who receives it.')
     else if(c&&b&&!b.schedule)add('Check what happens after a request','We found a contact option. Check whether a scheduler loads later, explain the callback window and follow a test request to the office.')
     else if(b?.schedule)add('Verify the scheduling option','We found a scheduling '+({button:'button',link:'link',form:'form',widget:'widget'}[scan.signals.evidence?.scheduler]||'option')+'. Open it on a phone. Check that it loads, then verify whether it confirms a time or requests a callback.')
@@ -43,6 +46,9 @@
     const found=cityRows?.filter(own)
     if(gaps.length)add('Check coverage in '+gaps.map(a=>a.zip).join(', '),'We couldn’t match this domain in those ZIP searches. We’d verify the profile link, add a real local job with photos to the relevant service page and repeat the same ZIP searches.')
     else if(cityRows?.length&&!found.length)add('Check the listing for '+focus(),'No website match in the city sample. We’d confirm the profile category and website link, then compare the linked page with '+cityRows[0].name+' for service details and local proof.')
+    else if(e?.locator&&!e.market){
+      if(c.contact||e.candidate)add('Test the location finder','Try a ZIP code inside your service area and one outside it. Confirm visitors can select the right branch and reach its team.')
+    }
     else if(c&&(!c.area||scan.readiness?.market===false))add('Show where crews actually work',(scan.signals?.evidence?.schemaMarket?'We found a place in business markup only. ':scan.signals?.evidence?.locator?'A location or service area link appeared. ':'')+'We couldn’t confirm a named service area in the page copy. Check the page before adding a city or county and a relevant local job.')
     const lead=answers?.find(own)
     if(found?.length===1 && found[0].n!==null){
@@ -77,13 +83,19 @@
     const c=scan.checks,b=scan.signals?.booking
     $('booking-check').hidden=!c
     if(!c)return
+    const e=scan.signals?.evidence
     const rows=[['Tap to call',c.call],['Contact or booking',c.contact],['Scheduling (extra)',b?.schedule],['Text link (extra)',b?.callback]]
     $('booking-facts').replaceChildren(...rows.map(([name,yes])=>{
       const card=el('div')
-      card.append(el('span',name),el('strong',yes?'Found':yes===false?'Not detected':'Unchecked',yes?'found':'verify'))
+      const warning=name==='Tap to call'&&e?.phoneIssue?'Verify number':
+        !yes&&((name==='Scheduling (extra)'&&e?.candidate==='schedule')||(name==='Contact or booking'&&e?.candidate))?'Possible widget':''
+      card.append(el('span',name),el('strong',warning||(yes?'Found':yes===false?'Not detected':'Unchecked'),yes&&!warning?'found':'verify'))
       return card
     }))
-    $('booking-test').textContent=scan.signals?.audience==='general'?'Only use these checks if the site is designed to accept calls or online inquiries.':!c.call?'Try calling from the first screen on a phone. Can you reach dispatch without copying a number?':
+    $('booking-test').textContent=scan.signals?.audience==='general'?'Only use these checks if the site is designed to accept calls or online inquiries.':
+      e?.phoneIssue?'Confirm the number shown and the dial target both route to the right team.':
+      e?.candidate&&!e.direct?'Try the possible widget after the page loads. Can you submit a request and verify receipt?':
+      !c.contact&&e?.locator?'Select a local office and check its booking options.':!c.call?'Try calling from the first screen on a phone. Can you reach dispatch without copying a number?':
       !c.contact?'Try requesting service when the office is closed. Can you leave the job details and a callback number?':
       b?.schedule?'Open the scheduling option on a phone. Does it confirm an appointment or leave a request waiting for a callback?':
       'Check whether the request path explains when someone will call back and who confirms the visit.'

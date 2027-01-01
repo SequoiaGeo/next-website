@@ -39,6 +39,7 @@
     const local=group()
     summary=[...grades.map(([label,n,t])=>metric(label,n===null?'Unknown':n+'/'+t)),
       ...(checks?.indexBlock?['Homepage noindex detected']:[]),metric('Maps domain',coverage(cityRows))]
+    if(scan.userSelected)summary.push(metric('Selected guidance',scan.signals.audience==='general'?'General':'Home service company'))
     if(scan.readiness){
       const missing=Object.entries(scan.readiness).filter(([,ok])=>!ok).map(([key])=>key)
       summary.push(metric('Conversion readiness',readinessLabel(scan)+(missing.length?' · Check '+missing.join(', '):' · Test delivery')))
@@ -77,6 +78,15 @@
     }else if(priority==='Make the business and service clear'){
       why='Clear page titles, headings and business details help people identify the right shop.'
       proof='Check the published page and re-run the missing homepage checks.'
+    }else if(priority==='Verify the phone number'){
+      lead='One or more phone links need a routing check.'
+      proof='Check the displayed number and dial target against the approved tracking numbers. Verify who answers.'
+    }else if(priority==='Test the location finder'){
+      lead='We detected a location selector. Local calls and requests may begin after a ZIP or branch selection.'
+      proof='Test an in-area ZIP and a nearby ZIP outside your territory. Confirm the right team receives the in-area inquiry.'
+    }else if(priority==='Try the possible booking control'){
+      lead='The page contains a control that may require JavaScript.'
+      proof='Verify the dialog opens, then confirm the office receives a labeled test.'
     }else if(priority==='Check what happens after a request'){
       lead='A contact path appeared in the HTML. Verify whether a customer can choose a time or request a callback.'
     }
@@ -247,9 +257,9 @@
       if(!rows.length)return
       out.append(el('h3','Saved on this device · '+marketName()))
       const list=el('ul')
-      for(const r of rows.slice(-6).reverse())list.append(el('li',date(r.stamp)+' · '+r.grade+(r.version!==2?' (earlier rules)':'')+(r.ready?' · Readiness '+r.ready:'')+' · Maps '+r.rank+(r.mobile!=null?' · Mobile '+r.mobile+'/100':'')))
+      for(const r of rows.slice(-6).reverse())list.append(el('li',date(r.stamp)+' · '+r.grade+(r.version!==3?' (earlier rules)':'')+(r.ready?' · Readiness '+r.ready:'')+' · Maps '+r.rank+(r.mobile!=null?' · Mobile '+r.mobile+'/100':'')))
       out.append(list)
-      const prev=rows.filter(r=>r.version===2&&r.stamp!==stamp&&r.grade!=='Unavailable').at(-1)
+      const prev=rows.filter(r=>r.version===3&&r.stamp!==stamp&&r.grade!=='Unavailable').at(-1)
       if(prev&&data.scan.checks){
         const before=new Set(prev.found)
         const changed=Object.keys(signalNames).filter(k=>before.has(k)!==data.scan.checks[k])
@@ -262,7 +272,7 @@
       const found=Object.keys(signalNames).filter(k=>data.scan.checks?.[k])
       const grade=data.scan.checks?found.length+'/7 signals':'Unavailable'
       const rows=history().filter(r=>r.scope!==scope||r.stamp!==stamp)
-      rows.push({scope,stamp,grade,found,version:2,ready:readinessLabel(data.scan),rank:coverage(data.cityRows),mobile:mobile?.score})
+      rows.push({scope,stamp,grade,found,version:3,ready:readinessLabel(data.scan),rank:coverage(data.cityRows),mobile:mobile?.score})
       localStorage.setItem(storeKey(),JSON.stringify(rows.slice(-50)))
       $('history-status').textContent='Saved on this device. We keep the last 50 checks per website.'
       trend()
@@ -348,7 +358,7 @@
     if(!stamp){
       stamp=data.scan.speed?.at||new Date().toISOString()
       const {host,speed,checks,maps}=data.scan
-      $('psi').href='https://pagespeed.web.dev/analysis?url='+encodeURIComponent('https://'+host+'/')
+      $('psi').href='https://pagespeed.web.dev/analysis?url='+encodeURIComponent('https://'+host+(data.scan.localePath||'/'))
       $('mobile-test').hidden=!maps
       if(norm(host)==='sequoiageo.com'&&Date.now()<Date.parse('2027-01-08T00:00:00Z')){
         $('mobile-state').textContent='Archived Lighthouse mobile lab test, Jan 1, 2027 · 86/100 · Largest Contentful Paint 1.30 s · Layout shift 0 · Blocking time 560 ms. Run a new test to compare.'

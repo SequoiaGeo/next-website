@@ -19,21 +19,21 @@
     const channels={link:'Link',form:'Form',button:'Button',widget:'widget'}
     const rows=[
       ['Trade in title or H1',r.trade,e.service,'Name your trade in the page title or first heading.'],
-      ['Area in page text',r.market,e.market,e.locator?'We found a location link. Check that visitors can see a city or county you serve next to your main service.':'Name a city or county you serve near your main service.'],
-      ['Tap to call',r.phone,'Labeled link','Give the phone link a clear label and test it on mobile.'],
-      ['Online request',r.request,(e.scheduler?'Scheduling ':'Request ')+(channels[e.scheduler||e.direct]||'').toLowerCase(),'Check for a booking or quote option after the page loads.']
+      [e.marketSource==='heading'?'Area in headline':'Area in page text',r.market,e.market,e.locator?'Try the location finder with a service ZIP code. Confirm which office covers it.':'Name a city or county you serve near your main service.'],
+      ['Tap to call',r.phone,'Labeled link',e.phoneIssue?'Verify the phone link against the displayed number and approved tracking numbers.':'Give the phone link a clear label and test it on mobile.'],
+      ['Online request',r.request,(e.scheduler?'Scheduling ':'Request ')+(channels[e.scheduler||e.direct]||'').toLowerCase(),e.candidate?'Try the possible widget on mobile and confirm where the request goes.':'Check for a booking or quote option after the page loads.']
     ]
     const gap=rows.find(row=>!row[1])
     $('ready-count').textContent=rows.filter(row=>row[1]).length+' / 4'
     $('ready-next').textContent=gap?gap[3]:'All four signals found. Try a test request on your phone and confirm who receives it.'
     for(const [name,found,detail] of rows){
       const li=make('li','')
-      li.append(make('span',name),make('strong',found?detail:'Check manually'))
+      li.append(make('span',name),make('strong',found?detail:name==='Online request'&&e.candidate?'Possible widget':name==='Tap to call'&&e.phoneIssue?'Verify number':'Check manually'))
       if(!found)li.className='ready-gap'
       $('ready-list').append(li)
     }
   }
-  function render({host, checks: flags, signals, maps,liveAI,speed,readiness:quality}) {
+  function render({host, checks: flags, signals, maps,liveAI,speed,readiness:quality,localePath}) {
     if (!host || !checks.every(([key]) => typeof flags?.[key] === 'boolean')) throw Error()
     const missing = checks.filter(([key]) => !flags[key])
     $('site-name').textContent = host
@@ -46,23 +46,57 @@
       return li
     }))
     $('next-title').textContent = missing.length ? 'What to check first' : 'Now test the customer experience'
-    const next = missing.length ? missing.slice(0,3).map(row => row.slice(2)) : [
+    const e=signals?.evidence
+    const next = missing.length ? missing.slice(0,3).map(row => {
+      if(row[0]==='area'&&e?.locator)return ['Test the location finder','Enter a ZIP code and check which office covers it.']
+      if(row[0]==='contact'&&e?.candidate)return ['Test the possible widget','Open the control on a phone before deciding whether another form is needed.']
+      if(row[0]==='call'&&e?.phoneIssue)return ['Verify the number','Inspect the dial target for placeholders or tracking substitutions.']
+      return row.slice(2)
+    }) : [
       ['Test your phone number','Tap the number on a phone. Confirm who answers and whether they can schedule a job.'],
       ['Follow a booking request','Send a labeled test and confirm it reaches the person who schedules work. Exclude it from lead counts.'],
       ['Check your service area','Ask someone outside your team to name your service and city after five seconds on the homepage.']
     ]
-    $('fixes').replaceChildren(...next.map(([title,detail]) => {
-      const li = make('li','')
-      li.append(make('strong',title),make('p',detail))
-      return li
-    }))
-    $('site-fixes').hidden=signals?.audience==='general'
-    if($('site-fixes').hidden)$('fixes').replaceChildren()
+    const showFixes=general=>{
+      $('site-fixes').hidden=general
+      if(general){$('fixes').replaceChildren();return}
+      $('fixes').replaceChildren(...next.map(([title,detail]) => {
+        const li = make('li','')
+        li.append(make('strong',title),make('p',detail))
+        return li
+      }))
+    }
+    showFixes(signals?.audience==='general')
     $('home-evidence').hidden=false
     $('compare').hidden=false
     readiness(quality,signals?.evidence)
-    window.sequoiaLocal?.show({host,checks:flags,signals,maps,liveAI,speed,readiness:quality},checks)
+    const scan={host,checks:flags,signals,maps,liveAI,speed,readiness:quality,localePath}
+    window.sequoiaLocal?.show(scan,checks)
+    if(e){
+      $('business-view').hidden=false
+      const choice=$('audience')
+      choice.value=signals.audience
+      $('audience-status').textContent='Suggested from the homepage. Change if needed.'
+      choice.onchange=()=>{
+        scan.userSelected=true
+        signals.audience=choice.value
+        const general=choice.value==='general'
+        scan.readiness=general?null:{trade:!!e.service,market:!!e.market,phone:e.labeledCall,request:!!e.direct}
+        showFixes(general)
+        guidanceNote(general)
+        readiness(scan.readiness,e)
+        $('audience-status').textContent='Guidance updated. The homepage checks are unchanged.'
+        window.scorePlan.show(scan)
+      }
+    }
     display()
+  }
+  const generalNote='We could not confirm a home service business. Starting with general website checks.'
+  function guidanceNote(general,initial=false){
+    const note=$('scan-note')
+    const base=note.textContent.replace(generalNote,'').replace('Showing general website checks.','').trim()
+    note.textContent=[base,general?(initial?generalNote:'Showing general website checks.'):''].filter(Boolean).join(' ')
+    note.hidden=!note.textContent
   }
   function display(){
     $('scan-start').hidden = true
@@ -114,6 +148,8 @@
   }
   function panels(available){
     readiness(null)
+    $('business-view').hidden=true
+    $('audience').onchange=null
     for(const id of ['grades','report-nav','mobile','tools','save','review','home-evidence','compare'])$(id).hidden=!available
     $('scan-recovery').hidden=available
     $('scan-note').hidden=true
@@ -157,10 +193,10 @@
       const notes=[]
       if(rootOnly)notes.push('Only the homepage was checked. The submitted path or query was excluded.')
       if(website!==data.host)notes.push(website+' redirected to '+data.host+'. The score and domain matches use the destination.')
-      if(data.signals?.audience==='general')notes.push('We couldn’t confirm a home-service contractor from this homepage. These are general website checks. Local search comparisons are optional.')
+      if(data.localePath)notes.push('Regional homepage checked at '+data.host+data.localePath+'.')
       if(!checks.some(([key])=>!data.checks[key]))notes.push('All seven signals appeared in the HTML. This does not verify that calls or bookings go through.')
       $('scan-note').textContent=notes.join(' ')
-      $('scan-note').hidden=!notes.length
+      guidanceNote(data.signals?.audience==='general',true)
     }catch{error=controller.signal.aborted?messages.timeout:'The check was interrupted. Check your connection and retry.'}
     finally{
       clearTimeout(progress);clearTimeout(timer)
@@ -176,7 +212,7 @@
   }
   $('save').onclick = () => window.print()
   $('again').onclick = () => {
-    readiness(null)
+    panels(false)
     window.sequoiaLocal?.reset()
     $('warning').textContent='We found a noindex instruction. Check whether this homepage should appear in search before you remove it.'
     $('site-results').hidden = true
