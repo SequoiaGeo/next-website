@@ -11,11 +11,11 @@ const html = `<!doctype html>
 <link rel="stylesheet" href="/scorecard-assets/plan.css?v=1">
 <script src="/scorecard-assets/check.js?v=3" defer></script>
 <script src="/scorecard-assets/markets.js?v=3" defer></script>
-<link rel="stylesheet" href="/scorecard-assets/suite.css?v=1">
-<script src="/scorecard-assets/suite.js?v=4" defer></script>
-<script src="/scorecard-assets/plan.js?v=3" defer></script>
+<link rel="stylesheet" href="/scorecard-assets/suite.css?v=2">
+<script src="/scorecard-assets/suite.js?v=5" defer></script>
+<script src="/scorecard-assets/plan.js?v=4" defer></script>
 <script src="/scorecard-assets/local.js?v=8" defer></script>
-<script src="/scorecard-assets/site.js?v=6" defer></script></head>
+<script src="/scorecard-assets/site.js?v=7" defer></script></head>
 <body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/contact#book">Talk to Aaron</a></div></header>
 <main>
 <div id="scanner">
@@ -23,7 +23,7 @@ const html = `<!doctype html>
 <div class="intro"><p class="cap">Free for home service contractors</p>
 <h1>Sequoia Scorecard</h1>
 <p>Can a homeowner find your shop and book a visit? Check your website, compare visibility by ZIP code and see where we’d start.</p>
-<p class="fine">Get a 30-day plan and a printable report. Compare a ChatGPT answer or see a dated research sample in select markets.</p>
+<p class="fine">See your homepage checks, a contractor readiness score when we recognize your trade, and a printable plan. Compare a ChatGPT answer or see a dated research sample in select markets.</p>
 <p class="fine">Built by Aaron Husak, who ran Balanced Comfort for 13 years. Start with the issues that could cost your team a call.</p></div>
 <div class="card scan-card">
 <form id="scan" novalidate>
@@ -42,6 +42,14 @@ const html = `<!doctype html>
 <p id="scan-note" hidden></p>
 <div id="scan-recovery" hidden><button id="correct-site">Edit website and retry</button> <a href="/contact#book">Ask Aaron to check it</a></div>
 <div id="grades" aria-label="Signals by category"></div>
+<section id="readiness" aria-labelledby="readiness-title" hidden>
+<div class="ready-head"><h2 id="readiness-title">Conversion readiness</h2><strong id="ready-count"></strong></div>
+<p id="ready-next"></p>
+<ul id="ready-list"></ul>
+<details><summary>How this score works</summary>
+<p>Each of the four checks earns one point. We look for a trade in the title or first main heading, a named U.S. service area in the copy, a labeled phone link and a scheduling or quote option. A general contact link counts toward the seven basics only.</p>
+<p>We inspect initial HTML and skip explicitly hidden controls. CSS and scripts can change what customers see. Check the page on a phone. We haven’t called, tested delivery or confirmed appointments.</p></details>
+</section>
 <nav id="report-nav" class="jumpbar" aria-label="Report shortcuts"><a href="#action-plan">Your plan</a><a href="#tools">PDF &amp; history</a><a href="#review">Review with Aaron</a></nav>
 <section id="action-plan" class="card" aria-labelledby="action-title" hidden>
 <p class="cap">Sequoia GEO · Your next steps</p>
