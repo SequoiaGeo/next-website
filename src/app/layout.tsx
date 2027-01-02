@@ -189,7 +189,7 @@ export default function RootLayout({
             document.getElementById("choice-layout").sheet.insertRule("[data-initial-consent]{display:none}");
         } catch {}`}} />
         <link rel="describedby" href="/llms.txt" type="text/markdown" />
-        <link rel="preload" href="/fonts/sequoia-inter-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/sequoia-inter-latin.woff2" as="font" media="(min-width: 768px)" type="font/woff2" crossOrigin="anonymous" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -205,7 +205,7 @@ export default function RootLayout({
 
         {/* Stream the consent prompt before content so its height is known on slow connections. */}
         <Script src="/scorecard-assets/journey.js?v=1" strategy="afterInteractive" />
-        <CookieBanner gaId={process.env.NEXT_PUBLIC_GA_ID} clarityId={process.env.NEXT_PUBLIC_CLARITY_ID} />
+        <Suspense fallback={null}><CookieBanner gaId={process.env.NEXT_PUBLIC_GA_ID} clarityId={process.env.NEXT_PUBLIC_CLARITY_ID} /></Suspense>
         <ChromeGate>
           <Suspense fallback={null}><Navigation /></Suspense>
         </ChromeGate>

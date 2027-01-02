@@ -53,7 +53,7 @@ export default function Home() {
   return (
     <div className="forest-home">
       <PageUpdate path="/" modified="2027-01-02" />
-      <Hero />
+      <Suspense fallback={null}><Hero /></Suspense>
       <div id="home-scorecard-results" />
       <section aria-labelledby="scorecard-benefits-title" className="border-b border-[#d4ded5] bg-[#f1f6f1] text-[#102b1f]">
         <div className="mx-auto max-w-6xl px-6 py-9 sm:py-12 lg:px-8">
@@ -68,6 +68,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <div className="home-detail-sections">
       <Suspense fallback={null}>
       <section aria-labelledby="expertise-title" className="mx-auto max-w-6xl px-6 py-14 text-[#0D2318] sm:py-20 lg:px-8">
         <h2 id="expertise-title" className="text-3xl font-bold tracking-tight sm:text-4xl">Marketing and AI search expertise</h2>
@@ -226,6 +227,7 @@ export default function Home() {
       </section>
       </Suspense>
       <p className="forest-results-note">Results vary. Rankings, lead volume and AI recommendations are not guaranteed.</p>
+      </div>
     </div>
   );
 }
