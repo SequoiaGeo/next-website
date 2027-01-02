@@ -9,6 +9,7 @@ const nextConfig = {
   },
   async headers() {
     return [
+      { source: "/downloads/ai-search-field-guide-76fa31.pdf", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
       { source: "/outback-proposal", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
       { source: "/proposals/outback/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
       {

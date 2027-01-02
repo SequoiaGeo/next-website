@@ -89,6 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/case-studies/window-insulation-company`, lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.7 },
 
     // Guides and resources
+    { url: `${BASE_URL}/resources/ai-search-workbook`, lastModified: "2027-01-01", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/clovis`, lastModified: "2026-09-25", changeFrequency: "monthly", priority: 0.5 },
     { url: `${BASE_URL}/resources/will-chatgpt-choose-your-estimate`, lastModified: "2026-09-25", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/resources`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },

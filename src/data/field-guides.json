@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "choose-a-service-page-for-ai-search",
+    "title": "How to pick the first service page to improve for AI search",
+    "description": "Use three recent customer questions to find one page worth changing. Give dispatch a way to check whether the rewrite helps.",
+    "start": 2464,
+    "blocks": [
+      "Which would you rather answer ten times this week? “What is a humidifier?” or “Will you service mine if someone else installed it?” Both make reasonable article topics. Only one might be stopping someone who already wants to book.",
+      "On A Chat with Chat, Dmitry Dragilev suggested starting with one page a month. The useful part of that advice is the limit. It gives you time to check the answer with your team and see what happens afterward.",
+      "## Ask dispatch for the moment a caller hesitated",
+      "Take three recent calls and write down the last question before each customer booked or hung up. Strip out names and addresses. Ask the dispatcher which answer they have to put people on hold to get.",
+      "Give each question a point for each yes. Does it come up repeatedly? Do you want more of this kind of work? Can someone on your team prove the answer? Keep any question you cannot verify off the publishing list until you have evidence.",
+      "Imagine the installation question ties with “Do you carry filters?” Pick the one where a wrong answer is most likely to waste a truck roll. In this example, sending a technician to equipment your team cannot service costs everyone an afternoon.",
+      "## Find the page that should have answered it",
+      "Read the relevant service page on a phone. Can you find the answer before you reach the appointment button? If the answer is already there, check whether it is buried in a collapsed section or stranded on a different page. A clearer link might be the only change you need.",
+      "For a shop that accepts outside installs after a model check, a useful line might read, “Someone else installed it? Have the brand and model handy when you call. We’ll confirm whether our team services your unit before we schedule a visit.” Check that dispatch can actually do this.",
+      "## Hand the page back to the office",
+      "Save the old copy and date. Ask someone who missed the discussion to answer the original question using only the revised page. If they still need a supervisor, ask which detail is missing. That detail is your next edit.",
+      "Keep a tally of calls that still need clarification over the next four weeks. If another page needs no work, skip it. One page a month is a manageable experiment, never a publishing quota."
+    ]
+  },
+  {
+    "slug": "verify-local-ai-recommendations",
+    "title": "How to check whether an AI recommendation is actually local",
+    "description": "A Las Vegas HVAC search cited a Louisiana source. Learn how to check the territory, service and evidence behind a local answer.",
+    "start": 2136,
+    "blocks": [
+      "A homeowner asks for help in Las Vegas. The answer points to a company in Louisiana. Is the answer wrong? First, check what the link is supposed to prove.",
+      "When Dmitry Dragilev and I followed the sources in our HVAC search, we found that geographic mismatch. A technician in Louisiana could explain a piece of equipment perfectly. A homeowner in Nevada still needs to know who will show up at the house.",
+      "## Split the answer into two questions",
+      "Copy the exact search, date and answer into your notes. Make one list of businesses the answer recommends and another of pages it cites. A business can appear on either list without appearing on the other.",
+      "For each recommendation, ask two questions. Does the company handle this particular job? Does it send a crew to the address in question? Open the links beside each statement. Write down the closest supporting sentence, even if it only answers half the question.",
+      "## Read the service area like a dispatcher",
+      "Imagine a company’s footer shows a Nevada office, its territory page lists Las Vegas, and its service page advertises humidifier installation. You have evidence of local coverage and installation. You still have no confirmation that the company repairs existing units.",
+      "Mark each detail confirmed, contradicted or unclear. Reserve “contradicted” for a conflict such as a current policy explicitly excluding repairs. A city missing from a list may be an omission. A distant mailing address alone proves little about a mobile crew.",
+      "## Fix the ambiguity on your own site",
+      "Give your dispatcher a boundary ZIP code and a real job type. Ask whether the answer changes after hours or incurs a travel charge. If the team agrees on an exception, put it beside the booking action where a customer needs it.",
+      "For example, a shop might write, “We install humidifiers throughout our service area. For repairs, call with your ZIP code and model so dispatch can confirm coverage.” Only use wording that matches how you operate.",
+      "Repeat the same search and save the new links. Even if the recommendation never changes, you can check whether fewer out-of-area callers make it all the way to a canceled appointment."
+    ]
+  },
+  {
+    "slug": "homeowner-prompts-for-ai-search",
+    "title": "How to turn a service call into an AI search test",
+    "description": "Compare three versions of a homeowner’s question to uncover a brand, symptom or service detail that search results leave unanswered.",
+    "start": 1793,
+    "blocks": [
+      "“Best HVAC company in Las Vegas” tells you very little about the person searching. “My whole-house humidifier runs, but the air still feels dry. Who in Las Vegas works on this model?” gives you a job to investigate.",
+      "In our walkthrough, Dmitry Dragilev spotted a source that left out Bosch even though the search mentioned the brand. That is a good reason to look closer. It does not establish that the page is wrong or that adding a brand name will earn a recommendation.",
+      "## Start before the technician arrives",
+      "Ask the person who answers your phones for the words a customer used before anyone diagnosed the problem. Leave out the name, street, serial number and contact details. If you write down a technical diagnosis the homeowner learned later, you will be testing a different question.",
+      "## Run three searches in separate conversations",
+      "Use the same tool and city throughout. Save the answer and cited URLs each time. These examples assume the customer knows the type of equipment.",
+      "1. Who repairs whole-house humidifiers in Las Vegas?\n2. Who repairs whole-house humidifiers in Las Vegas when the unit runs but the air stays dry?\n3. Repeat the second question with the actual brand and model added.",
+      "The second version adds the symptom. The third adds equipment details. If the third answer names a different company, open the source before assuming the company handles the model. Look for an explicit repair offering. Selling equipment and servicing it are different jobs.",
+      "## Write the missing answer in the right place",
+      "Suppose the homeowner can find a list of brands but no way to check whether the shop repairs an older model. Put the verification process beside the list. Tell the caller which information dispatch needs and when they can expect confirmation.",
+      "Try the same comparison for a roofer. Start with roof leaks, add water around a skylight after heavy rain, then specify the roof material. Ask the estimator which detail changes who gets sent. If the answer is “none of them,” skip the extra page and improve the existing intake instructions instead."
+    ]
+  },
+  {
+    "slug": "track-service-page-calls-after-ai-search-edits",
+    "title": "How to tell if a service page edit brought in better calls",
+    "description": "Keep a 28-day record of citations, qualified calls and booked jobs. Use a comparison page to check whether weather or staffing explains a change.",
+    "start": 1379,
+    "blocks": [
+      "Suppose your HVAC company appeared in four of twelve AI answers this month, up from one last month. The phone rang three times with qualified inquiries in each period. One customer booked each time. What improved?",
+      "In that example, your company showed up more often in a small sample. The office booked exactly the same amount of work. Both things belong in the report.",
+      "## Decide what counts before you change the page",
+      "On A Chat with Chat, Dmitry Dragilev discussed how the same prompt can produce different answers. Here is the test I would run at a service shop to put those answers in context.",
+      "Save the old page and note the edit date. Pull the previous 28 days of visits, qualified inquiries and bookings. Pick a definition your office can use consistently. For example, count a new caller who asks for a job you perform inside your territory. Count repeat calls about the same job once. Keep forms separate until you can match them to calls.",
+      "## Keep two records side by side",
+      "Once a week, run the same three questions in fresh chats. Record the tool, date, location context and exact wording. Note whether the business was named and whether the edited URL was cited. A crawler fetching a page is another separate observation. It cannot tell you that a homeowner saw it.",
+      "In the office, ask “How did you first hear about us?” Give the caller room to answer. If they mention an assistant, ask what they searched for. Keep that response separate from any referral data on the website. If you cannot connect a call to the page, label it unknown.",
+      "## Check the calendar before claiming a win",
+      "After another 28 days, compare the periods. Look at an unchanged page with similar demand. If calls to both pages jumped during a heat wave, weather could explain the increase. Note changes in ad spending, phone coverage and appointment availability too.",
+      "If inquiries rise while bookings stay flat, review why the last few qualified calls went unbooked. The next move might be opening appointment slots. When the counts are small, extend the observation period and report the raw numbers. A before-and-after comparison alone cannot establish what caused the change."
+    ]
+  },
+  {
+    "slug": "interview-technicians-for-service-page-copy",
+    "title": "How to interview a technician for better service page copy",
+    "description": "Ask a technician when a draft is wrong. Turn the exception into a useful answer, then check the booking promise with dispatch.",
+    "start": 1576,
+    "blocks": [
+      "“We work on every major brand.” Read that line out loud to a technician and ask, “Which call would make you wish we hadn’t said that?”",
+      "That question can uncover a detail a homeowner needs much more than another paragraph about experience. Maybe you install one brand but only service units under a specific agreement. Maybe your office needs a model number before it can assign the job.",
+      "Dmitry Dragilev described taking an AI draft to a former IRS officer for review. In a home service business, I would start with the technician who handled the last job like the one you are writing about.",
+      "## Spend ten minutes on one exception",
+      "Bring one paragraph to the interview. Ask the technician to walk you through a recent job without identifying the customer. Give them time to finish each answer.",
+      "1. What did the caller notice before anyone knew the cause?\n2. What did you learn on site that changed the plan?\n3. What could dispatch have asked before sending you?\n4. When would the advice in this paragraph be wrong?",
+      "Write down the phrase the technician uses twice. If they keep asking whether the unit serves one room or the entire house, that distinction probably belongs near the top of the page.",
+      "## Give the homeowner a next step",
+      "A draft for a shop that services whole-house units might read, “We repair humidifiers connected to your home’s heating system. If you’re calling about a portable unit, we don’t service those. Have the model number handy if you already have it.”",
+      "That answer lets someone with a portable unit rule the shop out without waiting on hold. It also tells an eligible caller what will help the office.",
+      "## Get two different approvals",
+      "Have the technician check the equipment description. Then ask dispatch to read it as a promise. Can they do what the copy suggests on a busy Friday? If the answer depends on location or staffing, say what the customer needs to confirm.",
+      "Save the reviewer roles and date with the draft. When the service agreement changes, the office will know which paragraph needs another look."
+    ]
+  },
+  {
+    "slug": "fact-check-chatgpt-service-claims",
+    "title": "How to fact-check a ChatGPT answer before it goes on your website",
+    "description": "Use a claim-by-claim check to catch service, location and timing promises that an AI citation cannot support.",
+    "start": 219,
+    "blocks": [
+      "“We offer same-day Bosch humidifier repair across Las Vegas.” Imagine that sentence appears in a draft for your website. It sounds specific. Is there a single person in the office who can confirm all of it?",
+      "Dmitry Dragilev described opening the links behind an AI answer and finding that none supported the claim he was checking. Here is how to run that check before a polished sentence becomes a promise your dispatcher has to explain.",
+      "## Break the sentence into promises",
+      "Start with the verb. Does the business repair these units, or does it only install them? Next check the brand and equipment together. A page listing Bosch alongside a separate list of services leaves room for doubt about the combination.",
+      "Check “across Las Vegas” against the actual dispatch territory. Finally, ask what “same-day” means. A callback today, a technician arriving today and a completed repair today are three different commitments.",
+      "## Keep a short evidence log",
+      "For each promise, save the original URL or internal policy, the exact words that support it and the date checked. Mark it supported, contradicted or unverified. Two articles repeating the same source still give you one underlying piece of evidence.",
+      "For example, a scheduling page saying “We return calls the same day” supports a callback promise. It says nothing about parts availability or when the repair will be finished. Remove the repair deadline unless the team can substantiate it.",
+      "## Let AI organize the check",
+      "Use this prompt with public excerpts you have reviewed. Keep customer details and internal records out of the chat.",
+      "“Split the draft into individual promises. For each one, quote the exact words from the supplied excerpts that support it. Name the source. If nothing supports it, write unknown. Flag any contradictory passage. Leave the draft unchanged.”",
+      "Compare every quote with its source yourself. If you later connect a research tool to your workflow, start by generating a review list. Leave publishing to someone who can verify the promises with the business.",
+      "For the example above, a narrower answer might be “Call with your ZIP code and model number. We’ll check coverage and tell you the next available appointment.” Have dispatch confirm even that version before it goes live."
+    ]
+  }
+]

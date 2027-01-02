@@ -29,10 +29,21 @@ export async function POST(req: Request) {
     const safeName = escapeHtml(name);
     const safeEmail = escapeHtml(email);
 
-    // Both guide forms post here. Branch content on the client-sent source so
-    // AI-guide subscribers stop receiving the LSA guide email by mistake.
+    // Match the workbook first because the older guide uses a broad AI match.
+    const workbook = body.source === "ai_search_workbook";
+    const lesson = typeof body.lesson === "string" && /^[1-6]$/.test(body.lesson) ? body.lesson : "";
+    const workbookPath = "/resources/ai-search-workbook" + (lesson ? "?lesson=" + lesson : "");
     const isAiGuide = /ai/i.test(String(body.source || ""));
-    const guide = isAiGuide
+    const guide = workbook ? {
+      subject: "Your AI Search Field Guide for Contractors",
+      heading: `Hi ${safeName}, your workbook is ready.`,
+      blurb: "Save the PDF before filling it out. Start with a question your office hears every week. Use the six worksheets to check the sources, improve one page and track qualified calls and booked jobs.",
+      pdfUrl: "https://www.sequoiageo.com/downloads/ai-search-field-guide-76fa31.pdf",
+      notifSubject: `AI Search Field Guide request: ${name}`,
+      notifSource: "www.sequoiageo.com" + workbookPath,
+      ghlSource: "AI Search Field Guide",
+      ghlTag: "ai-search-workbook",
+    } : isAiGuide
       ? {
           subject: "Your AI Website SEO Guide",
           heading: `Hey ${safeName}, here's your AI SEO guide.`,
@@ -79,8 +90,7 @@ export async function POST(req: Request) {
             Download the Guide (PDF)
           </a>
           <p style="color: #555; line-height: 1.6; margin: 0 0 12px;">
-            If you want someone to audit your LSA setup and tell you whether you're leaving money
-            on the table, that's what the first conversation is for.
+            ${workbook ? "Want to talk through a page with us? Bring the question and the link to your page." : "Want help reviewing your marketing? Bring your questions to the first conversation."}
           </p>
           <p style="margin: 0 0 24px;">
             <a href="https://sequoiageo.com/contact" style="color: #1A5C3A; font-weight: 600;">
@@ -137,7 +147,7 @@ export async function POST(req: Request) {
     const ghlWebhookUrl = process.env.GHL_WEBHOOK_URL;
     const firstName = name.split(" ")[0];
     const lastName = name.split(" ").slice(1).join(" ") || "";
-    const source = isAiGuide ? "ai_seo_guide" : "lsa_guide";
+    const source = workbook ? "ai_search_workbook" : isAiGuide ? "ai_seo_guide" : "lsa_guide";
     const legacyWebhookPayload = {
       firstName,
       lastName,
@@ -158,7 +168,7 @@ export async function POST(req: Request) {
         lastName,
         email,
         source,
-        landingPath: isAiGuide ? "/ai-website-seo-guide" : "/lsa-guide",
+        landingPath: workbook ? workbookPath : isAiGuide ? "/ai-website-seo-guide" : "/lsa-guide",
         isSyntheticTest,
       },
       {
@@ -170,7 +180,8 @@ export async function POST(req: Request) {
     if (!landed[1] && !crmCapture.durable) {
       return NextResponse.json({ error: "Failed to process" }, { status: 500 });
     }
-    return NextResponse.json({ success: true, captured: true, leadId, isSyntheticTest });
+    return NextResponse.json({ success: true, captured: true, leadId, isSyntheticTest,
+      ...(workbook ? { pdfUrl: guide.pdfUrl } : {}) });
   } catch (err) {
     console.error("Guide capture error:", err);
     return NextResponse.json({ error: "Failed to process" }, { status: 500 });

@@ -1,3 +1,4 @@
+import lessons from "./field-guides.json";
 import articles from "./buyer-articles.json";
 
 // Blog post metadata used by sitemap.ts and potentially other listings.
@@ -10,6 +11,7 @@ export interface BlogPostMeta {
 }
 
 export const blogPostsMeta: BlogPostMeta[] = [
+  ...lessons.map(({slug}) => ({slug,dateISO:"2027-01-01"})),
   ...articles.map(({ slug }) => ({ slug, dateISO: "2027-01-01" })),
   { slug: "measure-ai-search-hvac-plumbing", dateISO: "2026-12-14", modifiedDateISO: "2027-01-01" },
   { slug: "contractor-website-inquiries-estimates", dateISO: "2026-12-14" },
