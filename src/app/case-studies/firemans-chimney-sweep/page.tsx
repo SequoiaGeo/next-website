@@ -4,8 +4,8 @@ const data = {
   "slug": "firemans-chimney-sweep",
   "name": "A Fireman’s Chimney Sweep · Treasure Valley, Idaho",
   "published": "2026-07-07",
-  "title": "When search visibility grew, fewer people clicked",
-  "summary": "Google showed the chimney company’s site 24,500 times in 28 days, up from 7,480, while clicks fell from 129 to 89. Which searches lead to a scheduled sweep?",
+  "title": "228% more Google Search impressions",
+  "summary": "Google showed the chimney company’s site about 24,500 times in 28 days, up from 7,480. Clicks fell from 129 to 89. Which searches lead to a scheduled sweep?",
   "evidence": "Google Search Console · Two 28-day periods ending December 22, 2026",
   "question": "Which services are homeowners trying to book?",
   "action": "We rebuilt the former Wix site with separate pages for the work the company does and the communities it serves. We redirected older links and made it easier to call or request a quote on a phone. The next step is to separate local service searches from general chimney questions before changing those pages.",
@@ -39,9 +39,9 @@ export const metadata = caseMeta(data);
 
 export default function Study() {
   return <ClientCase data={data}>
-    <details className="rounded-xl border border-[#c2d4c6] bg-white p-5">
-      <summary className="cursor-pointer font-semibold">What the earlier post-launch comparison showed</summary>
+    <section className="rounded-xl border border-[#c2d4c6] bg-white p-5">
+      <h2 className="text-2xl font-bold">365% more organic clicks in an earlier comparison</h2>
       <p className="mt-3">The earlier report showed a rise from 26 to 121 organic clicks. It compared June 5 to July 4 with September 14 to October 13, 2026. Both periods follow launch. Clicks are not unique customers. These 30-day samples are separate from the two 28-day windows above.</p>
-    </details>
+    </section>
   </ClientCase>;
 }

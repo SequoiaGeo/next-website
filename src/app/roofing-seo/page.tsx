@@ -1,4 +1,3 @@
-import { tradePageDate } from "@/data/comparison-date";
 import PageUpdate from "@/components/PageUpdate";
 import FaqJsonLd from "@/components/FaqJsonLd";
 import FieldExpert from "@/components/FieldExpert";
@@ -11,7 +10,7 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 import TradeSearchCoverage from "@/components/TradeSearchCoverage";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": tradePageDate },
+  other: { "dcterms.modified": "2027-01-02" },
   title: "Roofing SEO: Costs, What to Check, and How to Choose (2027 Guide)",
   description:
     "A 2027 guide to roofing SEO: what the work involves, what it costs at the providers that publish prices, what to check before you sign, and how to judge it by booked jobs, from a home services operator.",
@@ -68,7 +67,7 @@ const faqs = [
 export default function RoofingSeoPage() {
   return (
     <>
-      <PageUpdate modified={tradePageDate} path="/roofing-seo" />
+      <PageUpdate modified={"2027-01-02"} path="/roofing-seo" />
       <ServiceJsonLd
         serviceType={"Roofing SEO"}
         description={"SEO for roofing companies led by Aaron Husak, whose home-services career began in 2006 and includes 13 years as an owner and operator."}
@@ -137,8 +136,7 @@ export default function RoofingSeoPage() {
             <p className="mt-2 text-sm leading-relaxed text-gray-500">
               Luma Exteriors is not a roofing company. It is a premium Austin siding, windows, and
               doors contractor. A May 28, 2026 geo-grid scan placed it in the top three across 88%
-              to 96% of its measured service area for two siding queries. Reviews grew from 9 to
-              28 while holding a 5.0 rating. This is local-search operating evidence from an
+              to 96% of its measured service area for two siding queries. <strong>Google reviews grew 211%</strong>, from 9 to 28 by June 16, 2026, with a 5.0 rating. This is local-search operating evidence from an
               adjacent exterior trade, not a claim about roofing leads or jobs booked.
             </p>
             <Link

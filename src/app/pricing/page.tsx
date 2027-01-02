@@ -8,7 +8,7 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 
 
 export const metadata = {
-  other: { "dcterms.modified": "2026-12-24" },
+  other: { "dcterms.modified": "2027-01-02" },
   title: "AI Search Pricing for Home Services | Sequoia GEO",
   description: "Compare AI Search Foundation at $1,799 a month with Core from $4,500. See monthly work, second location costs, notice terms and the work guarantee.",
   alternates: {canonical:"https://www.sequoiageo.com/pricing"},
@@ -49,7 +49,7 @@ const catalog = {
 export default function PricingPage(){
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(catalog)}}/>
-    <PageUpdate path="/pricing" modified="2026-12-24" />
+    <PageUpdate path="/pricing" modified="2027-01-02" />
       <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:"Pricing",url:"https://www.sequoiageo.com/pricing"}]} />
     <FaqJsonLd faqs={[ownership, ...faqs]}/>
     <section className="bg-[#0D2318] px-5 py-16 text-white">
@@ -75,7 +75,7 @@ export default function PricingPage(){
         </Link>
         <Link className="rounded-xl border border-[#bdd0c4] p-5" href="/case-studies/window-insulation-company">
           <strong className="block underline">Paid campaign review</strong>
-          <p className="mt-2">One contractor’s cost per verified inquiry fell 39% from February to March 2026. See the budget and volume trade-off.</p>
+          <p className="mt-2">One contractor’s cost per verified inquiry fell <strong>39%</strong>, from $125.38 in February to $76.04 in March 2026. With less ad spend, inquiries fell from 242 to 98.</p>
         </Link>
       </div>
       <p className="mt-3">These are examples of work across engagements. The comparison above defines what each plan includes.</p>

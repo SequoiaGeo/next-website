@@ -5,7 +5,7 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 import TradeAiSearchNav from "@/components/TradeAiSearchNav";
 
 export const metadata = {
-  other: { "dcterms.modified": "2026-12-24" },
+  other: { "dcterms.modified": "2027-01-02" },
   title:"AI Search for Home Services | Sequoia GEO",
   description:"See how contractors can check who AI recommends for repairs and installations, correct public information and trace inquiries to appointments.",
   alternates:{canonical:"https://www.sequoiageo.com/ai-search-for-home-services"}
@@ -24,15 +24,16 @@ const plans = [
 ];
 export default function HomeServiceSearch(){
   return <>
-    <PageUpdate path="/ai-search-for-home-services" modified="2026-12-24" />
+    <PageUpdate path="/ai-search-for-home-services" modified="2027-01-02" />
     <ServiceJsonLd serviceType="AI search visibility for HVAC, plumbing and home service companies" description="Sequoia GEO checks local recommendations in ChatGPT, Gemini and Google AI Overviews, improves service pages and business listings, and compares answers with the same questions over time." url="https://www.sequoiageo.com/ai-search-for-home-services" />
       <section className="bg-[#0D2318] px-5 py-16 text-white">
       <div className="mx-auto max-w-5xl">
         <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 24, 2026</p>
         <h1 className="font-serif text-4xl font-bold sm:text-6xl">AI search for home service companies</h1>
-        <p className="my-6 max-w-3xl text-xl">Sequoia GEO helps HVAC and plumbing companies get found in ChatGPT, Gemini and Google AI Overviews. We test local questions, check the sources each answer cites, correct service pages and business listings, then repeat the searches.</p>
-        <p className="mb-6 max-w-3xl text-lg text-[#c8edd2]">If you rely on referrals and have room for more jobs, see who gets recommended when a homeowner has no one to ask. Foundation covers 25 fixed homeowner questions each month for one trade and location. <Link href="/pricing#foundation" className="underline">$1,799 per month</Link>. <Link className="underline" href="/research/car-and-air">See the mixed results for an Atlanta detailing company.</Link></p>
-        <Link className="inline-block rounded-lg bg-[#C8EDD2] px-6 py-4 font-bold text-[#0D2318]" href="/ai-search-assessment">Get My Free AI Search Snapshot</Link>
+        <p className="my-6 max-w-3xl text-xl">Sequoia GEO helps home service companies get found in ChatGPT, Gemini and Google AI Overviews. We test local questions, check the sources each answer cites, correct service pages and business listings, then repeat the searches.</p>
+        <p className="mb-6 max-w-3xl text-lg text-[#c8edd2]">If you rely on referrals and have room for more jobs, see who gets recommended when a homeowner has no one to ask. Foundation covers 25 fixed homeowner questions each month for one trade and location. <Link href="/pricing#foundation" className="underline">$1,799 per month</Link>.</p>
+        <Link className="inline-block rounded-lg bg-[#C8EDD2] px-6 py-4 font-bold text-[#0D2318]" href="/scorecard">Run Sequoia Scorecard</Link>
+        <p className="mt-4">Start with your website. No email required. Prefer a personal review? <Link className="underline" href="/ai-search-assessment">Get a free AI Search Snapshot</Link>.</p>
       </div>
     </section>
     <article className="mx-auto max-w-4xl space-y-5 px-5 py-14 text-lg leading-relaxed text-[#0D2318]">
@@ -41,7 +42,7 @@ export default function HomeServiceSearch(){
       <p>Compare <Link className="underline" href="/agency-guides/hvac-ai-search">HVAC agencies</Link> or <Link className="underline" href="/agency-guides/plumbing-ai-search">plumbing agencies</Link> by monitoring, implementation, fees and terms.</p>
       <p>These three records show why the distinction matters.</p>
       <dl className="divide-y divide-[#bcd2c1] rounded-xl border border-[#bcd2c1] bg-[#f7faf6] px-5">
-        <div className="py-5"><dt className="font-bold">Which companies did AI name?</dt><dd>Car and Air, an automotive detailing shop, appeared in 40 more Gemini answers in December 2026 than in November. We checked 392 answers each month. <Link href="/research/car-and-air" className="font-semibold underline">Check all 28 questions and platform counts</Link>.</dd></div>
+        <div className="py-5"><dt className="font-bold">Which companies did AI name?</dt><dd><strong>53% more mentions in Gemini answers.</strong> Gemini named Car and Air, an automotive detailing shop, in 116 of 392 answers in December 2026, up from 76 of 392 in November. <Link href="/research/car-and-air" className="font-semibold underline">Check all 28 questions and platform counts</Link>.</dd></div>
         <div className="py-5"><dt className="font-bold">What happens after a homeowner clicks?</dt><dd>We tested four mobile paths for Amazing Air Solutions so visitors can check service fees and request a visit. <Link href="/case-studies/amazing-air-solutions" className="font-semibold underline">See how the service request works</Link>.</dd></div>
         <div className="py-5"><dt className="font-bold">Did more people call the plumber?</dt><dd>In May 2026, KABAM’s owner reported higher weekly call volume. His Google profile measures taps. <Link href="/case-studies/kabam-plumbing" className="font-semibold underline">Hear the owner and see what the records support</Link>.</dd></div>
       </dl>

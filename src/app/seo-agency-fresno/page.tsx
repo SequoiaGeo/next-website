@@ -30,7 +30,7 @@ const localQuestions = [
 export const metadata: Metadata = {
   title: "Contractor SEO in Fresno | Google Maps & AI Search",
   description:
-    "Fresno contractor SEO and AI search for HVAC and plumbing companies. See how homeowners find you on Google Maps and ChatGPT. Get a free AI Search Snapshot.",
+    "Local SEO and AI search for Fresno home service companies. See how homeowners find you on Google Maps and ChatGPT. Get a free AI Search Snapshot.",
   alternates: {
     canonical: "https://www.sequoiageo.com/seo-agency-fresno",
   },
@@ -47,7 +47,7 @@ export default function SeoAgencyFresnoPage() {
             "@type": "LocalBusiness",
             "name": "Sequoia GEO",
             "description":
-              "Fresno contractor SEO and AI search for HVAC and plumbing companies. See how homeowners find you on Google Maps and ChatGPT. Get a free AI Search Snapshot.",
+              "Local SEO and AI search for Fresno home service companies. See how homeowners find you on Google Maps and ChatGPT. Get a free AI Search Snapshot.",
             "url": "https://www.sequoiageo.com",
             "telephone": "+15595213122",
             "address": {
@@ -81,7 +81,7 @@ export default function SeoAgencyFresnoPage() {
           <div className="mx-auto max-w-3xl text-center">
             <div className="hidden sm:inline-flex items-center gap-2 rounded-full border border-[#3A9E6A]/30 bg-white px-5 py-2 text-sm font-medium text-[#1A5C3A] shadow-sm mb-6">
               <span className="inline-block h-2 w-2 rounded-full bg-[#3A9E6A]" />
-              Fresno, California · HVAC and plumbing
+              Fresno, California · Home services
             </div>
             <h1 className="text-3xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
               Contractor SEO in Fresno for{" "}

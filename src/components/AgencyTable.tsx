@@ -151,7 +151,7 @@ export default function AgencyTable({keys: entries, title, path, question, descr
           </div>
           <p className="mt-3 max-w-4xl border-l-2 border-[#c69c47] pl-4 text-lg leading-7">{entry.ask}</p>
           {entry.name===sequoia.name && <>
-            <p className="mt-4 max-w-4xl leading-7">Gemini named Car and Air, an automotive detailing shop, in 116 of 392 answers in December 2026, up from 76 in November. <Link href="/research/car-and-air" className={link}>Compare the same 28 questions across platforms</Link>.</p>
+            <p className="mt-4 max-w-4xl leading-7"><strong>53% more mentions in Gemini answers.</strong> Gemini named Car and Air, an automotive detailing shop, in 116 of 392 answers in December 2026, up from 76 of 392 in November. <Link href="/research/car-and-air" className={link}>Compare the same 28 questions across platforms</Link>.</p>
             <p className="mt-3 max-w-4xl leading-7"><strong>Foundation at $1,799/month</strong> covers AI monitoring and local search work. <strong>Core from $4,500/month</strong> adds matching to booked jobs and invoices in one compatible CRM when records share an identifier.</p>
             <Link className={link+" mt-3 inline-block py-2"} href="/ai-search-assessment#assessment-form" data-analytics-source={`guide_${guide}_provider`}>Request your free AI Search Snapshot</Link>
           </>}
