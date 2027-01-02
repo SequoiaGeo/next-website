@@ -11,6 +11,7 @@ const serviceLinks = [
     group: "AI Search for Home Services",
     items: [
       { label: "AI SEO / Search Visibility", href: "/geo-agency" },
+      { label: "Sequoia Scorecard", href: "/scorecard" },
       { label: "AI Search Snapshot", href: "/ai-search-assessment" },
       { label: "AI SEO by Market", href: "/geo-agency#markets" },
     ],

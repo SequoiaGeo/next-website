@@ -1,3 +1,4 @@
+import ResultHeadline from "@/components/ResultHeadline";
 import Link from "next/link";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
@@ -9,7 +10,7 @@ type Case = {
   evidence: string; question: string; action: string; next: string;
   columns: string[]; rows: string[][]; method: string;
 };
-const modified = "2026-12-24";
+const modified = "2027-01-02";
 const base = "https://www.sequoiageo.com";
 const pathFor = (c: Case) => "/case-studies/" + c.slug;
 export function caseMeta(c: Case): Metadata {
@@ -33,7 +34,7 @@ export default function ClientCase({data: c, children}: {data: Case; children?: 
       <div className="mx-auto max-w-4xl">
         <Link href="/case-studies" className="font-semibold text-[#f0cb79] underline underline-offset-4">All client work</Link>
         <p className="mt-8 font-bold text-[#c8edd2]">{c.name}</p>
-        <h1 className="mt-3 max-w-4xl font-serif text-4xl font-bold leading-tight sm:text-5xl">{c.title}</h1>
+        <h1 className="mt-3 max-w-4xl font-serif text-4xl font-bold leading-tight sm:text-5xl"><ResultHeadline title={c.title} dark /></h1>
         <p className="mt-5 max-w-3xl text-xl leading-8">{c.summary}</p>
         <p className="mt-6 text-base text-[#c8edd2]">{c.evidence}</p>
       </div>
@@ -62,9 +63,10 @@ export default function ClientCase({data: c, children}: {data: Case; children?: 
         <Link className="mt-3 inline-block font-semibold underline" href="/research/ai-search-booked-jobs">Use the worksheet to match calls to booked jobs</Link>
       </aside>
       <section className="rounded-xl bg-[#103d2c] p-6 text-white sm:p-8">
-        <h2 className="font-serif text-3xl font-bold">Which jobs do you want more of?</h2>
-        <p className="my-4">Pick one service and one city. Aaron will check who shows up in AI answers and email you three priorities within two business days.</p>
-        <Link href="/ai-search-assessment" className="forest-button">Get my free AI Search Snapshot</Link>
+        <h2 className="font-serif text-3xl font-bold">Can homeowners find you and request a job?</h2>
+        <p className="my-4 max-w-2xl text-lg">Enter your website to check local visibility, phone links and booking options. Get a 30-day action plan. No email required.</p>
+        <Link href="/scorecard" className="forest-button">Run Sequoia Scorecard</Link>
+        <p className="mt-5">Prefer a personal review? <Link className="font-semibold underline underline-offset-4" href="/ai-search-assessment">Request a free AI Search Snapshot</Link>.</p>
       </section>
     </div>
   </article>;

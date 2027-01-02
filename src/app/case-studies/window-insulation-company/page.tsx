@@ -4,8 +4,8 @@ const data = {
   "slug": "window-insulation-company",
   "name": "Window and insulation contractor · California’s Central Valley",
   "published": "2026-07-08",
-  "title": "Cost per verified inquiry fell from $125 to $76",
-  "summary": "A window and door contractor spent $7,452 on Google and Meta ads in March: 98 verified inquiries, each costing 39% less than February, though volume fell.",
+  "title": "39% lower cost per verified inquiry",
+  "summary": "Across Google and Meta, a window and door contractor paid $76.04 per inquiry in March 2026, 39% less than February’s $125.38. On a smaller budget, volume fell from 242 inquiries to 98.",
   "evidence": "February and March 2026 · Paid advertising · Client name withheld",
   "question": "Which campaigns deserved the next dollar?",
   "action": "One campaign assigned $169 in value to a website visit, even if the visitor left without asking for a quote. We rebuilt tracking around calls, forms and quote requests from local homeowners who wanted windows or doors. After February’s review, we cut campaigns that weren’t producing those inquiries and shifted more of the remaining budget toward Google.",
@@ -50,7 +50,7 @@ export const metadata = caseMeta(data);
 export default function Study() {
   return <ClientCase data={data}>
     <section><h2 className="font-serif text-3xl font-bold">Which channel accounted for most of the drop?</h2>
-      <p className="mt-3">Of the 144 fewer inquiries, 93 came from the drop on Meta as its budget fell from $14,613 to $1,161. On Google, cost per inquiry dropped from $113.15 to $71.49. That gave the owner a specific channel to consider if the crews needed more work.</p>
+      <p className="mt-3">Of the 144 fewer inquiries, 93 came from the drop on Meta as its budget fell from $14,613 to $1,161. On Google alone, cost per inquiry fell from $113.15 to $71.49, <strong>37% lower</strong>. That gave the owner a specific channel to consider if the crews needed more work.</p>
     </section>
   </ClientCase>;
 }

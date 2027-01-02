@@ -37,8 +37,8 @@ export type ClientProofPoint = {
 export const clientProof: Record<"afcs" | "kabam" | "amazingAir", ClientProofPoint> = {
     afcs: {
         client: "A Fireman's Chimney Sweep (AFCS)",
-        headline: "Why a rise in search appearances deserved a closer look",
-        detail: "Google impressions more than tripled, but clicks fell from 129 to 89. The next check is which searches came from local homeowners looking for service.",
+        headline: "228% more Google Search impressions",
+        detail: "Impressions rose from about 7,480 to 24,500. Clicks fell from 129 to 89. The next check is which searches came from local homeowners looking for service.",
         source: "Google Search Console, consecutive 28-day periods ending December 22, 2026",
         href: "/case-studies/firemans-chimney-sweep",
     },

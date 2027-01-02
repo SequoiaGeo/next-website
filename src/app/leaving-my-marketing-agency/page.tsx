@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2027-01-01" },
+  other: { "dcterms.modified": "2027-01-02" },
   title: "Should I Fire My Marketing Agency? | Sequoia GEO",
   description:
     "Compare three options for your home service business. See when to keep your agency, ask for a correction or prepare a handoff that protects your calls and bookings.",
@@ -131,7 +131,7 @@ const faqs = [
 export default function LeavingMyMarketingAgencyPage() {
   return (
     <>
-      <PageUpdate path="/leaving-my-marketing-agency" modified="2027-01-01" />
+      <PageUpdate path="/leaving-my-marketing-agency" modified="2027-01-02" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -386,7 +386,7 @@ export default function LeavingMyMarketingAgencyPage() {
               What Honest Measurement Looks Like
             </p>
             <p className="text-lg font-bold text-[#1a1a1a]">
-              What one contractor paid per window and door inquiry
+              39% lower cost per window and door inquiry
             </p>
             <p className="mt-2 text-base leading-relaxed text-gray-700">
               After we rebuilt tracking and cut campaigns, cost per verified inquiry fell from $125.38 in February to $76.04 in March 2026. The lower budget produced 98 inquiries, down from 242.

@@ -4,9 +4,9 @@ const data = {
   "slug": "luma-exteriors",
   "name": "Luma Exteriors · Austin, Texas",
   "published": "2026-07-08",
-  "title": "A billing credit for the wrong kind of window lead",
-  "summary": "Luma installs windows in homes. A request for vehicle glass came through its paid lead inbox. We flagged the mismatch for Google, and the entry later showed a credit.",
-  "evidence": "June and July 2026 · Local Services Ads and Google Business Profile",
+  "title": "39% more Google Business Profile interactions",
+  "summary": "Luma Exteriors recorded 61 interactions in June 2026, up from 44 in May. We also checked which paid inquiries belonged to this siding and window installer.",
+  "evidence": "May to July 2026 · Local Services Ads and Google Business Profile",
   "question": "Which calls actually cost the shop money?",
   "action": "We checked the job requested, the services selected in the ad account and Google’s billing status. The June auto glass request was worth disputing. Two July calls for boat rentals also missed the mark, but Google had already marked both as uncharged. The office could close those out without filing two more disputes.",
   "columns": [
@@ -36,6 +36,7 @@ export default function Study() {
   return <ClientCase data={data}>
     <section><h2 className="font-serif text-3xl font-bold">Getting the service category right</h2>
       <p className="mt-3">We changed Luma’s primary Google Business Profile category from Remodeler to Siding Contractor. Profile interactions went from 44 in May to 61 in June 2026. The category change was one of several updates during that period.</p>
+      <p className="mt-3"><strong>211% more Google reviews.</strong> Luma went from 9 reviews to 28 by June 16, 2026, with a 5.0 rating at that check.</p>
     </section>
   </ClientCase>;
 }

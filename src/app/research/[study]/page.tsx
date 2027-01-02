@@ -1,3 +1,4 @@
+import ResultHeadline from "@/components/ResultHeadline";
 import Link from "next/link";
 import {notFound} from "next/navigation";
 import panel from "@/data/car-and-air-panel.json";
@@ -12,7 +13,7 @@ function report(p:Props){
  return r;
 }
 function studyModified(slug:string) {
- if (slug === "car-and-air") return "2026-12-24";
+ if (slug === "car-and-air") return "2027-01-02";
  if (slug === "hvac-plumbing-ai-agencies") return "2026-12-21";
  return slug==="ai-platform-overlap" ? "2026-12-20" : "2026-12-18";
 }
@@ -31,9 +32,9 @@ export default function Study(p:Props){
  <header className="bg-[#0d3023] px-5 py-12 text-white sm:py-20">
  <div className="mx-auto max-w-4xl">
  <Link className="text-sm font-bold uppercase tracking-widest text-[#f0cb79]" href="/research">Sequoia GEO / Field notes</Link>
- <h1 className="mt-6 font-serif text-4xl font-bold leading-tight sm:text-6xl">{r.title}</h1>
+ <h1 className="mt-6 font-serif text-4xl font-bold leading-tight sm:text-6xl"><ResultHeadline title={r.title} dark /></h1>
  <p className="mt-6 max-w-3xl text-xl leading-relaxed text-[#e0f2e8]">{r.summary}</p>
- <p className="mt-6">Sequoia GEO research team · {r.slug==="ai-platform-overlap"?<time dateTime="2026-12-20">December 20, 2026</time>:<time dateTime="2026-12-18">December 18, 2026</time>}{r.slug==="car-and-air" && " · Updated December 24, 2026"}{r.slug==="hvac-plumbing-ai-agencies" && " · Updated December 21, 2026"}</p>
+ <p className="mt-6">Sequoia GEO research team · {r.slug==="ai-platform-overlap"?<time dateTime="2026-12-20">December 20, 2026</time>:<time dateTime="2026-12-18">December 18, 2026</time>}{r.slug==="car-and-air" && " · Updated January 2, 2027"}{r.slug==="hvac-plumbing-ai-agencies" && " · Updated December 21, 2026"}</p>
  </div></header>
  <div className="mx-auto max-w-5xl px-5 py-12">
  <div className="mx-auto max-w-3xl"><h2 className="font-serif text-3xl font-bold">{r.section}</h2><p className="mt-4 text-lg leading-8">{r.intro}</p></div>
@@ -58,6 +59,7 @@ export default function Study(p:Props){
     <p className="mt-3 text-base">PEEC, checked December 24. We excluded branded questions, repair questions and six newer prompts. Missing observations are excluded from the denominators.</p>
    </section>
    <h2 className="mt-10 font-serif text-3xl font-bold">One question, two different trends</h2>
+   <p className="mt-4 text-lg leading-8"><strong>23% higher mention rate in Google AI Overviews.</strong> The shop appeared in 46 of 266 answers in November and 75 of 352 in December. That’s a rise from 17.3% to 21.3%, or 4 percentage points. We compare rates because Google returned more answers in December.</p>
    <p className="mt-4 text-lg leading-8">For a local paint protection film installer search, ChatGPT named Car and Air in 9 of 14 answers in November and 4 of 14 in December. Gemini moved from 3 of 14 to 9 of 14. For the shop, the next step is to compare which installation pages each assistant cited.</p>
    <h3 className="mt-6 text-xl font-bold">What we changed during the second measurement</h3>
    <p className="mt-3 text-lg leading-8">On December 7 we added structured business information across the website and published a directory of service and appointment pages at <a className="underline" href="https://www.carandair.com/llms.txt">Car and Air’s llms.txt</a>. The December sample began three days earlier. We cannot isolate the effect of either change.</p>
@@ -76,7 +78,8 @@ export default function Study(p:Props){
    </details>
  </>}
  <ul className="my-8 space-y-3 border-l-4 border-[#c69c47] pl-5">{r.links.map(([name,url])=><li key={url}><a className="font-semibold text-green-900 underline" href={url}>{name}</a></li>)}</ul>
- <aside className="rounded-2xl bg-[#0d3023] p-7 text-white"><h2 className="font-serif text-2xl font-bold">Who gets named in your city?</h2><p className="my-4">Get a review of 10 to 20 questions and three priorities by email within two business days. Aaron Husak brings 13 years of experience running Balanced Comfort to the review.</p>
- <Link href="/ai-search-assessment" className="inline-block rounded-lg bg-[#f0cb79] px-5 py-3 font-bold text-[#0d2318]">Get my free AI Search Snapshot</Link></aside>
+ <aside className="rounded-2xl bg-[#0d3023] p-7 text-white"><h2 className="font-serif text-2xl font-bold">How does your website compare?</h2><p className="my-4">Enter your domain to check how homeowners can reach you. Add your city and service to compare local listings. No email required.</p>
+ <Link href="/scorecard" className="inline-block rounded-lg bg-[#f0cb79] px-5 py-3 font-bold text-[#0d2318]">Run Sequoia Scorecard</Link>
+ <p className="mt-5">For a personal review of 10 to 20 questions, <Link className="underline" href="/ai-search-assessment">request a free AI Search Snapshot</Link>. Get three priorities by email within two business days.</p></aside>
  </div></div></article>
 }

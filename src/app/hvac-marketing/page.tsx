@@ -176,7 +176,7 @@ export default function HvacMarketingIndexPage() {
               Proof, Not Promises
             </p>
             <p className="text-lg font-bold text-[#1a1a1a]">
-              What one contractor paid per window and door inquiry
+              39% lower cost per window and door inquiry
             </p>
             <p className="mt-2 text-base leading-relaxed text-gray-700">
               After we rebuilt tracking and cut campaigns, cost per verified inquiry fell from $125.38 in February to $76.04 in March 2026. The lower budget produced 98 inquiries, down from 242.

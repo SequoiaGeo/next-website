@@ -1,3 +1,4 @@
+import ResultHeadline from "@/components/ResultHeadline";
 import Link from "next/link";
 import { CaseCards } from "@/components/HomepageCaseStudies";
 import PageUpdate from "@/components/PageUpdate";
@@ -7,22 +8,22 @@ const canonical="https://www.sequoiageo.com/case-studies";
 export const metadata = {
   title: "Home Service Marketing Case Studies | Sequoia GEO",
   description: "See what contractors paid per inquiry, which lead earned a credit and how a check of HVAC callbacks changed the follow-up list.",
-  alternates:{canonical}, other:{"dcterms.modified":"2026-12-24"}
+  alternates:{canonical}, other:{"dcterms.modified":"2027-01-02"}
 };
 const cases=[
-  ["Car and Air","Which jobs did the shop show up for?","ChatGPT named this automotive detailing shop in 13 of 14 answers about luxury vehicle detailing in December 2026, up from 6 of 14 in November. See how results varied by service.","/research/car-and-air"],
+  ["Car and Air","53% more mentions in Gemini answers","Gemini named this automotive detailing shop in 116 of 392 answers in December 2026, up from 76 of 392 in November. We tested the same 28 questions.","/research/car-and-air"],
   ["Amazing Air Solutions","What will a service visit cost?","We tested four mobile service paths. A homeowner can check the visit fee or choose a free replacement estimate before making a request.","/case-studies/amazing-air-solutions"],
-  ["A Fireman’s Chimney Sweep","Did more visibility bring more visitors?","Search appearances more than tripled, but clicks fell from 129 to 89. See why we’d separate local service searches from maintenance questions.","/case-studies/firemans-chimney-sweep"],
+  ["A Fireman’s Chimney Sweep","228% more Google Search impressions","Across two 28-day periods ending December 22, 2026, impressions rose from about 7,480 to 24,500. Clicks fell from 129 to 89.","/case-studies/firemans-chimney-sweep"],
 ];
 export default function CaseStudiesPage(){
  return <>
-  <PageUpdate path="/case-studies" modified="2026-12-24" />
+  <PageUpdate path="/case-studies" modified="2027-01-02" />
   <BreadcrumbJsonLd items={[{name:"Home",url:"https://www.sequoiageo.com/"},{name:"Case studies",url:canonical}]} />
   <header className="bg-[#0d3023] px-5 py-12 text-white sm:py-16">
     <div className="mx-auto max-w-6xl">
-      <p className="font-bold text-[#f0cb79]">The Sequoia Proof Library · December 24, 2026</p>
+      <p className="font-bold text-[#f0cb79]">The Sequoia Proof Library · January 2, 2027</p>
       <h1 className="mt-4 max-w-4xl font-serif text-4xl font-bold leading-tight sm:text-6xl">What did the contractor get for the money?</h1>
-      <p className="mt-5 max-w-3xl text-xl leading-8 text-[#e0f2e8]">One contractor paid about $49 less per inquiry. Another got a credit for a lead outside its trade. Here’s the work behind each result and what you can check in your own business.</p>
+      <p className="mt-5 max-w-3xl text-xl leading-8 text-[#e0f2e8]">One contractor paid 39% less per inquiry on a smaller budget. Another got a credit for a lead outside its trade. Here’s the work behind each result and what you can check in your own business.</p>
       <nav aria-label="Browse evidence" className="mt-6 flex flex-wrap gap-x-6 gap-y-3 font-bold underline underline-offset-4">
         <a href="#local-demand">Lead costs and calls</a><a href="#callbacks">Booking review</a>
         <a href="#search-clicks">AI and Google Search</a><a href="#diagnostics">Measurement</a>
@@ -50,7 +51,7 @@ export default function CaseStudiesPage(){
     <section id="search-clicks" className="mx-auto max-w-5xl scroll-mt-28 px-5 py-12">
       <h2 className="font-serif text-3xl font-bold">From the first search to a service request</h2>
       {cases.map(([name,title,copy,url])=><article key={url} className="mt-6 grid gap-4 border-t border-[#c2d4c6] pt-6 md:grid-cols-[1fr_2fr]">
-        <p className="font-bold text-[#1a5c3a]">{name}</p><div><h3 className="text-xl font-bold">{title}</h3>
+        <p className="font-bold text-[#1a5c3a]">{name}</p><div><h3 className="text-xl font-bold"><ResultHeadline title={title} /></h3>
         <p className="my-3 leading-7">{copy}</p><Link href={url} className="font-semibold underline underline-offset-4">Read the {name} study</Link></div>
       </article>)}
     </section>
@@ -69,9 +70,10 @@ export default function CaseStudiesPage(){
     </section>
     <section className="bg-[#0d3023] px-5 py-12 text-white">
       <div className="mx-auto max-w-5xl">
-        <h2 className="font-serif text-3xl font-bold">Which service do you want to book more often?</h2>
-        <p className="my-4 max-w-2xl text-lg">Pick a service and a city. Aaron checks 10 to 20 local questions and emails three priorities within two business days.</p>
-        <Link href="/ai-search-assessment" className="forest-button">Get my free AI Search Snapshot</Link>
+        <h2 className="font-serif text-3xl font-bold">Can homeowners find you and request a job?</h2>
+        <p className="my-4 max-w-2xl text-lg">Enter your website to check local visibility, phone links and booking options. Get a 30-day action plan. No email required.</p>
+        <Link href="/scorecard" className="forest-button">Run Sequoia Scorecard</Link>
+        <p className="mt-5">Prefer a personal review? <Link className="font-semibold underline underline-offset-4" href="/ai-search-assessment">Request a free AI Search Snapshot</Link>.</p>
       </div>
     </section>
   </div>

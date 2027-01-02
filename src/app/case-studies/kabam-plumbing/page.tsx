@@ -5,8 +5,8 @@ const data = {
   "slug": "kabam-plumbing",
   "name": "KABAM Plumbing Services · Florida",
   "published": "2026-07-08",
-  "title": "KABAM’s owner reported 15 to 20 calls a week",
-  "summary": "Michael Bissett put the earlier figure at 10 to 12 weekly calls. He described the increase and what it meant for staffing in a May interview.",
+  "title": "50% more weekly calls at the low end of the owner’s estimate",
+  "summary": "KABAM’s Michael Bissett estimated 15 to 20 calls a week, up from 10 to 12. The comparison uses 10 and 15 calls across the business, based on his May 2026 interview.",
   "evidence": "Owner interview, May 2026 · Search activity through December 22, 2026",
   "question": "How busy was the office?",
   "action": "We fixed a duplicate tracking event that could count a single quote request twice. We rebuilt the site around the plumbing services customers need in Sun City Center, Apollo Beach, Wimauma and Riverview, and updated services and categories on Google.",
@@ -38,7 +38,7 @@ export default function Study() {
   return <ClientCase data={data}>
     <section className="grid items-center gap-6 sm:grid-cols-[minmax(0,245px)_1fr]">
       <div className="relative mx-auto aspect-[9/16] w-full max-w-[245px] overflow-hidden rounded-xl bg-black"><YouTubeFacade videoId="IpbCaelX2jo" title="Michael Bissett of KABAM Plumbing on working with Sequoia GEO" isShort /></div>
-      <div><h2 className="font-serif text-3xl font-bold">Hear it from Michael Bissett</h2><p className="mt-3">KABAM’s owner describes the change in weekly call volume and what it meant for staffing.</p><a href="https://www.youtube.com/watch?v=IpbCaelX2jo" className="mt-3 inline-block font-semibold underline">Watch the May 2026 interview on YouTube</a></div>
+      <div><h2 className="font-serif text-3xl font-bold">Hear it from Michael Bissett</h2><p className="mt-3">KABAM’s owner describes the change in weekly call volume and what it meant for staffing.</p><a href="https://www.youtube.com/watch?v=IpbCaelX2jo&t=52" className="mt-3 inline-block font-semibold underline">Hear Mike’s estimate at 0:52 on YouTube</a></div>
     </section>
   </ClientCase>;
 }
