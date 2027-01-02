@@ -14,21 +14,21 @@ import SnapshotExample from "@/components/SnapshotExample";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2027-01-01" },
-  title: "AI Search Marketing for Home Service Companies | Sequoia GEO",
-  description: "AI search and local marketing for HVAC and plumbing companies. Use Sequoia Scorecard to check your website, see local competitors and get a plan.",
+  other: { "dcterms.modified": "2027-01-02" },
+  title: "AI Search & Local SEO for Home Service Companies | Sequoia GEO",
+  description: "We help home service companies get found on Google and ChatGPT and turn website visits into calls and bookings. Check your site with the free Sequoia Scorecard.",
   alternates: { canonical: "https://www.sequoiageo.com/" },
   openGraph: {
     type: "website",
-    title: "AI Search Marketing for Home Service Companies | Sequoia GEO",
-    description: "AI search and local marketing for HVAC and plumbing companies. Use Sequoia Scorecard to check your website, see local competitors and get a plan.",
+    title: "AI Search & Local SEO for Home Service Companies | Sequoia GEO",
+    description: "We help home service companies get found on Google and ChatGPT and turn website visits into calls and bookings. Check your site with the free Sequoia Scorecard.",
     url: "https://www.sequoiageo.com/",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Sequoia GEO AI search for home services" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Search Marketing for Home Service Companies | Sequoia GEO",
-    description: "See who appears in AI search and how to improve local visibility for HVAC, plumbing and roofing companies.",
+    title: "AI Search & Local SEO for Home Service Companies | Sequoia GEO",
+    description: "We help home service companies get found on Google and ChatGPT and turn website visits into calls and bookings. Check your site with the free Sequoia Scorecard.",
   },
 };
 
@@ -52,7 +52,7 @@ export default function Home() {
 
   return (
     <div className="forest-home">
-      <PageUpdate path="/" modified="2027-01-01" />
+      <PageUpdate path="/" modified="2027-01-02" />
       <Hero />
       <div id="home-scorecard-results" />
       <section aria-labelledby="scorecard-benefits-title" className="border-b border-[#d4ded5] bg-[#f1f6f1] text-[#102b1f]">
@@ -166,7 +166,7 @@ export default function Home() {
       </section>
 
       <OperatorStory />
-      <p className="mx-auto max-w-5xl px-5 py-4 text-sm text-[#24593b]">Sequoia GEO · Updated January 1, 2027</p>
+      <p className="mx-auto max-w-5xl px-5 py-4 text-sm text-[#24593b]">Sequoia GEO · Updated January 2, 2027</p>
       <section id="snapshot-details" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <p className="mb-4 text-base font-semibold text-[#1A5C3A]">Free AI Search Snapshot</p>

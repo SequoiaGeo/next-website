@@ -12,6 +12,24 @@
   const send = (kind, props={}) => {
     if (inline) parent.postMessage({kind,...props}, location.origin)
   }
+  const menu = $('site-menu')
+  if (!inline && menu) {
+    const isOpen = () => menu.getAttribute('aria-expanded') === 'true'
+    const close = () => menu.setAttribute('aria-expanded', 'false')
+    menu.addEventListener('click', () => menu.setAttribute('aria-expanded', String(!isOpen())))
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && isOpen()) {
+        close()
+        menu.focus()
+      }
+    })
+    document.addEventListener('click', event => {
+      if (isOpen() && !menu.contains(event.target)) close()
+    })
+    document.addEventListener('focusin', event => {
+      if (isOpen() && !event.target.closest('.site-header')) close()
+    })
+  }
   const root = $('site-results')
   const sidebar = make('nav','desk-side')
   sidebar.setAttribute('aria-label','Scorecard views')
