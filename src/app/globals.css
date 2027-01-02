@@ -348,9 +348,9 @@ h1[class], h2[class] {
   .forest-home > #contact { --home-reserve: clamp(245px, 550px - 45vw, 370px); }
   #main-content:has(> .forest-home) ~ .forest-footer { --home-reserve: 3240px; }
 
-  /* The hero, Scorecard, navigation and inquiry form remain fully rendered.
+  /* The hero, Scorecard, and navigation remain fully rendered.
      Reveal focused elements and deep links immediately, including nested targets. */
-  .forest-home > :is(#client-case-studies, #client-case-studies ~ section):not(:focus-within, :target, :has(:target)),
+  .forest-home > :is([aria-labelledby="expertise-title"], [aria-labelledby="expertise-title"] ~ section, #inquiry, nav):not(:focus-within, :target, :has(:target)),
   #main-content:has(> .forest-home) ~ .forest-footer:not(:focus-within, :target, :has(:target)) {
     content-visibility: auto;
     contain-intrinsic-block-size: auto var(--home-reserve, 1000px);
@@ -392,3 +392,10 @@ h1[class], h2[class] {
 
 .forest-navigation[data-over-hero="true"] nav a[aria-label^="Call"] { color: #f7f3e9; }
 body.viewing-scorecard .sequoia-sticky-contact { display: none; }
+
+@media screen {
+  .forest-home > [aria-labelledby="expertise-title"] { --home-reserve: 540px; }
+  .forest-home > #inquiry { --home-reserve: 1350px; }
+  .forest-home > nav { --home-reserve: 360px; }
+  .forest-home > [aria-labelledby="expertise-title"] + section { --home-reserve: 290px; }
+}

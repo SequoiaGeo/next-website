@@ -1,7 +1,7 @@
 import { scorecardBenefits } from "@/lib/scorecard-benefits";
 import PageUpdate from "@/components/PageUpdate";
 import type { Metadata } from "next";
-import Link from "next/link";
+import { Suspense } from "react";
 import SearchPlans from "@/components/SearchPlans";
 import Hero from "@/components/Hero";
 import HomepageTestimonials from "@/components/HomepageTestimonials";
@@ -68,6 +68,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <Suspense fallback={null}>
       <section aria-labelledby="expertise-title" className="mx-auto max-w-6xl px-6 py-14 text-[#0D2318] sm:py-20 lg:px-8">
         <h2 id="expertise-title" className="text-3xl font-bold tracking-tight sm:text-4xl">Marketing and AI search expertise</h2>
         <p className="mt-5 max-w-3xl text-lg leading-8">If your repair schedule is full but your installation crew has openings, which calls do you need more of? We check who shows up for AC replacement separately from repair, then trace those inquiries to the jobs your team books.</p>
@@ -75,20 +76,24 @@ export default function Home() {
         <div className="mt-8 border-l-4 border-[#cc932c] pl-5 sm:pl-7">
           <h3 className="text-2xl font-bold">40 more mentions in Gemini answers</h3>
           <p className="mt-3 max-w-3xl text-lg leading-8">Gemini named Car and Air, an automotive detailing shop, in 116 of 392 answers in December 2026, up from 76 of 392 in November. We tested the same 28 questions in both months.</p>
-          <Link className="mt-3 inline-flex min-h-11 items-center font-bold text-[#195538] underline underline-offset-4" href="/research/car-and-air">See the full Car and Air case study</Link>
+          <a className="mt-3 inline-flex min-h-11 items-center font-bold text-[#195538] underline underline-offset-4" href="/research/car-and-air">See the full Car and Air case study</a>
         </div>
-        <Link className="mt-4 inline-flex min-h-11 items-center font-semibold text-[#195538] underline underline-offset-4" href="#client-case-studies">See client results</Link>
+        <a className="mt-4 inline-flex min-h-11 items-center font-semibold text-[#195538] underline underline-offset-4" href="#client-case-studies">See client results</a>
       </section>
       <section className="bg-[#0D2318] px-6 py-7 text-white">
         <div className="mx-auto max-w-5xl">
           <p className="text-sm font-bold uppercase tracking-widest text-[#C8EDD2]">Sequoia GEO research · December 2026</p>
           <h2 className="my-3 text-2xl font-bold sm:text-3xl">Does ChatGPT need to cite your website to mention your company?</h2>
           <p className="max-w-3xl text-lg">We tested 60 answers to questions about home service marketing agencies. ChatGPT named one agency every time, yet cited its website only nine times. That’s why we check both who gets mentioned and which sources ChatGPT uses.</p>
-          <Link className="mt-4 inline-block font-bold underline underline-offset-4" href="/research/chatgpt-home-service-agencies">See the questions, results and data</Link>
+          <a className="mt-4 inline-block font-bold underline underline-offset-4" href="/research/chatgpt-home-service-agencies">See the questions, results and data</a>
         </div>
       </section>
+      </Suspense>
+      <Suspense fallback={null}>
       <HomepageCaseStudies />
       <HomepageTestimonials />
+      </Suspense>
+      <Suspense fallback={null}>
       <SearchPlans />
       <nav aria-label="Marketing by specialty" className="flex flex-wrap justify-center gap-x-7 gap-y-1 bg-white px-6 py-4 text-base font-semibold text-[#1A5C3A]">
         {[
@@ -104,7 +109,7 @@ export default function Home() {
           ["Contractor SEO in Fresno", "/seo-agency-fresno"],
           ["Fractional CMO services", "/fractional-cmo"],
         ].map(([label, href]) => (
-          <Link key={href} href={href} className="inline-flex min-h-11 items-center underline underline-offset-4">{label}</Link>
+          <a key={href} href={href} className="inline-flex min-h-11 items-center underline underline-offset-4">{label}</a>
         ))}
       </nav>
       <section id="how-it-works" aria-labelledby="how-we-start-heading" className="scroll-mt-28 bg-[#0D2318] py-12 text-white sm:py-16">
@@ -118,11 +123,13 @@ export default function Home() {
             ].map(([title, body]) => <li key={title}><h3 className="text-xl font-bold text-[#C8EDD2]">{title}</h3><p className="mt-3 text-base leading-relaxed text-gray-200">{body}</p></li>)}
           </ol>
           <div className="mt-8 flex flex-wrap items-center gap-4 sm:gap-6">
-            <Link href="/contact#book" data-analytics-source="home_steps_review" className="forest-button">Book a 15-minute call <span aria-hidden="true">&#8599;</span></Link>
+            <a href="/contact#book" data-analytics-source="home_steps_review" className="forest-button">Book a 15-minute call <span aria-hidden="true">&#8599;</span></a>
             <a href="tel:+15595213122" className="inline-flex min-h-11 items-center text-lg font-semibold text-white underline underline-offset-4">(559) 521-3122</a>
           </div>
         </div>
       </section>
+      </Suspense>
+      <Suspense fallback={null}>
       <SearchEverywhere />
       <section id="proof" aria-label="Evidence and assessment method" className="bg-[#fafaf8] py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
@@ -130,15 +137,15 @@ export default function Home() {
             <article className="rounded-2xl border border-gray-200 bg-white p-6 sm:p-8">
               <h3 className="text-xl font-bold text-[#0D2318]">Inside an AI Search Snapshot</h3>
               <SnapshotExample />
-              <Link href="/ai-search-methodology" className="mt-5 inline-flex min-h-11 items-center font-bold text-[#1A5C3A] underline underline-offset-4">Read the assessment methodology</Link>
+              <a href="/ai-search-methodology" className="mt-5 inline-flex min-h-11 items-center font-bold text-[#1A5C3A] underline underline-offset-4">Read the assessment methodology</a>
             </article>
             <article className="rounded-2xl border border-gray-200 bg-white p-6 sm:p-8">
               <h3 className="text-xl font-bold text-[#0D2318]">Verify our work and our method</h3>
               <p className="mt-4 text-base leading-relaxed text-gray-700">Ask to see the ad costs, the calls and the appointment records behind a result. Start with a real example of how we checked callbacks before counting lost opportunities.</p>
               <div className="mt-5 flex flex-col items-start gap-3 text-base font-bold text-[#1A5C3A]">
-                <Link href="/case-studies" className="underline underline-offset-4">Compare lead costs, callbacks and AI visibility</Link>
-                <Link href="/ai-search-methodology" className="underline underline-offset-4">Read the AI search measurement method</Link>
-                <Link href="/proof-system" className="underline underline-offset-4">See our proof standards</Link>
+                <a href="/case-studies" className="underline underline-offset-4">Compare lead costs, callbacks and AI visibility</a>
+                <a href="/ai-search-methodology" className="underline underline-offset-4">Read the AI search measurement method</a>
+                <a href="/proof-system" className="underline underline-offset-4">See our proof standards</a>
                 <a href="https://www.google.com/maps?cid=5823435747371480489" className="underline underline-offset-4">Read Sequoia GEO reviews on Google</a>
                 <a href="https://www.thefirstclick.net/ep-320-using-ai-to-increase-website-clarity-with-aaron-husak/" className="underline underline-offset-4">Podcast: using AI to improve website clarity</a>
                 <a href="https://www.grownearby.com/podcast/the-success-story-of-aaron-husak/" className="underline underline-offset-4">Podcast: Aaron&rsquo;s home-services operating background</a>
@@ -148,9 +155,13 @@ export default function Home() {
           </div>
         </div>
       </section>
+      </Suspense>
+      <Suspense fallback={null}>
       <div id="inquiry" className="scroll-mt-20">
         <InlineLeadForm source="homepage_top" heading="Request your free AI Search Snapshot" subtext="Aaron checks 10 to 20 local questions and emails three priorities within two business days. Your phone number is optional." buttonText="Get My Free AI Search Snapshot" collectCompany />
       </div>
+      </Suspense>
+      <Suspense fallback={null}>
       <section id="services" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <p className="mb-4 text-base font-semibold text-[#1A5C3A]">Home service companies</p>
@@ -160,7 +171,7 @@ export default function Home() {
               ["Free AI Search Snapshot", "See who appears in local answers and which details may be missing or wrong.", "/ai-search-assessment"],
               ["AI search services", "See how we check your website, business listings and the sources behind local answers.", "/geo-agency"],
               ["Agencies and pricing", "Compare providers and the questions to ask about their work before signing.", "/best-ai-seo-agencies-home-services"],
-            ].map(([title, body, href]) => <article key={title} className="border-t border-[#0D2318]/20 pt-6"><h3 className="text-xl font-bold text-[#0D2318]">{title}</h3><p className="mt-3 leading-relaxed text-gray-700">{body}</p><Link href={href} className="mt-5 inline-flex min-h-11 items-center font-bold text-[#1A5C3A] underline">{title} details</Link></article>)}
+            ].map(([title, body, href]) => <article key={title} className="border-t border-[#0D2318]/20 pt-6"><h3 className="text-xl font-bold text-[#0D2318]">{title}</h3><p className="mt-3 leading-relaxed text-gray-700">{body}</p><a href={href} className="mt-5 inline-flex min-h-11 items-center font-bold text-[#1A5C3A] underline">{title} details</a></article>)}
           </div>
         </div>
       </section>
@@ -181,11 +192,13 @@ export default function Home() {
           </div>
           <p className="mt-6 text-base text-gray-600">Hand reviewed by Aaron. Public information first. No account access needed to begin.</p>
           <details className="mt-5 rounded-xl border border-gray-200 p-5 text-gray-700"><summary className="cursor-pointer font-bold text-[#0D2318]">After you submit: delivery and follow-up</summary><div className="mt-4"><SnapshotNextSteps /></div></details>
-          <Link href="/ai-search-assessment" className={`${primaryButton} mt-6`}>Get My Free AI Search Snapshot</Link>
+          <a href="/ai-search-assessment" className={`${primaryButton} mt-6`}>Get My Free AI Search Snapshot</a>
         </div>
       </section>
 
 
+      </Suspense>
+      <Suspense fallback={null}>
       <section id="questions" className="bg-[#fafaf8] py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <h2 className="text-3xl font-extrabold text-[#0D2318]">Before we work together</h2>
@@ -197,8 +210,8 @@ export default function Home() {
               </details>
             ))}
           </div>
-          <p className="mt-6 text-base text-gray-700">Try <a href="/scorecard" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Sequoia Scorecard</a> or <Link href="/audit" className="font-semibold text-[#1A5C3A] underline underline-offset-4">request a personal marketing review</Link>.</p>
-          <p className="mt-4 text-base text-gray-700">More background: <Link href="/about-sequoia-geo" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Aaron&rsquo;s operating experience</Link> and <Link href="/media#workshops" className="font-semibold text-[#1A5C3A] underline underline-offset-4">workshops and website walkthroughs</Link>.</p>
+          <p className="mt-6 text-base text-gray-700">Try <a href="/scorecard" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Sequoia Scorecard</a> or <a href="/audit" className="font-semibold text-[#1A5C3A] underline underline-offset-4">request a personal marketing review</a>.</p>
+          <p className="mt-4 text-base text-gray-700">More background: <a href="/about-sequoia-geo" className="font-semibold text-[#1A5C3A] underline underline-offset-4">Aaron&rsquo;s operating experience</a> and <a href="/media#workshops" className="font-semibold text-[#1A5C3A] underline underline-offset-4">workshops and website walkthroughs</a>.</p>
         </div>
       </section>
       <section id="contact" className="bg-white py-16 text-center sm:py-20">
@@ -206,11 +219,12 @@ export default function Home() {
           <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">Which jobs do you want homeowners to find you for?</h2>
           <p className="mt-5 text-lg leading-relaxed text-gray-600">Choose one service and one city. Talk it through with Aaron or request a snapshot by email.</p>
           <div className="mt-8 flex flex-col items-center justify-center gap-5 sm:flex-row">
-            <Link href="/contact#book" data-analytics-source="home_footer_review" className={primaryButton}>Book a 15-minute call</Link>
-            <Link href="/ai-search-assessment" className="inline-flex min-h-12 items-center font-bold text-[#1A5C3A] underline underline-offset-4">Get My Free AI Search Snapshot</Link>
+            <a href="/contact#book" data-analytics-source="home_footer_review" className={primaryButton}>Book a 15-minute call</a>
+            <a href="/ai-search-assessment" className="inline-flex min-h-12 items-center font-bold text-[#1A5C3A] underline underline-offset-4">Get My Free AI Search Snapshot</a>
           </div>
         </div>
       </section>
+      </Suspense>
       <p className="forest-results-note">Results vary. Rankings, lead volume and AI recommendations are not guaranteed.</p>
     </div>
   );

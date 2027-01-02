@@ -1,4 +1,3 @@
-import Link from "next/link";
 
 const testimonials = [
   {
@@ -44,7 +43,7 @@ export default function HomepageTestimonials() {
                 <p className="mt-2 text-sm text-[#46574c]">{testimonial.source}</p>
 
               </figcaption>
-              <Link href={testimonial.href} className="mt-3 inline-flex min-h-11 items-center font-semibold text-[#1A5C3A] underline underline-offset-4">{testimonial.link}</Link>
+              <a href={testimonial.href} className="mt-3 inline-flex min-h-11 items-center font-semibold text-[#1A5C3A] underline underline-offset-4">{testimonial.link}</a>
             </figure>
           ))}
         </div>
