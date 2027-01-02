@@ -1,7 +1,7 @@
 "use client";
 
 import { createPortal } from "react-dom";
-import { useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 
 const checks = [
   ["call", "Tap to call"], ["contact", "Contact or booking"], ["area", "Service area"],
@@ -27,6 +27,44 @@ export default function HomeScorecard() {
   const [scan, setScan] = useState<Scan | null>(null);
   const stamp = useRef(0);
   const result = useRef<HTMLDivElement>(null);
+  const frame = useRef<HTMLIFrameElement>(null);
+  const [ready, setReady] = useState(false);
+  const [fallback, setFallback] = useState(false);
+  const [height, setHeight] = useState(700);
+  const [edition, setEdition] = useState(0);
+  const current = useRef<Scan | null>(null);
+  useEffect(() => {
+    function receive(event: MessageEvent) {
+      if (event.origin !== location.origin || !frame.current || event.source !== frame.current.contentWindow) return;
+      const msg = event.data;
+      if (msg?.kind === "scorecard-ready" && current.current) {
+        frame.current.contentWindow?.postMessage({ kind: "scorecard-data", ...payload(current.current) }, location.origin);
+      } else if (msg?.kind === "scorecard-height" && Number.isFinite(msg.height)) {
+        setHeight(Math.max(360, Math.min(32000, Math.ceil(msg.height))));
+        setReady(true);
+        setFallback(false);
+      } else if (msg?.kind === "scorecard-top") {
+        result.current?.scrollIntoView({ block: "start" });
+      } else if (msg?.kind === "scorecard-restart") {
+        current.current = null;
+        setScan(null);
+        field.current?.focus();
+        field.current?.select();
+      }
+    }
+    window.addEventListener("message", receive);
+    return () => window.removeEventListener("message", receive);
+  }, []);
+  useEffect(() => {
+    if (!scan || ready) return;
+    const timeout = setTimeout(() => setFallback(true), 9000);
+    return () => clearTimeout(timeout);
+  }, [scan, ready]);
+  function payload(data: Scan) {
+    const host = document.referrer ? new URL(document.referrer).hostname.toLowerCase().replace(/^www\./, "") : "";
+    const referral = ["google.com","chatgpt.com","chat.openai.com","gemini.google.com","perplexity.ai","claude.ai","copilot.microsoft.com","grok.com"].includes(host) ? host : undefined;
+    return {scan:data, at:stamp.current, referral};
+  }
   const field = useRef<HTMLInputElement>(null);
   const lock = useRef(false);
 
@@ -59,6 +97,11 @@ export default function HomeScorecard() {
       const data = await response.json();
       if (typeof data.host !== "string" || !checks.every(([k]) => typeof data.checks?.[k] === "boolean") || !data.scanId) throw Error();
       stamp.current = Date.now();
+      setReady(false);
+      setFallback(false);
+      setHeight(700);
+      current.current = data;
+      setEdition(n => n + 1);
       setScan(data);
       requestAnimationFrame(() => {
         result.current?.focus({ preventScroll: true });
@@ -80,9 +123,7 @@ export default function HomeScorecard() {
     }
     try {
       // One same-tab handoff only. Keep the domain and the scan out of links and analytics.
-      const host = document.referrer ? new URL(document.referrer).hostname.toLowerCase().replace(/^www\./, "") : "";
-      const referral = ["google.com","chatgpt.com","chat.openai.com","gemini.google.com","perplexity.ai","claude.ai","copilot.microsoft.com","grok.com"].includes(host) ? host : undefined;
-      sessionStorage.setItem(transfer, JSON.stringify({ scan, at: stamp.current, referral }));
+      sessionStorage.setItem(transfer, JSON.stringify(payload(scan)));
       location.assign("/scorecard#report");
     } catch {
       setError("Your browser blocked the report transfer. Open the full Scorecard to check there.");
@@ -104,11 +145,10 @@ export default function HomeScorecard() {
         <p id="home-check-help" className="mt-3 pl-1 text-sm text-white">Free Sequoia Scorecard. No email required.</p>
         <p id="home-check-status" role="status" className="mt-2 text-base font-semibold text-white empty:hidden">{busy ? "Checking your homepage…" : error}</p>
         {error && <a className="inline-block py-3 font-semibold underline" href="/scorecard">Open the full Scorecard</a>}
-        {scan && createPortal(<div ref={result} tabIndex={-1} aria-labelledby="home-score" className="mx-auto mt-7 max-w-2xl scroll-mt-28 rounded-2xl text-[#11271f] border border-[#bac9bf] bg-white p-5 text-left sm:p-7">
-          <h2 id="home-score" className="break-all text-xl font-bold text-[#316248]">{scan.host}</h2>
-          {scan.checks.indexBlock && <p className="mt-2 font-semibold">Check the page’s indexing restrictions before making other changes.</p>}
-          <ul className="my-4 divide-y divide-[#d6dfd7]">{checks.map(([key,label])=><li key={key} className="flex flex-wrap justify-between gap-x-3 py-2"><span>{label}</span><strong className={scan.checks[key]?"text-[#24603b]":"text-[#884b08]"}>{scan.checks[key]?"Found":"Not detected"}</strong></li>)}</ul>
-          <button type="button" className="forest-button" onClick={openReport}>View my full report <span aria-hidden="true">→</span></button>
+        {scan && createPortal(<div ref={result} tabIndex={-1} aria-label="Sequoia Scorecard results" className="scroll-mt-28 bg-[#f4f7f4]">
+          {!ready && <p role="status" className="px-4 py-6 text-center">{fallback ? "Open your report in this tab." : "Preparing your dashboard…"}</p>}
+          <iframe ref={frame} key={edition} src="/scorecard?view=inline" title="Sequoia Scorecard dashboard" referrerPolicy="no-referrer" data-clarity-mask="true" className="block w-full border-0" height={fallback && !ready ? 0 : height} />
+          <div className="flex justify-center py-4"><button type="button" onClick={openReport} className="py-2 px-4 font-semibold text-[#11533f] underline underline-offset-4">Open standalone report</button></div>
         </div>, document.getElementById("home-scorecard-results")!)}
     </section>
   );

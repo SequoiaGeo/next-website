@@ -92,6 +92,7 @@
   function display(){
     $('scan-start').hidden = true
     $('site-results').hidden = false
+    window.scoreDesk.show()
     $('score').focus({preventScroll:true})
     window.scrollTo(0,0)
   }
@@ -141,7 +142,7 @@
     readiness(null)
     $('business-view').hidden=true
     $('audience').onchange=null
-    for(const id of ['grades','report-nav','mobile','tools','save','review','home-evidence','compare'])$(id).hidden=!available
+    for(const id of ['grades','mobile','tools','save','review','home-evidence','compare'])$(id).hidden=!available
     $('scan-recovery').hidden=available
     $('scan-note').hidden=true
     $('scan-note').textContent=''
@@ -205,6 +206,7 @@
     window.sequoiaLocal?.reset()
     $('warning').textContent='We found a noindex instruction. Check whether this homepage should appear in search before you remove it.'
     $('site-results').hidden = true
+    window.scoreDesk.reset()
     $('scan-start').hidden = false
     $('score').textContent = $('site').value = ''
     notify('')
@@ -214,24 +216,32 @@
     window.scrollTo(0,0)
   }
 
-  // A visitor explicitly opened the full report after an inline homepage scan.
-  // Consume once so opening the standalone tool later always starts clean.
-  if(location.hash==='#report'){
+  function restore({scan,at,referral}){
+    if(!Number.isFinite(at)||Date.now()-at>300000||Date.now()<at||!scan?.host||
+       parseSite(scan.host).host!==scan.host||!/^[0-9a-f-]{36}$/.test(scan.scanId))throw Error()
+    panels(true)
+    window.sequoiaReportOrigin={scanId:scan.scanId,referral}
+    render(scan)
+    $('scan-note').textContent=''
+    $('scan-note').hidden=true
+  }
+  if(document.body.classList.contains('inline-report') && window.parent!==window){
+    function receive(event){
+      if(event.source!==parent||event.origin!==location.origin||event.data?.kind!=='scorecard-data')return
+      window.removeEventListener('message',receive)
+      try{restore(event.data)}catch{parent.postMessage({kind:'scorecard-restart'},location.origin)}
+    }
+    window.addEventListener('message',receive)
+    parent.postMessage({kind:'scorecard-ready'},location.origin)
+  }else if(location.hash==='#report'){
     const key='sequoia:open-scorecard:v1'
     try {
       const raw=sessionStorage.getItem(key)
       sessionStorage.removeItem(key)
       history.replaceState(null,'',location.pathname)
-      if(!raw)return
-      const {scan,at,referral}=JSON.parse(raw)
-      if(!Number.isFinite(at)||Date.now()-at>300000||Date.now()<at||!scan?.host||
-         parseSite(scan.host).host!==scan.host||!/^[0-9a-f-]{36}$/.test(scan.scanId))throw Error()
-      panels(true)
-      render(scan)
-      window.sequoiaReportOrigin={scanId:scan.scanId,referral}
-      $('scan-note').textContent=''
-      $('scan-note').hidden=true
+      if(raw)restore(JSON.parse(raw))
     } catch {
+      window.scoreDesk.reset()
       $('scan-start').hidden=false
       $('site-results').hidden=true
       notify('Please enter your website again for a fresh check.',true)

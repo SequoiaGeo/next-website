@@ -66,7 +66,7 @@
     else add('Use AI to turn fieldwork into local evidence','For '+focus()+', we’d use AI to draft a service answer from a completed job. Your technician verifies the facts before we publish it with approved photos. Then we repeat the search and measure qualified calls and booked jobs separately.')
     }
     const steps=work.length<=3?work:[work[0],work[1],work.at(-1)]
-    $('plan-context').textContent=scan.host+(market?' · '+focus():'')+(market?'':' · Add a market below to tailor these steps.')
+    $('plan-context').textContent=scan.host+(market?' · '+focus():'')+(market?'':' · Choose Local search to add a market.')
     $('plan-steps').replaceChildren(...steps)
     $('action-plan').hidden=false
     window.suite?.update({scan,market,cityRows,answers,areas,steps})

@@ -13,9 +13,11 @@ const html = `<!doctype html>
 <script src="/scorecard-assets/markets.js?v=3" defer></script>
 <link rel="stylesheet" href="/scorecard-assets/suite.css?v=3">
 <script src="/scorecard-assets/suite.js?v=9" defer></script>
-<script src="/scorecard-assets/plan.js?v=5" defer></script>
+<script src="/scorecard-assets/plan.js?v=6" defer></script>
 <script src="/scorecard-assets/local.js?v=8" defer></script>
-<script src="/scorecard-assets/site.js?v=11" defer></script></head>
+<link rel="stylesheet" href="/scorecard-assets/dashboard.css?v=1">
+<script src="/scorecard-assets/dashboard.js?v=1" defer></script>
+<script src="/scorecard-assets/site.js?v=12" defer></script></head>
 <body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/contact#book">Talk to Aaron</a></div></header>
 <main>
 <div id="scanner">
@@ -69,7 +71,7 @@ const html = `<!doctype html>
 <h2 id="booking-title">How can visitors reach you?</h2>
 <div id="booking-facts"></div>
 <p id="booking-test"></p>
-<p class="fine">Contact or booking earns one point if either path is detected. Scheduling and text links are extra details outside the seven-point score. A script control can open a scheduler after the page loads. Check any phone discrepancy against call tracking. We did not place calls, submit forms or measure lost jobs.</p>
+<p class="fine">A scheduler may load after the page opens. Verify any number differences against your call tracking records. This check does not place calls or submit forms.</p>
 </section>
 <details class="extra" id="mobile"><summary>Speed and mobile experience</summary>
 <p id="server-speed"></p><p id="mobile-hints"></p>
@@ -115,7 +117,7 @@ const html = `<!doctype html>
 </section>
 <div id="home-evidence"><div class="result-grid"><article id="site-fixes"><h2 id="next-title">What to check first</h2><ol id="fixes"></ol></article>
 <aside><h2>Homepage checks</h2><ul id="signals"></ul></aside></div>
-<p class="fine">One point per signal in the initial homepage HTML. Some items may load later. This score measures presence only. Test the phone and booking paths with your team.</p></div>
+<p class="fine">These checks use the initial homepage HTML. Some tools load later.</p></div>
 <section id="local" aria-labelledby="local-title" hidden>
 <div class="line local-head"><h2 id="local-title">Archived local results</h2>
 <div class="picker"><label for="market">Compare a dated search</label><select id="market"></select></div></div>
@@ -170,16 +172,19 @@ const html = `<!doctype html>
 <div class="offer"><div><h2>Want a second opinion?</h2><p>Aaron can review your website and public profiles. Your answers here stay private.</p></div><a href="/contact#book">Schedule a conversation ↗</a></div></section></main>
 <footer><a href="/privacy-policy">Privacy</a> &nbsp; / &nbsp; Sequoia GEO &nbsp; / &nbsp; For home service owners</footer></body></html>`;
 
-export function GET() {
+export function GET(request: Request) {
+  const inline = new URL(request.url).searchParams.get('view') === 'inline' &&
+    request.headers.get('sec-fetch-site') === 'same-origin' && request.headers.get('sec-fetch-dest') === 'iframe'
+
   const page=process.env.SERPER_API_KEY?.trim()?html
     .replaceAll('in covered markets','in cities across the U.S.')
     .replace('match your domain to dated local search results','let you choose a service and city to check Google Maps'):html
-  return new Response(page, { headers: {
+  return new Response(inline ? page.replace('<body>', '<body class="inline-report">') : page, { headers: {
     "Cache-Control":"no-store",
     "Content-Type": "text/html; charset=utf-8",
-    "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",
+    "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors " + (inline ? "'self'" : "'none'") + "; base-uri 'none'; form-action 'none'",
     "Referrer-Policy":"no-referrer",
     "X-Content-Type-Options":"nosniff",
-    "X-Frame-Options":"DENY",
+    "X-Frame-Options":inline?"SAMEORIGIN":"DENY",
   }});
 }

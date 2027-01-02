@@ -80,8 +80,8 @@ test("home Scorecard starts with domain entry and keeps the report free of found
   assert.match(block, /inputMode="url" enterKeyHint="go"/);
   assert.match(block, /onSubmit=\{run\}/);
   assert.match(block, /home_scorecard/);
-  assert.match(block, /id="home-score".*\{scan\.host\}/);
-  assert.match(block, /checks\.map/);
+  assert.match(block, /src="\/scorecard\?view=inline"/);
+  assert.match(block, /event\.source !== frame\.current\.contentWindow/);
   const report = read("public/scorecard-assets/site.js");
   assert.match(report, /\$\('score'\).textContent = host/);
   assert.doesNotMatch(block + report, /homepage signals found|All seven signals appeared|Showing the homepage check you just ran/);
