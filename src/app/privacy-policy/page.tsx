@@ -13,13 +13,13 @@ export const metadata: Metadata = {
 export default function PrivacyPolicy() {
   return (
     <section className="py-20 px-4">
-      <PageUpdate path="/privacy-policy" modified="2026-12-20" />
+      <PageUpdate path="/privacy-policy" modified="2027-01-02" />
       <div className="max-w-3xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold text-[#0D2318] mb-4">
           Privacy Policy
         </h1>
         <p className="text-sm text-gray-500 mb-12">
-          Policy updated October 30, 2026. Contact details updated December 20, 2026.
+          Updated January 2, 2027.
         </p>
 
         <div className="prose prose-lg max-w-none space-y-10 text-gray-700">
@@ -138,6 +138,11 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
+          <section id="scorecard-data" className="scroll-mt-28">
+            <h2 className="text-2xl font-bold text-[#0D2318] mb-4">Sequoia Scorecard</h2>
+            <p>For up to 90 days our private reporting system keeps a scan reference, time, result, submitted domain and public findings such as business name, service area and contact options. We use them to improve the tool and identify potential business opportunities. A scan alone does not sign you up for outreach. Decline cookies before scanning or use Global Privacy Control to omit the domain and findings from these records.</p>
+            <p>With analytics consent we can recognize repeat scans in one browser for up to 30 days, record a general traffic source and link booking clicks in the same tab for 30 minutes. Browser counts are estimates. If you ask for a review or choose to link your scan to a booking, we use your email to follow up and match the request with appointments and client records. These separate business records may outlast the scan history. We do not store pasted AI answers in these logs.</p>
+          </section>
           <div>
             <h2 className="text-2xl font-bold text-[#0D2318] mb-4">
               Cookies and Tracking Technologies

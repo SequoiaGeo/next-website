@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import Script from "next/script";
 import CookieBanner from "@/components/CookieBanner";
 import ChromeGate from "@/components/ChromeGate";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
@@ -202,6 +203,7 @@ export default function RootLayout({
         </a>
 
         {/* Stream the consent prompt before content so its height is known on slow connections. */}
+        <Script src="/scorecard-assets/journey.js?v=1" strategy="afterInteractive" />
         <CookieBanner gaId={process.env.NEXT_PUBLIC_GA_ID} clarityId={process.env.NEXT_PUBLIC_CLARITY_ID} />
         <ChromeGate>
           <Navigation />

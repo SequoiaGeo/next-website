@@ -129,6 +129,7 @@ function evidenceNote(input, now) {
   if (reportedQuestion) lines.push(`reported_ai_question: ${reportedQuestion}`);
 
   if (input.source === "scorecard_review") {
+    if (/^[0-9a-f-]{36}$/.test(input.scorecardScanId || "")) lines.push("scorecard_scan_id: " + input.scorecardScanId);
     lines.push("scorecard_review: " + cleanText(input.scorecardSummary, 2000).replace(/[\r\n]+/g, " "));
   }
   if (input.source === "chatgpt_profile_help") {

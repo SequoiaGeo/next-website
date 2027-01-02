@@ -162,7 +162,7 @@
     let error='',invalid=false
     try{
       const response=await fetch('/api/scorecard',{method:'POST',mode:'same-origin',credentials:'omit',redirect:'error',
-        headers:{'Content-Type':'application/json'},body:JSON.stringify({website}),signal:controller.signal})
+        headers:{...window.scorecardJourney?.context('scorecard'),'Content-Type':'application/json'},body:JSON.stringify({website}),signal:controller.signal})
       const data=await response.json()
       if(response.status===422){
         panels(false)
@@ -180,6 +180,7 @@
         return
       }
       panels(true)
+      window.scorecardJourney?.remember(data.scanId)
       render(data)
       const notes=[]
       if(rootOnly)notes.push('Only the homepage was checked. The submitted path or query was excluded.')

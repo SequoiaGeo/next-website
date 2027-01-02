@@ -1,4 +1,5 @@
-import {scoreEvent} from "@/lib/scorecard-events"
+import {journey,seal,scanDetails} from '@/lib/scorecard-private'
+import {scoreEvent,validScanId} from "@/lib/scorecard-events"
 import {checkHome,domain,failureInfo} from '@/lib/homepage-check'
 import {authorized,grant,lookup,marketQuery,neighborhood,zipQuery,withMaps} from '@/lib/scorecard-maps'
 // GEOID -> [INTPTLAT, INTPTLONG] rounded to 5 decimals, 2026 Census Gazetteer.
@@ -41,6 +42,20 @@ export async function POST(req:NextRequest) {
   const key=process.env.SERPER_API_KEY?.trim()||''
   try {
     const body=await req.json()
+    if(body.mode==='booking-click'||body.mode==='booking-match'){
+      const ctx=journey(req.headers), scanId=validScanId(body.scanId)
+      if(!scanId||!ctx?.browser)return reply({error:'invalid'},400)
+      const ip=req.headers.get('x-vercel-forwarded-for')||req.headers.get('x-real-ip')||'local'
+      if(!admit('click:'+ip,'click:'+scanId))return reply({error:'wait'},429)
+      if(body.mode==='booking-match'){
+        if(body.matchConsent!==true||typeof body.email!=='string'||body.email.length>160||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(body.email))
+          return reply({error:'invalid'},400)
+        const sealed=seal(scanId,{browser:ctx.browser,scanId,email:body.email.toLowerCase()})
+        if(!sealed)return reply({error:'unavailable'},503)
+        scoreEvent('scorecard_booking_match',{scanId,sealed})
+      } else scoreEvent('scorecard_booking_click',{scanId,sealed:seal(scanId,{browser:ctx.browser})})
+      return reply({ok:true},200)
+    }
     if (body.mode==='grid' && Object.keys(body).length===6) {
       area=zipQuery(body.service,body.zip,points)
       if(!area||!Number.isInteger(body.batch)||body.batch<0||body.batch>4)throw Error()
@@ -96,12 +111,12 @@ export async function POST(req:NextRequest) {
     const data=await checkHome(host)
     const measured = req.headers.get('x-scorecard-peer') !== '1' && req.headers.get('x-scorecard-test') !== '1'
     const scanId = measured ? crypto.randomUUID() : undefined
-    if (scanId) scoreEvent("scorecard_scan_completed", {scanId})
+    if (scanId) scoreEvent("scorecard_scan_completed", {scanId, sealed:scanDetails(scanId,host,req.headers,data)})
     return reply(withMaps({...data,scanId,liveAI:!!process.env.OPENAI_API_KEY&&process.env.SCORECARD_LIVE_AI==='enabled'},key,ip),200)
   }
   catch (error) {
     if (!query && req.headers.get('x-scorecard-peer') !== '1' && req.headers.get('x-scorecard-test') !== '1')
-      scoreEvent("scorecard_scan_failed", {scanId: crypto.randomUUID()})
+      { const scanId=crypto.randomUUID(); scoreEvent("scorecard_scan_failed", {scanId,sealed:scanDetails(scanId,host,req.headers)}) }
     return query?reply({error:'unavailable'},503):reply({error:'unreadable',...failureInfo(error),maps:grant(key,host,ip)},422)
   }
   finally {active--}
