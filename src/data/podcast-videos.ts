@@ -8,4 +8,27 @@ export const podcastVideos = [
   {"slug": "episode-6", "videoId": "7TaO1SCdOnQ", "label": "Episode 6", "title": "How Contractors Can Get Found in AI Search | Jason AI Wade", "date": "2026-11-16", "duration": "PT56M10S", "runtime": "56:10", "description": "Jason AI Wade joins Aaron Husak and ChatGPT on turning customer questions and job experience into useful content, and building trust as AI changes search.", "service": "/geo-agency", "takeaways": ["Turn customer questions and real job experience into useful website and video content.", "Keep service details, business profiles, photos, and customer information accurate.", "Review AI-generated content and outreach before it reaches customers.", "Improve your About page so homeowners understand who you are and what you do.", "Balance website improvements with customer follow-up and local relationships."]},
   {"slug": "episode-7", "videoId": "qO0cT9yBO6s", "label": "Episode 7", "title": "SEO as a Science: Beyond Best Practices | Josh Bachynski", "date": "2026-11-23", "duration": "PT1H14M20S", "runtime": "1:14:20", "description": "Josh Bachynski joins Aaron Husak and ChatGPT to discuss SEO experiments, AI-generated content, and how home service owners can evaluate marketing results beyond rankings.", "service": "/geo-agency", "takeaways": ["How Josh approaches correlation studies and single-variable SEO experiments.", "Why AI-generated content still needs context about the business and its customers.", "Questions to ask an SEO consultant about test conditions, recent work, and evidence.", "Why rankings, qualified calls, and booked jobs are different measures of marketing performance."]},
 ] as const;
-export type PodcastVideo = (typeof podcastVideos)[number];
+export const episode11 = {
+  slug: "episode-11", videoId: "-T6vXB1k9JE", label: "Episode 11",
+  title: "How to Find Gaps in AI Search | Dmitry Dragilev",
+  date: "2027-01-04", duration: "PT42M29S", runtime: "42:29",
+  description: "Why did a Las Vegas HVAC search cite a company in Louisiana? Dmitry Dragilev shows Aaron Husak how to check AI sources and find questions a service page leaves unanswered.",
+  service: "/geo-agency",
+  takeaways: [
+    "Search the way a homeowner would, using the symptom, equipment and city.",
+    "Check whether each source confirms the brand and the service area.",
+    "Interview a technician and use their answers to improve one page.",
+    "Repeat the search and compare visibility with qualified calls and booked jobs."
+  ]
+} as const;
+
+export type PodcastVideo = (typeof podcastVideos)[number] | typeof episode11;
+
+// Both distributors are scheduled for 8 a.m. Pacific on January 4.
+export function episode11Published(now = Date.now()) {
+  return now >= Date.parse("2027-01-04T08:00:00-08:00");
+}
+
+export function publishedVideos(now = Date.now()): readonly PodcastVideo[] {
+  return episode11Published(now) ? [...podcastVideos, episode11] : podcastVideos;
+}

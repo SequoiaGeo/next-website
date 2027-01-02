@@ -206,5 +206,31 @@
       "seconds": 720,
       "timestamp": "12:00"
     }
+  ],
+  "episode-11": [
+    {
+      "question": "How can I tell whether a page change helped?",
+      "answer": "Save the original question and the sources in the answer. Repeat that question over time. Compare how often your company appears with website visits, qualified calls and booked jobs over the same period.",
+      "seconds": 1379,
+      "timestamp": "22:59"
+    },
+    {
+      "question": "What should I ask a technician before rewriting a service page?",
+      "answer": "Ask what the homeowner noticed, which equipment was involved and what the technician checked first. Have the technician review the draft so the page describes work your team actually does.",
+      "seconds": 1576,
+      "timestamp": "26:16"
+    },
+    {
+      "question": "Why does the equipment brand matter?",
+      "answer": "A general humidifier repair page may never mention Bosch. A homeowner with that unit still needs to know whether the company services it. Check the brands and models with your team before listing them.",
+      "seconds": 2047,
+      "timestamp": "34:07"
+    },
+    {
+      "question": "Does a citation mean the company will come to my house?",
+      "answer": "A repair article from Louisiana appeared in a Las Vegas search. It may explain the problem, but a homeowner still needs to confirm the service area. Open the source and check what it actually promises.",
+      "seconds": 2136,
+      "timestamp": "35:36"
+    }
   ]
 }

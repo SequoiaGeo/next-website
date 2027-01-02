@@ -6,6 +6,7 @@ import one from "@/data/podcast-transcripts/episode-1.json";
 import two from "@/data/podcast-transcripts/episode-2.json";
 import three from "@/data/podcast-transcripts/episode-3.json";
 import four from "@/data/podcast-transcripts/episode-4.json";
+import eleven from "@/data/podcast-transcripts/episode-11.json";
 import seven from "@/data/podcast-transcripts/episode-7.json";
 import six from "@/data/podcast-transcripts/episode-6.json";
 import five from "@/data/podcast-transcripts/episode-5.json";
@@ -13,7 +14,7 @@ import plumbing from "@/data/podcast-transcripts/las-vegas-plumbing-ai-search.js
 import podcastFaqs from "@/data/podcast-faqs.json";
 import podcastAudiences from "@/data/podcast-audiences.json";
 
-const transcripts = { "episode-1": one, "episode-2": two, "episode-3": three, "episode-4": four, "episode-5": five, "episode-6": six, "episode-7": seven, "las-vegas-plumbing-ai-search": plumbing };
+const transcripts = { "episode-11": eleven, "episode-1": one, "episode-2": two, "episode-3": three, "episode-4": four, "episode-5": five, "episode-6": six, "episode-7": seven, "las-vegas-plumbing-ai-search": plumbing };
 const base = "https://www.sequoiageo.com";
 export function watchMetadata(video: PodcastVideo): Metadata {
   return { title: `${video.title} | Sequoia GEO`, description: video.description,
@@ -44,6 +45,7 @@ export default function PodcastWatchPage({ video }: { video: PodcastVideo }) {
           <a href="#transcript" className="underline underline-offset-4">Read the full transcript</a>
           <a href="#episode-faq" className="underline underline-offset-4">Episode questions and answers</a>
           <a href={`https://www.youtube.com/watch?v=${video.videoId}`} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">Watch on YouTube</a>
+          {video.slug === "episode-11" && <a href="https://www.buzzsprout.com/2651769/episodes/20352080" className="underline underline-offset-4">Listen on Buzzsprout</a>}
           {video.slug === "episode-7" && <a href="https://www.buzzsprout.com/2651769/episodes/20171364" className="underline underline-offset-4">Listen to the audio episode</a>}
           {video.slug === "episode-2" && <a href="https://www.buzzsprout.com/2651769/episodes/19889912" className="underline underline-offset-4">Listen to the audio episode</a>}
           {video.slug === "episode-6" && <a href="https://www.buzzsprout.com/2651769/episodes/20127258" className="underline underline-offset-4">Listen to the audio episode</a>}
@@ -53,6 +55,12 @@ export default function PodcastWatchPage({ video }: { video: PodcastVideo }) {
     </section>
     <section className="bg-white py-12">
       <div className="mx-auto max-w-4xl px-6 lg:px-8">
+        {video.slug === "episode-11" && <aside className="mb-10 rounded-2xl bg-[#edf5ef] p-6 sm:p-8">
+          <h2 className="text-2xl font-bold text-[#0D2318]">Try the Las Vegas search in your town</h2>
+          <p className="mt-3 leading-7">Take one question from a recent service call. Use the six worksheets to check the sources, find what a homeowner still needs to know and track what happens after you update the page.</p>
+          <a className="mt-5 inline-block rounded-lg bg-[#153c2b] px-5 py-3 font-bold text-white" href="/resources/ai-search-workbook?utm_source=podcast&amp;utm_medium=website&amp;utm_campaign=podcast_ep11&amp;utm_content=episode_page#workbook">Get the free AI Search Field Guide</a>
+          <p className="mt-6 leading-7">Dmitry founded JustReachOut and built SERP Gap Analyzer, which Semrush acquired. He now builds <a className="font-semibold underline" href="https://llmgapanalyzer.com/">LLM Gap Analyzer</a>. Find more of his work in <a className="font-semibold underline" href="https://criminallyprolific.com/">Dmitry’s newsletter</a>.</p>
+        </aside>}
         <section aria-labelledby="episode-audience-heading" className="mb-10">
           <h2 id="episode-audience-heading" className="text-2xl font-bold text-[#0D2318]">Who this episode is for</h2>
           <p className="mt-4 leading-8 text-gray-700">{podcastAudiences[video.slug]}</p>
