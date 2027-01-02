@@ -60,6 +60,19 @@ export default function HomeScorecard() {
     const timeout = setTimeout(() => setFallback(true), 9000);
     return () => clearTimeout(timeout);
   }, [scan, ready]);
+  useEffect(() => {
+    if (!ready || !scan || !result.current) return;
+    const box = result.current;
+    const observer = new IntersectionObserver(([entry]) => {
+      document.body.classList.toggle("viewing-scorecard", entry.isIntersecting);
+    });
+    observer.observe(box);
+    box.scrollIntoView({ block: "start" });
+    return () => {
+      observer.disconnect();
+      document.body.classList.remove("viewing-scorecard");
+    };
+  }, [ready, scan]);
   function payload(data: Scan) {
     const host = document.referrer ? new URL(document.referrer).hostname.toLowerCase().replace(/^www\./, "") : "";
     const referral = ["google.com","chatgpt.com","chat.openai.com","gemini.google.com","perplexity.ai","claude.ai","copilot.microsoft.com","grok.com"].includes(host) ? host : undefined;
@@ -142,7 +155,7 @@ export default function HomeScorecard() {
             <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="none" strokeWidth="2"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
           </button>
         </form>
-        <p id="home-check-help" className="mt-3 pl-1 text-sm text-white">Free Sequoia Scorecard. No email required.</p>
+        <p id="home-check-help" className="mt-3 pl-1 text-sm text-white"><a href="/scorecard" className="underline underline-offset-4">Free Sequoia Scorecard</a>. No email required.</p>
         <p id="home-check-status" role="status" className="mt-2 text-base font-semibold text-white empty:hidden">{busy ? "Checking your homepage…" : error}</p>
         {error && <a className="inline-block py-3 font-semibold underline" href="/scorecard">Open the full Scorecard</a>}
         {scan && createPortal(<div ref={result} tabIndex={-1} aria-label="Sequoia Scorecard results" className="scroll-mt-28 bg-[#f4f7f4]">

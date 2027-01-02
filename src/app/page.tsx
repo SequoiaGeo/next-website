@@ -15,12 +15,12 @@ import SnapshotNextSteps from "@/components/SnapshotNextSteps";
 export const metadata: Metadata = {
   other: { "dcterms.modified": "2027-01-01" },
   title: "AI Search Marketing for Home Service Companies | Sequoia GEO",
-  description: "See which contractors appear when homeowners ask AI who to call. Request a local AI search review from former HVAC owner Aaron Husak.",
+  description: "AI search and local marketing for HVAC and plumbing companies. Use Sequoia Scorecard to check your website, see local competitors and get a plan.",
   alternates: { canonical: "https://www.sequoiageo.com/" },
   openGraph: {
     type: "website",
     title: "AI Search Marketing for Home Service Companies | Sequoia GEO",
-    description: "See which contractors appear when homeowners ask AI who to call. Request a local AI search review from former HVAC owner Aaron Husak.",
+    description: "AI search and local marketing for HVAC and plumbing companies. Use Sequoia Scorecard to check your website, see local competitors and get a plan.",
     url: "https://www.sequoiageo.com/",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Sequoia GEO AI search for home services" }],
   },
@@ -41,7 +41,8 @@ const questions = [
   ["Who do you work with?", "We focus on home-service businesses, including HVAC, plumbing, roofing, and restoration companies. Aaron spent 13 years building and operating Balanced Comfort."],
   ["What is GEO?", "Generative engine optimization (GEO) helps AI search tools understand which jobs you do and where. Owners also hear the term answer engine optimization (AEO). We check the answers homeowners see, fix inaccurate service details and repeat the same searches each month."],
   ["Do you also handle SEO and other marketing?", "Yes. Foundation covers local and AI search for one trade at one location. Core adds Local Services Ads management and a review of calls and booked jobs. We also offer fractional CMO leadership separately. See our pricing page for scope and fees."],
-  ["How do we start?", "Request an emailed AI Search Snapshot or book a 15-minute conversation about your market. We review the evidence and agree on a scope before paid work begins."],
+  ["What does Sequoia Scorecard check?", "Sequoia Scorecard is a free website and local search tool for contractors. It checks whether your homepage names a service area, has a phone link and gives customers a way to request work. Add a service and city to compare local listings. You can also check which businesses appear in a ChatGPT answer and save a 30-day plan."],
+  ["How do we start?", "Enter your website in Sequoia Scorecard to see what homeowners can find and where they can book. For a personal review, request an AI Search Snapshot or book 15 minutes with Aaron."],
   ["Can you build AI agents for our team?", "AI agents support research, content, analysis and production within the agreed marketing program, with Aaron directing and reviewing the work. Workflows inside your own business are scoped separately with access and approvals defined before launch."],
 ];
 const primaryButton = "forest-button";

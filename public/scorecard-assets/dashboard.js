@@ -54,9 +54,14 @@
     ['history','History & PDF','M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',[$('tools'),$('save').parentElement]],
     ['review','Expert review','M3 4h18v13H9l-6 4zM7 9h10M7 13h6',[$('review')]]
   ]
+  const picker=make('select','desk-picker')
+  picker.setAttribute('aria-label','Choose a Scorecard view')
+  sidebar.append(picker)
+  picker.onchange=()=>activate(picker.value,true)
   const views = new Map()
   sidebar.append(label)
   for (const [key,name,path,nodes] of pages){
+    picker.append(new Option(name,key))
     const box=make('div','desk-panel')
     box.id='panel-'+key
     box.append(...nodes)
@@ -74,9 +79,9 @@
     main.append(box)
     views.set(key,{box,button,name})
   }
-  $('report-nav').hidden=true
   root.prepend(sidebar,main)
   function activate(key,scroll=false) {
+    picker.value=key
     for (const [id,{box,button,name}] of views) {
       box.hidden=key!==id
       button.setAttribute('aria-pressed',String(key===id))

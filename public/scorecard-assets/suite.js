@@ -8,7 +8,7 @@
   const rank=rows=>rows?.find(domainMatch)?.position
   const metric=(label,val)=>label+' · '+val
   let data,scope='',lifetime=new AbortController(),areaJob=new AbortController(),mobile,automatic,cells=[],peers=[],stamp,summary,grades,tasks
-  const scores=[['Search basics',['heading','title','structured']],['Phone & contact',['call','contact']],['Mobile setup',['mobile']],['Named area',['area']]]
+  const scores=[['Search basics',['heading','title','structured']],['Phone & contact',['call','contact']],['Mobile setup',['mobile']],['Service area',['area']]]
   const coverage=rows=>rows?.length?rank(rows)?'#'+rank(rows)+' of '+rows.length:'No match in '+rows.length:'Unchecked'
   const marketName=()=>data.market?data.market.service+' in '+data.market.city+', '+data.market.state:'Homepage only'
   const good=()=>cells.filter(c=>c.rows?.length)
@@ -31,7 +31,7 @@
       card.append(el('span',label),el('strong',count===null?'Unavailable':count+' / '+total))
       if(count!==null){
         const meter=el('progress')
-        meter.max=total;meter.value=count;meter.setAttribute('aria-label',label)
+        meter.max=total;meter.value=count;if(count<total)meter.className='partial';meter.setAttribute('aria-label',label)
         card.append(meter)
       }
       box.append(card)
@@ -55,7 +55,7 @@
     const peer=peers.find(p=>p.gaps?.length)
     const target=marketName()
     const checks=c?Object.keys(signalNames).filter(k=>!c[k]).map(k=>signalNames[k]):[]
-    let lead=c?.indexBlock?'Homepage has a noindex instruction.':!c?'The homepage could not be read.':checks.length?'Homepage checks to verify include '+checks.join(', ')+'.':'All seven homepage signals appeared in the HTML.'
+    let lead=c?.indexBlock?'Homepage has a noindex instruction.':!c?'The homepage could not be read.':checks.length?'Homepage checks to verify include '+checks.join(', ')+'.':'Check the next step on a phone, from the first tap to the office response.'
     const priority=first?.querySelector('strong')?.textContent
     let detail=first?.querySelector('p')?.textContent
     const local=missing.length?'No domain match in '+missing.slice(0,5).join(', ')+(missing.length>5?' and '+(missing.length-5)+' other ZIP areas.':'.'):rows?.length?target+' returned '+coverage(rows)+'.':'We need a baseline search for the service you want to grow.'

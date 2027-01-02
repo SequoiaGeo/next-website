@@ -8,7 +8,7 @@ export default function Hero() {
       <div className="forest-hero-shade" aria-hidden="true" />
       <div className="forest-hero-content">
         <h1 id="hero-heading">AI Search for HVAC and Plumbing Companies</h1>
-        <p className="forest-hero-promise">Check how easily homeowners can find your business and book a job.</p>
+        <p className="forest-hero-promise">Can homeowners find you and book a job? Enter your website to see what to fix first.</p>
         <HomeScorecard />
       </div>
     </section>

@@ -390,3 +390,4 @@ h1[class], h2[class] {
 }
 
 .forest-navigation[data-over-hero="true"] nav a[aria-label^="Call"] { color: #f7f3e9; }
+body.viewing-scorecard .sequoia-sticky-contact { display: none; }
