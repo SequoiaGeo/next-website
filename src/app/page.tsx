@@ -74,7 +74,10 @@ export default function Home() {
         <p className="mt-5 max-w-3xl text-lg leading-8">If your repair schedule is full but your installation crew has openings, which calls do you need more of? We check who shows up for AC replacement separately from repair, then trace those inquiries to the jobs your team books.</p>
         <p className="mt-4 max-w-3xl text-lg leading-8">We typically work with teams running 3 to 30 trucks.</p>
         <div className="mt-8 border-l-4 border-[#cc932c] pl-5 sm:pl-7">
-          <h3 className="text-2xl font-bold">40 more mentions in Gemini answers</h3>
+          <h3 className="text-balance text-2xl font-bold">
+            <span className="block text-5xl font-extrabold tracking-tight text-[#195538] sm:inline sm:text-6xl">53%</span>{" "}
+            more mentions in Gemini answers
+          </h3>
           <p className="mt-3 max-w-3xl text-lg leading-8">Gemini named Car and Air, an automotive detailing shop, in 116 of 392 answers in December 2026, up from 76 of 392 in November. We tested the same 28 questions in both months.</p>
           <a className="mt-3 inline-flex min-h-11 items-center font-bold text-[#195538] underline underline-offset-4" href="/research/car-and-air">See the full Car and Air case study</a>
         </div>
