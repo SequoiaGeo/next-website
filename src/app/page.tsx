@@ -53,7 +53,7 @@ export default function Home() {
   return (
     <div className="forest-home">
       <PageUpdate path="/" modified="2027-01-02" />
-      <Suspense fallback={null}><Hero /></Suspense>
+      <Hero />
       <div id="home-scorecard-results" />
       <section aria-labelledby="scorecard-benefits-title" className="border-b border-[#d4ded5] bg-[#f1f6f1] text-[#102b1f]">
         <div className="mx-auto max-w-6xl px-6 py-9 sm:py-12 lg:px-8">
@@ -68,7 +68,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <div className="home-detail-sections">
       <Suspense fallback={null}>
       <section aria-labelledby="expertise-title" className="mx-auto max-w-6xl px-6 py-14 text-[#0D2318] sm:py-20 lg:px-8">
         <h2 id="expertise-title" className="text-3xl font-bold tracking-tight sm:text-4xl">Marketing and AI search expertise</h2>
@@ -92,10 +91,14 @@ export default function Home() {
       </Suspense>
       <Suspense fallback={null}>
       <HomepageCaseStudies />
+      </Suspense>
+      <Suspense fallback={null}>
       <HomepageTestimonials />
       </Suspense>
       <Suspense fallback={null}>
       <SearchPlans />
+      </Suspense>
+      <Suspense fallback={null}>
       <nav aria-label="Marketing by specialty" className="flex flex-wrap justify-center gap-x-7 gap-y-1 bg-white px-6 py-4 text-base font-semibold text-[#1A5C3A]">
         {[
           ["AI SEO for HVAC", "/ai-seo-for-hvac"],
@@ -177,6 +180,8 @@ export default function Home() {
         </div>
       </section>
 
+      </Suspense>
+      <Suspense fallback={null}>
       <OperatorStory />
       <p className="mx-auto max-w-5xl px-5 py-4 text-sm text-[#24593b]">Sequoia GEO · Updated January 2, 2027</p>
       <section id="snapshot-details" className="bg-white py-16 sm:py-20">
@@ -227,7 +232,6 @@ export default function Home() {
       </section>
       </Suspense>
       <p className="forest-results-note">Results vary. Rankings, lead volume and AI recommendations are not guaranteed.</p>
-      </div>
     </div>
   );
 }

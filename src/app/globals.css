@@ -335,22 +335,22 @@ h1[class], h2[class] {
 /* Mobile homepage. Reserve the measured content heights (padding is separate)
    until each section renders. "auto" then reuses the actual height. */
 @media screen and (max-width: 767px) {
-  .home-detail-sections > #client-case-studies { --home-reserve: clamp(1240px, 3200px - 380vw, 2000px); }
-  .home-detail-sections > [aria-labelledby="homepage-testimonials-heading"] { --home-reserve: clamp(940px, 1620px - 125vw, 1220px); }
-  .home-detail-sections > #pricing-plans { --home-reserve: clamp(1800px, 3970px - 460vw, 2520px); }
-  .home-detail-sections > #how-it-works { --home-reserve: clamp(510px, 1330px - 140vw, 920px); }
-  .home-detail-sections > #search-everywhere { --home-reserve: clamp(1170px, 3280px - 430vw, 1920px); }
-  .home-detail-sections > #proof { --home-reserve: clamp(1140px, 3090px - 390vw, 1830px); }
-  .home-detail-sections > #services { --home-reserve: clamp(630px, 1000px - 60vw, 850px); }
-  .home-detail-sections > [aria-labelledby="operator-story-heading"] { --home-reserve: clamp(1030px, 1440px - 60vw, 1210px); }
-  .home-detail-sections > #snapshot-details { --home-reserve: clamp(850px, 2050px - 240vw, 1290px); }
-  .home-detail-sections > #questions { --home-reserve: clamp(620px, 1260px - 125vw, 860px); }
-  .home-detail-sections > #contact { --home-reserve: clamp(245px, 550px - 45vw, 370px); }
+  .forest-home > #client-case-studies { --home-reserve: clamp(1240px, 3200px - 380vw, 2000px); }
+  .forest-home > [aria-labelledby="homepage-testimonials-heading"] { --home-reserve: clamp(940px, 1620px - 125vw, 1220px); }
+  .forest-home > #pricing-plans { --home-reserve: clamp(1800px, 3970px - 460vw, 2520px); }
+  .forest-home > #how-it-works { --home-reserve: clamp(510px, 1330px - 140vw, 920px); }
+  .forest-home > #search-everywhere { --home-reserve: clamp(1170px, 3280px - 430vw, 1920px); }
+  .forest-home > #proof { --home-reserve: clamp(1140px, 3090px - 390vw, 1830px); }
+  .forest-home > #services { --home-reserve: clamp(630px, 1000px - 60vw, 850px); }
+  .forest-home > [aria-labelledby="operator-story-heading"] { --home-reserve: clamp(1030px, 1440px - 60vw, 1210px); }
+  .forest-home > #snapshot-details { --home-reserve: clamp(850px, 2050px - 240vw, 1290px); }
+  .forest-home > #questions { --home-reserve: clamp(620px, 1260px - 125vw, 860px); }
+  .forest-home > #contact { --home-reserve: clamp(245px, 550px - 45vw, 370px); }
   #main-content:has(> .forest-home) ~ .forest-footer { --home-reserve: 3240px; }
 
   /* The hero, Scorecard, and navigation remain fully rendered.
      Reveal focused elements and deep links immediately, including nested targets. */
-  .home-detail-sections > :is([aria-labelledby="expertise-title"], [aria-labelledby="expertise-title"] ~ section, #inquiry, nav):not(:focus-within, :target, :has(:target)),
+  .forest-home > :is([aria-labelledby="expertise-title"], [aria-labelledby="expertise-title"] ~ section, #inquiry, nav):not(:focus-within, :target, :has(:target)),
   #main-content:has(> .forest-home) ~ .forest-footer:not(:focus-within, :target, :has(:target)) {
     content-visibility: auto;
     contain-intrinsic-block-size: auto var(--home-reserve, 1000px);
@@ -358,7 +358,7 @@ h1[class], h2[class] {
 }
 @media screen and (min-width: 640px) and (max-width: 767px) {
   /* The plans switch to a grid here. */
-  .home-detail-sections > #pricing-plans { --home-reserve: 1190px; }
+  .forest-home > #pricing-plans { --home-reserve: 1190px; }
 }
 
 /* Print the standalone worksheet without navigation, consent controls or marketing content. */
@@ -394,16 +394,17 @@ h1[class], h2[class] {
 body.viewing-scorecard .sequoia-sticky-contact { display: none; }
 
 @media screen {
-  .home-detail-sections > [aria-labelledby="expertise-title"] { --home-reserve: 540px; }
-  .home-detail-sections > #inquiry { --home-reserve: 1350px; }
-  .home-detail-sections > nav { --home-reserve: 360px; }
-  .home-detail-sections > [aria-labelledby="expertise-title"] + section { --home-reserve: 290px; }
+  .forest-home > [aria-labelledby="expertise-title"] { --home-reserve: 540px; }
+  .forest-home > #inquiry { --home-reserve: 1350px; }
+  .forest-home > nav { --home-reserve: 360px; }
+  .forest-home > [aria-labelledby="expertise-title"] + section { --home-reserve: 290px; }
 }
 
 /* One layout pass on narrow screens. Keep the header and report in normal flow. */
 @media screen and (max-width: 767px) {
+  /* Keep the settings button ordered after the footer when consent is stored. */
+  #main-content:has(> .forest-home) { flex: none; min-width: 0; }
   body:has(.forest-home) {
-    display: block;
     --font-inter: Arial;
     font-family: Arial, sans-serif;
   }
@@ -412,13 +413,4 @@ body.viewing-scorecard .sequoia-sticky-contact { display: none; }
     content-visibility: auto;
     contain-intrinsic-block-size: auto 460px;
   }
-}
-
-/* Defer the long detail section as a group. Keep direct anchor destinations reachable. */
-@media screen and (max-width: 767px) {
-  .forest-home > .home-detail-sections:not(:focus-within, :has(:target)) {
-    content-visibility: auto;
-    contain-intrinsic-block-size: auto clamp(12600px, 22400px - 1300vw, 18200px);
-  }
-  .forest-home > .forest-hero { contain: layout style; }
 }
