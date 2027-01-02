@@ -113,7 +113,7 @@ test("homepage does not promise universal closed-loop attribution", () => {
   const founder = readFileSync(join(root, "src/components/FounderIntroduction.tsx"), "utf8");
   assert.match(founder, /13 years owning and operating a home-service company/);
   assert.match(homepage, /Rankings, lead volume and AI recommendations are not guaranteed/);
-  assert.match(hero, /13 years running Balanced Comfort/);
+  assert.match(readFileSync(join(root, "src/components/OperatorStory.tsx"), "utf8"), /13 years running Balanced Comfort/);
   assert.doesNotMatch(hero, /My home-services career|You work with me, not an account manager/);
   assert.match(examples, /98 inquiries in March, down from 242 in February/);
   const callbacks = readFileSync(join(root, "src/app/case-studies/page.tsx"), "utf8");

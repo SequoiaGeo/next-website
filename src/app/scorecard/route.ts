@@ -7,15 +7,15 @@ const html = `<!doctype html>
 <title>Sequoia Scorecard</title>
 <meta name="description" content="Check a contractor website for call and booking gaps. Compare Google listings, local search positions and reviews in covered markets. No email required.">
 <link rel="canonical" href="https://www.sequoiageo.com/scorecard">
-<link rel="stylesheet" href="/scorecard-assets/check.css?v=6">
+<link rel="stylesheet" href="/scorecard-assets/check.css?v=7">
 <link rel="stylesheet" href="/scorecard-assets/plan.css?v=1">
 <script src="/scorecard-assets/check.js?v=3" defer></script>
 <script src="/scorecard-assets/markets.js?v=3" defer></script>
 <link rel="stylesheet" href="/scorecard-assets/suite.css?v=3">
-<script src="/scorecard-assets/suite.js?v=8" defer></script>
+<script src="/scorecard-assets/suite.js?v=9" defer></script>
 <script src="/scorecard-assets/plan.js?v=5" defer></script>
 <script src="/scorecard-assets/local.js?v=8" defer></script>
-<script src="/scorecard-assets/site.js?v=9" defer></script></head>
+<script src="/scorecard-assets/site.js?v=11" defer></script></head>
 <body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/contact#book">Talk to Aaron</a></div></header>
 <main>
 <div id="scanner">
@@ -24,7 +24,7 @@ const html = `<!doctype html>
 <h1>Sequoia Scorecard</h1>
 <p>Can a homeowner find your shop and book a visit? Check your website, compare visibility by ZIP code and see where we’d start.</p>
 <p class="fine">See your homepage checks, a contractor readiness score when we recognize your trade, and a printable plan. Compare a ChatGPT answer or see a dated research sample in select markets.</p>
-<p class="fine">Built by Aaron Husak, who ran Balanced Comfort for 13 years. Start with the issues that could cost your team a call.</p></div>
+</div>
 <div class="card scan-card">
 <form id="scan" novalidate>
 <label for="site">Your website</label>
@@ -37,7 +37,7 @@ const html = `<!doctype html>
 <noscript>Turn on JavaScript to run the website check or <a href="/contact#book">request a review</a>.</noscript>
 </div></section>
 <div hidden id="site-results">
-<p class="cap" id="site-name"></p><h1 id="score" tabindex="-1"></h1>
+<h1 id="score" class="cap" tabindex="-1"></h1>
 <div id="warning" hidden>We found a noindex instruction. Check whether this homepage should appear in search before you remove it.</div>
 <p id="scan-note" hidden></p>
 <div id="scan-recovery" hidden><button id="correct-site">Edit website and retry</button> <a href="/contact#book">Ask Aaron to check it</a></div>
@@ -121,7 +121,7 @@ const html = `<!doctype html>
 <div class="picker"><label for="market">Compare a dated search</label><select id="market"></select></div></div>
 <p class="fine">Past Google Maps samples only. Each date is shown in UTC. Positions and review counts may have changed. Unconfirmed means a value could not be verified.</p>
 <div id="market-body" aria-live="polite"></div>
-<p class="fine">Local results are separate from your homepage score. They cannot tell us who called or booked a job.</p>
+<p class="fine">Local results are separate from your homepage checks. They cannot tell us who called or booked a job.</p>
 </section>
 <details id="compare" class="card"><summary>Compare another website</summary>
 <form id="peer-form">
@@ -137,7 +137,7 @@ const html = `<!doctype html>
 <div class="actions"><button id="again" class="plain">← Check another website</button><button id="save">Print or save branded PDF</button></div>
 <section class="card" id="review">
 <p class="cap">Free consultation</p><h2>Which fix would help customers reach you?</h2>
-<p>Aaron Husak ran Balanced Comfort for 13 years. Ask him to review your results and identify the first change he’d test with your team.</p>
+<p>Ask Aaron to review your results and recommend the first change to test.</p>
 <form id="review-form">
 <details><summary>See what will be shared</summary><p id="sharing"></p></details>
 <label for="owner">Name (required)</label><input id="owner" autocomplete="name" minlength="2" maxlength="80" required>

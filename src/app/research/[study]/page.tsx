@@ -47,7 +47,7 @@ export default function Study(p:Props){
  {r.slug==="car-and-air" && <>
    <section className="my-10 rounded-xl bg-[#e2efdd] p-5 sm:p-7">
     <h2 className="font-serif text-2xl font-bold">Weekly check through December 23, 2026</h2>
-    <p className="my-3 leading-7">This smaller set tracks 16 unbranded Atlanta and Marietta questions about paint protection film, ceramic coating, detailing and paint correction. Compare the two weeks below with each other. The original study above used 28 questions.</p>
+    <p className="my-3 leading-7">This smaller set tracks 16 local questions that don’t name the shop. They cover paint protection film, ceramic coating, detailing and paint correction. Compare the two weeks below with each other. The original study above used 28 questions.</p>
     <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Weekly results">
      <table className="w-full text-left text-base"><caption className="pb-3 text-left font-semibold">Answers naming Car and Air out of answers observed</caption>
        <thead><tr>{["Platform","Dec 10 to 16","Dec 17 to 23"].map(t=><th key={t} scope="col" className="p-2">{t}</th>)}</tr></thead>
@@ -58,12 +58,12 @@ export default function Study(p:Props){
     <p className="mt-3 text-base">PEEC, checked December 24. We excluded branded questions, repair questions and six newer prompts. Missing observations are excluded from the denominators.</p>
    </section>
    <h2 className="mt-10 font-serif text-3xl font-bold">One question, two different trends</h2>
-   <p className="mt-4 text-lg leading-8">“Who installs paint protection film in Marietta, Georgia?” ChatGPT named Car and Air in 9 of 14 answers in November and 4 of 14 in December. Gemini moved from 3 of 14 to 9 of 14. For the shop, the next step is to compare which installation pages each assistant cited.</p>
+   <p className="mt-4 text-lg leading-8">For a local paint protection film installer search, ChatGPT named Car and Air in 9 of 14 answers in November and 4 of 14 in December. Gemini moved from 3 of 14 to 9 of 14. For the shop, the next step is to compare which installation pages each assistant cited.</p>
    <h3 className="mt-6 text-xl font-bold">What we changed during the second measurement</h3>
    <p className="mt-3 text-lg leading-8">On December 7 we added structured business information across the website and published a directory of service and appointment pages at <a className="underline" href="https://www.carandair.com/llms.txt">Car and Air’s llms.txt</a>. The December sample began three days earlier. We cannot isolate the effect of either change.</p>
    <details className="mt-7 rounded-xl border border-[#c9dacd] bg-white p-4">
-     <summary className="cursor-pointer text-lg font-bold">See all 28 questions, including zero mentions</summary>
-     <p className="my-4">Each cell shows November 6 to 19 followed by December 4 to 17, 2026. The first number counts answers naming the shop. The second counts answers recorded by PEEC. A platform may mention a shop without recommending it.</p>
+     <summary className="cursor-pointer text-lg font-bold">Compare all 28 questions by platform</summary>
+     <p className="my-4">We replaced location names with placeholders. Each cell shows November 6 to 19 followed by December 4 to 17, 2026. The first number counts answers naming the shop. The second counts answers recorded by PEEC. A platform may mention a shop without recommending it.</p>
      <div role="region" aria-label="All Car and Air questions" tabIndex={0} className="overflow-x-auto">
        <table className="min-w-[640px] table-fixed text-left leading-6">
          <caption className="sr-only">Matched US answer counts by question and engine</caption>

@@ -290,7 +290,8 @@
     // Same-page requests only, after consent. Never transmit a full URL, unknown host or query.
     let referral
     try{
-      const h=new URL(document.referrer).hostname.toLowerCase().replace(/^www\./,'')
+      const fromHome=window.sequoiaReportOrigin
+      const h=fromHome&&fromHome.scanId===data.scan.scanId?fromHome.referral:new URL(document.referrer).hostname.toLowerCase().replace(/^www\./,'')
       const known=['google.com','chatgpt.com','chat.openai.com','gemini.google.com','perplexity.ai','claude.ai','copilot.microsoft.com','grok.com']
       if(known.includes(h))referral=h
     }catch{}

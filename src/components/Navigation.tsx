@@ -11,7 +11,7 @@ const serviceLinks = [
     group: "AI Search for Home Services",
     items: [
       { label: "AI SEO / Search Visibility", href: "/geo-agency" },
-      { label: "Free AI Search Snapshot", href: "/ai-search-assessment" },
+      { label: "AI Search Snapshot", href: "/ai-search-assessment" },
       { label: "AI SEO by Market", href: "/geo-agency#markets" },
     ],
   },
@@ -258,7 +258,7 @@ export default function Navigation() {
         {/* Desktop CTA */}
         <div className="hidden lg:flex items-center gap-4">
           <a
-            href="tel:5595213122"
+            href="tel:+15595213122"
             onClick={() => trackCallIntent("header_desktop")}
             className="inline-flex items-center gap-2 whitespace-nowrap text-sm font-semibold text-[#1A5C3A] hover:text-[#0D2318] transition-colors"
           >
@@ -268,16 +268,22 @@ export default function Navigation() {
             (559) 521-3122
           </a>
           <Link prefetch={false}
-            href="/ai-search-assessment"
-            onClick={() => trackCtaIntent("header_desktop", "intake")}
+            href="/contact#book"
+            onClick={() => trackCtaIntent("header_desktop", "booking")}
             className="forest-button forest-nav-button"
           >
-            Free AI Search Snapshot
+            Book a time
           </Link>
         </div>
 
         {/* Mobile hamburger */}
-        <a href="tel:5595213122" onClick={() => trackCallIntent("header_mobile")} className="ml-auto mr-2 inline-flex min-h-11 items-center whitespace-nowrap px-2 text-sm font-semibold text-[#1A5C3A] underline underline-offset-4 lg:hidden">(559) 521-3122</a>
+        <div className="ml-auto mr-1 flex items-center gap-1 lg:hidden">
+          <Link prefetch={false} href="/contact#book" onClick={() => { setMobileOpen(false); trackCtaIntent("header_mobile", "booking"); }} className="inline-flex min-h-11 items-center rounded-full bg-[#dda335] px-3 text-sm font-bold text-[#102b1f]">Book a time</Link>
+          <a href="tel:+15595213122" onClick={() => trackCallIntent("header_mobile")} aria-label="Call (559) 521-3122" className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1 text-sm font-semibold text-inherit">
+            <svg aria-hidden="true" fill="none" viewBox="0 0 24 24" width="19" height="19" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3l2 5-2 2a16 16 0 006 6l2-2 5 2v3a2 2 0 01-2 2C10 21 3 14 3 5Z" /></svg>
+            <span className="hidden sm:inline">(559) 521-3122</span>
+          </a>
+        </div>
         <button
           id="mobile-menu-toggle"
           aria-controls="mobile-navigation"
@@ -425,7 +431,8 @@ export default function Navigation() {
 
           <div className="mt-6 flex flex-col gap-4">
             <a
-              href="tel:5595213122"
+              href="tel:+15595213122"
+              onClick={() => trackCallIntent("header_mobile")}
               className="inline-flex items-center justify-center gap-2 text-base font-medium text-gray-500 text-center"
             >
               <svg aria-hidden="true" className="h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
@@ -434,14 +441,14 @@ export default function Navigation() {
               (559) 521-3122
             </a>
             <Link prefetch={false}
-              href="/ai-search-assessment"
+              href="/contact#book"
               onClick={() => {
                 setMobileOpen(false);
-                trackCtaIntent("header_mobile", "intake");
+                trackCtaIntent("header_mobile", "booking");
               }}
               className="forest-button w-full"
             >
-              Free AI Search Snapshot
+              Book a time
             </Link>
           </div>
         </div>}

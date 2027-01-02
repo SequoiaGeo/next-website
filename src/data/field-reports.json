@@ -463,10 +463,10 @@
   },
   {
     "slug": "car-and-air",
-    "title": "Car and Air Atlanta | What changed across 28 AI search questions?",
-    "summary": "Gemini named Car and Air in 116 of 392 answers in December, up from 76 in November. ChatGPT moved in the other direction. Both results matter when deciding where to focus.",
+    "title": "Car and Air appeared in 40 more Gemini answers",
+    "summary": "Gemini named Car and Air, an automotive detailing shop, in 116 of 392 answers in December 2026, up from 76 of 392 in November. We tested the same 28 questions in both periods.",
     "section": "Two matched 14-day periods",
-    "intro": "We used PEEC to track the same 28 US questions about Atlanta and Marietta detailing services. Two questions containing the business name or its alternate identity were excluded. Each answer counted once when the brand appeared. Both windows were during service. November is a comparison baseline, not a pre-engagement control.",
+    "intro": "We used PEEC to track the same 28 US questions about local automotive detailing services. Two questions containing the business name or its alternate identity were excluded. Each answer counted once when the brand appeared. Both windows were during service. November is a comparison baseline, not a pre-engagement control.",
     "headers": [
       "Platform",
       "Nov 6 to 19, 2026",
@@ -495,8 +495,8 @@
     ],
     "follow": "What we learned",
     "body": [
-      "We checked two kinds of Marietta searches. For “Which auto detailing shops in Marietta specialize in luxury vehicles?” ChatGPT named Car and Air in 6 of 14 answers in November and 13 of 14 in December. The shop gained ground for that question even as its overall ChatGPT count fell.",
-      "For “Who offers professional ceramic coating in Marietta, Georgia?” Gemini moved from 11 of 14 to 13 of 14. ChatGPT went from 1 of 14 to zero. The next check is whether the sources ChatGPT cites describe this shop’s coating service and location accurately.",
+      "For a local question about luxury vehicle detailing, ChatGPT named Car and Air in 6 of 14 answers in November and 13 of 14 in December. The shop gained ground for that question even as its overall ChatGPT count fell.",
+      "For a question about professional ceramic coating, Gemini moved from 11 of 14 to 13 of 14. ChatGPT went from 1 of 14 to zero. The next check is whether the sources ChatGPT cites describe this shop’s coating service and location accurately.",
       "For owners, this is a reason to choose the jobs you want before reviewing a visibility score. We excluded questions that already named the shop. Google returned different numbers of measured answers, so we compare rates within each platform.",
       "These observations measure visibility. They do not establish that a particular edit caused the change, or that a mention produced a lead or a booked job."
     ],
@@ -518,8 +518,8 @@
   {
     "slug": "ai-platform-overlap",
     "title": "Do ChatGPT and Gemini name the same local business?",
-    "summary": "A Marietta shop appeared in 13 of 14 Gemini answers on ceramic coating and zero of 14 ChatGPT answers. How often the platforms agreed across 28 questions.",
-    "section": "Where Car and Air Atlanta appeared",
+    "summary": "Car and Air, an automotive detailing shop, appeared in 13 of 14 Gemini answers on ceramic coating and zero of 14 ChatGPT answers. How often the platforms agreed across 28 questions.",
+    "section": "Where Car and Air appeared",
     "intro": "We counted a question once per platform if the shop was named at least once in 14 answers. Across both platforms combined, the shop surfaced for 15 of 28 questions in each period. That steady total hid a shift in where people could find it.",
     "headers": [
       "Shop named on",
@@ -550,10 +550,10 @@
     ],
     "follow": "How often did the shop come up?",
     "body": [
-      "Look at the question “Who offers professional ceramic coating in Marietta, Georgia?” In November, ChatGPT named the shop once and Gemini named it 11 times. In December those counts moved to zero and 13. A single search on either platform could give the owner a very different impression.",
-      "Change the job and the picture changes again. For “Which auto detailing shops in Marietta specialize in luxury vehicles?” ChatGPT went from six mentions in 14 answers to 13 in 14. Across the full panel, ChatGPT still fell from 45 to 38 answers naming the shop out of 392 per period. Gemini rose from 76 to 116 out of 392.",
+      "Consider the question about local ceramic coating providers. In November, ChatGPT named the shop once and Gemini named it 11 times. In December those counts moved to zero and 13. A single search on either platform could give the owner a very different impression.",
+      "Change the job and the picture changes again. For a question about luxury vehicle detailing, ChatGPT went from six mentions in 14 answers to 13 in 14. Across the full panel, ChatGPT still fell from 45 to 38 answers naming the shop out of 392 per period. Gemini rose from 76 to 116 out of 392.",
       "If you run a service business, pick a job you want more of. Ask about that job and city without naming yourself. Save the exact wording, date, answer and linked sources. Repeat on a second platform over several days. Where a competitor consistently appears, check which sources support their service and location, then check your own public information for gaps.",
-      "Method and limits. Car and Air Atlanta is a Sequoia GEO client. We reanalyzed the same PEEC panel as our client report, using two platforms with complete coverage. We excluded two company-specific prompts. The 28 remaining US questions × 14 answers × two platforms × two periods give 1,568 observations. Each answer counts at most once per shop. Repeated answers may be related. A mention can be incidental, and the table does not require a match on the same day.",
+      "Method and limits. Car and Air is a Sequoia GEO client. Location names in the data download are masked. We reanalyzed the same PEEC panel as our client report, using two platforms with complete coverage. We excluded two company-specific prompts. The 28 remaining US questions × 14 answers × two platforms × two periods give 1,568 observations. Each answer counts at most once per shop. Repeated answers may be related. A mention can be incidental, and the table does not require a match on the same day.",
       "This measures one shop in one market. It cannot establish that our work caused a change, that a homeowner saw the answer or that the business booked a job. For that last question, match a real inquiry to a booking record."
     ],
     "links": [

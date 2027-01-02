@@ -3,15 +3,15 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 
 const read = (file) => readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
-test('hero links to the live Snapshot form and explains the operator background', () => {
+test('hero opens a live website check and leaves experience to the operator story', () => {
   const hero = read('src/components/Hero.tsx');
-  assert.match(hero, /Get My Free AI Search Snapshot/);
-  assert.match(hero, /former HVAC owner/);
+  assert.match(hero, /<HomeScorecard/);
+  assert.match(read('src/components/OperatorStory.tsx'), /former HVAC owner/);
   assert.doesNotMatch(hero, /\$2,500|YouTubeFacade|<WebsiteAssessmentForm/);
   const assessment = read("src/app/ai-search-assessment/page.tsx");
   assert.match(assessment, /id="assessment-form"[\s\S]*?<InlineLeadForm/);
   assert.match(assessment, /No agency can guarantee/);
-  assert.match(read('src/components/Navigation.tsx'), /Free AI Search Snapshot/);
+  assert.match(read('src/components/Navigation.tsx'), /Book a time/);
 });
 test('operator story follows proof and links to the founder background', () => {
   const home = read('src/app/page.tsx');

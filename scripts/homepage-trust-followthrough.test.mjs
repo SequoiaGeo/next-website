@@ -31,9 +31,11 @@ test('delivery expectations are shared before and after snapshot submission', ()
 
 test('buyer navigation stays accessible and retains direct pricing', () => {
   const nav = read('src/components/Navigation.tsx');
-  for (const label of ['AI Search', 'Client Work', 'How We Measure', 'Pricing', 'Free AI Search Snapshot']) assert.ok(nav.includes(label));
+  for (const label of ['AI Search', 'Client Work', 'How We Measure', 'Pricing', 'Book a time']) assert.ok(nav.includes(label));
   assert.match(nav, /hidden=\{!mobileOpen\}/);
-  assert.match(nav, /href="\/ai-search-assessment"/);
+  assert.match(nav, /href="\/contact#book"/);
+  assert.doesNotMatch(nav, /Free AI Search Snapshot/);
+  assert.equal((nav.match(/tel:\+15595213122/g)||[]).length,3);
   assert.match(nav, /aria-expanded=\{mobileServicesOpen\}/);
   assert.match(nav, /max-h-\[70vh\]/);
 });

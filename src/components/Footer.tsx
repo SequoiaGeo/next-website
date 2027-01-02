@@ -97,7 +97,7 @@ export default function Footer() {
               <a href="/contact#book" className="font-semibold text-white hover:text-accent-green transition-colors">
                 Choose a Time With Aaron
               </a>
-              <a href="tel:5595213122" className="text-pale-green/70 hover:text-white transition-colors">
+              <a href="tel:+15595213122" className="text-pale-green/70 hover:text-white transition-colors">
                 (559) 521-3122
               </a>
               <a href="mailto:Aaron@sequoiageo.com" className="text-pale-green/70 hover:text-white transition-colors">
