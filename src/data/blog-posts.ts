@@ -12,7 +12,7 @@ export interface BlogPostMeta {
 
 export const blogPostsMeta: BlogPostMeta[] = [
   ...lessons.map(({slug}) => ({slug,dateISO:"2027-01-01"})),
-  ...articles.map(({ slug }) => ({ slug, dateISO: "2027-01-01" })),
+  ...articles.map(({ slug, modifiedDateISO }) => ({ slug, dateISO: "2027-01-01", modifiedDateISO })),
   { slug: "measure-ai-search-hvac-plumbing", dateISO: "2026-12-14", modifiedDateISO: "2027-01-01" },
   { slug: "contractor-website-inquiries-estimates", dateISO: "2026-12-14" },
   { slug: "seo-local-search-visibility-home-service-businesses", dateISO: "2026-12-07", modifiedDateISO: "2026-12-14" },

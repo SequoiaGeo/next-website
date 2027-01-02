@@ -171,10 +171,28 @@ export default function Home() {
           <h2 className="text-3xl font-extrabold text-[#0D2318] sm:text-4xl">What would you like to check first?</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             {[
-              ["Free AI Search Snapshot", "See who appears in local answers and which details may be missing or wrong.", "/ai-search-assessment"],
-              ["AI search services", "See how we check your website, business listings and the sources behind local answers.", "/geo-agency"],
-              ["Agencies and pricing", "Compare providers and the questions to ask about their work before signing.", "/best-ai-seo-agencies-home-services"],
-            ].map(([title, body, href]) => <article key={title} className="border-t border-[#0D2318]/20 pt-6"><h3 className="text-xl font-bold text-[#0D2318]">{title}</h3><p className="mt-3 leading-relaxed text-gray-700">{body}</p><a href={href} className="mt-5 inline-flex min-h-11 items-center font-bold text-[#1A5C3A] underline">{title} details</a></article>)}
+              { title: "Plumbing", text: "Can a homeowner tell who handles a leak tonight and who can quote a repipe next week?", links: [
+                ["/geo-for-plumbers", "Check local plumbing searches"],
+                ["/agency-guides/plumbing-ai-search", "Compare plumbing agencies and fees"],
+              ] },
+              { title: "HVAC", text: "A full repair schedule can hide gaps in replacement estimates. Check each job separately.", links: [
+                ["/ai-seo-for-hvac", "Check local HVAC searches"],
+                ["/agency-guides/hvac-ai-search", "Compare HVAC agencies and fees"],
+                ["/blog/fifty-truck-hvac-agency-scope", "Scope a 50-truck HVAC plan"],
+              ] },
+              { title: "All home services", text: "Find out who will update your website, manage your Google profile and check what AI recommends.", links: [
+                ["/blog/one-agency-local-seo-google-profile-ai-search", "Test one agency on all three services"],
+                ["/best-ai-seo-agencies-home-services", "Compare home service agencies"],
+              ] },
+            ].map(({ title, text, links }) => (
+              <article key={title} className="border-t border-[#0D2318]/20 pt-6">
+                <h3 className="text-xl font-bold text-[#0D2318]">{title}</h3>
+                <p className="mt-3 leading-relaxed text-gray-700">{text}</p>
+                <div className="mt-3 flex flex-col items-start">
+                  {links.map(([href, label]) => <a key={href} href={href} className="inline-flex min-h-11 items-center py-2 font-bold text-[#1A5C3A] underline underline-offset-4">{label}</a>)}
+                </div>
+              </article>
+            ))}
           </div>
         </div>
       </section>

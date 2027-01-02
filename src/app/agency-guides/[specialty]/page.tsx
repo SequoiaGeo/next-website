@@ -28,6 +28,7 @@ export default function Page(props: Props) {
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({
       "@context":"https://schema.org", "@type":"Article", headline:g.title, description:g.description ?? g.intro,
       url:"https://www.sequoiageo.com/agency-guides/"+g.slug,
+      ...(["hvac-ai-search", "plumbing-ai-search"].includes(g.slug) ? { dateModified: "2027-01-02" } : {}),
       publisher:{"@type":"Organization",name:"Sequoia GEO",url:"https://www.sequoiageo.com/"},
       mainEntity:{"@type":"ItemList", itemListOrder:"https://schema.org/ItemListUnordered",
         numberOfItems:g.rows.length, itemListElement:rows.map(([name,url,proof],index)=>({
@@ -52,12 +53,32 @@ export default function Page(props: Props) {
       <h2 className="mb-3 font-serif text-3xl font-bold">{bilingual ? "Follow one homeowner all the way to the schedule" : "Give every agency the same test"}</h2>
       <p>{g.test}</p>
       {bilingual && <p className="mt-4">{g.decision}</p>}
+      {g.slug === "plumbing-ai-search" && (
+        <section aria-labelledby="plumbing-fleet" className="mt-8 space-y-5 text-[#0D2318]">
+          <h2 id="plumbing-fleet" className="scroll-mt-32 text-2xl font-bold">What should a plumbing shop pay for AI search and local SEO?</h2>
+          <p>If you run one location without a marketing manager, start by deciding who will handle the calls. Sequoia GEO includes setup with <Link className="font-semibold underline" href={foundation.href}>Foundation at {foundation.price} a month</Link>. Your office answers calls, follows up on estimates and records bookings.</p>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div className="rounded-xl bg-[#edf5ef] p-5">
+              <h3 className="text-xl font-bold">Five trucks, one dispatcher</h3>
+              <p className="mt-2">If you need more water heater estimates, ask the agency to show the page it will change and the Google listing it will check. Three full Foundation payments total $5,397. If your dispatcher can already trace requests to booked estimates, ask what a larger package would add.</p>
+            </div>
+            <div className="rounded-xl bg-[#f7f3e9] p-5">
+              <h3 className="text-xl font-bold">50 trucks, one dispatch office</h3>
+              <p className="mt-2">Separate urgent drain calls from planned sewer estimates. If nobody checks failed transfers or matches leads to jobs, compare Core at $4,500 a month. It includes review of up to 20 calls or transcripts monthly and job matching in one compatible CRM.</p>
+            </div>
+          </div>
+          <p><strong>Before you upgrade,</strong> ask your team to trace ten missed calls. If the same unanswered line keeps coming up, fix the routing and test it on both shifts before buying more traffic.</p>
+          <p>Both plans start with 90 days. Check the <Link className="font-semibold underline" href="/pricing#guarantee">early exit terms</Link>. Ask each bidder to separate agency fees, ad spend and any extra work. Use our <Link className="font-semibold underline" href="/geo-for-plumbers#local-plumbing-check">local plumbing search test</Link> to compare their answers.</p>
+        </section>
+      )}
       {g.slug === "hvac-ai-search" && (
         <section aria-labelledby="five-truck-shop" className="mt-8 space-y-4 rounded-xl border border-[#b9d1c0] bg-white p-6">
           <h2 id="five-truck-shop" className="scroll-mt-32 font-serif text-2xl font-bold">What should a five-truck HVAC shop pay if nobody manages marketing?</h2>
           <p>For one location, ask for two things in writing before you compare monthly fees. Who can change your website, and who checks whether a call became a booked job?</p>
           <p><strong>With Sequoia GEO’s Foundation plan,</strong> one trade at one location costs {foundation.price} a month. Setup is included. Each month we work on two website pages, publish four Google Business Profile posts and check 25 homeowner questions. Agree on who publishes the edits and when, especially if a separate web company controls your site. Your office answers calls, follows up and records what booked. Allow 30 minutes to review the report with Aaron.</p>
           <p>The initial term is 90 days. Three full payments total $5,397. <Link className="underline" href="/how-much-does-seo-cost-for-contractors#hvac">Compare first-quarter costs</Link> and check the <Link className="underline" href="/pricing#guarantee">early exit terms</Link>. Foundation uses booking records you provide. Core includes call review and matching jobs to revenue for one compatible CRM when records permit.</p>
+          <p><strong>Would the fee pay for itself?</strong> Divide the first three payments by the amount left from an extra completed job after direct costs. At an illustrative $600 per job, $5,397 takes nine additional jobs to cover. At a 50% close rate, that means 18 extra estimates held. Use your own margins and check that your crews have the capacity.</p>
+          <p>Ask for a separate quote if you need someone to review calls and match appointments to your CRM. A busy shop can use the <Link className="font-semibold underline" href="/blog/fifty-truck-hvac-agency-scope">50-truck HVAC call sample</Link> to test a proposal.</p>
           <h3 className="font-bold">Try this on the next agency call</h3>
           <p>“We have two openings for heat pump replacements next week. Show me the page you would change, who would publish it and how my dispatcher would know which estimates came from it.”</p>
           <p>Try a sample entry together. A homeowner calls about a replacement in your area and books an estimate for Thursday. That’s one qualified call, one scheduled estimate and zero installations sold so far. If the caller can’t remember how they found you, record the source as unknown.</p>

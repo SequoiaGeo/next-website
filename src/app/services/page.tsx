@@ -105,6 +105,15 @@ export default function ServicesPage() {
         provider:{"@type":"Organization",name:"Sequoia GEO",url:"https://www.sequoiageo.com/"}
       })}} />
       <SearchPlans />
+      <section className="mx-auto max-w-5xl px-6 pt-10 text-[#0D2318]">
+        <h2 className="text-2xl font-bold">Who handles the work if you have no marketing manager?</h2>
+        <p className="mt-3 max-w-3xl leading-7">Give each agency one job you want more of. Ask who edits the page, who corrects your listing and who checks the next ten inquiries against dispatch records.</p>
+        <div className="mt-3 flex flex-wrap gap-x-6 font-semibold text-[#185636] underline underline-offset-4">
+          <Link className="py-3" href="/blog/one-agency-local-seo-google-profile-ai-search">Test a combined SEO, Google profile and AI proposal</Link>
+          <Link className="py-3" href="/agency-guides/plumbing-ai-search">Compare plumbing agency responsibilities</Link>
+          <Link className="py-3" href="/agency-guides/hvac-ai-search">Compare HVAC agency responsibilities</Link>
+        </div>
+      </section>
       <div className="mx-auto max-w-5xl px-6 pt-10"><h2 className="text-3xl font-bold">Additional services by agreement</h2><p className="mt-4">For teams that need fractional leadership, Aaron leads the strategy, priorities, budget recommendations and providers. You approve hiring and spending commitments. The services below are scoped separately.</p></div>
       {/* Services grid */}
       <section className="bg-white py-16 sm:py-20">

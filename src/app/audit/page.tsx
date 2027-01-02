@@ -5,7 +5,7 @@ import InlineLeadForm from "@/components/InlineLeadForm";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2027-01-01" },
+  other: { "dcterms.modified": "2027-01-02" },
   title: "Who Can Verify My Marketing Agency’s Results? | Sequoia GEO",
   description:
     "Ask Aaron Husak to review what homeowners can find, verify and book. Get a free second opinion on your public marketing without sharing account access.",
@@ -127,6 +127,12 @@ export default function AuditPage() {
             <li>Have the agency list the inquiries it counted. Ask dispatch to pull appointments separately. Match the records by reference ID and keep a reschedule attached to its original inquiry.</li>
             <li>Review unmatched items together. A form with no dispatch record might be a delivery problem. A booked job with an unknown source stays unattributed until you find evidence.</li>
           </ol>
+          <div className="rounded-xl bg-[#edf5ef] p-5 sm:p-7">
+            <h3 id="priorities" className="scroll-mt-32 text-xl font-bold">Which finding deserves the first fix?</h3>
+            <p className="mt-3">Start where a verified problem prevents someone from booking. For example, suppose an agency reports 24 leads. Four are repeat contacts and two are job applicants. That leaves 18 potential customers. Dispatch shows 12 booked visits. Check the six remaining inquiries before changing your ad budget.</p>
+            <p className="mt-3">If three went to an unattended line, have the office manager reroute it today and place a test call on each shift. Review the next week of eligible calls for a live answer and an appointment. Investigate the other three individually.</p>
+            <p className="mt-3 font-semibold">Ask the reviewer to put the evidence, owner, due date and follow-up count next to every recommendation.</p>
+          </div>
           <p>Keep customer names and phone numbers out of the request form. Use an approved secure channel if you later authorize a records review.</p>
           <div className="flex flex-wrap gap-x-6 gap-y-3 font-bold text-[#185636] underline underline-offset-4">
             <Link href="/blog/is-my-seo-agency-wasting-my-money">See a worked example</Link>
