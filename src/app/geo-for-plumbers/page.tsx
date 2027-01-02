@@ -185,7 +185,7 @@ export default function GeoForPlumbersPage() {
               },
             ].map((item) => (
               <div key={item.title} className="rounded-2xl border border-white/10 bg-white/5 p-6">
-                <h3 className="text-base font-bold text-[#3A9E6A]">{item.title}</h3>
+                <h3 className="text-base font-bold text-[#C8EDD2]">{item.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#C8EDD2]/70">{item.body}</p>
               </div>
             ))}
@@ -195,13 +195,16 @@ export default function GeoForPlumbersPage() {
 
       {/* What GEO for plumbers covers */}
       <section className="mx-auto max-w-4xl px-5 py-10 text-[#0D2318]">
-        <h2 className="text-3xl font-bold">How we check local plumbing recommendations</h2>
+        <h2 id="local-plumbing-check" className="scroll-mt-32 text-3xl font-bold">How we check local plumbing recommendations</h2>
         <p className="my-4">Try two questions in the same town. Save the date, the platform, who appeared and which pages the answer cited. Open each link and ask the dispatcher or installer to verify the promise.</p>
         <table className="w-full table-fixed text-left text-base">
           <thead className="bg-[#0D2318] text-white"><tr><th scope="col" className="p-3">Homeowner question</th><th scope="col" className="p-3">What we verify</th></tr></thead>
           <tbody>{[["Who clears kitchen drains in my town today?", "Check who can dispatch today. Compare the visit fee in the directory, the booking form and the office script."], ["Who replaces a gas water heater here and removes the old tank?", "Check a completed local installation and ask when haul-away costs extra. A general plumbing listing may leave that open."]].map(([q,v])=><tr key={q} className="border-b border-gray-300 align-top"><th scope="row" className="p-3">{q}</th><td className="p-3">{v}</td></tr>)}</tbody>
         </table>
-        <p className="mt-4">For the next ten inquiries, separate drain visits, water heater estimates and booked installations. If the heater page gets cited but estimates stay flat, test who receives the estimate request and how the office follows up.</p>
+        <h3 className="mt-7 text-xl font-bold">How would the agency handle a wrong answer?</h3>
+        <p className="my-4">Suppose ChatGPT says you can send a plumber tonight. The cited listing says only that someone answers the phone at night. Ask the agency to show where it would publish the actual dispatch hours, which listing needs a correction and when it will repeat the question in ChatGPT and Google AI answers.</p>
+        <p className="my-4"><strong>With five trucks,</strong> trace the next ten inquiries from request to appointment. <strong>With 50 trucks at one office,</strong> split the same check by shift and service area. A ZIP code that fills the daytime schedule may have no overnight coverage. Keep drain visits, water heater estimates and completed installs separate.</p>
+        <p className="my-4">Use that test to <Link className="font-semibold underline" href="/agency-guides/plumbing-ai-search#plumbing-fleet">shortlist plumbing agencies by scope and price</Link> or <Link className="font-semibold underline" href="/blog/one-agency-local-seo-google-profile-ai-search">check who handles all three channels</Link>.</p>
         <div className="mt-5 flex flex-wrap gap-5 font-semibold underline underline-offset-4">
           <Link href="/best-ai-seo-agencies-home-services">Compare AI search agencies</Link>
           <Link href="/pricing">Check the scope and pricing</Link>

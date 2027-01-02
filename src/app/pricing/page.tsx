@@ -94,6 +94,7 @@ export default function PricingPage(){
     <section className="mx-auto max-w-5xl scroll-mt-28 space-y-5 px-5 pt-14 text-lg leading-relaxed text-[#0D2318]" id="add-ons">
       {/* Keep existing bookmarks pointing to the multi-location options. */}
       <h2 id="growth" className="scroll-mt-32 font-serif text-3xl font-bold">What changes your monthly cost?</h2>
+      <p>Fifty trucks working from one office still count as one location. Price the trades, profiles and call volume you need covered. Compare <Link className="font-semibold underline" href="/agency-guides/plumbing-ai-search#plumbing-fleet">plumbing agency costs by fleet size</Link> or see <Link className="font-semibold underline" href="/blog/fifty-truck-hvac-agency-scope">how to scope a 50-truck HVAC shop</Link>.</p>
       <div className="grid gap-5 md:grid-cols-2">
         <article className="rounded-2xl bg-[#edf4ed] p-6">
           <h3 className="text-xl font-bold">Another Core location</h3>
@@ -114,7 +115,7 @@ export default function PricingPage(){
       <p>Automated review replies have no monthly cap across included profiles. Sensitive or disputed reviews go to you for approval.</p>
     </section>
     <section className="mx-auto max-w-5xl space-y-6 px-5 py-14 text-lg leading-relaxed text-[#0D2318]">
-      <h2 className="font-serif text-3xl font-bold">Need someone to lead the whole marketing team?</h2>
+      <h2 id="leadership" className="scroll-mt-28 font-serif text-3xl font-bold">Need someone to lead the whole marketing team?</h2>
       <p><strong>Fractional CMO leadership starts at $7,000 per month.</strong> Aaron directs your existing team and agencies, sets a rolling 90-day plan and makes budget recommendations. You get weekly decision meetings and a monthly performance review. Leadership includes matching inquiries and booked jobs to revenue where your CRM records permit. You approve spending and hiring. Six-month initial term, then month to month. Give 30 days of written notice to end service at or after the initial term. You can give notice during the term.</p>
       <p><strong>Leadership and Core together start at $11,500 per month.</strong> You get both scopes with a shared scorecard. Each keeps its initial term. You can buy either separately.</p>
       <div id="guarantee" className="scroll-mt-28 space-y-4 rounded-2xl border border-[#bed2c3] p-6">

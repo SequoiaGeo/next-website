@@ -28,7 +28,7 @@ export default function HomeServiceSearch(){
     <ServiceJsonLd serviceType="AI search visibility for HVAC, plumbing and home service companies" description="Sequoia GEO checks local recommendations in ChatGPT, Gemini and Google AI Overviews, improves service pages and business listings, and compares answers with the same questions over time." url="https://www.sequoiageo.com/ai-search-for-home-services" />
       <section className="bg-[#0D2318] px-5 py-16 text-white">
       <div className="mx-auto max-w-5xl">
-        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 24, 2026</p>
+        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated January 2, 2027</p>
         <h1 className="font-serif text-4xl font-bold sm:text-6xl">AI search for home service companies</h1>
         <p className="my-6 max-w-3xl text-xl">Sequoia GEO helps home service companies get found in ChatGPT, Gemini and Google AI Overviews. We test local questions, check the sources each answer cites, correct service pages and business listings, then repeat the searches.</p>
         <p className="mb-6 max-w-3xl text-lg text-[#c8edd2]">If you rely on referrals and have room for more jobs, see who gets recommended when a homeowner has no one to ask. Foundation covers 25 fixed homeowner questions each month for one trade and location. <Link href="/pricing#foundation" className="underline">$1,799 per month</Link>.</p>
@@ -40,6 +40,7 @@ export default function HomeServiceSearch(){
       <h2 className="font-serif text-3xl font-bold">What can you verify before hiring us?</h2>
       <p>You may see this work called answer engine optimization (AEO), generative engine optimization (GEO) or AI SEO. Start with a job you have room to book. Does the agency show you the actual search, update the page and check again?</p>
       <p>Compare <Link className="underline" href="/agency-guides/hvac-ai-search">HVAC agencies</Link> or <Link className="underline" href="/agency-guides/plumbing-ai-search">plumbing agencies</Link> by monitoring, implementation, fees and terms.</p>
+      <p>Need one company to manage your site and Google profile too? <Link className="font-semibold underline" href="/blog/one-agency-local-seo-google-profile-ai-search">Give each bidder the same three-part assignment</Link>.</p>
       <p>These three records show why the distinction matters.</p>
       <dl className="divide-y divide-[#bcd2c1] rounded-xl border border-[#bcd2c1] bg-[#f7faf6] px-5">
         <div className="py-5"><dt className="font-bold">Which companies did AI name?</dt><dd><strong>53% more mentions in Gemini answers.</strong> Gemini named Car and Air, an automotive detailing shop, in 116 of 392 answers in December 2026, up from 76 of 392 in November. <Link href="/research/car-and-air" className="font-semibold underline">Check all 28 questions and platform counts</Link>.</dd></div>

@@ -67,6 +67,11 @@
         "Your website might describe the work, your Google profile might tell someone how to call, and an AI answer might cite a third party. Ask the bidder to show you what it would check in each place and who can fix it. An attractive report can leave all three edits sitting on your desk."
       ],
       [
+        "## How a plumbing shop can test the proposal",
+        "For five trucks, ask for one named person to make a correction across all three channels. If the profile says you take calls around the clock but you only dispatch during the day, who updates the website, checks the listing and repeats the homeowner question?",
+        "For 50 trucks at one office, give each bidder the same two inquiries. A drain call needs a service window today. A tankless estimate goes to a different calendar. Have them show how each request reaches the right team and how a transfer stays attached to the original inquiry."
+      ],
+      [
         "## Why the first shortlist deserves a second look",
         "We used Peec AI to test 16 US agency questions from December 30, 2026 through January 1, 2027. We varied the trade, fleet size and buying question. Each ran daily on ChatGPT, Gemini and Google AI Overviews. That gave us 144 answers."
       ],
@@ -89,6 +94,10 @@
     ],
     "links": [
       {
+        "text": "Compare plumbing agencies for shops with five or 50 trucks",
+        "href": "/agency-guides/plumbing-ai-search#plumbing-fleet"
+      },
+      {
         "text": "See the results and download all 16 prompts",
         "href": "/best-ai-seo-agencies-home-services#buyer-questions"
       },
@@ -100,7 +109,8 @@
         "text": "Read the full measurement method",
         "href": "/ai-search-methodology"
       }
-    ]
+    ],
+    "modifiedDateISO": "2027-01-02"
   },
   {
     "slug": "independent-sources-hvac-ai-recommendations",
@@ -157,6 +167,12 @@
         "Fifty trucks can leave one warehouse every morning. Five trucks can operate from two offices. Before an agency prices a second market, count the locations, profiles, service lines and booking queues it will actually work on."
       ],
       [
+        "## What should a 50-truck HVAC company pay without a marketing manager?",
+        "For one trade and one location, Sequoia GEO charges {price} per month for Foundation. Setup is included. We work on two pages, publish four Google Business Profile posts and check 25 homeowner questions a month. Your team handles calls and records appointments.",
+        "Core starts at $4,500 a month. It adds Local Services Ads management, call review and job matching in one compatible CRM. Ad spend is separate. Three full monthly payments come to $5,397 for Foundation or $13,500 for Core, before any extras. Both start with 90 days and offer a 30-day early exit.",
+        "Shortlist agencies that can name the person who publishes edits and the person who checks the dispatch report. If your office already handles attribution, a larger fleet alone is a poor reason to pay the difference."
+      ],
+      [
         "## Sketch the operation on one page",
         "Imagine a single HVAC office with separate repair and installation teams. The same dispatcher takes both kinds of calls. A repair can be booked immediately. A replacement inquiry goes to a comfort advisor, who has a different calendar."
       ],
@@ -189,8 +205,21 @@
       {
         "text": "Compare the five-truck handoff",
         "href": "/agency-guides/hvac-ai-search#five-truck-shop"
+      },
+      {
+        "text": "Compare HVAC agencies and their published terms",
+        "href": "/agency-guides/hvac-ai-search"
+      },
+      {
+        "text": "Check how an agency tests repair and replacement searches",
+        "href": "/ai-seo-for-hvac#hvac-audit"
+      },
+      {
+        "text": "Review the early exit terms",
+        "href": "/pricing#guarantee"
       }
-    ]
+    ],
+    "modifiedDateISO": "2027-01-02"
   },
   {
     "slug": "roofing-agency-ai-search-faqs",

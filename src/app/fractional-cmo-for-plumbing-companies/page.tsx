@@ -10,7 +10,7 @@ import FractionalCmoTradeLinks from "@/components/FractionalCmoTradeLinks";
 
 const PAGE_URL = "https://www.sequoiageo.com/fractional-cmo-for-plumbing-companies";
 const TITLE = "Fractional CMO for Plumbing and Septic Companies | Sequoia GEO";
-const DESCRIPTION = "Fractional CMO for plumbing, drain and septic companies doing $5M to $20M. A former plumbing and HVAC owner leads your marketing for $7,000 per month.";
+const DESCRIPTION = "Should a plumbing company hire a marketing manager or a fractional CMO? Compare daily execution, budget decisions, staffing costs and outside support.";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -77,7 +77,7 @@ const plumbingFaqs = [
     },
     {
         question: "What size plumbing company is the right fit?",
-        answer: "The best fit is an independent plumbing, drain or septic company doing roughly $5 million to $20 million a year, usually 30 to 120 employees, spending $300,000 to $1 million or more on marketing, with an owner or general manager still coordinating the vendors. Fit depends on your needs and resources, not company size alone.",
+        answer: "Start with the work that keeps landing on the owner. A manager can coordinate everyday campaigns. A fractional CMO can set priorities and manage vendors when the team already has people to execute. One unresolved call routing issue may only need a focused audit.",
     },
     {
         question: "Can we keep our current plumbing marketing agency?",
@@ -92,23 +92,25 @@ const plumbingFaqs = [
 export default function FractionalCmoForPlumbingCompaniesPage() {
     return <>
  <BreadcrumbJsonLd items={[{ name: "Home", url: "https://www.sequoiageo.com/" }, { name: "Fractional CMO", url: "https://www.sequoiageo.com/fractional-cmo" }, { name: "Fractional CMO for Plumbing Companies", url: PAGE_URL }]}/>
- <ServiceJsonLd serviceType="Fractional CMO for Plumbing Companies" description="Part-time marketing leadership for independent plumbing, drain and septic companies doing $5M to $20M, led by former plumbing and HVAC owner Aaron Husak: strategy, budgets, agencies, call-board attribution, booking rate and AI search visibility. Starting at $7,000 per month. Execution is optional and separately priced." url={PAGE_URL}/>
+ <ServiceJsonLd serviceType="Fractional CMO for Plumbing Companies" description="Part-time marketing leadership for independent plumbing, drain and septic companies led by former HVAC owner Aaron Husak. The work covers strategy, budgets, agencies, call-board attribution, booking rate and AI search visibility. Starting at $7,000 per month. Execution is optional and separately priced." url={PAGE_URL}/>
  <FaqJsonLd faqs={plumbingFaqs}/>
 
  <section className="bg-[#0D2318] py-20 text-white sm:py-28"><div className="mx-auto max-w-4xl px-6 lg:px-8">
   <p className="text-sm font-bold uppercase tracking-wider text-[#C8EDD2]">Fractional CMO for plumbing companies</p>
-  <h1 className="mt-5 text-4xl font-extrabold tracking-tight sm:text-6xl">We already have a marketing agency. When would we need a fractional CMO?</h1>
-  <p className="mt-6 max-w-3xl text-xl leading-relaxed text-[#C8EDD2]">Your agency can be doing good work while you still decide what to spend, which jobs to pursue, and whether your crews have room. I work with your operations team and your agency to set priorities, recommend where the budget goes, and track the jobs you want to book. You keep final approval.</p>
+  <h1 className="mt-5 text-4xl font-extrabold tracking-tight sm:text-6xl">Should a plumbing company hire a marketing manager or a fractional CMO?</h1>
+  <p className="mt-5 max-w-3xl text-xl leading-relaxed text-white">Hire a marketing manager when you need someone running campaigns every day. Choose a fractional CMO when people are already doing the work but you still have to decide which jobs to pursue, where to spend and who is accountable.</p>
   <p className="mt-4 max-w-3xl text-lg leading-relaxed text-white">Your drain crews are booked, but next week’s sewer and repipe estimate slots are open. I check which campaigns generate those estimates and ask your agency for a spending plan that fits both schedules.</p>
-  <ul className="mt-8 flex flex-wrap gap-3 text-sm font-semibold"><li className="rounded-full border border-white/25 px-4 py-2">$5M to $20M in revenue</li><li className="rounded-full border border-white/25 px-4 py-2">30 to 120 employees</li><li className="rounded-full border border-white/25 px-4 py-2">Plumbing, drain, sewer and septic</li></ul>
+  <p className="mt-6 font-semibold text-[#C8EDD2]">Plumbing, drain, sewer and septic companies</p>
   <div className="mt-9 flex flex-wrap gap-4"><Link href="/contact#book" className="inline-flex min-h-12 items-center rounded-lg bg-white px-7 py-3 font-bold text-[#0D2318]">Talk with Aaron about your plumbing company</Link><Link href="#first-month" className="inline-flex min-h-12 items-center rounded-lg border border-white/40 px-7 py-3 font-bold text-white">See how it starts</Link></div>
  </div></section>
 
  <section className="bg-white py-16"><div className="mx-auto max-w-6xl px-6 lg:px-8"><div className="grid gap-10 md:grid-cols-2">
   <div>
-   <h2 className="text-3xl font-extrabold text-[#0D2318]">Plumbing marketing has two jobs, and most vendors only see one.</h2>
-   <p className="mt-5 leading-relaxed text-gray-700">The first job is answering urgent demand fast enough to win it: the clogged drain, the leak behind the wall, the water heater that quit before a shower. The second is building the replacement work that carries your margin: repipes, sewer lines, trenchless repairs and septic systems. An LSA vendor, an SEO agency and an answering service each optimize their own piece. Nobody balances the two.</p>
-   <p className="mt-4 leading-relaxed text-gray-700">Between $5 million and $20 million, that balancing act usually lands on the owner. A fractional CMO takes it off your desk, with one person accountable for the whole plan.</p>
+   <h2 className="text-3xl font-extrabold text-[#0D2318]">Which work keeps landing on your desk?</h2>
+   <p className="mt-5 leading-relaxed text-gray-700"><strong>Hire a manager</strong> if approved offers never go live, project photos sit on phones or no one follows up with vendors. Ask candidates to show how they would get a sewer inspection campaign running next week.</p>
+   <p className="mt-4 leading-relaxed text-gray-700"><strong>Consider fractional leadership</strong> if your team can launch that campaign but nobody knows whether to move money out of drain ads. Ask who will compare capacity, estimate rates and completed work before changing the budget.</p>
+   <p className="mt-4 leading-relaxed text-gray-700"><strong>Compare the full cost.</strong> For a hire, add salary, payroll costs, benefits and outside production. For fractional leadership, add the fee and the staff or vendors still needed for execution. <Link className="font-semibold underline" href="/pricing#leadership">Sequoia leadership starts at $7,000 a month</Link>. Count the same expenses on both sides.</p>
+   <p className="mt-4 leading-relaxed text-gray-700">If the only issue is a gap between calls and appointments, <Link href="/audit#priorities" className="font-semibold underline">check one week of job records</Link> before adding either role.</p>
   </div>
   <div className="rounded-2xl border border-gray-200 bg-[#fafaf8] p-7">
    <h3 className="text-xl font-bold text-[#0D2318]">This is usually the right time when</h3>

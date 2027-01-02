@@ -132,6 +132,9 @@ export default function AiSeoForHvacPage() {
           <Link href="/pricing">Check the scope and pricing</Link>
           <Link href="/research/chatgpt-home-service-agencies">Explore our ChatGPT study</Link>
         </div>
+        <h3 className="mt-7 text-xl font-bold">Which agency fits 50 trucks at one location?</h3>
+        <p className="my-4">Give each finalist a ZIP code where you run service calls but rarely sell replacements. Ask for dated ChatGPT and Google AI answers for both jobs. A directory entry for AC repair tells you little about heat pump installation. Ask the agency to open the cited page and point to the equipment, service area and estimate process.</p>
+        <p className="my-4">If that proof is missing, ask which installation they would document first. Then have dispatch and your comfort advisor compare requests, estimates held and jobs sold in that ZIP code before and after the change. Keep the date range and job type consistent.</p>
           <JobSourceCheck trade="hvac" />
       </section>
       <TradeAiSearchNav currentHref="/ai-seo-for-hvac" />
