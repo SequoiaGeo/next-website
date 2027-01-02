@@ -55,3 +55,17 @@ test('All public dashboard targets resolve in the report and use the original sc
   assert.match(dash,/signals/)
   assert.doesNotMatch(route+dash+site+host,/of 7 homepage signals found|All seven signals appeared/)
 })
+
+test('standalone results retain site navigation while inline reports use their parent header',()=>{
+  const css=read('public/scorecard-assets/dashboard.css')
+  const header=route.match(/<header class="site-header">([\s\S]*?)<\/header>/)?.[1] || ''
+  for (const href of ['/','/geo-agency','/case-studies','/pricing','/podcast','/about-sequoia-geo','/contact#book']) {
+    assert.ok(header.includes('href="'+href+'"'),href)
+  }
+  assert.match(header,/aria-controls="site-links"/)
+  assert.match(header,/<nav id="site-links" aria-label="Main navigation">/)
+  assert.match(header,/>Book a time<\/a>/)
+  assert.match(css,/\.inline-report header[^{]*\{display:none/)
+  assert.doesNotMatch(css,/\.dashboard-open\s+(?:header|\.site-header)[^{]*\{[^}]*display:\s*none/)
+  assert.match(css,/\.site-header\s*\{position:sticky/)
+})

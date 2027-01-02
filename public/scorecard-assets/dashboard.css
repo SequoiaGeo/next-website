@@ -1,6 +1,6 @@
 @media screen{
   body.inline-report, body.dashboard-open {background:#f4f7f4;display:block;min-height:0;color:#18322b}
-  .inline-report header,.inline-report footer,.inline-report .switch,.inline-report #scan-start,.dashboard-open header,.dashboard-open .switch{display:none}
+  .inline-report header,.inline-report footer,.inline-report .switch,.inline-report #scan-start,.dashboard-open .switch{display:none}
   .dashboard-open main,.inline-report main{width:100%;max-width:1460px;display:block;padding:0;margin:0 auto}
   .dashboard-open:not(.inline-report) main{padding:22px}
   .inline-report #scanner{padding:12px clamp(8px,2vw,30px)}
@@ -104,4 +104,35 @@
   #site-results .desk-side{display:flex;flex-direction:column;gap:6px;padding:14px}
   .desk-picker{display:block;min-height:46px;width:100%;border-radius:8px;font:inherit;background:white;padding:8px;color:#153e2c}
   .desk-brand{padding:2px 0 4px}
+}
+
+/* Standalone reports retain site navigation. Embedded reports use the host header. */
+@media screen {
+  .site-header {position:sticky;top:0;z-index:20;background:#0d3023;color:#fff}
+  .site-header .bar {width:min(1416px,94%);padding:12px 0;gap:16px}
+  .site-header a {display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}
+  .site-header a:hover {text-decoration:underline;text-underline-offset:4px}
+  .site-header :focus-visible {outline:3px solid #fff;outline-offset:3px}
+  #site-links {display:flex;align-items:center;gap:clamp(16px,2.2vw,34px);font-weight:600}
+  #site-menu {display:none}
+  .site-header .book-time {padding:0 20px;border-radius:30px;background:#dda335;color:#102b1f;font-weight:700;white-space:nowrap}
+  html:has(body:not(.inline-report)) {scroll-padding-top:80px}
+}
+@media screen and (max-width:920px) {
+  .site-header .bar {gap:8px;padding:8px 0;flex-wrap:wrap}
+  .site-header .brand {font-size:18px;gap:5px;margin-right:auto}
+  .site-header svg {width:25px}
+  .site-header .book-time {padding:0 12px;font-size:14px}
+  #site-menu {display:inline-flex;align-items:center;justify-content:center;gap:7px;font:inherit;font-weight:600;color:inherit;background:transparent;min-height:44px;padding:0 6px;border:none}
+  #site-menu::after {content:'';width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+  #site-menu[aria-expanded=true]::after {transform:translateY(2px) rotate(225deg)}
+  #site-menu[aria-expanded=false] + #site-links {display:none}
+  #site-links {position:absolute;top:100%;inset-inline:0;background:#0d3023;padding:6px 4% 16px;box-shadow:0 8px 14px #0002;max-height:calc(100dvh - 80px);overflow-y:auto;display:grid;gap:2px}
+  #site-links a {border-top:1px solid #ffffff30}
+}
+@media screen and (max-width:390px) {
+  .site-header svg {display:none}
+  .site-header .brand {font-size:16px}
+  .site-header .book-time {padding:0 10px}
+  .site-header .bar {gap:4px}
 }

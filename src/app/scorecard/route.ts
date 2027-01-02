@@ -17,17 +17,27 @@ const html = `<!doctype html>
 <script src="/scorecard-assets/suite.js?v=10" defer></script>
 <script src="/scorecard-assets/plan.js?v=6" defer></script>
 <script src="/scorecard-assets/local.js?v=8" defer></script>
-<link rel="stylesheet" href="/scorecard-assets/dashboard.css?v=3">
-<script src="/scorecard-assets/dashboard.js?v=2" defer></script>
+<link rel="stylesheet" href="/scorecard-assets/dashboard.css?v=4">
+<script src="/scorecard-assets/dashboard.js?v=3" defer></script>
 <script src="/scorecard-assets/journey.js?v=1" defer></script>
 <script src="/scorecard-assets/site.js?v=13" defer></script></head>
-<body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/contact#book">Talk to Aaron</a></div></header>
+<body><header class="site-header"><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a>
+  <button type="button" id="site-menu" aria-expanded="false" aria-controls="site-links">Menu</button>
+  <nav id="site-links" aria-label="Main navigation">
+    <a href="/geo-agency">AI Search</a>
+    <a href="/case-studies">Client Work</a>
+    <a href="/pricing">Pricing</a>
+    <a href="/podcast">Podcast</a>
+    <a href="/about-sequoia-geo">About Us</a>
+  </nav>
+  <a class="book-time" href="/contact#book">Book a time</a>
+</div></header>
 <main>
 <div id="scanner">
 <section aria-label="Website scorecard" id="scan-start">
 <div class="intro"><p class="cap">Free for home service contractors</p>
 <h1>Sequoia Scorecard</h1>
-<p>If a homeowner needs a plumber tonight, can they tell you serve their neighborhood and call you from their phone?</p>
+<p>Can homeowners tell what you do, where you work and how to book a job from their phone?</p>
 <p class="fine">Enter your website to see your results and a 30-day plan.</p>
 </div>
 <div class="card scan-card">
