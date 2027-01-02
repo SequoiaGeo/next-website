@@ -1,27 +1,33 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { trackCapturedLead } from "@/lib/analytics";
+import { readCampaignAttribution, detectCampaignAttribution } from "@/lib/campaign-attribution";
+import { podcastCampaign } from "@/lib/podcast-campaign";
+import { trackCapturedLead, trackEvent } from "@/lib/analytics";
 
 export default function WorkbookForm() {
   const [url,setUrl] = useState("");
   const [status,setStatus] = useState("idle");
+  const [episode,setEpisode] = useState("");
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (status==="busy") return;
     setStatus("busy");
     const data = Object.fromEntries(new FormData(event.currentTarget));
+    const campaign = podcastCampaign(readCampaignAttribution()) ??
+      podcastCampaign(detectCampaignAttribution(window.location.search,window.location.pathname));
     const lesson = new URLSearchParams(window.location.search).get("lesson");
     try {
       const response = await fetch("/api/guide-capture", {
         method:"POST", headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({...data,source:"ai_search_workbook",lesson}),
+        body:JSON.stringify({...data,source:"ai_search_workbook",lesson,campaign}),
       });
       const result = await response.json();
       if (!response.ok || result.captured !== true || !result.leadId || !result.pdfUrl) throw Error();
+      setEpisode(result.isSyntheticTest ? "" : campaign?.utm_campaign || "");
       setUrl(result.pdfUrl);
       setStatus("done");
-      try { trackCapturedLead(result,{source:"ai_search_workbook",cta_contract:"download"}); } catch { /* Tracking must never block access. */ }
+      try { trackCapturedLead(result,{source:"ai_search_workbook",cta_contract:"download",...(campaign ? {podcast_episode:campaign.utm_campaign} : {})}); } catch { /* Tracking must never block access. */ }
     } catch {
       setStatus("error");
     }
@@ -32,7 +38,7 @@ export default function WorkbookForm() {
     <h2 className="mt-3 text-2xl font-bold">AI Search Field Guide</h2>
     {url ? <div role="status">
       <p className="my-5">Your workbook is ready. Save a copy to keep your notes. Worksheet 1 starts with three questions from recent calls.</p>
-      <a className="inline-block rounded-xl bg-[#c1ec92] p-4 font-bold text-[#103B32]" href={url} download>Download the workbook (PDF)</a>
+      <a className="inline-block rounded-xl bg-[#c1ec92] p-4 font-bold text-[#103B32]" href={url} onClick={()=>{if (episode) trackEvent("podcast_workbook_pdf_click",{podcast_episode:episode});}} download>Download the workbook (PDF)</a>
     </div> : <form onSubmit={submit} className="mt-5 space-y-4">
       <p>Enter your name and email for an immediate download and a backup link by email.</p>
       <label className="block">Name<input required name="name" autoComplete="name" maxLength={100} className="mt-1 block w-full rounded-lg bg-white p-3 text-black" /></label>

@@ -1,3 +1,4 @@
+import { podcastCampaign } from "@/lib/podcast-campaign";
 import { Resend } from "resend";
 import { NextResponse } from "next/server";
 import { randomUUID } from "crypto";
@@ -31,6 +32,12 @@ export async function POST(req: Request) {
 
     // Match the workbook first because the older guide uses a broad AI match.
     const workbook = body.source === "ai_search_workbook";
+    const campaign = workbook ? podcastCampaign(body.campaign) : null;
+    const contactLink = campaign
+      ? "https://www.sequoiageo.com/contact?" + new URLSearchParams({
+          utm_source:"workbook",utm_medium:"email",utm_campaign:campaign.utm_campaign,utm_content:"guide_followup"
+        }).toString()
+      : "https://sequoiageo.com/contact";
     const lesson = typeof body.lesson === "string" && /^[1-6]$/.test(body.lesson) ? body.lesson : "";
     const workbookPath = "/resources/ai-search-workbook" + (lesson ? "?lesson=" + lesson : "");
     const isAiGuide = /ai/i.test(String(body.source || ""));
@@ -93,7 +100,7 @@ export async function POST(req: Request) {
             ${workbook ? "Want to talk through a page with us? Bring the question and the link to your page." : "Want help reviewing your marketing? Bring your questions to the first conversation."}
           </p>
           <p style="margin: 0 0 24px;">
-            <a href="https://sequoiageo.com/contact" style="color: #1A5C3A; font-weight: 600;">
+            <a href="${escapeHtml(contactLink)}" style="color: #1A5C3A; font-weight: 600;">
               Book a free strategy call →
             </a>
           </p>
@@ -117,6 +124,7 @@ export async function POST(req: Request) {
           <p><strong>Record type:</strong> ${isSyntheticTest ? "Internal attribution test" : "Guide capture"}</p>
           <p><strong>Name:</strong> ${safeName}</p>
           <p><strong>Email:</strong> ${safeEmail}</p>
+          ${campaign ? "<p>Podcast campaign: " + escapeHtml(Object.values(campaign).filter(Boolean).join(" / ")) + "</p>" : ""}
           <p><strong>Source:</strong> ${guide.notifSource}</p>
         </div>
       `,
@@ -155,6 +163,8 @@ export async function POST(req: Request) {
       source: isSyntheticTest ? undefined : guide.ghlSource,
       leadId,
       websiteLeadId: leadId,
+      ...(campaign && !isSyntheticTest ? {utmSource:campaign.utm_source,utmMedium:campaign.utm_medium,
+        utmCampaign:campaign.utm_campaign,utmContent:campaign.utm_content} : {}),
       isSyntheticTest,
       tags: isSyntheticTest
         ? ["internal-attribution-test"]
@@ -168,6 +178,7 @@ export async function POST(req: Request) {
         lastName,
         email,
         source,
+        ...(campaign ? {campaign} : {}),
         landingPath: workbook ? workbookPath : isAiGuide ? "/ai-website-seo-guide" : "/lsa-guide",
         isSyntheticTest,
       },
