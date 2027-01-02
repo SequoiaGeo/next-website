@@ -31,8 +31,8 @@
       if(c.indexBlock)add('Verify indexing preferences','The homepage has a noindex instruction. Confirm whether this page should appear in public search.')
       if(absent.length)add('Verify the homepage structure','We couldn’t detect '+absent.join(', ')+'. Check the rendered page before making changes.')
       if(cityRows?.length)add('Confirm the local search result',focus()+' · '+(places(cityRows)||'No domain match in '+cityRows.length+' listings')+'. Verify the listing and its website link before comparing results.')
-      if(!work.length)add('Verify the visitor path',c.contact?'A contact or scheduling path appears in the HTML. Test it on a phone and verify delivery.':'We couldn’t detect a contact or scheduling path. Confirm whether visitors are meant to contact this business online.')
-      add('Choose a measurable outcome','Use the primary action this site is built for. Record the starting count before changing the page and compare the same time periods.')
+      if(!work.length)add(c.contact?'Test a request from your phone':'Check how visitors can reach you',c.contact?'Send a labeled test through your contact or scheduling option. Confirm it reaches the right person and stays out of lead totals.':'We couldn’t detect a contact or scheduling path. Confirm whether visitors are meant to contact this business online.')
+      add('Track what happens after the click','Pick the action that matters most, such as a qualified inquiry. Count it before and after a change using equal time periods.')
     }else{
     if(c?.indexBlock)add('Check the search restriction first','We found a noindex instruction. We’d confirm the page should be public, correct the instruction if needed and check indexing in Search Console.')
     if(e?.phoneIssue)add('Verify the phone number',(e.phoneIssue==='mismatch'?'A displayed number differs from its dial link. This can be intentional call tracking. ':'A dial link looks like a placeholder. ')+'Compare the rendered number and dial target on a phone. Confirm where the call goes.')

@@ -220,7 +220,7 @@ h1[class], h2[class] {
 }
 .forest-nav-button { min-height: 44px; padding: 11px 21px; font-size: 14px; }
 .forest-navigation[data-over-hero="true"] .brand-wordmark,
-.forest-navigation[data-over-hero="true"] nav > div > a:not(.forest-button),
+.forest-navigation[data-over-hero="true"] nav > div > a:not(.forest-button):not([href="/contact#book"]),
 .forest-navigation[data-over-hero="true"] nav > div > div > button,
 .forest-navigation[data-over-hero="true"] nav > a:not(:first-child) { color: #f7f3e9; }
 .forest-navigation[data-over-hero="true"] nav > button > span { background: #f7f3e9; }

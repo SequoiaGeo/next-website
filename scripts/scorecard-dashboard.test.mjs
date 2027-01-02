@@ -7,6 +7,12 @@ const host = read('src/components/HomeScorecard.tsx')
 const dash = read('public/scorecard-assets/dashboard.js')
 const site = read('public/scorecard-assets/site.js')
 
+test('mobile booking button keeps dark lettering over the gold background',()=>{
+  const css=read('src/app/globals.css')
+  assert.ok(css.includes('nav > div > a:not(.forest-button):not([href="/contact#book"])'))
+  assert.match(read('src/components/Navigation.tsx'),/href="\/contact#book"[^\n]*bg-\[#dda335\][^\n]*text-\[#102b1f\]/)
+})
+
 test('Scorecard provides a crawlable explanation with matching free offer and canonical URL',()=>{
   const schema=JSON.parse(route.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1])
   assert.equal(schema.name,'Sequoia Scorecard')
