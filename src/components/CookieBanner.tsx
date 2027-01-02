@@ -1,13 +1,10 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import dynamic from "next/dynamic";
+import ConsentTracking from "@/components/ConsentTracking";
 import { CONSENT_KEY, parseConsent, serializeConsent, isTrackingCookie, type ConsentChoice } from "@/lib/cookie-consent.mjs";
 type ClarityFunction = ((...args: unknown[]) => void) & { q?: unknown[][] };
 declare global { interface Window { clarity?: ClarityFunction; gtag?: (...args: unknown[]) => void; } }
-// Keep tracking code off the critical path until consent is established.
-const ConsentTracking = dynamic(() => import("@/components/ConsentTracking"), { ssr: false });
-
 function readChoice(): ConsentChoice | null {
   try { return parseConsent(window.localStorage.getItem(CONSENT_KEY)); } catch { return null; }
 }

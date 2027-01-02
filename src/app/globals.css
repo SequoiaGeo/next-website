@@ -402,13 +402,15 @@ body.viewing-scorecard .sequoia-sticky-contact { display: none; }
 
 /* One layout pass on narrow screens. Keep the header and report in normal flow. */
 @media screen and (max-width: 767px) {
-  /* Keep the settings button ordered after the footer when consent is stored. */
-  #main-content:has(> .forest-home) { flex: none; min-width: 0; }
   body:has(.forest-home) {
+    display: block;
     --font-inter: Arial;
     font-family: Arial, sans-serif;
   }
+  /* Preserve order-last for the privacy control when the prompt is dismissed. */
+  body:has(.forest-home):has(> button.order-last) { display: flex; }
   .forest-home :is(h1, h2, h3, p) { text-wrap: wrap; }
+  .forest-home .forest-hero-content { contain: layout style; }
   .forest-home > [aria-labelledby="scorecard-benefits-title"]:not(:focus-within, :target, :has(:target)) {
     content-visibility: auto;
     contain-intrinsic-block-size: auto 460px;

@@ -91,14 +91,10 @@ export default function Home() {
       </Suspense>
       <Suspense fallback={null}>
       <HomepageCaseStudies />
-      </Suspense>
-      <Suspense fallback={null}>
       <HomepageTestimonials />
       </Suspense>
       <Suspense fallback={null}>
       <SearchPlans />
-      </Suspense>
-      <Suspense fallback={null}>
       <nav aria-label="Marketing by specialty" className="flex flex-wrap justify-center gap-x-7 gap-y-1 bg-white px-6 py-4 text-base font-semibold text-[#1A5C3A]">
         {[
           ["AI SEO for HVAC", "/ai-seo-for-hvac"],
@@ -180,8 +176,6 @@ export default function Home() {
         </div>
       </section>
 
-      </Suspense>
-      <Suspense fallback={null}>
       <OperatorStory />
       <p className="mx-auto max-w-5xl px-5 py-4 text-sm text-[#24593b]">Sequoia GEO · Updated January 2, 2027</p>
       <section id="snapshot-details" className="bg-white py-16 sm:py-20">
