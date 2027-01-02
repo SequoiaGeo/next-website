@@ -89,7 +89,7 @@
 .desk-picker,.dashboard-open .desk-guide,.inline-report .desk-guide{display:none}
 .desk-guide{margin-top:46px;padding:30px 0 14px;border-top:1px solid #c7d6cb}
 .guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
-.guide-grid h3{margin:0 0 8px;font-size:18px}
+.guide-grid h3{margin:0 0 8px;padding-top:16px;border-top:2px solid #c28a28;font-size:20px;line-height:1.25;text-wrap:balance}
 .desk-guide p{font-size:16px;line-height:1.6;margin:8px 0 16px}
 @media screen and (max-width:760px){
   .guide-grid{grid-template-columns:1fr;gap:8px}

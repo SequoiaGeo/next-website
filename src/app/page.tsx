@@ -1,3 +1,4 @@
+import { scorecardBenefits } from "@/lib/scorecard-benefits";
 import PageUpdate from "@/components/PageUpdate";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -54,6 +55,19 @@ export default function Home() {
       <PageUpdate path="/" modified="2027-01-01" />
       <Hero />
       <div id="home-scorecard-results" />
+      <section aria-labelledby="scorecard-benefits-title" className="border-b border-[#d4ded5] bg-[#f1f6f1] text-[#102b1f]">
+        <div className="mx-auto max-w-6xl px-6 py-9 sm:py-12 lg:px-8">
+          <h2 id="scorecard-benefits-title" className="text-2xl font-bold tracking-tight sm:text-3xl">What Sequoia Scorecard shows you</h2>
+          <div className="mt-6 grid gap-6 md:grid-cols-3 lg:gap-10">
+            {scorecardBenefits.map(({ title, summary }) => (
+              <div key={title} className="border-t-2 border-[#c28a28] pt-4">
+                <h3 className="text-xl font-bold leading-tight text-balance">{title}</h3>
+                <p className="mt-2 text-base leading-7 text-[#2a4538]">{summary}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
       <section aria-labelledby="expertise-title" className="mx-auto max-w-6xl px-6 py-14 text-[#0D2318] sm:py-20 lg:px-8">
         <h2 id="expertise-title" className="text-3xl font-bold tracking-tight sm:text-4xl">Marketing and AI search expertise</h2>
         <p className="mt-5 max-w-3xl text-lg leading-8">If your repair schedule is full but your installation crew has openings, which calls do you need more of? We check who shows up for AC replacement separately from repair, then trace those inquiries to the jobs your team books.</p>

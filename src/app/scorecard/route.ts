@@ -1,3 +1,4 @@
+import { scorecardBenefits } from '@/lib/scorecard-benefits'
 import {services,states} from '@/lib/scorecard-maps'
 
 export const dynamic='force-dynamic'
@@ -16,7 +17,7 @@ const html = `<!doctype html>
 <script src="/scorecard-assets/suite.js?v=10" defer></script>
 <script src="/scorecard-assets/plan.js?v=6" defer></script>
 <script src="/scorecard-assets/local.js?v=8" defer></script>
-<link rel="stylesheet" href="/scorecard-assets/dashboard.css?v=2">
+<link rel="stylesheet" href="/scorecard-assets/dashboard.css?v=3">
 <script src="/scorecard-assets/dashboard.js?v=2" defer></script>
 <script src="/scorecard-assets/site.js?v=12" defer></script></head>
 <body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/contact#book">Talk to Aaron</a></div></header>
@@ -26,7 +27,7 @@ const html = `<!doctype html>
 <div class="intro"><p class="cap">Free for home service contractors</p>
 <h1>Sequoia Scorecard</h1>
 <p>If a homeowner needs a plumber tonight, can they tell you serve their neighborhood and call you from their phone?</p>
-<p class="fine">Enter your website for a free contractor dashboard. See what could get in the way of a call, compare local competitors and take away a 30-day plan.</p>
+<p class="fine">Enter your website to see your results and a 30-day plan.</p>
 </div>
 <div class="card scan-card">
 <form id="scan" novalidate>
@@ -42,9 +43,7 @@ const html = `<!doctype html>
 <div class="desk-guide">
 <h2>What will I learn from Sequoia Scorecard?</h2>
 <div class="guide-grid">
-<div><h3>Can people reach you?</h3><p>A phone number can look right on a laptop and still be impossible to tap. We check for a phone link, a service area and a way to request a visit.</p></div>
-<div><h3>Who else shows up?</h3><p>Choose a service and city to compare Google Maps listings. Paste a ChatGPT answer to see which companies it names. One search gives you a starting point.</p></div>
-<div><h3>What should you fix first?</h3><p>Start with the actions in your report. Save a copy and repeat the same check after you make changes. For example, test a new booking link all the way to your dispatcher.</p></div>
+${scorecardBenefits.map(({ title, detail }) => `<div><h3>${title}</h3><p>${detail}</p></div>`).join('')}
 </div>
 <p><a href="/research/car-and-air">See how we compared 28 AI search questions for one shop</a> &nbsp; · &nbsp; <a href="/contact#book">Talk through your results with Aaron</a></p>
 </div>
