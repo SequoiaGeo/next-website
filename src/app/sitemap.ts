@@ -5,6 +5,8 @@ import { MetadataRoute } from "next";
 import { blogPostsMeta } from "@/data/blog-posts";
 import { cities } from "./hvac-marketing/city-data";
 
+import { episode11, episode11Published } from "@/data/podcast-videos";
+export const dynamic = "force-dynamic";
 const BASE_URL = "https://www.sequoiageo.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -149,6 +151,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const studies = ["", "/ai-search-booked-jobs", "/2027-home-service-predictions", "/owner-operator-marketing-consultant", ...reports.map(r=>"/"+r.slug)].map(path=>({url:BASE_URL+"/research"+path,lastModified:!path || path==="/car-and-air"?"2027-01-02":path==="/hvac-plumbing-ai-agencies"?"2026-12-21":path==="/ai-search-booked-jobs"?buyerStudyDate:path==="/2027-home-service-predictions"?"2026-12-28":path==="/owner-operator-marketing-consultant"?"2026-12-30":path==="/ai-platform-overlap"?"2027-01-01":"2026-12-18"}));
+  if (episode11Published()) staticPages.push({ url: BASE_URL + "/podcast/" + episode11.slug, lastModified: episode11.date, changeFrequency: "monthly", priority: 0.6 });
   return [...staticPages, ...cityPages, ...blogPages, ...studies];
 }
 

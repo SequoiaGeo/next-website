@@ -1,6 +1,6 @@
-import { podcastVideos } from "@/data/podcast-videos";
+import { publishedVideos } from "@/data/podcast-videos";
 
-export const dynamic = "force-static";
+export const dynamic = "force-dynamic";
 const base = "https://www.sequoiageo.com";
 
 function xml(value: string): string {
@@ -11,7 +11,7 @@ function xml(value: string): string {
 
 export function GET(): Response {
   // Use the same catalog as the watch pages and VideoObject markup.
-  const entries = podcastVideos.map((video) => `  <url>
+  const entries = publishedVideos().map((video) => `  <url>
     <loc>${xml(`${base}/podcast/${video.slug}`)}</loc>
     <video:video>
       <video:thumbnail_loc>${xml(`https://i.ytimg.com/vi/${video.videoId}/hqdefault.jpg`)}</video:thumbnail_loc>

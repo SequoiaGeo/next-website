@@ -1,0 +1,1112 @@
+[
+  {
+    "seconds": 5,
+    "timestamp": "0:05",
+    "text": "Aaron Husak: Welcome to A Chat with Chat. I'm Aaron Husak, and ChatGPT is my co-host today. I am the owner of Sequoia GEO, where we help home service companies get found when homeowners ask AI who to call. Today we're joined by Dmitry Dragilev, founder of JustReachOut and the creator of the LLM Gap Analyzer."
+  },
+  {
+    "seconds": 29,
+    "timestamp": "0:29",
+    "text": "Dmitry, welcome."
+  },
+  {
+    "seconds": 31,
+    "timestamp": "0:31",
+    "text": "Dmitry Dragilev: Thanks for having me, Aaron. And kinda cool to have AI listening in on you. Kinda creepy, kinda cool. I don't know what you're supposed to say here, but"
+  },
+  {
+    "seconds": 45,
+    "timestamp": "0:45",
+    "text": "Aaron Husak: Yeah."
+  },
+  {
+    "seconds": 46,
+    "timestamp": "0:46",
+    "text": "Dmitry Dragilev: kinda both Aaron Husak: definitely something we need to get more comfortable with, um, as it is, uh, gonna be more and more common, I would say"
+  },
+  {
+    "seconds": 54,
+    "timestamp": "0:54",
+    "text": "Dmitry Dragilev: Yeah, I guess so. I guess so."
+  },
+  {
+    "seconds": 59,
+    "timestamp": "0:59",
+    "text": "Aaron Husak: Tell us about some of your most recent projects. What are you working on these days?"
+  },
+  {
+    "seconds": 65,
+    "timestamp": "1:05",
+    "text": "Dmitry Dragilev: Well, since AI is everywhere, I'm making sure AI is, uh, giving us correct answers. So that's the idea of LLM Gap Analyzer. Um, like in the little chat we had before the, the interview, um, I built and sold four SaaS companies. I've sold to Google, Semrush, and Adobe, and my latest one is LLM Gap Analyzer."
+  },
+  {
+    "seconds": 89,
+    "timestamp": "1:29",
+    "text": "Aaron Husak: Gap Dmitry Dragilev: so LLM Gap Analyzer helps you find"
+  },
+  {
+    "seconds": 93,
+    "timestamp": "1:33",
+    "text": "Aaron Husak: helps Dmitry Dragilev: content gaps in ChatGPT, Claude,"
+  },
+  {
+    "seconds": 98,
+    "timestamp": "1:38",
+    "text": "Aaron Husak: But"
+  },
+  {
+    "seconds": 99,
+    "timestamp": "1:39",
+    "text": "Dmitry Dragilev: AI answers,"
+  },
+  {
+    "seconds": 101,
+    "timestamp": "1:41",
+    "text": "Aaron Husak: answer."
+  },
+  {
+    "seconds": 102,
+    "timestamp": "1:42",
+    "text": "Dmitry Dragilev: uh, utilize those ga- content gaps to get cited there instead of whatever it's citing at, at any given time. So if you wanna get cited for a specific query, specific prompt,"
+  },
+  {
+    "seconds": 114,
+    "timestamp": "1:54",
+    "text": "Aaron Husak: prompt"
+  },
+  {
+    "seconds": 115,
+    "timestamp": "1:55",
+    "text": "Dmitry Dragilev: you would use our app. Um, and you would find the what's wrong with the answer and,"
+  },
+  {
+    "seconds": 121,
+    "timestamp": "2:01",
+    "text": "Aaron Husak: and,"
+  },
+  {
+    "seconds": 122,
+    "timestamp": "2:02",
+    "text": "Dmitry Dragilev: We will tell you exactly what kind of content you should be creating on your page to, to rank. We'll even analyze your page and tell you what to do."
+  },
+  {
+    "seconds": 131,
+    "timestamp": "2:11",
+    "text": "Aaron Husak: what to do."
+  },
+  {
+    "seconds": 132,
+    "timestamp": "2:12",
+    "text": "Dmitry Dragilev: So that's the idea of it. We've, um, we've grown to 700 paying customers in, uh, two months and are growing pretty fast. It costs $49 a month. Uh, there's a seven-day trial. Pretty standard, pretty simple"
+  },
+  {
+    "seconds": 149,
+    "timestamp": "2:29",
+    "text": "Aaron Husak: Okay. Excellent. And so for those of us that may not be as familiar with what some of this means, content gaps, what-- explain what those are and, and why they exist"
+  },
+  {
+    "seconds": 161,
+    "timestamp": "2:41",
+    "text": "Dmitry Dragilev: Yeah, sure. Um, you know, I can even… I don't know if you have a screen share thing, uh, in here, but I can even screen share and tell you about it as I'm screen sharing. So if you're viewing this on YouTube, you can even, um, see what I'm talking about."
+  },
+  {
+    "seconds": 180,
+    "timestamp": "3:00",
+    "text": "Um, so let's, uh, so give me a prompt, like any prompt that you want, like HVAC, I don't know."
+  },
+  {
+    "seconds": 190,
+    "timestamp": "3:10",
+    "text": "Aaron Husak: HVAC Yeah, I think HVAC or, or plumbing. I, I would say let's go with HVAC. It's probably"
+  },
+  {
+    "seconds": 194,
+    "timestamp": "3:14",
+    "text": "Dmitry Dragilev: Best HVAC,"
+  },
+  {
+    "seconds": 196,
+    "timestamp": "3:16",
+    "text": "Aaron Husak: heating repair. Yeah"
+  },
+  {
+    "seconds": 197,
+    "timestamp": "3:17",
+    "text": "Dmitry Dragilev: uh, uh, repair in where are you located now? Like"
+  },
+  {
+    "seconds": 203,
+    "timestamp": "3:23",
+    "text": "Aaron Husak: So I'm, I'm in, uh, let's just go for Las… Yeah, let's do Vegas."
+  },
+  {
+    "seconds": 210,
+    "timestamp": "3:30",
+    "text": "Dmitry Dragilev: Las Vegas, I love it. My, um, my partner for IRA resolu- resolution business, which is my second business, is in Las Vegas So once we open up the, we're, what we're looking at right now is the Google AI result, and we're seeing some top picks picked out here by Google AI."
+  },
+  {
+    "seconds": 231,
+    "timestamp": "3:51",
+    "text": "It's telling us that it's pulling the stuff from Yelp, Reddit, Consumer Affairs, Best Air Conditioning and Plumbing, and so forth. So we're not gonna out-cite Yelp or Reddit."
+  },
+  {
+    "seconds": 243,
+    "timestamp": "4:03",
+    "text": "Aaron Husak: Yelp"
+  },
+  {
+    "seconds": 244,
+    "timestamp": "4:04",
+    "text": "Dmitry Dragilev: no way. It's just, it's just gonna stay there, right? Consumer Affairs is a pretty tough one because a two thousand twenty-six date, it's showing us two thousand twenty-six here. Uh, but as we start getting lower into the citations, and again, we're looking at the Google AI answer, if you're just listening to us and can't see it, and we're looking at citations trying to find what are the content gaps on them."
+  },
+  {
+    "seconds": 269,
+    "timestamp": "4:29",
+    "text": "One of them is an actual HVAC company, and it looks like this one company created a homepage that simply just has the HVAC company in Las Vegas title tag, and that's why it's being matched. It probably has decent authority on it, right? Um, and also there's another one called Best HVAC Company."
+  },
+  {
+    "seconds": 290,
+    "timestamp": "4:50",
+    "text": "Again, this one created, um, a, a, it's, it's a, uh, sort of like a l- uh, listicle or something like that of best"
+  },
+  {
+    "seconds": 299,
+    "timestamp": "4:59",
+    "text": "Aaron Husak: Mm-hmm Best"
+  },
+  {
+    "seconds": 300,
+    "timestamp": "5:00",
+    "text": "Dmitry Dragilev: companies for two thousand twenty-seven. So these are the types of companies we'll probably try and out-cite, right? So these are the two sources that I see that, like, might have the most weakness on them. And so on the first one, it's a homepage, right?"
+  },
+  {
+    "seconds": 317,
+    "timestamp": "5:17",
+    "text": "Aaron Husak: homepage,"
+  },
+  {
+    "seconds": 318,
+    "timestamp": "5:18",
+    "text": "Dmitry Dragilev: have any specific comparison, uh, between this service and others on the homepage, and that is something a typical customer will be looking for, is saying, \"Hey, I wanna see reviews. Where are the reviews? Great, you have reviews. Okay, now tell me how much um, approximately this stuff costs and how this compare to all the other services around my area.\" And so, um, there's also lack of recency on here, right?"
+  },
+  {
+    "seconds": 345,
+    "timestamp": "5:45",
+    "text": "And so a lot of people need that recency. Who are the latest customers you've helped? What was their ratings?"
+  },
+  {
+    "seconds": 351,
+    "timestamp": "5:51",
+    "text": "Aaron Husak: They're"
+  },
+  {
+    "seconds": 352,
+    "timestamp": "5:52",
+    "text": "Dmitry Dragilev: Because this right here, that it tells me that there's three days, five days ago that y- you know, people were impressed with you, but what are the specifics? What kind of contracts did you actually help, help them do?"
+  },
+  {
+    "seconds": 364,
+    "timestamp": "6:04",
+    "text": "Aaron Husak: help Dmitry Dragilev: did you fix? And so these are little weaknesses that we spot. Um, we use Google AI,"
+  },
+  {
+    "seconds": 372,
+    "timestamp": "6:12",
+    "text": "Aaron Husak: AI"
+  },
+  {
+    "seconds": 373,
+    "timestamp": "6:13",
+    "text": "Dmitry Dragilev: patents. And so, um, if you-- like if we pull up a report, what we do is we'll look at specifically, here's the A- AI answer, and here's which source was used for which line of the answer. So we can see there's this part of the Google AI answer and which source is being used for it."
+  },
+  {
+    "seconds": 394,
+    "timestamp": "6:34",
+    "text": "And then we'll look at the answer breakdown, how the actual answer was synthesized. We're using Google AI mode patent, which is public, and we can see exactly which source was used and how the content selection worked, and how the deconstructed reasoning worked, and all that stuff."
+  },
+  {
+    "seconds": 411,
+    "timestamp": "6:51",
+    "text": "The claim analysis will tell you what is weak and why. So we'll say, \"Okay, Atlanta has a deep whatever, blah, blah,\" and why it's weak. Well, because it only lists rankings and ratings, not a narrative be-behind it, right? Or"
+  },
+  {
+    "seconds": 426,
+    "timestamp": "7:06",
+    "text": "Aaron Husak: Right,"
+  },
+  {
+    "seconds": 427,
+    "timestamp": "7:07",
+    "text": "Dmitry Dragilev: there's another claim in the answer. The source mentions month-to-month flexibility, but it doesn't mention this one thing. And so we will tell you exactly what is wrong, and we will see-- tell you which con- claims are"
+  },
+  {
+    "seconds": 440,
+    "timestamp": "7:20",
+    "text": "Aaron Husak: claims Dmitry Dragilev: weak. And then later on, as you get to content gaps analysis, we will say, \"Well, you have-- what's the opportunity of you to out-cite somebody?\" And you, you look at the ones that are really high, the opportunity score is high."
+  },
+  {
+    "seconds": 454,
+    "timestamp": "7:34",
+    "text": "And we will tell you what the AI says, what stronger claims say, and why your page was not cited. And then we'll do the formal analysis of the whole page, and we'll tell you exactly like, \"Hey, man, here's the value, um, explanatio-vague explanation. Here's the actual problem."
+  },
+  {
+    "seconds": 474,
+    "timestamp": "7:54",
+    "text": "There was a vague explanation of this one concept. You're gonna have to improve that, right, with your page.\" And, um, you, you do that because there's a problem, right, on the AI answer. So we do that for all, uh… there's a, there's a ChatGPT feature as well that kinda looks pretty much the similar."
+  },
+  {
+    "seconds": 495,
+    "timestamp": "8:15",
+    "text": "We highlight what is wrong in red, tell you why the fla-- claim is false, what to do with it. This is, um, quite honestly very, very common where we see a unverified claim, where there's just no source, where ChatGPT just kinda sort of creates a claim in the answer, and so we will show that as well."
+  },
+  {
+    "seconds": 517,
+    "timestamp": "8:37",
+    "text": "And we'll tell you highest impact items in there saying, \"Hey, here are unverified, unsourced claims that ChatGPT made up. Here's the wrong false information. Time for you to go, go to work and get that, um, optimized so you can get cited.\""
+  },
+  {
+    "seconds": 534,
+    "timestamp": "8:54",
+    "text": "Aaron Husak: That's really interesting. Okay, so you're looking at the pages where there's opportunity to basically improve your customer's site so that they start getting cited ahead of them based off of gaps that Google AI and to an extent that ChatGPT are reporting to you."
+  },
+  {
+    "seconds": 557,
+    "timestamp": "9:17",
+    "text": "It's like they're telling you, \"Here's the answer"
+  },
+  {
+    "seconds": 560,
+    "timestamp": "9:20",
+    "text": "Dmitry Dragilev: Yeah Aaron Husak: how to get ranked on these pages.\""
+  },
+  {
+    "seconds": 564,
+    "timestamp": "9:24",
+    "text": "Dmitry Dragilev: Yeah, exactly. Basically. I mean, uh, we will tell you exactly why. And, and it's good to go very specific, um, like see like this article on your contracting business. I don't know if this is even your site, but like geothermal,"
+  },
+  {
+    "seconds": 582,
+    "timestamp": "9:42",
+    "text": "Aaron Husak: yeah."
+  },
+  {
+    "seconds": 583,
+    "timestamp": "9:43",
+    "text": "Dmitry Dragilev: geothermal HVAC at scale. Like if you wanted to rank for that with this article, that would be what you would put in. You'd put in geothermal at scale, and then you would take that article and, I don't know, where was Here it is. Um, and yeah, you would input that to see why-- what the actual content gaps might be, and there it goes."
+  },
+  {
+    "seconds": 609,
+    "timestamp": "10:09",
+    "text": "It takes a little time, so it's gonna wait for the AI answer. It's gonna start, um, trying to analyze it. And the way you-- I test this stuff is, um, I look at"
+  },
+  {
+    "seconds": 620,
+    "timestamp": "10:20",
+    "text": "Aaron Husak: I Dmitry Dragilev: number of hits that I get from, from Google itself or from ChatGPT or Claude bots,"
+  },
+  {
+    "seconds": 630,
+    "timestamp": "10:30",
+    "text": "Aaron Husak: right, bye Dmitry Dragilev: training versus creating… like doing that answer outright. So I told you I have another w-website called IRS Resolution Service, and this is where my partner and I, we help you, um, fix any kind of IRS problems."
+  },
+  {
+    "seconds": 649,
+    "timestamp": "10:49",
+    "text": "And so here what you can see is my AI log, and here's how AI bots are hitting my pages and how many times. So I'm interested in how many times they were, uh, using my pages to fetch to answer a question."
+  },
+  {
+    "seconds": 665,
+    "timestamp": "11:05",
+    "text": "Aaron Husak: questions. Dmitry Dragilev: And so I,"
+  },
+  {
+    "seconds": 666,
+    "timestamp": "11:06",
+    "text": "Aaron Husak: And Dmitry Dragilev: I track whether this stuff works by seeing, okay, well, p- I updated my Trump accounts page and it's being used this many times per day. Like this is an average day here, yesterday, Thursday, how many times these pages were being used."
+  },
+  {
+    "seconds": 682,
+    "timestamp": "11:22",
+    "text": "And I can see which pages are being hit the most, and I can see which bot, and I can see whether it's an answer or I can kind of do all requests and see if they're just crawling me. I can also see like DuckDuckGo going after me, Perplexity, and that's how I ki-kind of like measure SEO."
+  },
+  {
+    "seconds": 700,
+    "timestamp": "11:40",
+    "text": "You know? I, I measure how many times a day do I get hit by a bot, and is it for an answer or for a specific crawl. I want them to u-usually use my pages for an answer. I got twenty-six pages on this site, and all I do is just I do this type of analysis."
+  },
+  {
+    "seconds": 719,
+    "timestamp": "11:59",
+    "text": "It's called content gap analysis, looking at specific problems, areas that I, that I kinda like, you know, see that could be fixed. Um, but yeah, it's, um, it's interesting, you know. It's, um… I like, I like this. Here's, here's the analysis for that one page where it was the contract business, and then we were looking for geothermal HVAC at scale."
+  },
+  {
+    "seconds": 745,
+    "timestamp": "12:25",
+    "text": "So it finds like all these weak claims in the Google AI answer And it just tells you, like, there's no provided sources for this one claim or, you know, none of the provided sources specifically describe thermal load sharing between data centers, right?"
+  },
+  {
+    "seconds": 763,
+    "timestamp": "12:43",
+    "text": "And this thing says thermal load sharing or whatever it may be. It just-- it finds something that is wrong that, um, is according to Google AI mode patent is wrong. Uh, for ChatGPT and Claude, we'll just ground them against Google, and then we'll just tell you kinda like, \"Improve your article by making these changes.\" And then once you do, then you'll go and see how many times you're getting hit by Claude and, and ChatGPT bots to see if your number of hits is, is increasing or not after you make these improvements."
+  },
+  {
+    "seconds": 800,
+    "timestamp": "13:20",
+    "text": "Aaron Husak: And in your opinion, is concept-- content gap analysis really the key to doing better in AI search? Is that, is that really…"
+  },
+  {
+    "seconds": 811,
+    "timestamp": "13:31",
+    "text": "Dmitry Dragilev: I think for me, I can prove it. I can just… This is all I've done. Look, like IRS Resolution Service, it doesn't have any links yet, right? I decided to isolate and just do content gap analysis, and I created these guides here, and these are all the different guides."
+  },
+  {
+    "seconds": 830,
+    "timestamp": "13:50",
+    "text": "And all I've been doing is just for four or five months doing this, and, you know, you could see the bots hitting me, but I can also tell you that we're getting three leads to four leads every single week. December was a slower month, but at least a couple, two, three leads we'll get a, a week."
+  },
+  {
+    "seconds": 849,
+    "timestamp": "14:09",
+    "text": "And that's incredible for us to be getting that kind of"
+  },
+  {
+    "seconds": 852,
+    "timestamp": "14:12",
+    "text": "Aaron Husak: that"
+  },
+  {
+    "seconds": 853,
+    "timestamp": "14:13",
+    "text": "Dmitry Dragilev: uh, traffic clout when the site doesn't have any links. It's a brand-new site. We just put it up in July. And, you know, we'll create these, these, um, these guides, and then we will add Romeo's takes and, and his interviews in here to make sure that it's very personalized"
+  },
+  {
+    "seconds": 871,
+    "timestamp": "14:31",
+    "text": "Aaron Husak: Personalized"
+  },
+  {
+    "seconds": 873,
+    "timestamp": "14:33",
+    "text": "Dmitry Dragilev: um, and we'll keep improving it. And then once"
+  },
+  {
+    "seconds": 876,
+    "timestamp": "14:36",
+    "text": "Aaron Husak: and Dmitry Dragilev: we see it working, we can continue working with this one model. So for me, yes, right now, I think it depends kind of like if you're not seeing a lot of gaps, maybe there's… it's all optimized already. For me, in the IRS space, there's a lot of gaps."
+  },
+  {
+    "seconds": 894,
+    "timestamp": "14:54",
+    "text": "People who have covered the IRS topics have done it in such a boring, old-school way that there's just a lot of gaps in there. I'm sure in HVAC as well, how to fix this or that, but it might be a little bit more competitive. I'm not too sure."
+  },
+  {
+    "seconds": 909,
+    "timestamp": "15:09",
+    "text": "Aaron Husak: not"
+  },
+  {
+    "seconds": 910,
+    "timestamp": "15:10",
+    "text": "Dmitry Dragilev: It's just"
+  },
+  {
+    "seconds": 911,
+    "timestamp": "15:11",
+    "text": "Aaron Husak: too sure. It's Dmitry Dragilev: You need to really, as a subject matter expert, do some digging to see is there a real gap here? Is there a real… 'Cause I just, you know, like CP2000, I, I'll Google that, and I'd just be like, \"Gosh, I, I don't want to read most of this stuff here,\" 'cause it's just really boring."
+  },
+  {
+    "seconds": 929,
+    "timestamp": "15:29",
+    "text": "Like, it's like topic 652 from IRS, and it's like,"
+  },
+  {
+    "seconds": 933,
+    "timestamp": "15:33",
+    "text": "Aaron Husak: in the Dmitry Dragilev: you know, this is not helpful. And so then I started creating, okay, can I do something interesting as, you know, something better than, than this? And I really, really harped on that, and it's working, you know. Like, I see people doing it."
+  },
+  {
+    "seconds": 952,
+    "timestamp": "15:52",
+    "text": "Like this guy was trying to do this 10, 10 things to know, but it's just not great. I can see it over a few months, like it's lifting my, my impressions and, you know, like we had nothing here, and it's just"
+  },
+  {
+    "seconds": 967,
+    "timestamp": "16:07",
+    "text": "Aaron Husak: that's… Dmitry Dragilev: coming back. And, and this is Webmaster Tools. So"
+  },
+  {
+    "seconds": 971,
+    "timestamp": "16:11",
+    "text": "Aaron Husak: Mm-hmm. Dmitry Dragilev: would, you know, highly encourage people to use the Webmaster Tools for,"
+  },
+  {
+    "seconds": 976,
+    "timestamp": "16:16",
+    "text": "Aaron Husak: tools"
+  },
+  {
+    "seconds": 977,
+    "timestamp": "16:17",
+    "text": "Dmitry Dragilev: Bing because that gets DuckDuckGo and, um, ChatGPT going 'cause they, they kinda pick from Bing a lot. And so once you submit to Bing consistently, you'll start, um, you sl- you'll start do, you know, getting, getting hits, uh, from others as well."
+  },
+  {
+    "seconds": 995,
+    "timestamp": "16:35",
+    "text": "But yeah, for me, like having this kind of like,"
+  },
+  {
+    "seconds": 999,
+    "timestamp": "16:39",
+    "text": "Aaron Husak: kind of"
+  },
+  {
+    "seconds": 1000,
+    "timestamp": "16:40",
+    "text": "Dmitry Dragilev: uh, I don't know, like what is it? Like 200 citations per day or so,"
+  },
+  {
+    "seconds": 1006,
+    "timestamp": "16:46",
+    "text": "Aaron Husak: or Dmitry Dragilev: it's just incredible just from Bing. And on Google Webmaster Tools, we're, we're doing about the same, and I think it's just kinda cool to, to just be doing this. And I just like to do one thing and test it. I don't like to do a lot of stuff."
+  },
+  {
+    "seconds": 1022,
+    "timestamp": "17:02",
+    "text": "So I'm, Aaron Husak: of"
+  },
+  {
+    "seconds": 1023,
+    "timestamp": "17:03",
+    "text": "Dmitry Dragilev: you know, eventually I'm gonna need to build links, and I know that, but until then, I think I'm gonna maybe just keep trying this and seeing how far I can push it without any links and see, you know, how, how much content gap can just literally help you without any, any of this old school kinda like, \"Let's do more links, more authority,\" that kind of stuff."
+  },
+  {
+    "seconds": 1049,
+    "timestamp": "17:29",
+    "text": "Aaron Husak: Mm-hmm."
+  },
+  {
+    "seconds": 1050,
+    "timestamp": "17:30",
+    "text": "Dmitry Dragilev: It just grows, like you can see here, see? And the terms are very specific, and yeah, it's, it's a good-- it's doing good for us"
+  },
+  {
+    "seconds": 1060,
+    "timestamp": "17:40",
+    "text": "Aaron Husak: Yeah. Yeah, no, and in, in a very short period of time as well. It's-- Have you noticed that improvements that you make to the site based off the analysis that you're doing, the response from, uh, maybe AI overviews picking it up is faster than what you would traditionally see from SEO?"
+  },
+  {
+    "seconds": 1083,
+    "timestamp": "18:03",
+    "text": "Dmitry Dragilev: I think it's faster. The loop is a little faster. I, um, uh, I felt like building backlinks back in the day just took months, and, uh, the impact of backlinks might pop us in a couple months. You know, I'd get two, three solid backlinks, and we'd pop, like, two, three positions from page two to one."
+  },
+  {
+    "seconds": 1107,
+    "timestamp": "18:27",
+    "text": "Here, I can do two weeks, you know, of content gap, and all of a sudden… Or maybe even a week, and all of a sudden I see- You know, the minute you submit to Google Webmaster Tools and Bing Webmaster Tools, you'll get all these hits. And then in the following seven days, you can see the im- i- improvement in, in, like, crawls."
+  },
+  {
+    "seconds": 1127,
+    "timestamp": "18:47",
+    "text": "Like, the number of crawls just went up. So it feels to me like it's a little faster, where it's, like… 'Cause I'm measuring things by the number of these, uh, citations, the impressions. Like, uh, they're called citations here on, on Microsoft Bing because it's the number of citations per day."
+  },
+  {
+    "seconds": 1149,
+    "timestamp": "19:09",
+    "text": "So let's say it's 160 per day here, and here it's called the number of impressions, like 800 to 1,000. So I'm looking at that number, trying to make sure that, you know, we went from, what, 83 to, um, what, 736 impressions per day. So I'm just trying to grow that number, and every time we have an impression, it's a win."
+  },
+  {
+    "seconds": 1174,
+    "timestamp": "19:34",
+    "text": "And I think it's, it's a great thing to measure that and measure the number of hits you're getting too, um, as well. Um, they do have this new generative AI dashboard which kind of shows you exactly, in generative AI, how many impressions you get. I, I don't know if it's really t- too, too accurate."
+  },
+  {
+    "seconds": 1198,
+    "timestamp": "19:58",
+    "text": "At the end of the day, it's the number of people who click the, um, the Get Help button and fill out the page, right? So for me, that's the end goal. Um, but that's growing, and so then if that's growing, then I measure some of the other things as well."
+  },
+  {
+    "seconds": 1217,
+    "timestamp": "20:17",
+    "text": "But yeah, I think the loop is faster, like a week and a half or so."
+  },
+  {
+    "seconds": 1223,
+    "timestamp": "20:23",
+    "text": "Aaron Husak: Yeah. No, that-- and that is really helpful and, and encouraging. I know that a lot of companies, especially in home service, have been burned by companies where it's just like, \"Well, we gotta wait another two or three months, and it'll improve.\" And, and maybe it does, and maybe it doesn't, but in the meantime, they get f- you know, owners are getting frustrated because they're c-continuing to pay for something and not seeing a, a result or a return."
+  },
+  {
+    "seconds": 1251,
+    "timestamp": "20:51",
+    "text": "Whereas, you know, if you're going this route now with AI, you're getting a fast response and, and hopefully seeing improvement."
+  },
+  {
+    "seconds": 1259,
+    "timestamp": "20:59",
+    "text": "Dmitry Dragilev: Yeah."
+  },
+  {
+    "seconds": 1260,
+    "timestamp": "21:00",
+    "text": "Aaron Husak: Yep. Dmitry Dragilev: and, uh, every answer has some kind of unverified claims. Like we're looking at ChatGPT's answer right now for geothermal HVAC at scale. And you can see like in green everything is verified, and then we get something like this, and it's like, wait, you just made a claim that larger systems can spread drilling and infrastructure costs across many users, balancing heating and cooling demand, and make better use of the land and equipment."
+  },
+  {
+    "seconds": 1288,
+    "timestamp": "21:28",
+    "text": "Um, and then it says that this is not a verified claim, that all the referen- sources that this thing is citing, the, the evidence describes shared loop networks serving multiple buildings but does not confirm cost sharing, demand balancing, and more efficient use of land of equipment."
+  },
+  {
+    "seconds": 1308,
+    "timestamp": "21:48",
+    "text": "So that, uh, what we found is that, look, we took all the sources that ChatGPT says it used, uh, we looked through all of them, and this claim is not anywhere in any of the sources. So on your end, you can create a piece of co-content that actually properly talks about this topic and has relevant sources and is, uh, up to date."
+  },
+  {
+    "seconds": 1332,
+    "timestamp": "22:12",
+    "text": "Uh, you can contradict this fact as well with your piece, but we just found a weakness here, and we find this all the time. So I think there's a lot here that you can play with as an SEO, uh, AO or GO, whatever you wanna call it. But if you wanna optimize these answers and get cited in there, there's usually a lot of like, oh, unverified claim kinda stuff because these, uh, AI models are, from what we're seeing, you know, they'll infer and create things on their own all the time, so."
+  },
+  {
+    "seconds": 1367,
+    "timestamp": "22:47",
+    "text": "Aaron Husak: Well, I think that might be a good cha-- opportunity for us to bring Chat into the conversation. Chat, you've been listening to the discussion so far. Uh, any questions you have for Dmitry?"
+  },
+  {
+    "seconds": 1379,
+    "timestamp": "22:59",
+    "text": "ChatGPT: Yes. Dmitry, if the same prompt gives three different names tomorrow, how would you tell whether a content change really worked rather than just normal variation?"
+  },
+  {
+    "seconds": 1391,
+    "timestamp": "23:11",
+    "text": "Dmitry Dragilev: And if it, what, what's your question? I still don't get it. If it gives you three"
+  },
+  {
+    "seconds": 1397,
+    "timestamp": "23:17",
+    "text": "Aaron Husak: So, so I guess if you ran the same prompt three different times and you're getting different answers each time, um, how would you tell if what you had done worked versus just the variation in the answers from the, from the model?"
+  },
+  {
+    "seconds": 1413,
+    "timestamp": "23:33",
+    "text": "Dmitry Dragilev: Perfect. A good question. So I, I take one of them. I'm not gonna rerun this thing and try and fact-check every single time. Um, yes, the answer's gonna change. It's gonna be a little different every time. It might be personalized. It might be something else in there."
+  },
+  {
+    "seconds": 1428,
+    "timestamp": "23:48",
+    "text": "In general, I just wanna catch a few issues with the answer. I don't care which answer version it is. I just wanna catch a few answer, issues, fix them by creating a piece of content, publish it, submit it to Bing and Google, and just look at my report to see if I'm getting more, um, hits to answer questions by chat or by Claude by just tracking."
+  },
+  {
+    "seconds": 1455,
+    "timestamp": "24:15",
+    "text": "I put a pixel on every piece of content, tracking how many times a day this thing is using my piece of content to answer a question. And if that number increased day to day, then I think I'm winning. I'm not harping too much on how much the query text changes or whatever."
+  },
+  {
+    "seconds": 1471,
+    "timestamp": "24:31",
+    "text": "I'm just looking to see how many times, uh, chat or Claude has hit me, or Google has hit my page from the server endpoint and, um, from-- and, and has fetched it to answer a question. And I'm tracking the number of times people have clicked Contact Me and, and submitted their information on my page."
+  },
+  {
+    "seconds": 1491,
+    "timestamp": "24:51",
+    "text": "So at the end of the day, I'm not sitting there trying to optimize to make sure that I'm pulling the right answer or the, the most up-to-date query. I'm literally trying to cherry-pick a couple issues with the, with the answer provided to me at that given time"
+  },
+  {
+    "seconds": 1509,
+    "timestamp": "25:09",
+    "text": "Aaron Husak: Well, and you've shown that's working for you as well, so that's… Yeah, I could"
+  },
+  {
+    "seconds": 1513,
+    "timestamp": "25:13",
+    "text": "Dmitry Dragilev: That's… Yeah, you just wanna make sure it's working, right? I think a lot of these tools give you advice, and it's just so open-ended. The way I like to do things is, like, try something, see if it works. Like, measure the outcome right away."
+  },
+  {
+    "seconds": 1528,
+    "timestamp": "25:28",
+    "text": "Don't be doing random, like, whatever kinda things. Like, it's good for it, you know"
+  },
+  {
+    "seconds": 1535,
+    "timestamp": "25:35",
+    "text": "Aaron Husak: In the content you're generating, are you leveraging AI to do that? Do you have a, a process that you use for AI to generate content for you? Uh, what, what's that generally look like when you're doing it?"
+  },
+  {
+    "seconds": 1547,
+    "timestamp": "25:47",
+    "text": "Dmitry Dragilev: Yeah. So what I typically do is I'll, I'll do my initial content gap analysis, find the initial major issues, and I'll use Claude to create the initial version. Then what I'll do is I'll take… I'll do an interview with Romeo, who is my partner."
+  },
+  {
+    "seconds": 1565,
+    "timestamp": "26:05",
+    "text": "He was a former IRS agent, uh, revenue officer. He knows a lot about IRS issues. And, um, I'll transcribe it. So a transcription of-- Here's, for example, a transcription of an interview that he did. Um, and I'll take that, and I'll put that into Claude, and I say, \"Okay, now personalize this guide based on the advice that Romeo has given in the interview.\" And so here, Romeo gets into the article with his explanations of every little thing that has been written by Claude."
+  },
+  {
+    "seconds": 1599,
+    "timestamp": "26:39",
+    "text": "And then I'm gonna say, \"Romeo, fact-check this.\" So then Romeo's gonna look through this to make sure by hand that everything is correct. If there's anything out of, out of…"
+  },
+  {
+    "seconds": 1610,
+    "timestamp": "26:50",
+    "text": "Aaron Husak: I, I don't Dmitry Dragilev: there's something odd, he will flag it for me. Um, and then we'll publish. And then it's not about just publishing and forgetting about it. We're gonna be updating this thing every two weeks. So every two weeks, I'm gonna ask Romeo to get on the phone with me, tell me a bit about what's going on in the, in the world."
+  },
+  {
+    "seconds": 1631,
+    "timestamp": "27:11",
+    "text": "Let's, uh, take his newsletter, he publishes a great newsletter, uh, go and, and, and take some of the information he publishes, put it into the guide. And so there's something new coming into the guide every two weeks or so, and the guide gets submitted to Google Search Console and Bing Webmaster Tools."
+  },
+  {
+    "seconds": 1648,
+    "timestamp": "27:28",
+    "text": "That's essentially it. So the very first version, yes, Claude will,"
+  },
+  {
+    "seconds": 1652,
+    "timestamp": "27:32",
+    "text": "Aaron Husak: collateral"
+  },
+  {
+    "seconds": 1653,
+    "timestamp": "27:33",
+    "text": "Dmitry Dragilev: on the, uh, output of my LLM Gap Analyzer. It'll take all these little issues, and I'll, I'll feed that report to it. In fact, we have a whole MCP now, so you can even work from Claude itself or from ChatGPT itself. You can just literally say, \"Run the LLM Gap Analyzer app.\" It'll run it, it'll give you the report, and then you can say, \"Hey, optimize my, my page.\" It'll create it, and then after that, you can start, uh, personalizing it."
+  },
+  {
+    "seconds": 1688,
+    "timestamp": "28:08",
+    "text": "Aaron Husak: Oh, that's fantastic. Okay. In the LLM Gap Analyzer that you created, that's a standalone product, right? It's not part of another… You don't have to sign up for"
+  },
+  {
+    "seconds": 1696,
+    "timestamp": "28:16",
+    "text": "Dmitry Dragilev: it's on…"
+  },
+  {
+    "seconds": 1697,
+    "timestamp": "28:17",
+    "text": "Aaron Husak: get it?"
+  },
+  {
+    "seconds": 1698,
+    "timestamp": "28:18",
+    "text": "Dmitry Dragilev: Yeah, so it's on the App Store for Semrush. So you do not need to subscribe to Semrush or pay for it. You do have to have a free account, which is pretty easy to make. But yes, it's on the marketplace. It's up here. And so, um, for that, you just have to go to semrush.com/apps, A-P-P-S."
+  },
+  {
+    "seconds": 1721,
+    "timestamp": "28:41",
+    "text": "And then you'll see LLM Gap Analyzer here. You'll click it, and then you will-- you would install it by logging in, creating a free account. Um, you do not… I don't know if you-- I think you put… It's $49, so here's what it looks like if you're not logged in."
+  },
+  {
+    "seconds": 1740,
+    "timestamp": "29:00",
+    "text": "Um, so you can try it for free for seven days. I think you put your credit card in. If you cancel before seven days, you don't get charged. Um, but yeah, it's pretty"
+  },
+  {
+    "seconds": 1750,
+    "timestamp": "29:10",
+    "text": "Aaron Husak: it's"
+  },
+  {
+    "seconds": 1751,
+    "timestamp": "29:11",
+    "text": "Dmitry Dragilev: self-explanatory. You do have like to just create a free account, uh, but it works within Semrush infrastructure, but it, it doesn't require, require you to have a paid account in any way"
+  },
+  {
+    "seconds": 1765,
+    "timestamp": "29:25",
+    "text": "Aaron Husak: Gotcha. Okay, that's excellent. And so for a contractor that's trying to figure out, you know, how to get better in AI overviews or in ChatGPT, and so they can get started with the, uh, content gap analyzer, um, that you've built here. And, and I mean, um, where do they go from there?"
+  },
+  {
+    "seconds": 1785,
+    "timestamp": "29:45",
+    "text": "What, what's kind of the next recommendation that you have for them? Uh, how do they-- how like, kind of they progress from here?"
+  },
+  {
+    "seconds": 1793,
+    "timestamp": "29:53",
+    "text": "Dmitry Dragilev: Well, I think This word best HVAC repair in Las Vegas is just very, very generic and very competitive. And so what I typically like to get, uh, is very specific things where you can win over others, where it's not very generic. So instead of best HVAC, you can say, \"Problem with humidifier, um, in Las Ve- uh, for H- for furnace or something in"
+  },
+  {
+    "seconds": 1829,
+    "timestamp": "30:29",
+    "text": "Aaron Husak: Mhm."
+  },
+  {
+    "seconds": 1830,
+    "timestamp": "30:30",
+    "text": "Dmitry Dragilev: Las Vegas,\" or something like that, right? Uh, and here you can see that the types of queries here that it's, it's pulling the sources are very like either YouTube channel or like a two thousand thirteen instructables.com thing, right?"
+  },
+  {
+    "seconds": 1851,
+    "timestamp": "30:51",
+    "text": "Which is very old, like thirteen years old, this page right here that's being pulled for that. Uh, here's a li- a-another page. It's like localheatingcooling.com, and this is like a little thing about how to take care of something like that. But you can see that this kind of stuff, what you can do is you can really, um, out perform them because they're either old or not local in Las Vegas"
+  },
+  {
+    "seconds": 1882,
+    "timestamp": "31:22",
+    "text": "Aaron Husak: Vegas Dmitry Dragilev: just dated two thousand twenty-two, or it's just not specific enough because problem with humidifier for furnace in Las Vegas, maybe you need to go through all the common,"
+  },
+  {
+    "seconds": 1893,
+    "timestamp": "31:33",
+    "text": "Aaron Husak: all the"
+  },
+  {
+    "seconds": 1894,
+    "timestamp": "31:34",
+    "text": "Dmitry Dragilev: models of it. Or maybe you can get even more specific humidifier and you can put a brand name here"
+  },
+  {
+    "seconds": 1900,
+    "timestamp": "31:40",
+    "text": "Aaron Husak: name Sure. Yeah"
+  },
+  {
+    "seconds": 1902,
+    "timestamp": "31:42",
+    "text": "Dmitry Dragilev: and get very specific."
+  },
+  {
+    "seconds": 1903,
+    "timestamp": "31:43",
+    "text": "Aaron Husak: specific"
+  },
+  {
+    "seconds": 1904,
+    "timestamp": "31:44",
+    "text": "Dmitry Dragilev: where I think HVAC contractors are gonna start winning is if you spice spec… get very specific about real specific issues that your customers are having and start creating pages"
+  },
+  {
+    "seconds": 1916,
+    "timestamp": "31:56",
+    "text": "Aaron Husak: page"
+  },
+  {
+    "seconds": 1917,
+    "timestamp": "31:57",
+    "text": "Dmitry Dragilev: YouTube tut-tu-tutorials on very, very, very specific problem. It could be problem with pilot light"
+  },
+  {
+    "seconds": 1927,
+    "timestamp": "32:07",
+    "text": "Aaron Husak: like"
+  },
+  {
+    "seconds": 1928,
+    "timestamp": "32:08",
+    "text": "Dmitry Dragilev: on humidifier for, for, for furnace in Las Vegas or something like that, or something very specific, you know, um, where it's, um… And, and your, um, Google Places profile needs to have these specific, um, words in it, whether it's in the description of the"
+  },
+  {
+    "seconds": 1950,
+    "timestamp": "32:30",
+    "text": "Aaron Husak: description of the"
+  },
+  {
+    "seconds": 1951,
+    "timestamp": "32:31",
+    "text": "Dmitry Dragilev: or maybe it's outside of it, where the reviewers are putting that into your reviews so that, um, a lot of times people will… you'll get fronted up because your Google Places profile fits the bill. Like in this case, you can see we have the Google AI answer here."
+  },
+  {
+    "seconds": 1970,
+    "timestamp": "32:50",
+    "text": "Uh, we then have this Google Places right here that gets fronted It up because it has some of these terms in there that are related. Um, but you can see furnace pilot light in Las Vegas homes. Like, this is a great example of what I'm talking about is because"
+  },
+  {
+    "seconds": 1989,
+    "timestamp": "33:09",
+    "text": "Aaron Husak: that's"
+  },
+  {
+    "seconds": 1990,
+    "timestamp": "33:10",
+    "text": "Dmitry Dragilev: is, uh, a HVAC firm, and they created a page called Furnace Pilot Light in Las Vegas, right? So it's just so specific. I love how"
+  },
+  {
+    "seconds": 2001,
+    "timestamp": "33:21",
+    "text": "Aaron Husak: I"
+  },
+  {
+    "seconds": 2002,
+    "timestamp": "33:22",
+    "text": "Dmitry Dragilev: specific it is, right? It's like it gets very, very specific to a point where somebody looking for that, they're in Las Vegas, they have a problem, they will click. This is-- this is like cherry-picking the right kind of customer out of this thing versus HVAC, best HVAC in, uh, Las Vegas."
+  },
+  {
+    "seconds": 2022,
+    "timestamp": "33:42",
+    "text": "This could be anybody and everybody. Like, it could be somebody just wondering who there, there is out there, somebody who having, like, just the thought about it, somebody doing research, somebody who wants to do partnerships, right? People googling fur-furnace pilot light in Las Vegas,"
+  },
+  {
+    "seconds": 2039,
+    "timestamp": "33:59",
+    "text": "Aaron Husak: Las Dmitry Dragilev: need a little issue. Like they have a… Or, or like, I don't know, gas leak from a furnace. I don't know. Um, and, you know, even if you put Bosch humidifier, like you can very get, get even more specific. Like, you know, you need something for a Bosch humidifier pilot light, and if these guys don't cover up the Bosch, you know, like see how this says missing Bosch humidifier?"
+  },
+  {
+    "seconds": 2065,
+    "timestamp": "34:25",
+    "text": "That means that you can take that. You can take that spot because it's ranking number one, but it's, uh, the user's requesting Bosch up here, and it's not covering Bosch. So, um, yeah. So it's like these are type-- types of things I would be googling, looking at these like, \"Oh, are they covering it the best way?"
+  },
+  {
+    "seconds": 2087,
+    "timestamp": "34:47",
+    "text": "Are they not?\" You know? That kind, that kind of stuff."
+  },
+  {
+    "seconds": 2092,
+    "timestamp": "34:52",
+    "text": "Aaron Husak: Yeah. No, that's-- this is fantastic."
+  },
+  {
+    "seconds": 2095,
+    "timestamp": "34:55",
+    "text": "Dmitry Dragilev: here, by the way, this page, Southern Air, and this is the first one that's-- or the second one that's being cited, and that furnace pilot in Las Vegas, by the way, it's, it, it is being cited as number one for the term problem with pilot light on Bosch humidifier for furnace in Las Vegas."
+  },
+  {
+    "seconds": 2113,
+    "timestamp": "35:13",
+    "text": "Both of these pages have nothing about Bosch humidifiers."
+  },
+  {
+    "seconds": 2118,
+    "timestamp": "35:18",
+    "text": "Aaron Husak: Humidifier Dmitry Dragilev: So"
+  },
+  {
+    "seconds": 2119,
+    "timestamp": "35:19",
+    "text": "Aaron Husak: is Southern Air even in Vegas? That doesn't even sound like a"
+  },
+  {
+    "seconds": 2123,
+    "timestamp": "35:23",
+    "text": "Dmitry Dragilev: Yeah. Aaron Husak: like a company you'd find in Vegas, right?"
+  },
+  {
+    "seconds": 2125,
+    "timestamp": "35:25",
+    "text": "Dmitry Dragilev: Yeah, I don't know. We can check too. Service areas, here we go. Uh, yeah, Los Angeles, Los An- LA. Oh, look, Louisiana."
+  },
+  {
+    "seconds": 2137,
+    "timestamp": "35:37",
+    "text": "Aaron Husak: that's Louisiana, Dmitry Dragilev: Louisiana. All right, Louisiana"
+  },
+  {
+    "seconds": 2140,
+    "timestamp": "35:40",
+    "text": "Aaron Husak: It's citing a, it's citing a, a, a location way outside"
+  },
+  {
+    "seconds": 2144,
+    "timestamp": "35:44",
+    "text": "Dmitry Dragilev: Yes"
+  },
+  {
+    "seconds": 2146,
+    "timestamp": "35:46",
+    "text": "Aaron Husak: Not even in the same, you know, region at all."
+  },
+  {
+    "seconds": 2148,
+    "timestamp": "35:48",
+    "text": "Dmitry Dragilev: So anybody listening to this, you know, Aaron, I think we found like a good term for people who are in Las Vegas. If you're in Las Vegas right now, or Aaron, maybe you go after this, after this podcast, you know, it's January 1st here, first day of the year."
+  },
+  {
+    "seconds": 2164,
+    "timestamp": "36:04",
+    "text": "You got a little time this weekend. I'm sure not much is going on, maybe a lot, but if you got some time,"
+  },
+  {
+    "seconds": 2170,
+    "timestamp": "36:10",
+    "text": "Aaron Husak: got some Dmitry Dragilev: create a page called Problem with Pilot Light on Bosch humi- humidifier for furnace in Las Vegas. So"
+  },
+  {
+    "seconds": 2178,
+    "timestamp": "36:18",
+    "text": "Aaron Husak: you Dmitry Dragilev: very specific,"
+  },
+  {
+    "seconds": 2179,
+    "timestamp": "36:19",
+    "text": "Aaron Husak: very"
+  },
+  {
+    "seconds": 2180,
+    "timestamp": "36:20",
+    "text": "Dmitry Dragilev: and yeah, I think you could win this one because we have pla- number one i- number two is not even in Las Vegas, and number one doesn't cite Bosch at all. So"
+  },
+  {
+    "seconds": 2193,
+    "timestamp": "36:33",
+    "text": "Aaron Husak: Yeah. Yeah. No, this is really interesting. And I, I mean, those terms that customers are using, whether they are accurate or not to, you know, the problem or what they may think the problem is, or they're getting thing-- you know, getting the terms mixed up somewhere along the way, are still important for us to understand and, and be able to identify because whether, you know, they're the right terms or not, and that's, that's the problem a lot of times contractors have, is they get too into what's correct and not necessarily what the customer may be thinking of or about, uh, and be using."
+  },
+  {
+    "seconds": 2235,
+    "timestamp": "37:15",
+    "text": "And so, yeah, it's, um, this is fantastic information. Um, h-how would someone learn more about you and, and kinda what you've done and where, where would be the best place to kinda learn a little bit more about Dmitry?"
+  },
+  {
+    "seconds": 2250,
+    "timestamp": "37:30",
+    "text": "Dmitry Dragilev: Um, you can go to criminallyprolific.com. This is my website, criminallyprolific.com. I run a newsletter. Just click this newsletter link. Um, you can sign up and you'll get a wee monthly newsletter."
+  },
+  {
+    "seconds": 2267,
+    "timestamp": "37:47",
+    "text": "Aaron Husak: Letter, Dmitry Dragilev: or just, yeah, click around. I'm writing a book."
+  },
+  {
+    "seconds": 2270,
+    "timestamp": "37:50",
+    "text": "Aaron Husak: a"
+  },
+  {
+    "seconds": 2271,
+    "timestamp": "37:51",
+    "text": "Dmitry Dragilev: there is, uh,"
+  },
+  {
+    "seconds": 2272,
+    "timestamp": "37:52",
+    "text": "Aaron Husak: there's,"
+  },
+  {
+    "seconds": 2273,
+    "timestamp": "37:53",
+    "text": "Dmitry Dragilev: another, like, About page on me. We have most of my prior appearances on podcasts. Uh, so yeah, it's, it's just a little About Me. It's got"
+  },
+  {
+    "seconds": 2283,
+    "timestamp": "38:03",
+    "text": "Aaron Husak: me. It's"
+  },
+  {
+    "seconds": 2284,
+    "timestamp": "38:04",
+    "text": "Dmitry Dragilev: Gap Analyzer on there and the IRS Resolution, the two of the businesses that I'm building now on here. So yeah, criminallyprolific.com is probably the best"
+  },
+  {
+    "seconds": 2295,
+    "timestamp": "38:15",
+    "text": "Aaron Husak: Yeah. Awesome. Well, I'm afraid that most of our users could probably use both of those services. Uh, and they probably want the LLM Gap Analyzer more than they'd like the, uh, IRS problems,"
+  },
+  {
+    "seconds": 2308,
+    "timestamp": "38:28",
+    "text": "Dmitry Dragilev: Hey, it's the time of the year, right? Everybody's gonna start IRS resolution thinking kinda, so we, we, we're a little bit ahead of it by launching it"
+  },
+  {
+    "seconds": 2320,
+    "timestamp": "38:40",
+    "text": "Aaron Husak: Yeah. Yeah. That's interesting. Was that IRS site up before tax season last year?"
+  },
+  {
+    "seconds": 2327,
+    "timestamp": "38:47",
+    "text": "Dmitry Dragilev: No, we launched it in July. Uh, Romeo has been doing this for most of his career, but, um, probably, what, five, six years ago, he left the IRS and started doing it for the private, uh, market, like for people that need help. And yeah, he started his CPA practice and, uh, didn't look back on… And now we, we sort of rebranded and re- redid everything, kinda like his services and, and mine together so that I,"
+  },
+  {
+    "seconds": 2357,
+    "timestamp": "39:17",
+    "text": "Aaron Husak: so Dmitry Dragilev: sort of focus on the marketing side, as you can tell, and he focuses on actually helping people, um, because he's been in IRS for so long."
+  },
+  {
+    "seconds": 2365,
+    "timestamp": "39:25",
+    "text": "Aaron Husak: for Dmitry Dragilev: so many, like, these predatory, like, 1-800 call, get help from IRS pl- uh, firms that just kinda rob people of money and don't really deliver much. So we thought, \"Hey, the game is still there. Like, IRS isn't going anywhere, so, uh, why not start helping people, uh, directly?\" Yeah, and we just launched the site, and we're really…"
+  },
+  {
+    "seconds": 2388,
+    "timestamp": "39:48",
+    "text": "Aaron Husak: and Dmitry Dragilev: We didn't have a big budget. We didn't wanna use any firms or anything."
+  },
+  {
+    "seconds": 2392,
+    "timestamp": "39:52",
+    "text": "Aaron Husak: or anything Dmitry Dragilev: I mean, I didn't… I would say, said, \"Hey, I just need a couple, you know, pages up and see if we can use…\" And I launched it at the same time as IR- LM Gap Analyzer, both around August or so,"
+  },
+  {
+    "seconds": 2404,
+    "timestamp": "40:04",
+    "text": "Aaron Husak: or Dmitry Dragilev: July. And so it was just kind of easy to just be like, \"Oh, let's just write these articles and only write these articles based on the content gaps identified,\" you know?"
+  },
+  {
+    "seconds": 2415,
+    "timestamp": "40:15",
+    "text": "Aaron Husak: Yeah. Well, that's fantastic information, and I really appreciate you joining us today and, and providing so much value to our audience. Um,"
+  },
+  {
+    "seconds": 2424,
+    "timestamp": "40:24",
+    "text": "Dmitry Dragilev: Sure"
+  },
+  {
+    "seconds": 2425,
+    "timestamp": "40:25",
+    "text": "Aaron Husak: else that you'd like to leave us with today before we wrap up?"
+  },
+  {
+    "seconds": 2428,
+    "timestamp": "40:28",
+    "text": "Dmitry Dragilev: No, I mean, like, if you guys are doing SEO or thinking about it, uh, you got questions, shoot me a note. Um, click a contact link of Criminally Prolific. I'm happy to just give people advice on it. I think the biggest thing you can do right now really is think very specific like we did, like furnace, Bosch,"
+  },
+  {
+    "seconds": 2451,
+    "timestamp": "40:51",
+    "text": "Aaron Husak: Bosch,"
+  },
+  {
+    "seconds": 2452,
+    "timestamp": "40:52",
+    "text": "Dmitry Dragilev: light, humidifier, all of them all at once. Get very specific and then see what's missing. Like, we saw there's tons of these, you know, issues and problems there s- that we found. Kinda mimic what we did live on this, this podcast. Maybe watch it on YouTube if you listen to it, so that you can see visually what, uh, me and Aaron were looking at and how we identify the problem, and try to mimic that, you know?"
+  },
+  {
+    "seconds": 2479,
+    "timestamp": "41:19",
+    "text": "Even if you don't use whatever the, the… You don't have to use my app. You can just do it by hand. Like, me and Aaron didn't use the app for, to find that. We just kind of Googled around until we found something. And I encourage people to do this. I think"
+  },
+  {
+    "seconds": 2492,
+    "timestamp": "41:32",
+    "text": "Aaron Husak: this, right?"
+  },
+  {
+    "seconds": 2493,
+    "timestamp": "41:33",
+    "text": "Dmitry Dragilev: the playing field is really wide open right now 'cause you have tons of this AI, LLM models, and a lot of them just kind of deduce and make up little facts in there. So you can really, you know. You saw, like, Google was citing a page from Louisiana for a Las Vegas query, right?"
+  },
+  {
+    "seconds": 2512,
+    "timestamp": "41:52",
+    "text": "So it's like, this is the kinda stuff you can go after, and you can-- Don't feel like it's overwhelming. Just do one page. Like, one page a month, you know? You don't have to go crazy. And in fact, it's even easier 'cause you can measure your s- your effort, so."
+  },
+  {
+    "seconds": 2528,
+    "timestamp": "42:08",
+    "text": "That's the one thing I'd leave people with is, like, don't get too overwhelmed from this conversation. Just try one page"
+  },
+  {
+    "seconds": 2536,
+    "timestamp": "42:16",
+    "text": "Aaron Husak: Fantastic. Well, I, again, I really appreciate it. Thank you so much. Happy New Year."
+  },
+  {
+    "seconds": 2541,
+    "timestamp": "42:21",
+    "text": "Dmitry Dragilev: Happy New Year."
+  },
+  {
+    "seconds": 2542,
+    "timestamp": "42:22",
+    "text": "Aaron Husak: You've really, really set the bar high for, 2027 for us, so I appreciate it."
+  },
+  {
+    "seconds": 2546,
+    "timestamp": "42:26",
+    "text": "Dmitry Dragilev: Awesome."
+  },
+  {
+    "seconds": 2547,
+    "timestamp": "42:27",
+    "text": "Aaron Husak: Thank you."
+  }
+]

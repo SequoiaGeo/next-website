@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { podcastVideos } from "@/data/podcast-videos";
+import { publishedVideos } from "@/data/podcast-videos";
 const showName = "A Chat with Chat: Home Service Marketing and AI";
 const description = "Marketing and AI conversations for home service owners, hosted by Aaron Husak and ChatGPT. Watch episodes and read complete timestamped transcripts.";
 export const metadata: Metadata = { title: `${showName} | Sequoia GEO`, description, alternates: { canonical: "https://www.sequoiageo.com/podcast" }, openGraph: { title: showName, description, url: "https://www.sequoiageo.com/podcast", type: "website" } };
+export const dynamic = "force-dynamic";
 export default function PodcastIndex() {
   return <section className="bg-[#fafaf8] py-16"><div className="mx-auto max-w-6xl px-6 lg:px-8">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "PodcastSeries", "@id": "https://www.sequoiageo.com/podcast#series", name: showName, url: "https://www.sequoiageo.com/podcast", description, inLanguage: "en", publisher: { "@type": "Organization", name: "Sequoia GEO", url: "https://www.sequoiageo.com" } }).replace(/</g, "\\u003c") }} />
@@ -21,7 +22,7 @@ export default function PodcastIndex() {
       </div>
       <p className="mt-5">If you want us to run the searches, <Link className="font-semibold underline" data-analytics-source="podcast_hub_snapshot" href="/ai-search-assessment">get a free AI Search Snapshot</Link> by email within two business days.</p>
     </section>
-    <div className="mt-10 grid gap-6 md:grid-cols-2">{[...podcastVideos].sort((a, b) => b.date.localeCompare(a.date)).map(video => <Link key={video.slug} href={`/podcast/${video.slug}`} className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm hover:shadow-md">
+    <div className="mt-10 grid gap-6 md:grid-cols-2">{[...publishedVideos()].sort((a, b) => b.date.localeCompare(a.date)).map(video => <Link key={video.slug} href={`/podcast/${video.slug}`} className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm hover:shadow-md">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={`https://i.ytimg.com/vi/${video.videoId}/hqdefault.jpg`} alt={video.title} width="480" height="360" loading="lazy" className="aspect-video w-full object-cover" />
       <div className="p-7"><p className="font-semibold text-[#1A5C3A]">{video.label} · {video.runtime}</p><h2 className="mt-3 text-2xl font-bold text-[#0D2318]">{video.title}</h2><p className="mt-4 leading-relaxed text-gray-600">{video.description}</p><span className="mt-5 inline-block font-semibold text-[#1A5C3A] underline underline-offset-4">Watch and read the transcript</span></div>
