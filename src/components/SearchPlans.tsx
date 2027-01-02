@@ -1,5 +1,4 @@
 import { foundation } from "@/data/ai-scope";
-import Link from "next/link";
 
 const offers = [
   {
@@ -50,15 +49,15 @@ export default function SearchPlans({ detail = false }: {detail?: boolean}) {
           <p className="font-semibold text-[#24593b]">{o.cadence}</p>
           <p className="my-5 leading-relaxed">{o.fit}</p>
           {detail && <ul className="mb-6 list-disc space-y-3 pl-5 leading-relaxed">{o.scope.map(x=><li key={x}>{x}</li>)}</ul>}
-          <Link className="mt-auto inline-flex min-h-12 items-center justify-center rounded-lg bg-[#0D2318] px-4 py-3 text-center font-bold text-white hover:bg-[#1A5C3A]" href={detail || o.id === "snapshot" ? o.href : "/pricing#"+o.id}>{detail || o.id === "snapshot" ? o.action : "See "+o.name+" details"}</Link>
+          <a className="mt-auto inline-flex min-h-12 items-center justify-center rounded-lg bg-[#0D2318] px-4 py-3 text-center font-bold text-white hover:bg-[#1A5C3A]" href={detail || o.id === "snapshot" ? o.href : "/pricing#"+o.id}>{detail || o.id === "snapshot" ? o.action : "See "+o.name+" details"}</a>
         </article>)}
       </div>
       <p className="mt-6 max-w-4xl leading-relaxed">
         A second Core location adds $1,950 per month. For three or more locations or additional trades, request a written quote.{" "}
-        <Link href={detail ? "#add-ons" : "/pricing#add-ons"} className="font-bold underline">See what a second location includes</Link>.
+        <a href={detail ? "#add-ons" : "/pricing#add-ons"} className="font-bold underline">See what a second location includes</a>.
       </p>
       <p className="mt-3 max-w-4xl leading-relaxed">Ad spend, paid tracking tools, other approved software and work beyond plan limits cost extra. We guarantee the agreed work. Rankings, AI citations, leads and bookings can vary.</p>
-      <p className="mt-3 max-w-4xl leading-relaxed">Foundation and Core start with 90 days, then renew monthly. <Link href={detail ? "#guarantee" : "/pricing#guarantee"} className="font-bold underline">Compare notice terms, the 30-day early exit and work guarantee</Link>.</p>
+      <p className="mt-3 max-w-4xl leading-relaxed">Foundation and Core start with 90 days, then renew monthly. <a href={detail ? "#guarantee" : "/pricing#guarantee"} className="font-bold underline">Compare notice terms, the 30-day early exit and work guarantee</a>.</p>
       {detail && <a className="mt-4 inline-block font-bold underline" href="#comparison">Compare monthly deliverables side by side</a>}
     </div>
   </section>;

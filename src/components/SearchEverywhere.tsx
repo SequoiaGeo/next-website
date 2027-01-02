@@ -1,4 +1,3 @@
-import Link from "next/link";
 
 export default function SearchEverywhere() {
   return (
@@ -10,7 +9,7 @@ export default function SearchEverywhere() {
             <h2 id="search-everywhere-heading" className="mt-4 max-w-2xl font-serif text-3xl leading-tight sm:text-4xl lg:text-5xl">Your next customer may choose you before they click.</h2>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/85">A homeowner can compare reviews on Maps, get an answer from AI or call from a business listing without visiting your website. That is the zero-click pattern: discovery and decisions can happen beyond your site.</p>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85">I connect SEO, GEO, local profiles and useful content around the services you want to grow. Your website supplies the detail. Your presence beyond it helps people find and evaluate you. One plan, with the right priorities for your business.</p>
-            <Link href="/blog/search-everywhere-optimization-home-services" className="mt-6 inline-flex min-h-11 items-center font-semibold text-[#E9B649] underline underline-offset-4">See how search everywhere optimization works <span aria-hidden="true" className="ml-2">&#8599;</span></Link>
+            <a href="/blog/search-everywhere-optimization-home-services" className="mt-6 inline-flex min-h-11 items-center font-semibold text-[#E9B649] underline underline-offset-4">See how search everywhere optimization works <span aria-hidden="true" className="ml-2">&#8599;</span></a>
           </div>
           <div className="space-y-3" aria-label="How we support customer discovery">
             {[
@@ -29,8 +28,8 @@ export default function SearchEverywhere() {
         <div className="mt-10 border-t border-[#C8EDD2]/20 pt-7">
           <p className="max-w-4xl text-base leading-relaxed text-white/85"><strong className="text-white">What that looks like in our work:</strong> For Amazing Air, we turned actual service records into published customer answers and connected service pages. For A Fireman’s Chimney Sweep, we rebuilt the website and measured changes in Google organic search. We report those results separately from AI mentions and booked jobs.</p>
           <div className="mt-4 flex flex-wrap gap-x-7 gap-y-3 text-sm font-semibold text-[#C8EDD2]">
-            <Link href="/blog/search-everywhere-optimization-home-services" className="inline-flex min-h-11 items-center underline underline-offset-4">Explore the client examples</Link>
-            <Link href="/contact" className="inline-flex min-h-11 items-center underline underline-offset-4">Book a call</Link>
+            <a href="/blog/search-everywhere-optimization-home-services" className="inline-flex min-h-11 items-center underline underline-offset-4">Explore the client examples</a>
+            <a href="/contact" className="inline-flex min-h-11 items-center underline underline-offset-4">Book a call</a>
           </div>
         </div>
       </div>

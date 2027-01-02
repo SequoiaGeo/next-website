@@ -1,4 +1,3 @@
-import Link from "next/link";
 
 export const studies = [
   {
@@ -38,7 +37,7 @@ export function CaseCards() {
       <p className="mt-4 font-bold">{s.name}</p>
       <p className="mt-2 leading-7">{s.result}</p>
       <p className="mb-5 mt-3 leading-7">{s.work}</p>
-      <Link className="mt-auto inline-flex min-h-11 items-center border-t border-[#cad9d0] pt-3 font-bold text-[#165439] underline underline-offset-4" href={s.href}>{s.link}</Link>
+      <a className="mt-auto inline-flex min-h-11 items-center border-t border-[#cad9d0] pt-3 font-bold text-[#165439] underline underline-offset-4" href={s.href}>{s.link}</a>
     </article>)}
   </div>;
 }
@@ -49,7 +48,7 @@ export default function HomepageCaseStudies() {
       <p className="font-semibold uppercase tracking-wider text-[#1a5c3a]">Client case studies</p>
       <h2 id="client-case-studies-heading" className="mt-3 font-serif text-3xl font-bold sm:text-4xl">What changed for these contractors?</h2>
       <CaseCards />
-      <Link href="/case-studies" className="mt-6 inline-block font-bold text-[#165439] underline underline-offset-4">See more client work and how we check bookings</Link>
+      <a href="/case-studies" className="mt-6 inline-block font-bold text-[#165439] underline underline-offset-4">See more client work and how we check bookings</a>
     </div>
   </section>;
 }

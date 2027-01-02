@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { officeSummary, openingHoursSpecification } from "@/lib/office-hours";
 import { CONSENT_KEY, CONSENT_VERSION, CONSENT_DURATION_MS } from "@/lib/cookie-consent.mjs";
 import type { Metadata } from "next";
@@ -8,7 +9,7 @@ import Script from "next/script";
 import CookieBanner from "@/components/CookieBanner";
 import ChromeGate from "@/components/ChromeGate";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
-import SequoiaKnowledgeInterface from "@/components/SequoiaKnowledgeInterface";
+import SequoiaKnowledgeInterface from "@/components/KnowledgeLoader";
 import { podcastAppearances, tradeMedia } from "@/data/media";
 
 
@@ -210,7 +211,7 @@ export default function RootLayout({
         </ChromeGate>
         <main id="main-content" className="flex-1">{children}</main>
         <ChromeGate>
-          <Footer />
+          <Suspense fallback={null}><Footer /></Suspense>
         </ChromeGate>
 
         {/* Sticky mobile call/book bar, sitewide. The component skips the paid
