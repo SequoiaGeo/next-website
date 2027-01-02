@@ -20,6 +20,7 @@ function initializeGoogleConsent() {
   window.gtag("consent", "update", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
 }
 function clearOptionalStorage() {
+  try { localStorage.removeItem("sg_scorecard_browser_v1"); sessionStorage.removeItem("sg_scorecard_recent_v1"); } catch {}
   try { window.sessionStorage.removeItem("sg_ai_attribution"); window.sessionStorage.removeItem("sg_campaign_attribution"); } catch { /* Storage can be unavailable. */ }
   const domains = window.location.hostname.split(".").map((_, i, parts) => parts.slice(i).join(".")).filter(d => d.includes("."));
   const paths = ["/", ...window.location.pathname.split("/").filter(Boolean).map((_, i, parts) => "/" + parts.slice(0, i + 1).join("/"))];

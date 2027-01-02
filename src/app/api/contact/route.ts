@@ -1,3 +1,4 @@
+import { seal } from "@/lib/scorecard-private";
 import { scoreEvent, referralDomain, validScanId } from "@/lib/scorecard-events";
 import { safeAnalyticsState } from "@/lib/capture-diagnostics.mjs";
 import { Resend } from "resend";
@@ -452,6 +453,7 @@ export async function POST(req: Request) {
         analyticsState,
         profileHelpContext: isProfileHelp ? message : undefined,
         scorecardSummary: scorecard ? message : undefined,
+        scorecardScanId: scanId,
         estimateAiConsent: source === "estimate_review" && body.estimateAiConsent === true,
         firstName: legacyWebhookPayload.firstName,
         lastName: legacyWebhookPayload.lastName,
@@ -482,6 +484,7 @@ export async function POST(req: Request) {
 
     if (scorecard && !isSyntheticTest) scoreEvent("scorecard_review_requested", {
       leadId, scanId, referral, crm: crmCapture.durable, notification: notificationCaptured,
+      sealed: scanId ? seal(leadId,{email:email.trim().toLowerCase(),domain:businessWebsite,scanId}) : undefined,
     });
     return NextResponse.json({
       success: true,

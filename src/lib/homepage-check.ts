@@ -120,6 +120,7 @@ type Review = { stars:number, count:number }
 type Booking = {schedule:boolean, inquiry:boolean, embedded:boolean, callback:boolean}
 type Source = 'button'|'link'|'form'|'widget'
 type Evidence = {
+  businessName?:string,
   service:string|null, market:string|null, schemaMarket:string|null, locator:boolean,
   phoneIssue?:'placeholder'|'mismatch', candidate?:'schedule'|'request', regions?:string[], marketSource?:'heading'|'copy',
   labeledCall:boolean, direct:Source|null, scheduler:Source|null
@@ -292,6 +293,10 @@ export function inspectHome(html:string, signals?:Signals, host?:string) {
       if(!site||bare(site.hostname)!==bare(host))return
     }
     structured=true
+    if(typeof item.name==='string' && typeof item.url==='string' && /^https?:/i.test(item.url)
+       && /^[\p{L}\p{M}\d &,.'’()!+\/-]{2,85}$/u.test(item.name.trim()) && !/\d{6}/.test(item.name)){
+      evidence.businessName??=item.name.trim()
+    }
     if(types.some(t=>/^(HomeAndConstructionBusiness|HVACBusiness|Plumber|RoofingContractor|Electrician|GeneralContractor)$/i.test(t)))tradeSchema=true
     for(const v of [item.areaServed,item.serviceArea].flat()){
       const name=typeof v==='string'?v:v?.name

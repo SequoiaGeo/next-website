@@ -2,7 +2,7 @@ import { scorecardBenefits } from '@/lib/scorecard-benefits'
 import {services,states} from '@/lib/scorecard-maps'
 
 export const dynamic='force-dynamic'
-// Standalone by design. No tracker, portal cookie, CRM, application state or prospect lookup.
+// Standalone. No third-party tracker, portal cookie, CRM or prospect lookup.
 const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sequoia Scorecard | Free Website and Local Search Check for Contractors</title>
@@ -19,7 +19,8 @@ const html = `<!doctype html>
 <script src="/scorecard-assets/local.js?v=8" defer></script>
 <link rel="stylesheet" href="/scorecard-assets/dashboard.css?v=3">
 <script src="/scorecard-assets/dashboard.js?v=2" defer></script>
-<script src="/scorecard-assets/site.js?v=12" defer></script></head>
+<script src="/scorecard-assets/journey.js?v=1" defer></script>
+<script src="/scorecard-assets/site.js?v=13" defer></script></head>
 <body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/contact#book">Talk to Aaron</a></div></header>
 <main>
 <div id="scanner">
@@ -35,7 +36,7 @@ const html = `<!doctype html>
 <input type="text" inputmode="url" autocomplete="url" spellcheck="false" autocapitalize="none" id="site" placeholder="yourcompany.com" maxlength="512" required aria-describedby="scope scan-status">
 <button id="run" type="submit">Check my website <span aria-hidden="true">→</span></button>
 <div id="scan-status" role="status" aria-live="polite"></div>
-<p class="fine" id="scope">No email or login required. We check the public homepage only.</p>
+<p class="fine" id="scope">No email or login required. We check the public homepage only. <a href="/privacy-policy#scorecard-data">We log domains and findings for 90 days.</a></p>
 <details id="coverage"><summary>See archived local searches</summary><p class="fine">These dated examples are available even when live searches are offline.</p><ul id="coverage-list"></ul></details>
 </form>
 <noscript>Turn on JavaScript to run the website check or <a href="/contact#book">request a review</a>.</noscript>
@@ -153,7 +154,7 @@ ${scorecardBenefits.map(({ title, detail }) => `<div><h3>${title}</h3><p>${detai
 <label for="owner">Name (required)</label><input id="owner" autocomplete="name" minlength="2" maxlength="80" required>
 <label for="reply">Email (required)</label><input id="reply" type="email" autocomplete="email" maxlength="120" required>
 <input id="trap" hidden tabindex="-1" autocomplete="off" aria-hidden="true">
-<label class="permission"><input type="checkbox" id="share" required>Send Sequoia GEO these results and the referring search or AI site, if known. Contact me by email about this review. Required to request a review.</label>
+<label class="permission"><input type="checkbox" id="share" required>Send Sequoia GEO these results and the referring search or AI site, if known. Contact me by email about this review. We match this email with bookings and client records. Required to request a review.</label>
 <button id="send-report">Review My Results With Aaron</button>
 </form><p id="review-status" role="status"></p><a id="schedule-link" href="/contact#book" hidden>Choose an appointment time →</a></section>
 <div id="paper"></div>

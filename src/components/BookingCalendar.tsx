@@ -48,6 +48,15 @@ function trackBookingInteraction(interactionType: "calendar_focus" | "fallback_c
  * scheduler visibility and interaction only. A focus event is not a booking.
  */
 export default function BookingCalendar({ className }: { className?: string }) {
+  const [reference,setReference]=useState<string>()
+  const [match,setMatch]=useState("")
+  useEffect(()=>{
+    const sync=()=>setReference(window.scorecardJourney?.current())
+    sync()
+    window.addEventListener("scorecard-ready",sync)
+    window.addEventListener("storage",sync)
+    return ()=>{window.removeEventListener("scorecard-ready",sync);window.removeEventListener("storage",sync)}
+  },[])
   const slotRef = useRef<HTMLDivElement>(null);
   const iframeRef = useRef<HTMLIFrameElement>(null);
   // Keep the calendar's full space reserved. Load Google when the visitor
@@ -113,6 +122,27 @@ export default function BookingCalendar({ className }: { className?: string }) {
 
   return (
     <div className={className}>
+      {reference && <details className="mx-auto mb-4 max-w-2xl rounded-lg border border-[#ccdcd2] bg-white px-4 py-3 text-[#102b1f]" data-clarity-mask="true">
+        <summary className="cursor-pointer font-semibold">Bring my Scorecard to this call (optional)</summary>
+        <p className="my-2 text-sm">Use the same email here and on the calendar. We’ll match your latest scan to your appointment and customer record. You can also book below without linking.</p>
+        {match!=="sent" && <form className="flex flex-wrap gap-2" onSubmit={async e=>{
+          e.preventDefault()
+          const journey=window.scorecardJourney
+          if(!journey||journey.current()!==reference){setMatch("expired");return}
+          const email=String(new FormData(e.currentTarget).get("email")||"").trim()
+          setMatch("sending")
+          try{
+            const response=await fetch("/api/scorecard",{method:"POST",credentials:"omit",referrerPolicy:"no-referrer",
+              headers:{...journey.context("scorecard"),"Content-Type":"application/json"},
+              body:JSON.stringify({mode:"booking-match",scanId:reference,matchConsent:true,email})})
+            setMatch(response.ok?"sent":"failed")
+          }catch{setMatch("failed")}
+        }}>
+          <input aria-label="Booking email for Scorecard matching" type="email" name="email" required maxLength={160} autoComplete="email" placeholder="Booking email" className="min-w-0 flex-auto rounded-md border border-[#607968] p-2 text-base"/>
+          <button disabled={match==="sending"} className="min-h-11 rounded-lg bg-[#153c2b] px-4 text-white">Link my Scorecard</button>
+        </form>}
+        <p role="status">{match==="sent"?"Email saved. Choose a time below to finish booking.":match==="sending"?"Saving…":match?"We couldn’t link this scan. You can still book below.":""}</p>
+      </details>}
       <div ref={slotRef} className="booking-frame h-[700px]">
         {loadCalendar && (
           <iframe
