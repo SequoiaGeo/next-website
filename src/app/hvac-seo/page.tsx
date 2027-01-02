@@ -1,4 +1,4 @@
-import { tradePageDate } from "@/data/comparison-date";
+import { hvacGuideDate as tradePageDate } from "@/data/ai-scope";
 import PageUpdate from "@/components/PageUpdate";
 import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
@@ -101,12 +101,24 @@ export default function HvacSeoPage() {
         <h2 className="font-serif text-3xl font-bold">How much does HVAC SEO cost?</h2>
         <p>At Sequoia GEO, AI Search Foundation costs $1,799 per month for one trade and location. We check 25 homeowner questions, work on two pages and publish four Google Business Profile posts each month. Core starts at $4,500 per month and adds Local Services Ads management. Ad spend is separate.</p>
         <p>If you have room for more system replacements, ask for the number of replacement estimates that made it onto the calendar. Keep routine maintenance and emergency repair calls separate.</p>
+        <p className="mt-4 text-lg">Choose one profitable service. Check that your Maps listing points to the right office, the service page explains when an estimate is available and the sources in AI answers describe the same offer. <Link className="font-semibold underline" href="/agency-guides/hvac-ai-search#compare-providers">Compare HVAC agencies by who makes each change</Link>.</p>
         <div className="flex flex-wrap gap-x-6 gap-y-3 font-semibold underline">
           <Link href="/how-much-does-seo-cost-for-contractors#hvac" prefetch={false}>Compare the first 90 days of HVAC costs</Link>
           <Link href="/research/ai-search-booked-jobs#servicetitan" prefetch={false}>Trace a call to a booked job</Link>
         </div>
       </section>
-      <div className="mobile-details">
+      <section id="implementation" className="mx-auto max-w-4xl scroll-mt-32 space-y-4 px-6 pb-10 text-lg leading-8 text-[#0d3023]">
+        <h2 className="font-serif text-3xl font-bold">Who makes the changes after an HVAC SEO audit?</h2>
+        <p>Suppose you have room for more heat pump installations. Here’s how to test whether a homeowner can get an estimate from your team.</p>
+        <ol className="space-y-3 rounded-xl border border-[#bad5c6] bg-white p-5 sm:p-7">
+          <li><strong>1. Your office confirms the offer.</strong> Pick one town, the equipment you install and any visit fee. Identify who books estimates.</li>
+          <li><strong>2. We check the path.</strong> We follow your Google Business Profile link to the service page and compare the offer with what AI answers tell homeowners.</li>
+          <li><strong>3. We publish the approved changes.</strong> With access, we update the page and booking link. If your web vendor controls publishing, agree on the editor and release date first.</li>
+          <li><strong>4. Dispatch verifies delivery.</strong> Send a clearly marked test from a phone. Confirm it reaches the estimate queue, save the live URL and reference, and exclude the test from lead totals.</li>
+        </ol>
+        <p>By day 30, ask for a record of what went live and who owns any remaining fix. <Link className="font-semibold underline" href="/research/ai-search-booked-jobs#one-job">See how we count a job when a customer calls twice.</Link></p>
+      </section>
+    <div className="mobile-details">
       <section aria-labelledby="hvac-client-result" className="bg-[#eef5ef] py-10 sm:py-12">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-wide text-[#1A5C3A]">San Antonio HVAC · Checked December 21, 2026</p>

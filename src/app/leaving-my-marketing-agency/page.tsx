@@ -184,6 +184,9 @@ export default function LeavingMyMarketingAgencyPage() {
 
       <section id="decision" className="scroll-mt-32 bg-white px-5 py-12 sm:py-16">
         <div className="mx-auto max-w-5xl text-[#0D2318]">
+          <h2 className="text-3xl font-bold">Protect the first booking after the handoff</h2>
+          <p className="my-4 text-lg">Before switching an HVAC account, save the current Maps destination, tracking number, replacement page and appointment source. Keep the old routing active while you verify the new route. With your dispatcher, place one labeled test inquiry before and after the change. Confirm the correct office receives it and mark both tests out of sales reporting.</p>
+          <p className="mb-8 text-lg">If the phone rings at the wrong branch or the source disappears, restore the last working route before removing access. <Link className="font-semibold underline" href="/agency-guides/hvac-ai-search#dispatch-test">Agree on who owns the handoff</Link>.</p>
           <h2 className="text-3xl font-bold tracking-tight">Keep them, ask for a fix or prepare to switch?</h2>
           <div className="mt-6 grid gap-5 md:grid-cols-3">
             {[

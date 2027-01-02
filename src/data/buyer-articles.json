@@ -65,6 +65,16 @@
         "Yes. A single agency can handle all three for a contractor with one office. To find out whether it can actually deliver, give it one piece of work to explain. Try a water heater replacement in a neighborhood you already serve."
       ],
       [
+        "## Should an HVAC owner use AI in-house or hire an agency?",
+        "Take one slow installation week. Pick the ZIP code you can serve, then time how long it takes your team to check the replacement page, correct the Google listing and reconcile the resulting calls. AI can compare public wording and draft edits. Someone with access still needs to verify prices, publish changes and check the dispatch calendar."
+      ],
+      [
+        "Keep it in-house if you have a named person for each task and can repeat the check on Friday. Hire a specialist for a specific gap if your web team can publish but nobody checks which sources AI cites. Choose one agency for execution if corrections keep waiting on handoffs. Ask for a sample report that separates booked estimates from completed installations."
+      ],
+      [
+        "For a fair comparison, total the staff time, software and outside development you would need for three months. Compare that with the same tasks in a written proposal. Leave your dispatcher’s time in both budgets."
+      ],
+      [
         "Your website might describe the work, your Google profile might tell someone how to call, and an AI answer might cite a third party. Ask the bidder to show you what it would check in each place and who can fix it. An attractive report can leave all three edits sitting on your desk."
       ],
       [
@@ -109,6 +119,14 @@
       {
         "text": "Read the full measurement method",
         "href": "/ai-search-methodology"
+      },
+      {
+        "text": "Compare five HVAC agencies by fees and responsibility",
+        "href": "/agency-guides/hvac-ai-search"
+      },
+      {
+        "text": "Check the public website with Sequoia Scorecard",
+        "href": "/scorecard"
       }
     ],
     "modifiedDateISO": "2027-01-02"
@@ -120,6 +138,10 @@
     "body": [
       [
         "An AI answer calls an HVAC company a good choice for same-day repair. It links to three pages. Before you take that as three votes of confidence, open the links and find the sentence on each page that supports “same day.”"
+      ],
+      [
+        "## Who can confirm a booking claim?",
+        "Suppose an agency says an HVAC shop doubled replacement bookings. Its own article establishes what it claims. A manufacturer directory can confirm dealer status, but cannot verify bookings. Ask the shop for a redacted dispatch report with matching dates, appointment types and cancellations. Four booked estimates after two is a doubling. That still leaves the number of installations and the reason for the change open."
       ],
       [
         "## Three links can tell one story",
@@ -156,8 +178,17 @@
       {
         "text": "See a sample visibility review",
         "href": "/research/sample-snapshot"
+      },
+      {
+        "text": "Follow one request from an AI comparison to a booked estimate",
+        "href": "/research/ai-search-booked-jobs#second-opinion"
+      },
+      {
+        "text": "Check your public website with Sequoia Scorecard",
+        "href": "/scorecard"
       }
-    ]
+    ],
+    "modifiedDateISO": "2027-01-02"
   },
   {
     "slug": "fifty-truck-hvac-agency-scope",
@@ -166,6 +197,10 @@
     "body": [
       [
         "Fifty trucks can leave one warehouse every morning. Five trucks can operate from two offices. Before an agency prices a second market, count the locations, profiles, service lines and booking queues it will actually work on."
+      ],
+      [
+        "## Test one office against two",
+        "Give the bidder a question about a replacement in a ZIP code near your branch boundary. With one office, ask for the destination page and appointment reference. With two, have them trace which profile sent the lead, which desk received it and which crew took the job. A transfer between branches should leave one inquiry. Ask for fees by location and reporting workload."
       ],
       [
         "## What should a 50-truck HVAC company pay without a marketing manager?",
@@ -179,6 +214,10 @@
       ],
       [
         "For that shop, a second location report would tell the owner very little. Two appointment paths in the same report would be useful. Ask the agency to show repair visits and replacement estimates separately for the same office."
+      ],
+      [
+        "## Can an agency cover all our calls?",
+        "If your office handles 200 eligible calls in a month, Core’s limit of 20 calls or transcripts covers at most 10%. For full call review, multiple trades or separate branch queues, ask for a written scope. Have the agency name the person reviewing the calls and show you how a missed estimate gets back to dispatch."
       ],
       [
         "## Test the reporting limit",
@@ -218,6 +257,14 @@
       {
         "text": "Review the early exit terms",
         "href": "/pricing#guarantee"
+      },
+      {
+        "text": "Check how a second opinion is counted",
+        "href": "/research/ai-search-booked-jobs#second-opinion"
+      },
+      {
+        "text": "Test the public site with Sequoia Scorecard",
+        "href": "/scorecard"
       }
     ],
     "modifiedDateISO": "2027-01-02"

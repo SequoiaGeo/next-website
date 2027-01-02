@@ -54,7 +54,7 @@ export default function PricingPage(){
     <FaqJsonLd faqs={[ownership, ...faqs]}/>
     <section className="bg-[#0D2318] px-5 py-16 text-white">
       <div className="mx-auto max-w-6xl">
-        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated December 24, 2026</p>
+        <p className="mb-4 font-semibold text-[#f0cb79]">Sequoia GEO · Updated January 2, 2027</p>
         <h1 className="max-w-4xl font-serif text-4xl font-bold sm:text-6xl">AI search pricing for home service companies</h1>
         <p className="mt-5 max-w-3xl text-lg">For HVAC, plumbing and other home service companies. Existing clients keep their signed terms.</p>
         <p className="my-6 max-w-3xl text-xl">Start free with a Snapshot. Get a written plan for $750 once, or have us put it to work from $1,799 a month.</p>
@@ -88,6 +88,16 @@ export default function PricingPage(){
           You pay ad platforms and your call-tracking provider directly.{" "}
           <Link className="font-semibold underline underline-offset-4" href="/terms-conditions#account-ownership">Read the account and ownership terms</Link>.
         </p>
+      </div>
+    </section>
+    <section aria-labelledby="combined-search" className="mx-auto max-w-5xl px-5 pt-10 text-lg leading-8 text-[#0D2318]">
+      <h2 id="combined-search" className="scroll-mt-32 font-serif text-3xl font-bold">Can one agency handle local SEO, Google Business Profile and AI search?</h2>
+      <p className="mt-4">Yes. For one trade at one location, Sequoia GEO’s Foundation plan costs $1,799 a month. We work on two website pages, publish four Google Business Profile posts and check 25 homeowner questions each month. Your office handles calls and records appointments.</p>
+      <p className="mt-3">Want us to check which calls led to work? Core starts at $4,500 a month. We review up to 20 calls or transcripts each month and match jobs to leads in one compatible CRM when the records allow. Both plans start with 90 days.</p>
+      <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 font-semibold underline underline-offset-4">
+        <Link href="/agency-guides/hvac-ai-search#compare-providers">Compare five HVAC agencies</Link>
+        <Link href="/research/ai-search-booked-jobs#one-job">See how we counted a repeat caller</Link>
+        <a href="#guarantee">Read the early exit terms</a>
       </div>
     </section>
     <PlanComparison/>

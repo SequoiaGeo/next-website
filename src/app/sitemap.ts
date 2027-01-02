@@ -56,13 +56,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/fractional-cmo-for-hvac-companies`, lastModified: "2026-11-06", changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/fractional-cmo-for-plumbing-companies`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/fractional-cmo-for-roofing-companies`, lastModified: "2026-11-06", changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/lsa-management`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/lsa-management`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/ai-automation`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/websites`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.8 },
 
     // Trade-specific SEO pages
-    { url: `${BASE_URL}/hvac-seo`, lastModified: tradePageDate, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/plumbing-seo`, lastModified: tradePageDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/hvac-seo`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/plumbing-seo`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/roofing-seo`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/restoration-seo`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/hvac-marketing`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.8 },
@@ -74,8 +74,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/web-design-fresno`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.8 },
 
     // Trade-specific comparison pages
-    { url: `${BASE_URL}/best-hvac-marketing-agencies`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/best-plumbing-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/best-hvac-marketing-agencies`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/best-plumbing-marketing-agencies`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-roofing-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-garage-door-marketing-agencies`, lastModified: comparisonDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/best-ai-seo-agencies-home-services`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.8 },
@@ -98,7 +98,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/resources/where-are-my-calls-going`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/resources/ai-search-with-your-current-agency`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/resources/ai-recommendation-comparison`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/lsa-guide`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/lsa-guide`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/ai-website-seo-guide`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/contractors-guide-ai-search`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/proof-system`, lastModified: "2026-08-29", changeFrequency: "monthly", priority: 0.8 },
@@ -110,7 +110,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/how-much-should-hvac-companies-spend-on-marketing`, lastModified: buyerStudyDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/how-much-should-plumbers-spend-on-marketing`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/how-much-do-hvac-plumbing-leads-cost`, lastModified: "2026-08-03", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/how-much-does-seo-cost-for-contractors`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/how-much-does-seo-cost-for-contractors`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/terms-conditions`, lastModified: "2026-12-20", changeFrequency: "yearly", priority: 0.3 },
     { url: `${BASE_URL}/privacy-policy`, lastModified: "2026-12-20", changeFrequency: "yearly", priority: 0.3 },
     { url: `${BASE_URL}/refund-policy`, lastModified: "2026-12-20", changeFrequency: "yearly", priority: 0.3 },
@@ -120,7 +120,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Statistics pages
     { url: `${BASE_URL}/hvac-statistics`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE_URL}/plumbing-statistics`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.6 },
-    { url: `${BASE_URL}/local-services-ads-statistics`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.6 },
+    { url: `${BASE_URL}/local-services-ads-statistics`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.6 },
 
     // Tools
     { url: `${BASE_URL}/sales-training`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
@@ -137,7 +137,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // generates the pages so the sitemap never drifts out of sync.
   const cityPages: MetadataRoute.Sitemap = cities.map((c) => ({
     url: `${BASE_URL}/hvac-marketing/${c.slug}`,
-    lastModified: "2026-12-19",
+    lastModified: "2027-01-02",
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));
@@ -150,7 +150,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  const studies = ["", "/ai-search-booked-jobs", "/2027-home-service-predictions", "/owner-operator-marketing-consultant", ...reports.map(r=>"/"+r.slug)].map(path=>({url:BASE_URL+"/research"+path,lastModified:!path || path==="/car-and-air"?"2027-01-02":path==="/hvac-plumbing-ai-agencies"?"2026-12-21":path==="/ai-search-booked-jobs"?buyerStudyDate:path==="/2027-home-service-predictions"?"2026-12-28":path==="/owner-operator-marketing-consultant"?"2026-12-30":path==="/ai-platform-overlap"?"2027-01-01":"2026-12-18"}));
+  const studies = ["", "/ai-search-booked-jobs", "/2027-home-service-predictions", "/owner-operator-marketing-consultant", ...reports.map(r=>"/"+r.slug)].map(path=>({url:BASE_URL+"/research"+path,lastModified:!path || path==="/car-and-air"?"2027-01-02":path==="/hvac-plumbing-ai-agencies"?"2026-12-21":path==="/ai-search-booked-jobs"?"2027-01-02":path==="/2027-home-service-predictions"?"2026-12-28":path==="/owner-operator-marketing-consultant"?"2026-12-30":path==="/ai-platform-overlap"?"2027-01-01":"2026-12-18"}));
   if (episode11Published()) staticPages.push({ url: BASE_URL + "/podcast/" + episode11.slug, lastModified: episode11.date, changeFrequency: "monthly", priority: 0.6 });
   return [...staticPages, ...cityPages, ...blogPages, ...studies];
 }

@@ -6,7 +6,7 @@ import ServiceJsonLd from "@/components/ServiceJsonLd";
 export const metadata: Metadata = {
   title: "LSA Management for HVAC & Home Service Contractors | Sequoia GEO",
   description:
-    "Google Local Services Ads management by a 13-year home services operator: profile oversight, eligible lead disputes, and outcome reconciliation.",
+    "Local Services Ads management for contractors. We review charged leads and credits, check service coverage and trace calls to booked jobs.",
   alternates: { types: { "text/markdown": "https://www.sequoiageo.com/content/pages/lsa-management.md" },
     canonical: "https://www.sequoiageo.com/lsa-management",
   },
@@ -24,7 +24,7 @@ export default function LsaManagementPage() {
       />
       <ServiceJsonLd
         serviceType={"Google Local Services Ads Management"}
-        description={"Google Local Services Ads management for HVAC, plumbing, and home service contractors, including profile setup, lead dispute handling, and budget management."}
+        description={"Google Local Services Ads management for contractors, including profile setup, lead and credit reviews, and budget management."}
         url={"https://www.sequoiageo.com/lsa-management"}
       />
       <script
@@ -39,7 +39,7 @@ export default function LsaManagementPage() {
                 "name": "What are Google Local Services Ads?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Google Local Services Ads are a pay-per-lead advertising format that appears at the very top of search results for local service queries. Unlike standard Google Ads where you pay per click, Local Services Ads charge per lead - phone calls and message requests from potential customers. Google Guaranteed and Google Screened badges appear on Local Services Ads accounts that pass background checks and license verification, which increases the click-through rate significantly over standard ads."
+                  "text": "Local Services Ads let customers contact eligible local providers directly from Google. You pay for valid leads. Your office still needs to confirm what the caller needs and whether a visit was booked."
                 }
               },
               {
@@ -47,7 +47,7 @@ export default function LsaManagementPage() {
                 "name": "How are Local Services Ads different from Google Ads?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Standard Google Ads charge per click regardless of whether the person calling is a real prospect. Local Services Ads charge per lead - a phone call or message to your business. This means you only pay when someone contacts you directly. The tradeoff is that Local Services Ads have less targeting control than Google Ads, but the intent signal is higher. A well-managed Local Services Ads program focuses on aggressive lead dispute management to ensure you only pay for contacts that could realistically become booked jobs."
+                  "text": "Search campaigns generally charge for clicks. Local Services Ads charge for qualifying contacts. Compare both channels using distinct customers who scheduled work."
                 }
               },
               {
@@ -55,7 +55,7 @@ export default function LsaManagementPage() {
                 "name": "How much do Local Services Ads cost?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Local Services Ads cost varies by market and service category. Lead prices typically range from $25 to $150 per lead for HVAC, plumbing, electrical, and roofing trades in most markets. The relevant number is not cost per lead but cost per booked job - which depends on your lead quality, CSR conversion rate, and how aggressively you dispute invalid leads. Our LSA management clients typically recover 15 to 25 percent of their spend through dispute management alone."
+                  "text": "Prices vary by job type and market. Divide spend after posted credits by verified new bookings for the same group of leads. If no jobs booked, show the spend and zero bookings separately."
                 }
               },
               {
@@ -63,7 +63,7 @@ export default function LsaManagementPage() {
                 "name": "What makes LSA leads lower quality than other channels?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Local Services Ads generate leads from homeowners searching on Google, which is high intent. However, several factors can inflate your cost per booked job: wrong-service-area calls, consumers shopping multiple contractors, wrong service type requests, and hang-ups. Google's dispute process allows you to contest these charges within 30 days. Without active dispute management, you pay for every contact regardless of whether it was a legitimate prospect for your local services."
+                  "text": "A genuine inquiry can still be a poor fit for your crew. Google does not issue credits just because you do not cover a requested service or area. Check your job types and service areas when a mismatch repeats."
                 }
               },
               {
@@ -71,7 +71,7 @@ export default function LsaManagementPage() {
                 "name": "How does Google rank Local Services Ads?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Google ranks Local Services Ads based on six primary factors: proximity to the searcher, review count and rating, responsiveness to leads, business hours, license and insurance verification, and overall account history. Of these, the ones you can actively improve are review velocity, response time to incoming leads, and keeping your profile complete and verified. A slow response to Local Services Ads leads - even a few hours - directly reduces how many leads Google sends you versus your competitors."
+                  "text": "Google considers the bid, relevance and profile quality, including responsiveness and reviews. Keep coverage accurate and make sure the office can answer during advertised hours."
                 }
               },
               {
@@ -79,7 +79,7 @@ export default function LsaManagementPage() {
                 "name": "Should I run Local Services Ads and Google Ads at the same time?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "For most home service contractors, yes. Local Services Ads and Google Ads serve different positions in the search results and different buyer moments. Local Services Ads capture high-intent searches with the Google Guaranteed badge at the very top. Google Ads capture broader search volume with more targeting control. Running both maximizes your visibility across the full local services search ecosystem and gives you data on which channel produces the better cost per booked job for your specific market."
+                  "text": "It depends on demand and capacity. Separate the campaigns in your call records, check for repeat contacts and compare cost per booked job before increasing either budget."
                 }
               }
             ]
@@ -95,13 +95,11 @@ export default function LsaManagementPage() {
               Google Local Services Ads
             </div>
             <h1 className="text-4xl font-extrabold tracking-tight text-[#1a1a1a] sm:text-5xl lg:text-6xl">
-              LSA Management That Actually{" "}
-              <span className="text-[#1A5C3A]">Disputes Bad Leads</span>
+              Local Services Ads Management{" "}
+              <span className="text-[#1A5C3A]">for Booked Jobs</span>
             </h1>
             <p className="mt-6 text-xl leading-relaxed text-gray-600">
-              Most contractors pay for every LSA lead that comes in, including wrong numbers,
-              out-of-area calls, and leads for services they don&rsquo;t offer. We dispute
-              aggressively, optimize your profile, and track cost per booked job, not cost per lead.
+              We check what Google charged, which calls reached your office and which customers booked. When the wrong jobs keep coming in, we review your service areas and job types.
             </p>
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link
@@ -136,8 +134,8 @@ export default function LsaManagementPage() {
           <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-5 sm:grid-cols-2">
             {[
               {
-                title: "Undisputed junk leads",
-                body: "Wrong service type, wrong area, hang-ups, Google will credit them if you dispute within 30 days. Most contractors don't. That's money left on the table every month.",
+                title: "Calls outside your scope",
+                body: "A caller needs a job you do not handle. Check the categories and towns that brought in the call before paying for more of the same.",
               },
               {
                 title: "Budget set-and-forget",
@@ -177,8 +175,8 @@ export default function LsaManagementPage() {
             {[
               {
                 icon: "🧾",
-                title: "Lead Dispute Management",
-                body: "We review every lead, categorize disputes, and submit them to Google before the 30-day window closes. Most clients recover 15-25% of their spend through disputes alone.",
+                title: "Lead and credit review",
+                body: "We compare charged leads and posted credits with call outcomes. Core covers weekly review of up to 40 charged leads per month for one account.",
               },
               {
                 icon: "📍",
@@ -193,7 +191,7 @@ export default function LsaManagementPage() {
               {
                 icon: "⭐",
                 title: "Review Velocity Strategy",
-                body: "LSA ranking is heavily driven by review count and recency. We build a review request workflow that keeps your Google Guaranteed star count climbing.",
+                body: "We help your office ask customers for honest reviews after service and keep the process consistent across crews.",
               },
               {
                 icon: "📊",
@@ -221,15 +219,13 @@ export default function LsaManagementPage() {
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           <div className="rounded-2xl border border-[#3A9E6A]/20 bg-[#fafaf8] p-7 sm:p-8">
             <p className="text-xs font-bold uppercase tracking-widest text-[#1A5C3A] mb-3">
-              Proof, Not Promises
+              How we check a campaign
             </p>
             <p className="text-lg font-bold text-[#1a1a1a]">
-              LSA managed with teeth: leads watched, wrong-fit charges disputed
+              Follow a charged lead to the office
             </p>
             <p className="mt-2 text-sm leading-relaxed text-gray-500">
-              For an Austin exteriors client, every Local Services Ads lead gets a fast response
-              because Google ranks responsiveness, and the leads that never should have been
-              charged get flagged and submitted for billing credit the same week.
+              Take a call from last week. Did someone answer, did the customer need a service you offer, and did dispatch record an appointment? Check the charge and any later credit separately.
             </p>
             <Link
               href="/case-studies/luma-exteriors"
@@ -306,7 +302,7 @@ export default function LsaManagementPage() {
           <div className="mx-auto max-w-3xl grid grid-cols-1 gap-4 sm:grid-cols-2">
             {[
               "HVAC contractors spending $3k+/mo on LSAs with no clear cost-per-job visibility",
-              "Home service companies who've never systematically disputed leads",
+              "Home service companies that want to check lead quality against booked work",
               "Contractors who got their LSA profile limited or suspended",
               "Plumbing and electrical companies entering LSA for the first time",
               "Multi-location operators needing separate LSA profiles managed consistently",
@@ -345,8 +341,8 @@ export default function LsaManagementPage() {
               },
               {
                 step: "02",
-                title: "Lead Dispute Review",
-                body: "We go back through your recent Local Services Ads leads and identify every lead that qualifies for a credit dispute: wrong service type, out-of-service-area callers, hang-ups, and duplicate calls. Google allows disputes within 30 days of a lead being charged. We submit them in batches so nothing falls through the cracks.",
+                title: "Charge and coverage check",
+                body: "We compare lead charges with any credits Google has posted. Repeated requests outside your territory or trade prompt a review of profile settings and dispatch coverage.",
               },
               {
                 step: "03",
@@ -386,7 +382,7 @@ export default function LsaManagementPage() {
             {[
               {
                 title: "LSAs vs. Organic Search",
-                body: "Organic search and Local Services Ads serve different moments in the buyer journey. Organic search results capture homeowners researching and comparing companies. Local Services Ads capture homeowners who have already decided to call, right now. The Google Guaranteed badge builds trust for new customers who have never heard of your company, which is why LSA call conversion rates are typically higher than organic search calls for the same keywords. Both channels are necessary: LSAs fill the immediate pipeline while local SEO compounds over time.",
+                body: "Organic search can help a homeowner compare services before calling. Local Services Ads offer a direct way to reach a provider. We check the full path from discovery to a scheduled appointment.",
               },
               {
                 title: "LSAs and Online Reputation",
@@ -394,7 +390,7 @@ export default function LsaManagementPage() {
               },
               {
                 title: "LSAs on Mobile Devices",
-                body: "Most emergency home service searches happen on mobile devices. When a homeowner searches for a plumber or HVAC repair on their phone, Local Services Ads appear at the very top of the screen before any organic results. Mobile users making emergency calls are not scrolling, they are clicking the first trusted result they see. A fast response time, a Google Guaranteed badge, and a mobile-friendly experience are the critical factors that determine whether you get the call.",
+                body: "On mobile, a homeowner can call from the ad without visiting your website. Test the phone route during advertised hours and verify that missed calls get a callback.",
               },
               {
                 title: "Tracking LSAs as Part of Your Full Marketing ROI",
@@ -421,7 +417,7 @@ export default function LsaManagementPage() {
             <p>
               Effective LSA management requires ongoing attention across multiple areas simultaneously. An LSA
               program is not a set-it-and-forget advertising campaign. LSA management is an active process
-              that requires weekly budget adjustments, systematic lead dispute submissions,
+              that requires budget checks, regular reviews of lead quality,
               and ongoing profile optimization to maintain strong performance for your home service business.
             </p>
             <h3 className="text-lg font-bold text-white mt-2">How LSA Rankings Work</h3>
@@ -432,14 +428,9 @@ export default function LsaManagementPage() {
               these ranking factors helps local service businesses book more jobs from high-intent
               customers searching for HVAC, plumbing, electrical, and roofing services in their market.
             </p>
-            <h3 className="text-lg font-bold text-white mt-2">Why LSA Dispute Management Matters</h3>
+            <h3 className="text-lg font-bold text-white mt-2">Which leads can receive a credit?</h3>
             <p>
-              LSA management without dispute tracking is the most common failure mode for home service
-              companies managing their own Google ads accounts. Google gives businesses a 30-day window to
-              dispute leads that do not qualify as legitimate customer contacts. Every undisputed junk lead
-              costs your company real money. A systematic LSA dispute process typically recovers 15 to 25
-              percent of total ad spend, which directly reduces your cost per booked job and improves the
-              return your business gets from your LSA investment.
+              Google reassesses charged leads and may issue credits automatically. A request for a service or area you do not cover does not qualify on that basis. We check charges and credits each week, then adjust coverage settings where needed. See <a className="font-semibold underline underline-offset-4" href="https://support.google.com/localservices/answer/15100654?hl=en">Google’s automated lead credit policy</a>.
             </p>
             <h3 className="text-lg font-bold text-white mt-2">Connecting LSA Spend to Booked Revenue</h3>
             <p>
@@ -462,7 +453,7 @@ export default function LsaManagementPage() {
           </h2>
           <p className="text-base text-gray-600 leading-relaxed mb-8 max-w-3xl">
             LSA performance differs significantly by trade and market. HVAC, plumbing, electrical, and
-            roofing companies all face different lead costs, dispute rates, and seasonal patterns. Effective
+            roofing companies all face different lead costs, booking rates and seasonal patterns. Effective
             LSA management accounts for these differences when setting ad budgets, adjusting coverage zones,
             and evaluating lead quality for each home service business. An LSA management partner with
             experience across multiple trades brings this context to every Google ads decision and helps home service companies book more jobs without increasing ad spend.
@@ -486,7 +477,7 @@ export default function LsaManagementPage() {
               inbound calls into booked jobs quickly. A plumbing business that responds to Google ad leads
               within a few minutes converts a much higher percentage of those calls than one that follows
               up hours later. LSA management for plumbing companies focuses on response speed, Google review
-              velocity, and dispute management for out-of-territory contacts.
+              velocity, and checks for out-of-territory contacts.
             </p>
             <h3 className="text-xl font-bold text-[#1a1a1a] mt-4">LSA Management for Electrical and Roofing</h3>
             <p>
@@ -500,8 +491,8 @@ export default function LsaManagementPage() {
             </p>
             <h3 className="text-xl font-bold text-[#1a1a1a] mt-4">Core LSA Management Disciplines Across All Trades</h3>
             <p>
-              Effective LSA management across all trades requires the same core disciplines: clean dispute
-              management, fast customer response, a well-defined coverage zone, and a systematic approach to
+              Across trades we look for the same fundamentals, including accurate lead records,
+              prompt customer response, a well-defined coverage zone and a consistent approach to
               generating Google reviews. An LSA management company with expertise across multiple home
               service trades applies this foundation to your specific business and market. The Google Local
               Services Ads platform rewards active management. Businesses that treat their Google ads as a
@@ -524,27 +515,27 @@ export default function LsaManagementPage() {
             {[
               {
                 q: "What are Google Local Services Ads?",
-                a: "Google Local Services Ads are a pay-per-lead advertising format that appears at the very top of search results for local service queries. Unlike standard Google Ads where you pay per click, Local Services Ads charge per lead, phone calls and message requests from potential customers. Google Guaranteed and Google Screened badges appear on Local Services Ads accounts that pass background checks and license verification, which increases the click-through rate significantly over standard ads.",
+                a: "Local Services Ads let customers contact eligible local providers directly from Google. You pay for valid leads. Your office still needs to confirm what the caller needs and whether a visit was booked.",
               },
               {
                 q: "How are Local Services Ads different from Google Ads?",
-                a: "Standard Google Ads charge per click regardless of whether the person calling is a real prospect. Local Services Ads charge per lead, a phone call or message to your business. This means you only pay when someone contacts you directly. The tradeoff is that Local Services Ads have less targeting control than Google Ads, but the intent signal is higher. A well-managed Local Services Ads program focuses on aggressive lead dispute management to ensure you only pay for contacts that could realistically become booked jobs.",
+                a: "Search campaigns generally charge for clicks. Local Services Ads charge for qualifying contacts. Compare both channels using distinct customers who scheduled work.",
               },
               {
                 q: "How much do Local Services Ads cost?",
-                a: "Local Services Ads cost varies by market and service category. Lead prices typically range from $25 to $150 per lead for HVAC, plumbing, electrical, and roofing trades in most markets. The relevant number is not cost per lead but cost per booked job, which depends on your lead quality, CSR conversion rate, and how aggressively you dispute invalid leads. Our LSA management clients typically recover 15 to 25 percent of their spend through dispute management alone.",
+                a: "Prices vary by job type and market. Divide spend after posted credits by verified new bookings for the same group of leads. If no jobs booked, show the spend and zero bookings separately.",
               },
               {
                 q: "What makes LSA leads lower quality than other channels?",
-                a: "Local Services Ads generate leads from homeowners searching on Google, which is high intent. However, several factors can inflate your cost per booked job: wrong-service-area calls, consumers shopping multiple contractors, wrong service type requests, and hang-ups. Google&rsquo;s dispute process allows you to contest these charges within 30 days. Without active dispute management, you pay for every contact regardless of whether it was a legitimate prospect for your local services.",
+                a: "A genuine inquiry can still be a poor fit for your crew. Google does not issue credits just because you do not cover a requested service or area. Check your job types and service areas when a mismatch repeats.",
               },
               {
                 q: "How does Google rank Local Services Ads?",
-                a: "Google ranks Local Services Ads based on six primary factors: proximity to the searcher, review count and rating, responsiveness to leads, business hours, license and insurance verification, and overall account history. Of these, the ones you can actively improve are review velocity, response time to incoming leads, and keeping your profile complete and verified. A slow response to Local Services Ads leads, even a few hours, directly reduces how many leads Google sends you versus your competitors.",
+                a: "Google considers the bid, relevance and profile quality, including responsiveness and reviews. Keep coverage accurate and make sure the office can answer during advertised hours.",
               },
               {
                 q: "Should I run Local Services Ads and Google Ads at the same time?",
-                a: "For most home service contractors, yes. Local Services Ads and Google Ads serve different positions in the search results and different buyer moments. Local Services Ads capture high-intent searches with the Google Guaranteed badge at the very top. Google Ads capture broader search volume with more targeting control. Running both maximizes your visibility across the full local services search ecosystem and gives you data on which channel produces the better cost per booked job for your specific market.",
+                a: "It depends on demand and capacity. Separate the campaigns in your call records, check for repeat contacts and compare cost per booked job before increasing either budget.",
               },
             ].map((item) => (
               <div key={item.q} className="rounded-2xl border border-gray-100 bg-[#fafaf8] p-7">
@@ -597,8 +588,7 @@ export default function LsaManagementPage() {
               Get an LSA Audit, No Charge
             </h2>
             <p className="mt-4 text-lg text-[#C8EDD2]/80">
-              We&rsquo;ll review your current profile, flag any disputes you&rsquo;ve missed, and give
-              you a straight read on what your cost per booked job actually is.
+              We’ll check your profile, review recent charges and show which records you need to calculate cost per booked job.
             </p>
             <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link

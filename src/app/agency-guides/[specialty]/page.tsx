@@ -15,7 +15,7 @@ function guide({ params }: Props) {
 }
 export function generateMetadata(props: Props) {
   const g = guide(props);
-  return { title: g.title, description: g.description ?? g.intro, alternates: { canonical: "https://www.sequoiageo.com/agency-guides/" + g.slug } };
+  return { title: g.slug === "hvac-ai-search" ? "HVAC SEO and AI Search Agencies Compared | Fees and Bookings" : g.title, description: g.description ?? g.intro, alternates: { canonical: "https://www.sequoiageo.com/agency-guides/" + g.slug } };
 }
 
 export default function Page(props: Props) {
@@ -40,7 +40,10 @@ export default function Page(props: Props) {
         <Link href="/best-ai-seo-agencies-home-services" className="text-[#C8EDD2] underline">Home service agency comparisons</Link>
         <h1 className="my-6 font-serif text-4xl font-bold sm:text-6xl">{g.title}</h1>
         <p className="max-w-3xl text-xl leading-relaxed">{g.intro}</p>
-        <div className="mt-5"><SnapshotLink guide={g.slug} placement="intro" /></div>
+        <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+          {g.slug === "hvac-ai-search" && <a className="font-semibold underline underline-offset-4" href="#compare-providers">Compare five agencies and their fees</a>}
+          <SnapshotLink guide={g.slug} placement="intro" />
+        </div>
       </div>
     </header>
     <article className="mx-auto max-w-4xl px-5 py-10 text-lg leading-relaxed">
@@ -86,7 +89,7 @@ export default function Page(props: Props) {
       )}
       <h2 className="mb-4 mt-10 font-serif text-3xl font-bold">{g.slug === "former-contractor-founders" ? "Former HVAC owners, regardless of Inc. recognition" : "What each provider documents"}</h2>
       {compare && <p className="mb-5 text-base">Listed alphabetically. Fees cover different work. Check the linked terms and ask for a written scope for your city.</p>}
-      <table role="table" className="block w-full text-left [overflow-wrap:anywhere] md:table md:table-fixed md:text-base">
+      <table id={g.slug === "hvac-ai-search" ? "compare-providers" : undefined} role="table" className="block scroll-mt-32 w-full text-left [overflow-wrap:anywhere] md:table md:table-fixed md:text-base">
         <caption className="sr-only">{g.title}. Evidence and questions. Order does not indicate rank.</caption>
         <thead role="rowgroup" className="sr-only bg-[#0D2318] text-white md:not-sr-only"><tr role="row">
           <th scope="col" role="columnheader" className="w-1/4 p-4">{bilingual ? "Provider and source" : "Agency and source"}</th>
@@ -105,10 +108,30 @@ export default function Page(props: Props) {
           </tr>)}
         </tbody>
       </table>
+      {g.slug === "hvac-ai-search" && (
+        <section id="dispatch-test" className="my-9 scroll-mt-32 rounded-xl border border-[#bad5c6] bg-white p-5 sm:p-8">
+          <h2 className="font-serif text-3xl font-bold">Who does the work in a 12-truck shop?</h2>
+          <p className="mt-3">Suppose one office dispatches all 12 trucks and nobody manages marketing full time. On Monday you have two openings for heat pump estimates. Agree on three assignments.</p>
+          <ol className="my-5 list-decimal space-y-3 pl-6">
+            <li><strong>Owner.</strong> Pick the ZIP code and confirm capacity, service restrictions and the fee for a second opinion.</li>
+            <li><strong>Agency.</strong> Check what Google Maps and an AI assistant say about that service. Correct the page and profile where needed, then show the dated edits and a working request path.</li>
+            <li><strong>Dispatcher.</strong> Record how each homeowner found you, match each inquiry to one appointment and flag estimates that were canceled or never held.</li>
+          </ol>
+          <p>At Friday’s review, ask for the appointment references and a list of inquiries still waiting for a response. If the agency cannot access your dispatch system, decide who supplies that list. <Link href="/blog/one-agency-local-seo-google-profile-ai-search" className="underline">Use the combined scope checklist</Link>.</p>
+          <div className="mt-6 rounded-xl bg-[#10382e] p-5 text-white">
+            <h3 className="text-xl font-semibold">Start with the page a homeowner will see</h3>
+            <p className="my-3">Sequoia Scorecard checks public website and contact signals. Bring one service and one ZIP code to <Link className="underline" href="/contact#book">a review with Aaron</Link>. We can then walk through <Link className="underline" href="/research/ai-search-booked-jobs#second-opinion">how to verify the booking</Link> with your office.</p>
+            <Link className="inline-block rounded-full bg-[#ffdd98] px-5 py-3 font-bold text-[#10382e]" href="/scorecard">Check my website</Link>
+          </div>
+        </section>
+      )}
       {compare && <aside className="mt-7 rounded-xl border border-[#b9d1c0] bg-white p-6">
         <h2 className="font-serif text-2xl font-bold">What does the monthly fee change?</h2>
         <p className="mt-3">For Foundation, Sequoia works on two pages and publishes four Google Business Profile posts each month. Ask every provider which edits they publish, which they recommend and how they check the result.</p>
-        <p className="mt-3">{g.slug === "hvac-ai-search" ? <Link className="underline" href="/podcast/episode-2#field-test">Try the Phoenix HVAC search test</Link> : g.slug === "plumbing-ai-search" ? <Link className="underline" href="/podcast/las-vegas-plumbing-ai-search#field-test">Compare two Las Vegas plumbing searches</Link> : <Link className="underline" href="/research/chatgpt-home-service-agencies#december-update">Compare mentions, links and citations</Link>}. See our <Link className="underline" href="/research/car-and-air">two-period auto detailing study</Link> for a reporting example from another trade.</p>
+        {g.slug === "hvac-ai-search" && <p className="mt-4 rounded-lg bg-[#edf4ed] p-4"><strong>HVAC booking example.</strong> At Amazing Air Solutions, a homeowner can check when a diagnostic fee applies and when a replacement estimate is free. <Link className="font-semibold underline" href="/case-studies/amazing-air-solutions">See the mobile booking path we tested</Link>.</p>}
+        {g.slug === "plumbing-ai-search" && <p className="mt-4 rounded-lg bg-[#edf4ed] p-4"><strong>Plumbing call volume.</strong> KABAM’s owner estimated the shop was receiving 15 to 20 calls a week, up from 10 to 12. We also fixed a tracking issue that could count one quote request twice. <Link className="font-semibold underline" href="/case-studies/kabam-plumbing">Read the interview and see how calls were counted</Link>.</p>}
+
+<p className="mt-3">{g.slug === "hvac-ai-search" ? <Link className="underline" href="/podcast/episode-2#field-test">Try the Phoenix HVAC search test</Link> : g.slug === "plumbing-ai-search" ? <Link className="underline" href="/podcast/las-vegas-plumbing-ai-search#field-test">Compare two Las Vegas plumbing searches</Link> : <Link className="underline" href="/research/chatgpt-home-service-agencies#december-update">Compare mentions, links and citations</Link>}. See our <Link className="underline" href="/research/car-and-air">two-period auto detailing study</Link> for a reporting example from another trade.</p>
       </aside>}
       {bilingual ? <BilingualBookingTest /> : <><h2 className="mb-3 mt-9 font-serif text-3xl font-bold">Before you sign</h2><p>{g.decision}</p></>}
       {g.slug === "ai-search-with-an-existing-web-team" && <p className="mt-4">Confirm current terms before signing. See <Link className="underline" href="/ai-search-methodology">how we check AI answers</Link>.</p>}

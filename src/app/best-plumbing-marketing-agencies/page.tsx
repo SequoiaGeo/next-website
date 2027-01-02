@@ -4,7 +4,7 @@ import AiSearchEvidencePath from "@/components/AiSearchEvidencePath";
 import { providers } from "@/data/agency-providers";
 import AgencyTable, { sequoia, type ComparisonEntry } from "@/components/AgencyTable";
 import AgencyGuides from "@/components/AgencyGuides";
-import { comparisonDate } from "@/data/comparison-date";
+const comparisonDate = "2027-01-02";
 
 const title = "Best Plumbing Marketing Agencies in 2027";
 const path = "/best-plumbing-marketing-agencies";
@@ -128,7 +128,7 @@ const entries: ComparisonEntry[] = [
 export default function Guide() {
   return (
     <>
-      <AgencyTable keys={entries} title={title} path={path}
+      <AgencyTable modified={comparisonDate} keys={entries} title={title} path={path}
         question="Do you need more drain calls today or more sewer replacement estimates next month?"
         description={description}
         tip="Ask the agency to trace a clogged sink and a sewer replacement from first contact through dispatch. Find out who follows up when a camera inspection leads to an open estimate."

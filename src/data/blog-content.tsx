@@ -4618,21 +4618,21 @@ export const posts: Record<string, Post> = {
 
         <h2>What LSA Leads Actually Represent</h2>
         <p>
-          These aren&rsquo;t clicks or impressions. These are people who saw the Google Guaranteed badge,
-          trusted it enough to call, and got nothing. Google charges for those leads. The contractor paid for them.
-          Nobody received them.
+          Homeowners tried to reach the company through its ad.
+          The office never received those calls.
+
         </p>
         <p>
-          That&rsquo;s the part that should land hard. The Google Guaranteed badge exists specifically to signal
-          trust. A homeowner with an urgent need sees that badge and picks up the phone because it carries weight.
-          When that call goes nowhere, the trust Google built for the contractor gets burned on a dead line.
+          A verification badge cannot tell you whether the phone still rings at the right desk.
+          Test the number after every change to phone service or call routing.
+
         </p>
 
         <h2>How This Gets Missed</h2>
         <p>
           Agencies manage LSA from the dashboard. They see lead volume go up and down. They optimize bids.
-          They dispute bad leads. What they don&rsquo;t do is call the phone number. That&rsquo;s not in their
-          process. That&rsquo;s not in their SLA.
+          They may even check each charge. One step still gets missed.
+          Who actually tried calling the number?
         </p>
         <p>
           It seems too obvious to check, so nobody checks it. The assumption is that the contractor set up the
@@ -4650,8 +4650,8 @@ export const posts: Record<string, Post> = {
           It takes 90 seconds. We have found this problem more than once.
         </p>
         <p>
-          We also check whether call recording is enabled and whether disputed leads are being reviewed with
-          actual attention, not just auto-disputed. We look at whether the business categories match what the
+          We also check recording settings, lead charges and any automatic credits.
+          We look at whether the business categories match what the
           contractor actually books, and whether the service area reflects where they want to operate. The
           basics that nobody checks because everyone assumes someone else already did.
         </p>
