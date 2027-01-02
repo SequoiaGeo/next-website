@@ -11,6 +11,7 @@ import { homeServiceLocalSeoPost, homeServiceLocalSeoSlug } from "@/data/home-se
 export interface Post {
   image?: string;
   title: string;
+  searchTitle?: string;
   description: string;
   date: string;
   dateISO: string;
