@@ -60,7 +60,7 @@ export default function Home() {
           <h2 id="scorecard-benefits-title" className="text-2xl font-bold tracking-tight sm:text-3xl">What Sequoia Scorecard shows you</h2>
           <div className="mt-6 grid gap-6 md:grid-cols-3 lg:gap-10">
             {scorecardBenefits.map(({ title, summary }) => (
-              <div key={title} className="border-t-2 border-[#c28a28] pt-4">
+              <div key={title} className="border-t-2 border-[#c28a28] pt-4 md:row-span-2 md:grid md:grid-rows-subgrid md:gap-y-0">
                 <h3 className="text-xl font-bold leading-tight text-balance">{title}</h3>
                 <p className="mt-2 text-base leading-7 text-[#2a4538]">{summary}</p>
               </div>

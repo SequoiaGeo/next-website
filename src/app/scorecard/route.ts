@@ -45,7 +45,7 @@ const html = `<!doctype html>
 <div class="guide-grid">
 ${scorecardBenefits.map(({ title, detail }) => `<div><h3>${title}</h3><p>${detail}</p></div>`).join('')}
 </div>
-<p><a href="/research/car-and-air">See how we compared 28 AI search questions for one shop</a> &nbsp; · &nbsp; <a href="/contact#book">Talk through your results with Aaron</a></p>
+<div class="guide-links"><a href="/research/car-and-air">See the 28-question AI case study</a><a href="/contact#book">Review your results with Aaron</a></div>
 </div>
 <div hidden id="site-results">
 <h1 id="score" class="cap" tabindex="-1"></h1>
