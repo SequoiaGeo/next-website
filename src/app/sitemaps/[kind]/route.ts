@@ -1,9 +1,7 @@
 import sitemap from "@/app/sitemap";
 
-export const dynamic = "force-static";
-export const dynamicParams = false;
+export const dynamic = "force-dynamic";
 const kinds = ["pages.xml", "articles.xml", "locations.xml"];
-export function generateStaticParams() { return kinds.map(kind => ({ kind })); }
 const xml = (value: string) => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
 
 export function GET(_request: Request, { params }: { params: { kind: string } }) {
