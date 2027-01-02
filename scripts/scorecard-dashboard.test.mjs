@@ -21,6 +21,21 @@ test('Scorecard provides a crawlable explanation with matching free offer and ca
   assert.match(route,/What will I learn from Sequoia Scorecard/)
   assert.match(host,/href="\/scorecard"/)
 })
+test('Both pages show the same three benefits after the input and outside results',()=>{
+  const page=read('src/app/page.tsx')
+  const benefits=read('src/lib/scorecard-benefits.ts')
+  assert.deepEqual([...benefits.matchAll(/title: "([^"]+)"/g)].map(m=>m[1]),[
+    'See where competitors stand out',
+    'Spot gaps that could cost you calls',
+    'Know what to fix first',
+  ])
+  assert.match(page,/<Hero \/>[\s\S]*id="home-scorecard-results"[\s\S]*scorecardBenefits\.map\(\(\{ title, summary \}\)/)
+  assert.doesNotMatch(read('src/components/Hero.tsx')+host,/scorecardBenefits/)
+  assert.match(route,/<\/form>[\s\S]*class="desk-guide"[\s\S]*scorecardBenefits\.map\(\(\{ title, detail \}\)/)
+  assert.match(benefits,/paste a ChatGPT answer/i)
+  assert.match(benefits,/30-day plan/)
+})
+
 test('Only the same-origin inline view can be framed, without a prospect in the link',()=>{
   assert.match(route,/sec-fetch-site'\) === 'same-origin'/)
   assert.match(route,/sec-fetch-dest'\) === 'iframe'/)
