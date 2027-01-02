@@ -33,7 +33,7 @@
       $('ready-list').append(li)
     }
   }
-  function render({host, checks: flags, signals, maps,liveAI,speed,readiness:quality,localePath}) {
+  function render({host, checks: flags, signals, maps,liveAI,speed,readiness:quality,localePath,scanId}) {
     if (!host || !checks.every(([key]) => typeof flags?.[key] === 'boolean')) throw Error()
     const missing = checks.filter(([key]) => !flags[key])
     $('site-name').textContent = host
@@ -70,7 +70,7 @@
     $('home-evidence').hidden=false
     $('compare').hidden=false
     readiness(quality,signals?.evidence)
-    const scan={host,checks:flags,signals,maps,liveAI,speed,readiness:quality,localePath}
+    const scan={host,checks:flags,signals,maps,liveAI,speed,readiness:quality,localePath,scanId}
     window.sequoiaLocal?.show(scan,checks)
     if(e){
       $('business-view').hidden=false

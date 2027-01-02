@@ -12,10 +12,10 @@ const html = `<!doctype html>
 <script src="/scorecard-assets/check.js?v=3" defer></script>
 <script src="/scorecard-assets/markets.js?v=3" defer></script>
 <link rel="stylesheet" href="/scorecard-assets/suite.css?v=3">
-<script src="/scorecard-assets/suite.js?v=6" defer></script>
+<script src="/scorecard-assets/suite.js?v=8" defer></script>
 <script src="/scorecard-assets/plan.js?v=5" defer></script>
 <script src="/scorecard-assets/local.js?v=8" defer></script>
-<script src="/scorecard-assets/site.js?v=8" defer></script></head>
+<script src="/scorecard-assets/site.js?v=9" defer></script></head>
 <body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/contact#book">Talk to Aaron</a></div></header>
 <main>
 <div id="scanner">
@@ -143,7 +143,7 @@ const html = `<!doctype html>
 <label for="owner">Name (required)</label><input id="owner" autocomplete="name" minlength="2" maxlength="80" required>
 <label for="reply">Email (required)</label><input id="reply" type="email" autocomplete="email" maxlength="120" required>
 <input id="trap" hidden tabindex="-1" autocomplete="off" aria-hidden="true">
-<label class="permission"><input type="checkbox" id="share" required>Send these results to Sequoia GEO and contact me by email about this review. Required to request a review.</label>
+<label class="permission"><input type="checkbox" id="share" required>Send Sequoia GEO these results and the referring search or AI site, if known. Contact me by email about this review. Required to request a review.</label>
 <button id="send-report">Review My Results With Aaron</button>
 </form><p id="review-status" role="status"></p><a id="schedule-link" href="/contact#book" hidden>Choose an appointment time →</a></section>
 <div id="paper"></div>

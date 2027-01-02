@@ -1,3 +1,4 @@
+import { scoreEvent, referralDomain, validScanId } from "@/lib/scorecard-events";
 import { safeAnalyticsState } from "@/lib/capture-diagnostics.mjs";
 import { Resend } from "resend";
 import { NextResponse } from "next/server";
@@ -241,7 +242,12 @@ export async function POST(req: Request) {
     }
 
     const { name, phone, email, company, smsConsent } = spam.clean;
+    // An opaque correlation hint only. The Desk independently requires a matching server scan.
+    const referral = scorecard ? referralDomain(body.referral) : undefined;
+    const scanId = scorecard ? validScanId(body.scanId) : undefined;
     const message = marketForm ? [
+      scanId && "Scorecard scan reference: " + scanId,
+      referral && "Reported browser referrer (unverified): " + referral,
       tradeSnapshot && "Free AI Search Snapshot requested by email.",
       spam.clean.message,
       businessWebsite && "Business website: " + businessWebsite,
@@ -470,10 +476,13 @@ export async function POST(req: Request) {
     );
 
     if (!notificationCaptured && !crmCapture.durable) {
+      if (scorecard && !isSyntheticTest) scoreEvent("scorecard_review_failed", {leadId, scanId});
       return NextResponse.json({ error: "Failed to send message" }, { status: 500 });
     }
 
-    if (scorecard && !isSyntheticTest) console.info(JSON.stringify({event:"scorecard_review_requested",crm:crmCapture.durable,at:new Date().toISOString()}));
+    if (scorecard && !isSyntheticTest) scoreEvent("scorecard_review_requested", {
+      leadId, scanId, referral, crm: crmCapture.durable, notification: notificationCaptured,
+    });
     return NextResponse.json({
       success: true,
       captured: true,

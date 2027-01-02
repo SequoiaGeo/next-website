@@ -1,3 +1,4 @@
+import { crawlerName, scoreEvent } from "@/lib/scorecard-events";
 import { NextResponse, type NextRequest } from "next/server";
 import { primaryPages } from "@/lib/primary-pages";
 
@@ -15,6 +16,13 @@ function wantsMarkdown(accept: string) {
 }
 
 export async function middleware(request: NextRequest) {
+  const crawler = crawlerName(request.headers.get("user-agent") || "");
+  if (crawler && !/prefetch/i.test((request.headers.get("purpose")||"")+" "+(request.headers.get("sec-purpose")||"")) &&
+      request.method === "GET" && !request.headers.has("rsc") &&
+      !request.headers.has("next-router-prefetch") && !request.nextUrl.searchParams.has("_rsc") &&
+      /^\/(?:[a-z0-9-]+\/)*[a-z0-9-]*(?:\.md)?$/.test(request.nextUrl.pathname) && request.nextUrl.pathname.length <= 165) {
+    scoreEvent("crawler_request", {requestId: crypto.randomUUID(), crawler, path: request.nextUrl.pathname});
+  }
   const entry = primaryPages.find(p=>p.path === request.nextUrl.pathname);
   if (!entry || !["GET","HEAD"].includes(request.method) || request.headers.has("rsc") ||
       request.headers.has("next-router-prefetch") || request.nextUrl.searchParams.has("_rsc")) return NextResponse.next();
@@ -55,6 +63,106 @@ export async function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/", "/pricing", "/terms-conditions", "/ai-search-for-home-services", "/ai-search-assessment", "/ai-search-methodology", "/ai-seo-for-hvac", "/geo-for-plumbers", "/ai-seo-for-roofers", "/case-studies", "/contact", "/best-ai-seo-agencies-home-services", "/research/chatgpt-home-service-agencies", "/research/2027-home-service-predictions", "/research/owner-operator-marketing-consultant", "/fractional-cmo", "/services", "/geo-agency", "/websites", "/lsa-management", "/ai-automation", "/about-sequoia-geo", "/proof-system", "/case-studies/amazing-air-solutions", "/case-studies/kabam-plumbing", "/case-studies/balanced-comfort", "/case-studies/firemans-chimney-sweep", "/case-studies/luma-exteriors", "/case-studies/window-insulation-company", "/research/car-and-air", "/research/ai-platform-overlap", "/research/ai-search-booked-jobs", "/research/home-service-ai-search-agencies", "/research/hvac-plumbing-ai-agencies", "/research/hvac-25-cities", "/research/repeat-hvac", "/research/plumbing-directories", "/research/google-reviews-ai", "/research/sample-snapshot", "/hvac-seo", "/plumbing-seo", "/roofing-seo", "/restoration-seo", "/geo-for-restoration", "/local-seo-fresno", "/seo-agency-fresno", "/best-garage-door-marketing-agencies", "/best-ai-visibility-tools-home-services", "/best-hvac-marketing-agencies", "/best-roofing-marketing-agencies", "/best-plumbing-marketing-agencies", "/how-much-does-seo-cost-for-contractors", "/agency-guides/:path*"],
+  // Next strips router headers inside the handler. Exclude these at route matching time.
+  matcher: [
+    {source:"/",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/pricing",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/terms-conditions",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/ai-search-for-home-services",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/ai-search-assessment",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/ai-search-methodology",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/ai-seo-for-hvac",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/geo-for-plumbers",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/ai-seo-for-roofers",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/case-studies",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/contact",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/best-ai-seo-agencies-home-services",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/chatgpt-home-service-agencies",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/2027-home-service-predictions",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/owner-operator-marketing-consultant",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/fractional-cmo",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/services",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/geo-agency",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/websites",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/lsa-management",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/ai-automation",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/about-sequoia-geo",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/proof-system",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/case-studies/amazing-air-solutions",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/case-studies/kabam-plumbing",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/case-studies/balanced-comfort",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/case-studies/firemans-chimney-sweep",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/case-studies/luma-exteriors",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/case-studies/window-insulation-company",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/car-and-air",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/ai-platform-overlap",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/ai-search-booked-jobs",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/home-service-ai-search-agencies",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/hvac-plumbing-ai-agencies",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/hvac-25-cities",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/repeat-hvac",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/plumbing-directories",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/google-reviews-ai",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research/sample-snapshot",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/hvac-seo",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/plumbing-seo",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/roofing-seo",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/restoration-seo",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/geo-for-restoration",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/local-seo-fresno",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/seo-agency-fresno",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/best-garage-door-marketing-agencies",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/best-ai-visibility-tools-home-services",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/best-hvac-marketing-agencies",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/best-roofing-marketing-agencies",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/best-plumbing-marketing-agencies",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/how-much-does-seo-cost-for-contractors",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/agency-guides/:path*",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/blog/:path*",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/resources/:path*",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/podcast/:path*",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/geo-agency/:path*",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/hvac-marketing/:path*",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/content/blog/:path*",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/content/pages/:path*",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/scorecard",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/ai-and-client-data-policy",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/ai-website-seo-guide",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/audit",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/auto-detailing-marketing",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/blog",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/chatgpt-ads",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/clovis",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/contractors-guide-ai-search",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/csr-calculator",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/fractional-cmo-for-hvac-companies",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/fractional-cmo-for-plumbing-companies",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/fractional-cmo-for-roofing-companies",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/github-repos-home-service-businesses",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/google-ads-fresno",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/google-lsa-changes-2026",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/how-it-works",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/how-much-do-hvac-plumbing-leads-cost",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/how-much-should-hvac-companies-spend-on-marketing",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/how-much-should-plumbers-spend-on-marketing",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/hvac-marketing",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/hvac-statistics",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/leaving-my-marketing-agency",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/local-services-ads-statistics",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/lsa-guide",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/marketing-agents",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/marketing-leak-calculator",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/media",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/plumbing-statistics",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/podcast",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/podcast-production",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/privacy-policy",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/refund-policy",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/research",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/resources",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/sales-training",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/submit-your-agency",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+    {source:"/web-design-fresno",missing:[{type:"header",key:"rsc"},{type:"header",key:"next-router-prefetch"}]},
+  ],
 };
 
