@@ -29,17 +29,21 @@ export const guides: Guide[] = [
     ]
   },
   {
-    slug: "hvac-ai-search", reviewed: "2026-12-20", title: "AI search agencies for HVAC contractors",
-    intro: "Your repair schedule is full. You have room for two installations next week. Which agency can tell you who shows up when a homeowner asks for a second opinion on a replacement?",
+    slug: "hvac-ai-search", reviewed: "2027-01-02", title: "Which HVAC agency handles SEO, Google Maps and AI search together?",
+    description: "Compare five HVAC agencies by Google Business Profile work, AI monitoring, monthly fees and who can verify a booked estimate.",
+    intro: "HVAC SEO, Mindflow and Sequoia GEO each describe work on your website, Google Business Profile and AI visibility. Ask each to trace one replacement inquiry to your dispatch calendar before you choose.",
     test: "Give each agency the same ZIP code. Ask for one urgent repair search and one replacement search. Have them show you which names appear in both, which sources back the answers and where a homeowner can request an estimate.",
     decision: "If the two searches lead to the same generic page, ask how the agency would help a homeowner compare replacement options before booking. A higher repair ranking alone won’t fill the installation schedule.",
     rows: [
       ["Sequoia GEO", "/pricing#foundation", "Compare emergency AC repair with replacement estimates in the same town.", "Which searches would you monitor if I had two open installation slots next week?"],
-      ["HVAC SEO", "https://hvacseo.io/research/hvac-ai-visibility-index/", "Compare the results across systems before acting on a single screenshot.", "Can you run the comparison again for our service area and equipment mix?"],
+      ["HVAC SEO", "https://hvacseo.io/", "For an HVAC shop that wants Google profile fixes alongside local SEO and AI search work.", "Will you match a ServiceTitan appointment to the original inquiry or show me how to do it?"],
+      ["HVAC Foundry", "https://www.hvacfound.com/pricing", "For a smaller shop comparing search support with a separate phone answering service.", "Can I see the Google profile tasks and the booking records included at the base fee?"],
+      ["InfuseAI", infuse, "For a shop that wants to check how trade pages, reviews and business listings support AI answers. Its trades page describes Google profile cleanup.", "Does the quote include ongoing profile changes and implementation on my site?"],
+      ["Mindflow", "https://mindflowmarketing.com/seo/hvac/", "For a shop that wants a single team covering one metro. Confirm which nearby cities the quote includes.", "Can I see a replacement estimate matched to its source without counting the follow-up call twice?"],
     ]
   },
   {
-    slug: "plumbing-ai-search", reviewed: "2026-12-20", title: "AI search agencies for plumbing companies",
+    slug: "plumbing-ai-search", reviewed: "2027-01-02", title: "AI search agencies for plumbing companies",
     intro: "A burst pipe and a planned tankless water heater upgrade can both start with a search for a plumber. A homeowner needs very different information before making each call.",
     test: "Give the agency your dispatch hours and the towns where you install water heaters. Ask who is recommended for a leak tonight and who gets mentioned for a tankless estimate next month. Compare the service boundaries in the answers with your dispatch map.",
     decision: "Ask for the first listing or page they would correct, who will edit it and how they’ll check the change. If you pay for after-hours coverage, include the answering service in the test.",

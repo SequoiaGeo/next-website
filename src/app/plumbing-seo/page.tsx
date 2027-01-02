@@ -1,4 +1,4 @@
-import { tradePageDate } from "@/data/comparison-date";
+const tradePageDate = "2027-01-02";
 import PageUpdate from "@/components/PageUpdate";
 import FieldExpert from "@/components/FieldExpert";
 import Link from "next/link";
@@ -66,7 +66,7 @@ const faqs = [
   {
     question: "Are Local Services Ads worth it for plumbers?",
     answer:
-      "They can be, as one measured channel among several. Google bills per charged lead, and prices vary by trade and market. Treat Local Services Ads like any lead source: preserve the lead history, dispute invalid charges, track which calls qualify, and compare jobs booked with the results from organic search and paid search.",
+      "They can be, as one measured channel among several. Google bills per charged lead, and prices vary by trade and market. Treat Local Services Ads like any lead source: preserve the lead history, review charges and posted credits, track which calls qualify, and compare jobs booked with the results from organic search and paid search.",
   },
   {
     question: "Does plumbing SEO still matter now that AI tools answer questions?",

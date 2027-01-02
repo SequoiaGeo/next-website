@@ -76,7 +76,13 @@ export const contractorGuides = {
         <li><strong>Bookings.</strong> Check the schedule for those prospects. Record estimates, completed jobs and lost opportunities separately. Leave the source unknown if the records do not support a match.</li>
       </ol>
       <h2 id="change-log" className="scroll-mt-32">Did the answer change after you edited the page?</h2>
-      <p>Imagine a Clovis shop adds a verified heat pump installation to its repair page. Before publishing, save the answers to “Who installs heat pumps in Clovis, California?” Keep a second question about a service you leave alone, such as furnace repair in Fresno.</p>
+      <aside className="my-6 rounded-xl bg-[#edf4ed] p-5">
+        <h3>What a real comparison looks like</h3>
+        <p>Gemini named Car and Air, an automotive detailing shop, in 116 of 392 answers, up from 76 of 392. That’s <strong>53% more mentions</strong> across two 14-day periods in November and December 2026. In December, ChatGPT named the same shop in 13 of 14 answers about luxury detailing and none about ceramic coating.</p>
+        <p>Check each service separately before deciding where to spend time. <Link href="/research/car-and-air">Compare the questions, dates and platforms</Link> or <Link href="/research/ai-search-booked-jobs#one-job">see how we verify a booked job</Link>.</p>
+      </aside>
+
+<p>Imagine a Clovis shop adds a verified heat pump installation to its repair page. Before publishing, save the answers to “Who installs heat pumps in Clovis, California?” Keep a second question about a service you leave alone, such as furnace repair in Fresno.</p>
       <ol>
         <li><strong>Before the edit.</strong> Record each question, platform, city, date, repetitions, names and cited URLs. Save missing answers separately.</li>
         <li><strong>On release.</strong> Log what changed, who verified it and when the new page went live. Test the estimate request from a phone.</li>

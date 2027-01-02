@@ -5,7 +5,7 @@ import PdfDownload from "./pdf-download";
 export const metadata: Metadata = {
   title: "Google Local Service Ads Guide for Contractors 2026 | Sequoia GEO",
   description:
-    "The complete contractor's guide to Google Local Service Ads: how LSAs work, managing leads, disputing invalid charges, call handling, reviews, and a daily checklist. Free, no gate.",
+    "A contractor’s guide to Local Services Ads, lead credits, call handling, reviews and tracking booked jobs.",
   alternates: {
     canonical: "https://www.sequoiageo.com/lsa-guide",
   },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 const chapters = [
   { id: "what-lsas-are", title: "What LSAs actually are" },
   { id: "managing-leads", title: "Managing leads" },
-  { id: "disputing-leads", title: "Disputing bad leads" },
+  { id: "disputing-leads", title: "Checking lead credits" },
   { id: "call-handling", title: "Call handling" },
   { id: "reviews", title: "Reviews" },
   { id: "ranking-factors", title: "What Google is tracking" },
@@ -31,14 +31,14 @@ export default function LSAGuidePage() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "The Business Owner's Guide to Google Local Service Ads",
-            "description": "Complete guide to running and optimizing Google Local Service Ads for contractors: lead management, disputing charges, call handling, reviews, and ranking factors.",
+            "description": "A contractor’s guide to Local Services Ads, lead credits, call handling, reviews and tracking booked jobs.",
             "author": { "@type": "Person", "name": "Aaron Husak" },
             "publisher": {
               "@type": "Organization",
               "name": "Sequoia GEO",
               "url": "https://www.sequoiageo.com"
             },
-            "dateModified": "2026-04-22",
+            "dateModified": "2027-01-02",
             "mainEntityOfPage": "https://www.sequoiageo.com/lsa-guide"
           })
         }}
@@ -63,7 +63,7 @@ export default function LSAGuidePage() {
           </h1>
           <p className="mt-6 text-lg text-[#C8EDD2]/70 leading-relaxed max-w-2xl mx-auto">
             A plumbing company in Southern California had their LSA running for months with an active campaign
-            and Google sending them Google Guaranteed leads. Every lead hit a dead phone line.
+            and Google sending them Local Services Ads leads. Every lead hit a dead phone line.
             The agency managing it never called to check.
           </p>
           <p className="mt-4 text-base text-[#C8EDD2]/50">
@@ -105,7 +105,7 @@ export default function LSAGuidePage() {
                 </nav>
                 <div className="mt-8 rounded-xl bg-white border border-gray-200 p-5">
                   <p className="text-xs font-semibold text-[#1a1a1a] mb-2">Want someone to audit your LSA?</p>
-                  <p className="text-xs text-gray-500 mb-4">We check the basics most agencies skip: call tracking, profile accuracy, bid strategy, dispute history.</p>
+                  <p className="text-xs text-gray-500 mb-4">We check the basics most agencies skip: call tracking, profile accuracy, bid strategy, lead charges.</p>
                   <Link
                     href="/ai-search-assessment"
                     className="block w-full text-center rounded-lg bg-[#1A5C3A] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#0D2318]"
@@ -127,16 +127,16 @@ export default function LSAGuidePage() {
                 </div>
                 <div className="prose prose-gray max-w-none space-y-4 text-[15px] leading-relaxed text-gray-700">
                   <p>
-                    Local Service Ads are Google&rsquo;s pay-per-lead product for local service businesses. Unlike Google Ads, where you pay for every click to your website regardless of whether the visitor ever contacts you, LSAs charge you only when a potential customer reaches out directly through the ad by calling or sending a message.
+                    Local Services Ads let customers contact a local provider directly through Google. You pay for valid leads. Track the original charge, any later credit and the outcome at your office separately.
                   </p>
                   <p>
-                    What makes LSAs structurally different from every other advertising channel is the Google Guaranteed badge. When your business is verified through Google&rsquo;s screening process, you earn a green checkmark that appears on your ad. That badge signals to homeowners that Google has verified your license, insurance, and background check. In categories where trust is the deciding factor before someone opens their door, that verification has a measurable effect on conversion rates.
+                    The <a className="underline" href="https://support.google.com/localservices/answer/16498018?hl=en">Google Verified badge</a> indicates that a provider has completed verification requirements. Check your profile for the specific checks shown to homeowners.
                   </p>
                   <p>
-                    LSA ads appear above sponsored Google Ads and above all organic search results. When someone in your service area searches for your type of work, your LSA listing is literally the first thing they see on the page. No keyword bidding, no quality score, no landing page optimization needed to get there. Google handles ad placement based on its own signals about your account.
+                    Placement varies by search. Look at your ad on a phone. Check whether a homeowner can tell what you do, where you work and when someone will answer.
                   </p>
                   <p>
-                    Billing is triggered when a qualifying lead comes in: a phone call lasting longer than a threshold Google sets (typically 30 seconds for most categories), or a message sent through the ad. You are not charged for spam calls, wrong numbers, or calls you successfully dispute. The lead disputes process is covered in Chapter 3, and it matters more than most contractors realize.
+                    Check the charge status on the lead itself. A short call can produce a booked job, and a long call can end without an appointment. Chapter 3 explains how credits work.
                   </p>
                 </div>
               </section>
@@ -151,13 +151,13 @@ export default function LSAGuidePage() {
                 </div>
                 <div className="prose prose-gray max-w-none space-y-4 text-[15px] leading-relaxed text-gray-700">
                   <p>
-                    Google tracks two metrics about how you handle leads: how fast you respond, and what proportion you book versus archive versus dispute. Both directly affect your ad ranking and how many leads Google sends you compared to your competitors.
+                    Record when a lead came in, who responded and what happened next. Compare missed calls during business hours with those that arrived after hours.
                   </p>
                   <p>
-                    Response time is measured in minutes, not hours. If a lead comes in at 9 PM and you don&rsquo;t acknowledge it until 8 AM, Google records that gap. Your ranking drops accordingly. The contractors who dominate LSA placements in competitive markets have someone monitoring leads continuously, or they have notifications set up so nothing goes unacknowledged after hours. At minimum, a same-night response of &ldquo;Got your message, calling you first thing in the morning&rdquo; within two hours counts as a response in Google&rsquo;s system.
+                    If an evening inquiry sits until morning, check your ad schedule against the shifts your office actually covers.
                   </p>
                   <p>
-                    Inside the LSA dashboard, every lead has three options. <strong>Book</strong> means you&rsquo;re actively working the lead. <strong>Archive</strong> is for leads where you had a real conversation but couldn&rsquo;t help (wrong trade, job outside your scope, price mismatch). <strong>Dispute</strong> is for leads that clearly don&rsquo;t qualify as legitimate service inquiries. Most contractors use archive and dispute interchangeably, which is wrong. Archiving too much hurts your booking rate metrics. Disputing legitimate leads hurts your account standing. The difference matters.
+                    Keep one entry per inquiry in your dispatch system. Record each attempted callback, then attach a booking reference when an appointment is confirmed.
                   </p>
                   <p>
                     Set up LSA push notifications on your phone immediately. Check the dashboard every morning before 8 AM regardless of notification settings. If you receive a message lead after hours, respond in the dashboard within two hours. These habits alone will put your account above the majority of your local competition, most of whom are checking their LSA dashboard once a week if that.
@@ -171,23 +171,23 @@ export default function LSAGuidePage() {
               <section id="disputing-leads" className="scroll-mt-8 mb-14">
                 <div className="flex items-center gap-3 mb-5">
                   <span className="text-3xl font-black text-[#1A5C3A]/12 leading-none">03</span>
-                  <h2 className="text-2xl font-extrabold text-[#1a1a1a]">How to Get Your Money Back for Bad Leads</h2>
+                  <h2 className="text-2xl font-extrabold text-[#1a1a1a]">How Google reviews charged leads</h2>
                 </div>
                 <div className="prose prose-gray max-w-none space-y-4 text-[15px] leading-relaxed text-gray-700">
                   <p>
-                    You are going to receive leads you shouldn&rsquo;t be charged for. Google built a dispute process specifically for this. Most contractors leave 15 to 30 percent of their ad spend on the table because they don&rsquo;t use it, either because they don&rsquo;t know how or because they assume it won&rsquo;t work.
+                    Google checks incoming leads and may reassess charges later. Eligible credits are automatic. Check <a className="font-semibold underline underline-offset-4" href="https://support.google.com/localservices/answer/15100654?hl=en">Google’s automated lead credit policy</a> for availability and exceptions.
                   </p>
                   <p>
-                    Leads that qualify for dispute: calls from outside your service area, requests for services you don&rsquo;t offer, existing customers calling back (not a new lead), duplicate leads from the same customer, spam or robocalls, and calls where the caller hung up before any meaningful exchange. Google also auto-credits calls that fall below their minimum duration threshold, but anything above that minimum requires a manual dispute if you believe the lead was invalid.
+                    A caller asking for work outside your service area or for a job you do not offer does not qualify for a credit on those grounds. Review your selected areas and job types if the pattern repeats.
                   </p>
                   <p>
-                    How to dispute: In your LSA dashboard, find the lead, click the three-dot menu, and select &ldquo;Report a problem.&rdquo; Choose the most accurate dispute reason from the dropdown, and write a short, factual explanation in the notes field. Something like &ldquo;Caller was looking for pest control service, which we do not offer&rdquo; is enough. You have 30 days from when the lead was received to file a dispute. Do not let them pile up at the end of the month.
+                    Each week, compare charged leads with the calls and messages your office received. Record posted credits separately. Use the feedback option in your account when available.
                   </p>
                   <p>
-                    What not to dispute: leads where the caller was genuinely looking for your service but chose a competitor, leads where you couldn&rsquo;t schedule them, and leads where the job wasn&rsquo;t profitable. Google reviews disputed leads. If you dispute leads that were clearly legitimate, your dispute approval rate drops and your account standing can be affected. File disputes for genuinely invalid leads aggressively. Let legitimate leads that didn&rsquo;t book go to archive.
+                    Match repeat calls to the same customer and job before calculating cost per booking. A caller who chose another provider can still be a valid lead.
                   </p>
                   <p>
-                    Target: if less than 10 percent of your leads are being credited back through disputes, you are either operating in a market with unusually clean lead quality or you are missing legitimate disputes.
+                    For example, $600 in charges and $60 in posted credits leaves $540 in media cost. With six distinct bookings from that group, the cost is $90 per booking before management fees.
                   </p>
                 </div>
               </section>
@@ -198,14 +198,14 @@ export default function LSAGuidePage() {
               <section id="call-handling" className="scroll-mt-8 mb-14">
                 <div className="flex items-center gap-3 mb-5">
                   <span className="text-3xl font-black text-[#1A5C3A]/12 leading-none">04</span>
-                  <h2 className="text-2xl font-extrabold text-[#1a1a1a]">Call Handling That Keeps You Off the Hook</h2>
+                  <h2 className="text-2xl font-extrabold text-[#1a1a1a]">What to ask when a lead calls</h2>
                 </div>
                 <div className="prose prose-gray max-w-none space-y-4 text-[15px] leading-relaxed text-gray-700">
                   <p>
-                    Google uses AI to listen to your LSA calls. Not to spy on your conversations, but to verify lead quality. The AI is determining whether a call was a genuine service inquiry for your category and service area. If it was, you get charged. If the call sounds like a wrong number, spam, or a request for something outside your listed services, you may get an automatic credit.
+                    Get enough information to route the call to the right person and explain the next available appointment.
                   </p>
                   <p>
-                    What most contractors don&rsquo;t know is that how your staff answers the call influences what the AI records. Two questions at the start of every LSA call change the outcome:
+                    Start with two questions.
                   </p>
                   <div className="bg-[#F5FAF7] border border-[#C8EDD2] rounded-xl p-5 my-4">
                     <p className="font-semibold text-[#0D2318] mb-1">&ldquo;What service are you looking for today?&rdquo;</p>
@@ -213,10 +213,10 @@ export default function LSAGuidePage() {
                     <p className="text-sm text-gray-600 mt-3">Ask both within the first 30 seconds. Every time, on every call.</p>
                   </div>
                   <p>
-                    These questions give Google&rsquo;s AI clear signal that you&rsquo;re working a real lead for a real service in a real location. They also let you quickly identify disputable leads before you invest time in the call. If someone asks for a service outside your category or a zip code outside your service area, you have grounds for a dispute and you know it immediately.
+                    Compare the answers with your listed services and coverage. Record why a caller did or did not schedule.
                   </p>
                   <p>
-                    Phrases to avoid on LSA calls: &ldquo;We don&rsquo;t cover that area&rdquo; said immediately without checking, &ldquo;That&rsquo;s not something we do&rdquo; said as a flat decline, and anything that sounds like you are refusing service before gathering information. Instead: &ldquo;Let me check our schedule for your zip code&rdquo; or &ldquo;Our team focuses on X and Y, let me see who might be able to help you with that.&rdquo; The distinction is whether you sound like a business that tried to help versus one that immediately turned someone away.
+                    If your team cannot help, say so promptly. When a transfer is needed, confirm the next person picked up.
                   </p>
                 </div>
               </section>
@@ -251,11 +251,11 @@ export default function LSAGuidePage() {
               <section id="ranking-factors" className="scroll-mt-8 mb-14">
                 <div className="flex items-center gap-3 mb-5">
                   <span className="text-3xl font-black text-[#1A5C3A]/12 leading-none">06</span>
-                  <h2 className="text-2xl font-extrabold text-[#1a1a1a]">What Google Is Actually Tracking</h2>
+                  <h2 className="text-2xl font-extrabold text-[#1a1a1a]">Six checks for your account</h2>
                 </div>
                 <div className="prose prose-gray max-w-none space-y-4 text-[15px] leading-relaxed text-gray-700">
                   <p>
-                    Your LSA ranking is determined by six factors. Here they are in order of how much control you have over them:
+                    Use these checks to see where your account and your office may be out of sync.
                   </p>
                   <ol className="space-y-4 mt-4">
                     {[
@@ -263,7 +263,7 @@ export default function LSAGuidePage() {
                       { n: 2, label: "Review score and count", desc: "Your Google Business Profile rating and total review count. Volume matters more than perfection. Build this consistently over time, not in bursts." },
                       { n: 3, label: "Budget sufficiency", desc: "You need a sufficient budget to stay in rotation. If your budget runs out mid-week, you exit the ad rotation until the next budget period. Google will not tell you when this happens." },
                       { n: 4, label: "Profile completeness", desc: "Business photo, service descriptions, hours, service area, and license and insurance documents all need to be complete and current. Expired credentials pause your ads automatically." },
-                      { n: 5, label: "Dispute history", desc: "A clean dispute history means you file legitimate disputes and win them. Abusing the dispute system by filing on leads that were genuine inquiries hurts your standing." },
+                      { n: 5, label: "Lead charges", desc: "Review charges and posted credits alongside the corresponding job records. Track repeated mismatches by service and town." },
                       { n: 6, label: "Proximity", desc: "How close your business location is to the searcher. This is the one factor you cannot control. You can expand your service area, but you cannot move your office." },
                     ].map((item) => (
                       <li key={item.n} className="flex gap-4">
@@ -308,8 +308,8 @@ export default function LSAGuidePage() {
                       color: "bg-[#EEF7FF] border-[#BFDBFE]",
                       items: [
                         "Text review requests to customers from completed jobs this week",
-                        "Review all leads from the week for any valid dispute candidates",
-                        "File disputes on any qualifying leads before they age past 30 days",
+                        "Review lead feedback and posted credits for the week",
+                        "Check service areas and job types against mismatched calls",
                         "Check weekly spend vs. leads received; if cost per lead jumped, investigate the lead quality",
                         "Confirm your profile information is still accurate (hours, service area, contact info)",
                       ],
@@ -321,7 +321,7 @@ export default function LSAGuidePage() {
                       items: [
                         "Audit your Google Business Profile: add new photos, update service descriptions if anything has changed",
                         "Check license and insurance expiration dates in your LSA profile (expired credentials pause your ads without notice)",
-                        "Review all dispute credits received and any outstanding disputes",
+                        "Reconcile net spend with distinct jobs booked",
                         "Calculate your cost per lead for the month and compare to prior months",
                         "Compare LSA cost per lead against your other marketing channels; adjust budget allocation accordingly",
                       ],
@@ -371,7 +371,7 @@ export default function LSAGuidePage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8 py-12 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
             <p className="text-base font-semibold text-[#1a1a1a]">Want someone to audit your LSA setup?</p>
-            <p className="text-sm text-gray-500 mt-1">We check the basics most agencies skip: phone number accuracy, conversion tracking, call handling, dispute history, and bid strategy.</p>
+            <p className="text-sm text-gray-500 mt-1">We check the basics most agencies skip: phone number accuracy, conversion tracking, call handling, lead charges, and bid strategy.</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3 shrink-0">
             <Link

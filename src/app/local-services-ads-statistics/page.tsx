@@ -5,9 +5,9 @@ import InlineLeadForm from "@/components/InlineLeadForm";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "22 Google LSA Statistics for 2026 (Cost, Conversion, Benchmarks)",
+  title: "Google LSA Statistics for 2026 and How to Check Your Costs",
   description:
-    "22 verified Local Services Ads statistics for 2026: cost per lead by trade, booking rates, dispute rates, and how response time impacts your CPL.",
+    "Compare Local Services Ads benchmarks by trade and learn how to verify lead costs, posted credits and booking rates.",
   alternates: {
     canonical: "https://www.sequoiageo.com/local-services-ads-statistics",
   },
@@ -29,7 +29,7 @@ export default function LsaStatisticsPage() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "Google Local Services Ads Statistics 2026",
-            "description": "22+ sourced LSA statistics covering cost per lead by trade, booking rates, dispute rates, response time impact, and contractor adoption rates.",
+            "description": "Local Services Ads benchmarks by trade with guidance for checking charges, credits and bookings.",
             "author": {
               "@type": "Organization",
               "name": "Sequoia GEO"
@@ -39,7 +39,7 @@ export default function LsaStatisticsPage() {
               "name": "Sequoia GEO",
               "url": "https://www.sequoiageo.com"
             },
-            "dateModified": "2026-08-03",
+            "dateModified": "2027-01-02",
             "mainEntityOfPage": "https://www.sequoiageo.com/local-services-ads-statistics"
           })
         }}
@@ -53,12 +53,10 @@ export default function LsaStatisticsPage() {
             Google Local Services Ads Statistics 2026
           </h1>
           <p className="mt-6 text-xl leading-relaxed text-[#C8EDD2]/80 max-w-2xl mx-auto">
-            22+ sourced statistics on Google LSA performance: cost per lead by trade, booking
-            rates vs. other platforms, dispute recovery rates, the impact of response time,
-            and contractor adoption trends.
+            Compare cost per lead by trade, response times and booking rates. Then check your own charges and booked jobs.
           </p>
           <p className="mt-4 text-sm text-[#C8EDD2]/50">
-            Sources: Blue Grid Media, The Media Captain, Coalmarch, MarketingCode.com, plus first-party charged-lead data from client accounts I manage. Last updated December 2026.
+            Historical 2026 sources include Blue Grid Media, The Media Captain, Coalmarch, MarketingCode.com and first-party account records. Credit guidance updated January 2, 2027.
           </p>
         </div>
       </section>
@@ -309,32 +307,32 @@ export default function LsaStatisticsPage() {
         </div>
       </section>
 
-      {/* Dispute & Credit Rates */}
+      {/* Lead quality and credits */}
       <section className="bg-white py-20">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
-          <h2 className="text-2xl font-extrabold text-[#1a1a1a] mb-2">LSA Lead Quality, Dispute Rates, and Credit Recovery</h2>
-          <p className="text-gray-500 text-sm mb-10 border-b border-gray-100 pb-6">The data on what percentage of LSA leads are actually worth paying for, and how much you can recover through disputes.</p>
+          <h2 className="text-2xl font-extrabold text-[#1a1a1a] mb-2">How to measure lead quality and credits</h2>
+          <p className="text-gray-700 mb-10 border-b border-gray-100 pb-6">Use your account records for these four checks. See <a className="font-semibold underline underline-offset-4" href="https://support.google.com/localservices/answer/15100654?hl=en">Google’s automated lead credit policy</a>.</p>
           <ol className="space-y-6" start={10}>
             {[
               {
                 n: 10,
-                stat: "Approximately 45% of all LSA leads are unbookable, spam calls, wrong numbers, out-of-area calls, or duplicates that still trigger a charge without active dispute management.",
-                source: "Blue Grid Media, 50 LSA Statistics 2026",
+                stat: "Separate charged leads from inquiries that Google did not charge for. Count any automatic credit only when it appears in the account.",
+                source: "Google Local Services Help, automated lead credits",
               },
               {
                 n: 11,
-                stat: "Contractors who dispute leads promptly (within 30 days), provide accurate call notes, and select the correct dispute reason recover credits on 45% to 60% of properly documented disputes.",
-                source: "Blue Grid Media, 2025/2026",
+                stat: "Requests outside your job types or geography do not qualify for credits on those grounds. Check repeated mismatches against your settings.",
+                source: "Google Local Services Help, automated lead credits",
               },
               {
                 n: 12,
-                stat: "Businesses typically recover 6 to 7% of their total LSA spend back in credits for unqualified leads, without active dispute management, that money is permanently lost.",
-                source: "The Media Captain, Google LSA Statistics, based on 100+ client account analysis",
+                stat: "Calculate net media cost from charges less posted credits. Do not subtract a credit twice if you start with net spend.",
+                source: "Sequoia GEO reporting method",
               },
               {
                 n: 13,
-                stat: "Businesses that maintain a dispute rate below 10% and a credit rate below 5% have leads being counted fairly, meaning their stated cost per lead reflects real cost per lead.",
-                source: "Blue Grid Media, How Much Does Google LSA Cost, 2026",
+                stat: "Divide that cost by distinct confirmed bookings from the same lead group. Report pending requests separately.",
+                source: "Sequoia GEO reporting method",
               },
               {
                 n: 14,
@@ -393,8 +391,8 @@ export default function LsaStatisticsPage() {
               },
               {
                 n: 21,
-                stat: "All LSA providers must still pass a background check to display the Google Verified badge, this verification requirement remains the core trust signal for consumers even without the guarantee.",
-                source: "Blue Grid Media, Google Guaranteed for Contractors Guide, 2026",
+                stat: "Check which verification requirements are displayed on your profile. The checks can vary by service and market.",
+                source: "Google Local Services Help, Google Verified badge",
               },
               {
                 n: 22,
@@ -473,7 +471,7 @@ export default function LsaStatisticsPage() {
       <section className="bg-[#1A5C3A] py-16">
         <div className="mx-auto max-w-3xl px-6 text-center">
           <h2 className="font-serif text-2xl font-extrabold text-white sm:text-3xl">
-            Running LSA without active dispute management?
+            Which of your LSA calls turned into jobs?
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#C8EDD2]/80">
             Compare charged leads against the calls your office answered and the appointments you booked. Ask Aaron how to review the gaps.

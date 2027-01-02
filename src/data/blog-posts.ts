@@ -13,7 +13,7 @@ export interface BlogPostMeta {
 export const blogPostsMeta: BlogPostMeta[] = [
   ...lessons.map(({slug}) => ({slug,dateISO:"2027-01-01"})),
   ...articles.map(({ slug, modifiedDateISO }) => ({ slug, dateISO: "2027-01-01", modifiedDateISO })),
-  { slug: "measure-ai-search-hvac-plumbing", dateISO: "2026-12-14", modifiedDateISO: "2027-01-01" },
+  { slug: "measure-ai-search-hvac-plumbing", dateISO: "2026-12-14", modifiedDateISO: "2027-01-02" },
   { slug: "contractor-website-inquiries-estimates", dateISO: "2026-12-14" },
   { slug: "seo-local-search-visibility-home-service-businesses", dateISO: "2026-12-07", modifiedDateISO: "2026-12-14" },
   { slug: "paid-advertising-lead-quality-home-services", dateISO: "2026-12-04" },
@@ -47,7 +47,7 @@ export const blogPostsMeta: BlogPostMeta[] = [
   { slug: "gbp-suspension-reinstatement-playbook", dateISO: "2026-04-18" },
   { slug: "ai-red-flags-contractor-marketing", dateISO: "2026-04-18" },
   { slug: "gbp-utm-tracking-ga4", dateISO: "2026-04-18" },
-  { slug: "dead-phone-number-lsa", dateISO: "2026-04-14" },
+  { slug: "dead-phone-number-lsa", dateISO: "2026-04-14", modifiedDateISO: "2027-01-02" },
   { slug: "three-agencies-one-report", dateISO: "2026-04-07" },
   { slug: "ai-search-replacing-google-home-services", dateISO: "2026-04-10", modifiedDateISO: "2026-10-29" },
 ];

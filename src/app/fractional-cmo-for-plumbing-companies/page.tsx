@@ -50,7 +50,7 @@ const plumbingLeadership = [
     },
     {
         title: "GBP, LSA and AI search capture",
-        body: "Emergency plumbing is decided in the map pack, Local Services Ads and, increasingly, AI answers. Your Google Business Profile, LSA dispute and review process, and the sources AI cites are managed as one system with one owner.",
+        body: "Emergency plumbing is decided in the map pack, Local Services Ads and, increasingly, AI answers. Your Google Business Profile, LSA charge and credit review, and the sources AI cites are managed as one system with one owner.",
     },
 ];
 

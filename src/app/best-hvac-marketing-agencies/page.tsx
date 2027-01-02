@@ -3,7 +3,7 @@ import Link from "next/link";
 import { providers } from "@/data/agency-providers";
 import AgencyTable, { sequoia, type ComparisonEntry } from "@/components/AgencyTable";
 import AgencyGuides from "@/components/AgencyGuides";
-import { buyerStudyDate } from "@/data/comparison-date";
+import { hvacGuideDate as buyerStudyDate } from "@/data/ai-scope";
 
 const title = "Best HVAC Marketing Agencies in 2027";
 const path = "/best-hvac-marketing-agencies";
@@ -147,6 +147,8 @@ export default function Guide() {
       />
       <section className="bg-[#fafaf8] py-16">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
+          <h2 className="text-2xl font-bold">Already have someone handling ads?</h2>
+          <p className="mb-8 mt-3 text-lg">If the gap is in unpaid search, ask for a replacement page, Google profile update and AI answer check in one proposal. <Link className="font-semibold underline" href="/agency-guides/hvac-ai-search#compare-providers">Compare five HVAC search providers</Link> before you change the rest of your marketing team.</p>
           <h2 className="text-xl font-extrabold text-[#1a1a1a] mb-6">Related Resources</h2>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[

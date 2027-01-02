@@ -8,7 +8,7 @@ const data = {
   "summary": "Luma Exteriors recorded 61 interactions in June 2026, up from 44 in May. We also checked which paid inquiries belonged to this siding and window installer.",
   "evidence": "May to July 2026 · Local Services Ads and Google Business Profile",
   "question": "Which calls actually cost the shop money?",
-  "action": "We checked the job requested, the services selected in the ad account and Google’s billing status. The June auto glass request was worth disputing. Two July calls for boat rentals also missed the mark, but Google had already marked both as uncharged. The office could close those out without filing two more disputes.",
+  "action": "We checked the job requested, the services selected in the ad account and Google’s billing status. Google showed a credit on the June auto glass request and no charge for two July boat rental calls. The records show the billing outcomes without explaining why a credit was applied.",
   "columns": [
     "Three mismatched contacts checked",
     "Contact",
@@ -24,10 +24,10 @@ const data = {
     [
       "Two boat rental calls",
       "No charge",
-      "Close both without a dispute"
+      "Record both as uncharged"
     ]
   ],
-  "next": "Ask your office to attach the requested service and billing status to each disputed lead. Review one week of paid calls against the services your crews actually perform. Separate credit requests from credits that Google has posted.",
+  "next": "Ask your office to attach the requested service and billing status to each mismatched lead. Review one week of paid calls against the services your crews actually perform. Count only posted credits and check job types when mismatches repeat.",
   "method": "Local Services Ads lead inbox checked July 6, 2026, including the June 13 message and two July 6 calls. Service selections checked again July 31. The credited record does not give a separate dollar amount here. Profile interactions include web clicks, messages, directions and call taps."
 };
 export const metadata = caseMeta(data);
