@@ -135,6 +135,23 @@ after(() => {
   else process.env.HIGHLEVEL_LOCATION_ID = originalHighLevelLocation;
 });
 
+test("field guide delivers the same PDF by email and browser only for real captures", async () => {
+  const route = ["api", "guide-capture"];
+  const body = { name: "Workbook Fixture", email: "field@invalid.example", source: "ai_search_workbook", lesson: "4" };
+  const offset = outboundCalls.length;
+  const { payload } = await invokeLegacyBody(route, body);
+  assert.equal(payload.captured, true);
+  assert.equal(payload.pdfUrl, "https://www.sequoiageo.com/downloads/ai-search-field-guide-76fa31.pdf");
+  const calls = outboundCalls.slice(offset).map(c => JSON.parse(c.init.body));
+  assert.ok(calls.some(c => c.html?.includes(payload.pdfUrl) && c.subject.includes("Field Guide")));
+  assert.ok(calls.some(c => c.html?.includes("ai-search-workbook?lesson=4")));
+  assert.ok(calls.some(c => c.tags?.includes("ai-search-workbook")));
+  const bot = await invokeLegacyBody(route, {...body, website:"bot"});
+  assert.equal(bot.payload.pdfUrl, undefined);
+  const other = await invokeLegacyBody(route, {...body, source:"ai_seo_guide"});
+  assert.equal(other.payload.pdfUrl, undefined);
+});
+
 async function loadPostHandler(routePath) {
   const compiledPath = path.join(repoRoot, ".next", "server", "app", ...routePath, "route.js");
   const imported = await import(pathToFileURL(compiledPath).href);

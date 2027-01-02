@@ -4,6 +4,10 @@ import { ownerResources } from '@/data/owner-resources';
 export const metadata:Metadata={title:'Home-Service Marketing Tools & Worksheets | Sequoia GEO',description:'Compare changes in calls, plan agency responsibilities, check marketing ownership and evaluate AI recommendations. Resources for home-service owners.',alternates:{canonical:'/resources'}};
 const destinations:Record<string,string>={'marketing-ownership-checklist':'/leaving-my-marketing-agency#marketing-ownership-checklist','marketing-leadership-fit':'/fractional-cmo#leadership-and-execution'};
 export default function Page(){return <article className="max-w-4xl mx-auto px-5 pt-28 pb-24"><p className="text-sm text-green-800 font-semibold">TOOLS FOR HOME-SERVICE OWNERS</p><h1 className="text-4xl sm:text-5xl font-bold mt-6">Make the next marketing decision with evidence.</h1><p className="text-xl mt-5">Find where calls are being lost, clarify who owns the work and decide what to investigate next. Explore five self-service resources, plus a free human-reviewed estimate service.</p>
+<section className="mt-10 rounded-2xl bg-[#eff5ee] p-7">
+  <h2 className="text-2xl font-bold"><Link className="underline" href="/resources/ai-search-workbook">AI Search Field Guide for Contractors</Link></h2>
+  <p className="mt-3">Read six how-to articles or get the free fillable workbook. Check local recommendations, improve a service page and track calls and booked jobs.</p>
+</section>
 <section aria-labelledby="owner-decisions" className="mt-10 rounded-2xl border border-[#c0d1c4] bg-white p-5 sm:p-7">
   <h2 id="owner-decisions" className="text-2xl font-bold text-[#0D2318]">Before you spend more on marketing</h2>
   <ul className="mt-4 grid gap-3 sm:grid-cols-2">

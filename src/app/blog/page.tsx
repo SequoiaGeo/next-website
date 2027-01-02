@@ -22,9 +22,11 @@ import { searchEverywhereCard } from "@/data/search-everywhere-post";
 
 import { aiDiscoveryCard, recommendationCard } from "@/data/ai-discovery-posts";
 
+import { fieldCards } from "@/data/field-posts";
 import { buyerCards } from "@/data/buyer-articles";
 
 const posts = [
+  ...fieldCards,
   ...buyerCards,
   visibilityGuide,
   websiteGuide,

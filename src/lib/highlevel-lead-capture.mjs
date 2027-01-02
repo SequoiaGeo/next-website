@@ -32,6 +32,7 @@ const FORM_SOURCES = new Set([
   "chatgpt_lp_form",
   "immanuel_lp_form",
   "ai_seo_guide",
+  "ai_search_workbook",
   "lsa_guide",
   "marketing_leak_calculator",
   "csr_calculator",
