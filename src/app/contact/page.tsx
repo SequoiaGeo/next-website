@@ -23,7 +23,7 @@ export default function ContactPage() {
               Book a 15-minute call with Aaron
             </h1>
             <div className="mt-5 flex flex-col items-center justify-center gap-3 text-lg font-semibold text-[#1A5C3A] sm:flex-row sm:gap-6">
-              <a href="tel:5595213122" className="rounded underline underline-offset-4 hover:text-[#0D2318] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
+              <a href="tel:+15595213122" className="rounded underline underline-offset-4 hover:text-[#0D2318] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
                 Call (559) 521-3122
               </a>
               <a href="mailto:Aaron@sequoiageo.com" className="rounded underline underline-offset-4 hover:text-[#0D2318] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">

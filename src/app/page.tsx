@@ -13,14 +13,14 @@ import SnapshotExample from "@/components/SnapshotExample";
 import SnapshotNextSteps from "@/components/SnapshotNextSteps";
 
 export const metadata: Metadata = {
-  other: { "dcterms.modified": "2026-12-31" },
+  other: { "dcterms.modified": "2027-01-01" },
   title: "AI Search Marketing for Home Service Companies | Sequoia GEO",
-  description: "See which contractors appear when homeowners ask AI who to call. Request a local AI search review from former HVAC owner Aaron Husak.",
+  description: "AI search and local marketing for HVAC and plumbing companies. Use Sequoia Scorecard to check your website, see local competitors and get a plan.",
   alternates: { canonical: "https://www.sequoiageo.com/" },
   openGraph: {
     type: "website",
     title: "AI Search Marketing for Home Service Companies | Sequoia GEO",
-    description: "See which contractors appear when homeowners ask AI who to call. Request a local AI search review from former HVAC owner Aaron Husak.",
+    description: "AI search and local marketing for HVAC and plumbing companies. Use Sequoia Scorecard to check your website, see local competitors and get a plan.",
     url: "https://www.sequoiageo.com/",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Sequoia GEO AI search for home services" }],
   },
@@ -41,7 +41,8 @@ const questions = [
   ["Who do you work with?", "We focus on home-service businesses, including HVAC, plumbing, roofing, and restoration companies. Aaron spent 13 years building and operating Balanced Comfort."],
   ["What is GEO?", "Generative engine optimization (GEO) helps AI search tools understand which jobs you do and where. Owners also hear the term answer engine optimization (AEO). We check the answers homeowners see, fix inaccurate service details and repeat the same searches each month."],
   ["Do you also handle SEO and other marketing?", "Yes. Foundation covers local and AI search for one trade at one location. Core adds Local Services Ads management and a review of calls and booked jobs. We also offer fractional CMO leadership separately. See our pricing page for scope and fees."],
-  ["How do we start?", "Request an emailed AI Search Snapshot or book a 15-minute conversation about your market. We review the evidence and agree on a scope before paid work begins."],
+  ["What does Sequoia Scorecard check?", "Sequoia Scorecard is a free website and local search tool for contractors. It checks whether your homepage names a service area, has a phone link and gives customers a way to request work. Add a service and city to compare local listings. You can also check which businesses appear in a ChatGPT answer and save a 30-day plan."],
+  ["How do we start?", "Enter your website in Sequoia Scorecard to see what homeowners can find and where they can book. For a personal review, request an AI Search Snapshot or book 15 minutes with Aaron."],
   ["Can you build AI agents for our team?", "AI agents support research, content, analysis and production within the agreed marketing program, with Aaron directing and reviewing the work. Workflows inside your own business are scoped separately with access and approvals defined before launch."],
 ];
 const primaryButton = "forest-button";
@@ -52,40 +53,23 @@ export default function Home() {
     <div className="forest-home">
       <PageUpdate path="/" modified="2027-01-01" />
       <Hero />
-      <section id="scorecard" aria-labelledby="scorecard-heading" className="scroll-mt-28 bg-[#f7f3e9] text-[#11271f]">
-        <div className="mx-auto max-w-6xl px-6 py-10 sm:py-14 lg:px-8">
-          <div className="flex flex-wrap items-center justify-between gap-5">
-            <div>
-              <p className="mb-2 text-sm font-bold uppercase tracking-widest text-[#29613e]">Free contractor tool</p>
-              <h2 id="scorecard-heading" className="text-3xl font-bold tracking-tight sm:text-5xl">Sequoia Scorecard</h2>
-            </div>
-            <a href="/scorecard" data-analytics-source="home_scorecard" className="forest-button">Check my website <span aria-hidden="true">↗</span></a>
-          </div>
-          <p className="mt-5 max-w-3xl text-lg leading-relaxed">Aaron Husak ran Balanced Comfort for 13 years. His advice for contractors? Before you buy more leads, check who homeowners find and how they can book a job.</p>
-          <ol className="mt-7 grid gap-6 md:grid-cols-3">
-            {[
-              ["See where you show up", "Compare Google Maps listings and reviews in your city. Check up to 25 nearby ZIP codes for your service."],
-              ["See what competitors do differently", "Compare three competing websites and check which local businesses appear in a ChatGPT answer you provide."],
-              ["Take home a 30-day plan", "See what could cost you a call, what to change first and how to verify it. Save your report as a PDF."],
-            ].map(([title,body],i)=><li key={title} className="border-t-2 border-[#b78b45] pt-4">
-              <h3 className="text-xl font-bold"><span className="mr-2 text-[#376345]">0{i+1}</span>{title}</h3>
-              <p className="mt-2 leading-relaxed">{body}</p>
-            </li>)}
-          </ol>
-          <p className="mt-6 text-sm font-semibold text-[#355845]">Start with your website. No email, login or questionnaire required.</p>
+      <div id="home-scorecard-results" />
+      <section aria-labelledby="expertise-title" className="mx-auto max-w-6xl px-6 py-14 text-[#0D2318] sm:py-20 lg:px-8">
+        <h2 id="expertise-title" className="text-3xl font-bold tracking-tight sm:text-4xl">Marketing and AI search expertise</h2>
+        <p className="mt-5 max-w-3xl text-lg leading-8">If your repair schedule is full but your installation crew has openings, which calls do you need more of? We check who shows up for AC replacement separately from repair, then trace those inquiries to the jobs your team books.</p>
+        <p className="mt-4 max-w-3xl text-lg leading-8">We typically work with teams running 3 to 30 trucks.</p>
+        <div className="mt-8 border-l-4 border-[#cc932c] pl-5 sm:pl-7">
+          <h3 className="text-2xl font-bold">40 more mentions in Gemini answers</h3>
+          <p className="mt-3 max-w-3xl text-lg leading-8">Gemini named Car and Air, an automotive detailing shop, in 116 of 392 answers in December 2026, up from 76 of 392 in November. We tested the same 28 questions in both months.</p>
+          <Link className="mt-3 inline-flex min-h-11 items-center font-bold text-[#195538] underline underline-offset-4" href="/research/car-and-air">See the full Car and Air case study</Link>
         </div>
-      </section>
-      <section className="mx-auto max-w-5xl px-6 py-10 text-[#0D2318]">
-        <h2 className="font-serif text-3xl font-bold">Work with an AI search expert who ran an HVAC company</h2>
-        <p className="mt-4 max-w-3xl text-lg leading-8">Aaron Husak ran <a className="font-semibold underline" href="https://www.inc.com/profile/balanced-comfort">Balanced Comfort, a four-time Inc. 5000 company</a>, for 13 years. If your installation crew has an opening but your repair schedule is full, a report that combines both kinds of calls won’t tell you where to spend. We check who AI recommends for each job and what happens when a homeowner calls.</p>
-        <p className="mt-4 max-w-3xl text-lg leading-8">For Car and Air in Atlanta, we checked the same 28 questions in November and December 2026. Gemini named the shop in 116 of 392 answers, up from 76. ChatGPT fell from 45 to 38 of 392. We show both because a single score would hide where the shop lost ground.</p>
-        <div className="mt-5 flex flex-wrap gap-5 font-bold underline"><Link href="/research/car-and-air">See the weekly update through December 23</Link><Link href="/research">Explore all research</Link></div>
+        <Link className="mt-4 inline-flex min-h-11 items-center font-semibold text-[#195538] underline underline-offset-4" href="#client-case-studies">See client results</Link>
       </section>
       <section className="bg-[#0D2318] px-6 py-7 text-white">
         <div className="mx-auto max-w-5xl">
           <p className="text-sm font-bold uppercase tracking-widest text-[#C8EDD2]">Sequoia GEO research · December 2026</p>
-          <h2 className="my-3 text-2xl font-bold sm:text-3xl">Who gets named when contractors ask ChatGPT for an agency?</h2>
-          <p className="max-w-3xl text-lg">From November 16 to December 15, Hook Agency appeared in all 60 answers. Nine cited its website. Our own name came up once.</p>
+          <h2 className="my-3 text-2xl font-bold sm:text-3xl">Does ChatGPT need to cite your website to mention your company?</h2>
+          <p className="max-w-3xl text-lg">We tested 60 answers to questions about home service marketing agencies. ChatGPT named one agency every time, yet cited its website only nine times. That’s why we check both who gets mentioned and which sources ChatGPT uses.</p>
           <Link className="mt-4 inline-block font-bold underline underline-offset-4" href="/research/chatgpt-home-service-agencies">See the questions, results and data</Link>
         </div>
       </section>
@@ -121,7 +105,7 @@ export default function Home() {
           </ol>
           <div className="mt-8 flex flex-wrap items-center gap-4 sm:gap-6">
             <Link href="/contact#book" data-analytics-source="home_steps_review" className="forest-button">Book a 15-minute call <span aria-hidden="true">&#8599;</span></Link>
-            <a href="tel:5595213122" className="inline-flex min-h-11 items-center text-lg font-semibold text-white underline underline-offset-4">(559) 521-3122</a>
+            <a href="tel:+15595213122" className="inline-flex min-h-11 items-center text-lg font-semibold text-white underline underline-offset-4">(559) 521-3122</a>
           </div>
         </div>
       </section>
@@ -168,7 +152,7 @@ export default function Home() {
       </section>
 
       <OperatorStory />
-      <p className="mx-auto max-w-5xl px-5 py-4 text-sm text-[#24593b]">Sequoia GEO · Updated December 24, 2026</p>
+      <p className="mx-auto max-w-5xl px-5 py-4 text-sm text-[#24593b]">Sequoia GEO · Updated January 1, 2027</p>
       <section id="snapshot-details" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <p className="mb-4 text-base font-semibold text-[#1A5C3A]">Free AI Search Snapshot</p>

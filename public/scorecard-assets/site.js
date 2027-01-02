@@ -36,8 +36,7 @@
   function render({host, checks: flags, signals, maps,liveAI,speed,readiness:quality,localePath,scanId}) {
     if (!host || !checks.every(([key]) => typeof flags?.[key] === 'boolean')) throw Error()
     const missing = checks.filter(([key]) => !flags[key])
-    $('site-name').textContent = host
-    $('score').textContent = (checks.length - missing.length) + ' of 7 homepage signals found'
+    $('score').textContent = host
     $('warning').hidden = !flags.indexBlock
     $('signals').replaceChildren(...checks.map(([key,label]) => {
       const li = make('li',label), status = make('b', flags[key] ? 'Found' : 'Not detected')
@@ -83,7 +82,6 @@
         const general=choice.value==='general'
         scan.readiness=general?null:{trade:!!e.service,market:!!e.market,phone:e.labeledCall,request:!!e.direct}
         showFixes(general)
-        guidanceNote(general)
         readiness(scan.readiness,e)
         $('audience-status').textContent='Guidance updated. The homepage checks are unchanged.'
         window.scorePlan.show(scan)
@@ -91,16 +89,10 @@
     }
     display()
   }
-  const generalNote='We could not confirm a home service business. Starting with general website checks.'
-  function guidanceNote(general,initial=false){
-    const note=$('scan-note')
-    const base=note.textContent.replace(generalNote,'').replace('Showing general website checks.','').trim()
-    note.textContent=[base,general?(initial?generalNote:'Showing general website checks.'):''].filter(Boolean).join(' ')
-    note.hidden=!note.textContent
-  }
   function display(){
     $('scan-start').hidden = true
     $('site-results').hidden = false
+    window.scoreDesk.show()
     $('score').focus({preventScroll:true})
     window.scrollTo(0,0)
   }
@@ -150,7 +142,7 @@
     readiness(null)
     $('business-view').hidden=true
     $('audience').onchange=null
-    for(const id of ['grades','report-nav','mobile','tools','save','review','home-evidence','compare'])$(id).hidden=!available
+    for(const id of ['grades','mobile','tools','save','review','home-evidence','compare'])$(id).hidden=!available
     $('scan-recovery').hidden=available
     $('scan-note').hidden=true
     $('scan-note').textContent=''
@@ -174,8 +166,7 @@
       const data=await response.json()
       if(response.status===422){
         panels(false)
-        $('site-name').textContent=website
-        $('score').textContent='No website score available'
+        $('score').textContent=website
         $('warning').textContent=explain(data)
         $('warning').hidden=false
         window.sequoiaLocal.show({host:website,maps:data.maps},checks)
@@ -192,11 +183,10 @@
       render(data)
       const notes=[]
       if(rootOnly)notes.push('Only the homepage was checked. The submitted path or query was excluded.')
-      if(website!==data.host)notes.push(website+' redirected to '+data.host+'. The score and domain matches use the destination.')
+      if(website!==data.host)notes.push(website+' redirected to '+data.host+'. The report uses the destination.')
       if(data.localePath)notes.push('Regional homepage checked at '+data.host+data.localePath+'.')
-      if(!checks.some(([key])=>!data.checks[key]))notes.push('All seven signals appeared in the HTML. This does not verify that calls or bookings go through.')
       $('scan-note').textContent=notes.join(' ')
-      guidanceNote(data.signals?.audience==='general',true)
+      $('scan-note').hidden=!notes.length
     }catch{error=controller.signal.aborted?messages.timeout:'The check was interrupted. Check your connection and retry.'}
     finally{
       clearTimeout(progress);clearTimeout(timer)
@@ -216,12 +206,45 @@
     window.sequoiaLocal?.reset()
     $('warning').textContent='We found a noindex instruction. Check whether this homepage should appear in search before you remove it.'
     $('site-results').hidden = true
+    window.scoreDesk.reset()
     $('scan-start').hidden = false
-    $('site-name').textContent = $('score').textContent = $('site').value = ''
+    $('score').textContent = $('site').value = ''
     notify('')
     $('signals').replaceChildren()
     $('fixes').replaceChildren()
     $('site').focus()
     window.scrollTo(0,0)
+  }
+
+  function restore({scan,at,referral}){
+    if(!Number.isFinite(at)||Date.now()-at>300000||Date.now()<at||!scan?.host||
+       parseSite(scan.host).host!==scan.host||!/^[0-9a-f-]{36}$/.test(scan.scanId))throw Error()
+    panels(true)
+    window.sequoiaReportOrigin={scanId:scan.scanId,referral}
+    render(scan)
+    $('scan-note').textContent=''
+    $('scan-note').hidden=true
+  }
+  if(document.body.classList.contains('inline-report') && window.parent!==window){
+    function receive(event){
+      if(event.source!==parent||event.origin!==location.origin||event.data?.kind!=='scorecard-data')return
+      window.removeEventListener('message',receive)
+      try{restore(event.data)}catch{parent.postMessage({kind:'scorecard-restart'},location.origin)}
+    }
+    window.addEventListener('message',receive)
+    parent.postMessage({kind:'scorecard-ready'},location.origin)
+  }else if(location.hash==='#report'){
+    const key='sequoia:open-scorecard:v1'
+    try {
+      const raw=sessionStorage.getItem(key)
+      sessionStorage.removeItem(key)
+      history.replaceState(null,'',location.pathname)
+      if(raw)restore(JSON.parse(raw))
+    } catch {
+      window.scoreDesk.reset()
+      $('scan-start').hidden=false
+      $('site-results').hidden=true
+      notify('Please enter your website again for a fresh check.',true)
+    }
   }
 })()

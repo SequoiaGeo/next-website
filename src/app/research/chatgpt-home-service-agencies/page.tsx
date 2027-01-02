@@ -79,7 +79,7 @@ export default function Study(){
       <p className="mt-2 text-base">Broad means the home services question. Trades means the HVAC and plumbing question. A 1 means present and a 0 means absent.</p>
     </section>
     <h2 className="mt-8 text-2xl font-bold">How to evaluate a provider</h2>
-    <p className="mt-3">Ask the agency to repeat the same questions across two dates. Our <Link className="underline" href="/research/car-and-air">Car and Air study</Link> shows why a gain on one platform can hide a decline on another.</p>
+    <p className="mt-3">Ask the agency to repeat the same questions across two dates. Our <Link className="underline" href="/research/car-and-air">Car and Air study</Link> shows which services gained visibility and how results differed by platform.</p>
     <div className="mt-6 flex flex-wrap gap-6 font-bold underline"><Link href="/ai-search-methodology">Check the measurement method</Link><Link href="/pricing">Compare scope and monthly fees</Link><Link href="/best-ai-seo-agencies-home-services">Compare agency services</Link><Link href="/ai-search-assessment">Request a free AI search snapshot</Link></div>
   </article>;
 }

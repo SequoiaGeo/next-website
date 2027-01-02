@@ -10,7 +10,7 @@ export const metadata = {
   alternates:{canonical}, other:{"dcterms.modified":"2026-12-24"}
 };
 const cases=[
-  ["Car and Air Atlanta","Which service did AI recommend the shop for?","In a December sample, ChatGPT named this shop in 13 of 14 answers about luxury detailing in Marietta and zero of 14 about ceramic coating. See the weekly update through December 23.","/research/car-and-air"],
+  ["Car and Air","Which jobs did the shop show up for?","ChatGPT named this automotive detailing shop in 13 of 14 answers about luxury vehicle detailing in December 2026, up from 6 of 14 in November. See how results varied by service.","/research/car-and-air"],
   ["Amazing Air Solutions","What will a service visit cost?","We tested four mobile service paths. A homeowner can check the visit fee or choose a free replacement estimate before making a request.","/case-studies/amazing-air-solutions"],
   ["A Fireman’s Chimney Sweep","Did more visibility bring more visitors?","Search appearances more than tripled, but clicks fell from 129 to 89. See why we’d separate local service searches from maintenance questions.","/case-studies/firemans-chimney-sweep"],
 ];

@@ -4,10 +4,10 @@ import { readFileSync, existsSync } from 'node:fs';
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 
-test('founder proof and a direct Snapshot link appear without autoplay in the hero', () => {
+test('hero leads with the Scorecard and founder proof stays in the story', () => {
   const hero = read('src/components/Hero.tsx');
-  assert.match(hero, /13 years running Balanced Comfort/);
-  assert.match(hero, /home_hero_snapshot/);
+  assert.match(read('src/components/OperatorStory.tsx'), /13 years running Balanced Comfort/);
+  assert.match(hero, /<HomeScorecard/);
   assert.doesNotMatch(hero, /<iframe|<video|<FounderIntroVideo/);
   assert.match(read("src/app/ai-search-assessment/page.tsx"), /No agency can guarantee/);
 });

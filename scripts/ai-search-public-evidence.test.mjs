@@ -7,6 +7,10 @@ const read = path => readFileSync(new URL("../" + path, import.meta.url), "utf8"
 test("the Car and Air question table reconciles with the public PEEC totals", () => {
   const panel = JSON.parse(read("src/data/car-and-air-panel.json"));
   assert.equal(panel.length, 28);
+  const studies = JSON.parse(read("src/data/field-reports.json")).filter(r => ["car-and-air","ai-platform-overlap"].includes(r.slug));
+  assert.equal(studies.length, 2);
+  assert.doesNotMatch(JSON.stringify([panel,studies]) + read("public/research/ai-platform-overlap.csv"), /Atlanta|Marietta/i);
+  assert.match(read("src/app/page.tsx"), /Car and Air, an automotive detailing shop/);
   assert.equal(new Set(panel.map(row => row[0])).size, panel.length);
   const totals = [1,2,3].map(column => panel.reduce((sum, row) => {
     assert.doesNotMatch(row[0], /car and air|complete auto reconditioning/i);

@@ -45,13 +45,13 @@ export default function StickyMobileCTA() {
 
   return (
     <div
-      className={`fixed bottom-0 left-0 right-0 z-40 lg:hidden transition-transform duration-300 ${
+      className={`sequoia-sticky-contact fixed bottom-0 left-0 right-0 z-40 lg:hidden transition-transform duration-300 ${
         visible ? "translate-y-0" : "translate-y-full"
       }`}
     >
       <div className="bg-[#0D2318] border-t border-[#3A9E6A]/30 px-4 py-3 flex items-center gap-3">
         <a
-          href="tel:5595213122"
+          href="tel:+15595213122"
           onClick={() => trackCallIntent("sticky_mobile")}
           className="flex-1 inline-flex items-center justify-center gap-2 rounded-lg border border-white/20 px-4 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
         >

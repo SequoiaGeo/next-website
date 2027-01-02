@@ -12,13 +12,17 @@ const visibleHtml = (file) => read(file)
   .replace(/<[^>]+>/g, " ")
   .replace(/\s+/g, " ");
 
-test("homepage leads with a free Snapshot and keeps paid options in the plans section", () => {
+test("homepage leads with the Scorecard and keeps paid options in the plans section", () => {
   const hero = read("src/components/Hero.tsx");
-  assert.match(hero, /href="\/ai-search-assessment"[^>]*>Get My Free AI Search Snapshot/);
+  assert.match(hero, /<HomeScorecard \/>/);
   assert.doesNotMatch(hero, /Owner Review|\$[0-9]/);
-  assert.match(hero, /href="\/contact#book"/);
-  assert.match(hero, /3 to 30 trucks/);
-  assert.ok(hero.indexOf("home_hero_snapshot") < hero.indexOf("forest-hero-evidence"));
+  assert.equal((hero.match(/<Link /g) || []).length, 0);
+  assert.doesNotMatch(hero, /home_hero_snapshot/);
+  assert.doesNotMatch(hero, /trucks|Balanced Comfort|expertise|Inc\. 5000|forest-eyebrow|See client results/);
+  const home = read("src/app/page.tsx");
+  assert.match(home, /href="\/contact#book"/);
+  assert.match(home, /3 to 30 trucks/);
+  assert.match(home, /href="#client-case-studies"/);
   assert.ok(read("src/app/page.tsx").includes("<SearchPlans />"));
 });
 
@@ -67,4 +71,19 @@ test("built homepage and pricing show separate leadership and execution fees", (
   assert.match(pricing, /90-day initial term/);
   for (const price of ["$750", "$1,799", "$7,000", "$11,500"]) assert.ok(pricing.includes(price));
   assert.match(visibleHtml(".next/server/app/contact.html"), /Initial term depends on the service, then month to month/);
+});
+
+test("home Scorecard starts with domain entry and keeps the report free of founder copy", () => {
+  const block = read("src/components/HomeScorecard.tsx");
+  const standalone = read("src/app/scorecard/route.ts");
+  assert.match(read("src/components/Hero.tsx"), /<HomeScorecard \/>/);
+  assert.match(block, /inputMode="url" enterKeyHint="go"/);
+  assert.match(block, /onSubmit=\{run\}/);
+  assert.match(block, /home_scorecard/);
+  assert.match(block, /src="\/scorecard\?view=inline"/);
+  assert.match(block, /event\.source !== frame\.current\.contentWindow/);
+  const report = read("public/scorecard-assets/site.js");
+  assert.match(report, /\$\('score'\).textContent = host/);
+  assert.doesNotMatch(block + report, /homepage signals found|All seven signals appeared|Showing the homepage check you just ran/);
+  assert.doesNotMatch(block + standalone, /Balanced Comfort|13 years/);
 });

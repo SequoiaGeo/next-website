@@ -4,40 +4,52 @@ export const dynamic='force-dynamic'
 // Standalone by design. No tracker, portal cookie, CRM, application state or prospect lookup.
 const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sequoia Scorecard</title>
-<meta name="description" content="Check a contractor website for call and booking gaps. Compare Google listings, local search positions and reviews in covered markets. No email required.">
+<title>Sequoia Scorecard | Free Website and Local Search Check for Contractors</title>
+<meta name="description" content="Check your contractor website for call and booking gaps, compare Google Maps listings, review an AI answer and get a 30-day action plan. Free from Sequoia GEO.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Sequoia Scorecard","url":"https://www.sequoiageo.com/scorecard","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","publisher":{"@type":"Organization","name":"Sequoia GEO","url":"https://www.sequoiageo.com/"},"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"},"featureList":["Homepage checks","Google Maps comparisons","AI answer comparison","30-day action plan"]}</script>
 <link rel="canonical" href="https://www.sequoiageo.com/scorecard">
-<link rel="stylesheet" href="/scorecard-assets/check.css?v=6">
+<link rel="stylesheet" href="/scorecard-assets/check.css?v=7">
 <link rel="stylesheet" href="/scorecard-assets/plan.css?v=1">
 <script src="/scorecard-assets/check.js?v=3" defer></script>
 <script src="/scorecard-assets/markets.js?v=3" defer></script>
 <link rel="stylesheet" href="/scorecard-assets/suite.css?v=3">
-<script src="/scorecard-assets/suite.js?v=8" defer></script>
-<script src="/scorecard-assets/plan.js?v=5" defer></script>
+<script src="/scorecard-assets/suite.js?v=10" defer></script>
+<script src="/scorecard-assets/plan.js?v=6" defer></script>
 <script src="/scorecard-assets/local.js?v=8" defer></script>
-<script src="/scorecard-assets/site.js?v=9" defer></script></head>
+<link rel="stylesheet" href="/scorecard-assets/dashboard.css?v=2">
+<script src="/scorecard-assets/dashboard.js?v=2" defer></script>
+<script src="/scorecard-assets/site.js?v=12" defer></script></head>
 <body><header><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a><a href="/contact#book">Talk to Aaron</a></div></header>
 <main>
 <div id="scanner">
 <section aria-label="Website scorecard" id="scan-start">
 <div class="intro"><p class="cap">Free for home service contractors</p>
 <h1>Sequoia Scorecard</h1>
-<p>Can a homeowner find your shop and book a visit? Check your website, compare visibility by ZIP code and see where we’d start.</p>
-<p class="fine">See your homepage checks, a contractor readiness score when we recognize your trade, and a printable plan. Compare a ChatGPT answer or see a dated research sample in select markets.</p>
-<p class="fine">Built by Aaron Husak, who ran Balanced Comfort for 13 years. Start with the issues that could cost your team a call.</p></div>
+<p>If a homeowner needs a plumber tonight, can they tell you serve their neighborhood and call you from their phone?</p>
+<p class="fine">Enter your website for a free contractor dashboard. See what could get in the way of a call, compare local competitors and take away a 30-day plan.</p>
+</div>
 <div class="card scan-card">
 <form id="scan" novalidate>
 <label for="site">Your website</label>
 <input type="text" inputmode="url" autocomplete="url" spellcheck="false" autocapitalize="none" id="site" placeholder="yourcompany.com" maxlength="512" required aria-describedby="scope scan-status">
 <button id="run" type="submit">Check my website <span aria-hidden="true">→</span></button>
 <div id="scan-status" role="status" aria-live="polite"></div>
-<p class="fine" id="scope">Enter a homepage such as example.com or www.example.com. For longer URLs we check the homepage only. No email or login. We check your public homepage and match your domain to dated local search results.</p>
+<p class="fine" id="scope">No email or login required. We check the public homepage only.</p>
 <details id="coverage"><summary>See archived local searches</summary><p class="fine">These dated examples are available even when live searches are offline.</p><ul id="coverage-list"></ul></details>
 </form>
 <noscript>Turn on JavaScript to run the website check or <a href="/contact#book">request a review</a>.</noscript>
 </div></section>
+<div class="desk-guide">
+<h2>What will I learn from Sequoia Scorecard?</h2>
+<div class="guide-grid">
+<div><h3>Can people reach you?</h3><p>A phone number can look right on a laptop and still be impossible to tap. We check for a phone link, a service area and a way to request a visit.</p></div>
+<div><h3>Who else shows up?</h3><p>Choose a service and city to compare Google Maps listings. Paste a ChatGPT answer to see which companies it names. One search gives you a starting point.</p></div>
+<div><h3>What should you fix first?</h3><p>Start with the actions in your report. Save a copy and repeat the same check after you make changes. For example, test a new booking link all the way to your dispatcher.</p></div>
+</div>
+<p><a href="/research/car-and-air">See how we compared 28 AI search questions for one shop</a> &nbsp; · &nbsp; <a href="/contact#book">Talk through your results with Aaron</a></p>
+</div>
 <div hidden id="site-results">
-<p class="cap" id="site-name"></p><h1 id="score" tabindex="-1"></h1>
+<h1 id="score" class="cap" tabindex="-1"></h1>
 <div id="warning" hidden>We found a noindex instruction. Check whether this homepage should appear in search before you remove it.</div>
 <p id="scan-note" hidden></p>
 <div id="scan-recovery" hidden><button id="correct-site">Edit website and retry</button> <a href="/contact#book">Ask Aaron to check it</a></div>
@@ -55,7 +67,6 @@ const html = `<!doctype html>
 <p>Each of the four checks earns one point. We look for a trade in the title or first main heading, a named U.S. service area in the title, heading or text, a labeled phone link and a scheduling or quote option. Possible script controls need a manual check before they get credit. A general contact link counts toward the seven basics only.</p>
 <p>We inspect initial HTML and skip explicitly hidden controls. CSS and scripts can change what customers see. Check the page on a phone. We haven’t called, tested delivery or confirmed appointments.</p></details>
 </section>
-<nav id="report-nav" class="jumpbar" aria-label="Report shortcuts"><a href="#action-plan">Your plan</a><a href="#tools">PDF &amp; history</a><a href="#review">Review with Aaron</a></nav>
 <section id="action-plan" class="card" aria-labelledby="action-title" hidden>
 <p class="cap">Sequoia GEO · Your next steps</p>
 <h2 id="action-title">Where we’d start</h2>
@@ -69,7 +80,7 @@ const html = `<!doctype html>
 <h2 id="booking-title">How can visitors reach you?</h2>
 <div id="booking-facts"></div>
 <p id="booking-test"></p>
-<p class="fine">Contact or booking earns one point if either path is detected. Scheduling and text links are extra details outside the seven-point score. A script control can open a scheduler after the page loads. Check any phone discrepancy against call tracking. We did not place calls, submit forms or measure lost jobs.</p>
+<p class="fine">A scheduler may load after the page opens. Verify any number differences against your call tracking records. This check does not place calls or submit forms.</p>
 </section>
 <details class="extra" id="mobile"><summary>Speed and mobile experience</summary>
 <p id="server-speed"></p><p id="mobile-hints"></p>
@@ -115,13 +126,13 @@ const html = `<!doctype html>
 </section>
 <div id="home-evidence"><div class="result-grid"><article id="site-fixes"><h2 id="next-title">What to check first</h2><ol id="fixes"></ol></article>
 <aside><h2>Homepage checks</h2><ul id="signals"></ul></aside></div>
-<p class="fine">One point per signal in the initial homepage HTML. Some items may load later. This score measures presence only. Test the phone and booking paths with your team.</p></div>
+<p class="fine">These checks use the initial homepage HTML. Some tools load later.</p></div>
 <section id="local" aria-labelledby="local-title" hidden>
 <div class="line local-head"><h2 id="local-title">Archived local results</h2>
 <div class="picker"><label for="market">Compare a dated search</label><select id="market"></select></div></div>
 <p class="fine">Past Google Maps samples only. Each date is shown in UTC. Positions and review counts may have changed. Unconfirmed means a value could not be verified.</p>
 <div id="market-body" aria-live="polite"></div>
-<p class="fine">Local results are separate from your homepage score. They cannot tell us who called or booked a job.</p>
+<p class="fine">Local results are separate from your homepage checks. They cannot tell us who called or booked a job.</p>
 </section>
 <details id="compare" class="card"><summary>Compare another website</summary>
 <form id="peer-form">
@@ -137,7 +148,7 @@ const html = `<!doctype html>
 <div class="actions"><button id="again" class="plain">← Check another website</button><button id="save">Print or save branded PDF</button></div>
 <section class="card" id="review">
 <p class="cap">Free consultation</p><h2>Which fix would help customers reach you?</h2>
-<p>Aaron Husak ran Balanced Comfort for 13 years. Ask him to review your results and identify the first change he’d test with your team.</p>
+<p>Ask Aaron to review your results and recommend the first change to test.</p>
 <form id="review-form">
 <details><summary>See what will be shared</summary><p id="sharing"></p></details>
 <label for="owner">Name (required)</label><input id="owner" autocomplete="name" minlength="2" maxlength="80" required>
@@ -170,16 +181,18 @@ const html = `<!doctype html>
 <div class="offer"><div><h2>Want a second opinion?</h2><p>Aaron can review your website and public profiles. Your answers here stay private.</p></div><a href="/contact#book">Schedule a conversation ↗</a></div></section></main>
 <footer><a href="/privacy-policy">Privacy</a> &nbsp; / &nbsp; Sequoia GEO &nbsp; / &nbsp; For home service owners</footer></body></html>`;
 
-export function GET() {
-  const page=process.env.SERPER_API_KEY?.trim()?html
-    .replaceAll('in covered markets','in cities across the U.S.')
-    .replace('match your domain to dated local search results','let you choose a service and city to check Google Maps'):html
-  return new Response(page, { headers: {
+export function GET(request: Request) {
+  const inline = new URL(request.url).searchParams.get('view') === 'inline' &&
+    request.headers.get('sec-fetch-site') === 'same-origin' && request.headers.get('sec-fetch-dest') === 'iframe'
+
+  const page=html
+  return new Response(inline ? page.replace('<body>', '<body class="inline-report">') : page, { headers: {
     "Cache-Control":"no-store",
+    ...(inline ? {"X-Robots-Tag":"noindex, nofollow"} : {}),
     "Content-Type": "text/html; charset=utf-8",
-    "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",
+    "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors " + (inline ? "'self'" : "'none'") + "; base-uri 'none'; form-action 'none'",
     "Referrer-Policy":"no-referrer",
     "X-Content-Type-Options":"nosniff",
-    "X-Frame-Options":"DENY",
+    "X-Frame-Options":inline?"SAMEORIGIN":"DENY",
   }});
 }
