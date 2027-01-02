@@ -1,3 +1,4 @@
+import {scoreEvent} from "@/lib/scorecard-events"
 import {checkHome,domain,failureInfo} from '@/lib/homepage-check'
 import {authorized,grant,lookup,marketQuery,neighborhood,zipQuery,withMaps} from '@/lib/scorecard-maps'
 // GEOID -> [INTPTLAT, INTPTLONG] rounded to 5 decimals, 2026 Census Gazetteer.
@@ -93,9 +94,15 @@ export async function POST(req:NextRequest) {
       return result?reply(area?{...result,zip:area.zip,point:area.point}:result,200):reply({error:'wait'},429)
     }
     const data=await checkHome(host)
-    if(req.headers.get('x-scorecard-peer')!=='1'&&req.headers.get('x-scorecard-test')!=='1') console.info(JSON.stringify({event:'scorecard_scan_completed',at:new Date().toISOString()}))
-    return reply(withMaps({...data,liveAI:!!process.env.OPENAI_API_KEY&&process.env.SCORECARD_LIVE_AI==='enabled'},key,ip),200)
+    const measured = req.headers.get('x-scorecard-peer') !== '1' && req.headers.get('x-scorecard-test') !== '1'
+    const scanId = measured ? crypto.randomUUID() : undefined
+    if (scanId) scoreEvent("scorecard_scan_completed", {scanId})
+    return reply(withMaps({...data,scanId,liveAI:!!process.env.OPENAI_API_KEY&&process.env.SCORECARD_LIVE_AI==='enabled'},key,ip),200)
   }
-  catch (error) {return query?reply({error:'unavailable'},503):reply({error:'unreadable',...failureInfo(error),maps:grant(key,host,ip)},422)}
+  catch (error) {
+    if (!query && req.headers.get('x-scorecard-peer') !== '1' && req.headers.get('x-scorecard-test') !== '1')
+      scoreEvent("scorecard_scan_failed", {scanId: crypto.randomUUID()})
+    return query?reply({error:'unavailable'},503):reply({error:'unreadable',...failureInfo(error),maps:grant(key,host,ip)},422)
+  }
   finally {active--}
 }

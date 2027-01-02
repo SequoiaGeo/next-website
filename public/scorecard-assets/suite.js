@@ -287,8 +287,15 @@
     const signal=lifetime.signal,button=$('send-report'),status=$('review-status')
     if(button.disabled||!$('share').checked)return
     button.disabled=true;status.textContent='Sending your request…'
-    const body={name:$('owner').value.trim(),email:$('reply').value.trim(),website:$('trap').value,reviewConsent:true,
-      businessWebsite:data.scan.host,source:'scorecard_review',message:$('sharing').textContent,
+    // Same-page requests only, after consent. Never transmit a full URL, unknown host or query.
+    let referral
+    try{
+      const h=new URL(document.referrer).hostname.toLowerCase().replace(/^www\./,'')
+      const known=['google.com','chatgpt.com','chat.openai.com','gemini.google.com','perplexity.ai','claude.ai','copilot.microsoft.com','grok.com']
+      if(known.includes(h))referral=h
+    }catch{}
+    const body={referral,name:$('owner').value.trim(),email:$('reply').value.trim(),website:$('trap').value,reviewConsent:true,
+      businessWebsite:data.scan.host,scanId:data.scan.scanId,source:'scorecard_review',message:$('sharing').textContent,
       snapshotTrade:data.market?.service||'',snapshotServiceArea:data.market?data.market.city+', '+data.market.state:''}
     try{
       const res=await fetch('/api/contact',{method:'POST',mode:'same-origin',credentials:'omit',redirect:'error',signal,
