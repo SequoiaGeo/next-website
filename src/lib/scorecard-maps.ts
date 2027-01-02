@@ -85,7 +85,7 @@ async function requestMaps(q:string,key:string){
 const cache=new Map<string,{expires:number,pending:ReturnType<typeof requestMaps>}>()
 const requests=new Map<string,number>()
 let since=0
-export async function lookup(term:string,key:string,ip:string,grid=false){
+export async function lookup(term:string,key:string,ip:string,grid=false,permit?:()=>Promise<boolean>){
   const now=Date.now(),id=term.toLowerCase()
   const hit=cache.get(id)
   if(hit && hit.expires>now)return hit.pending
@@ -95,9 +95,13 @@ export async function lookup(term:string,key:string,ip:string,grid=false){
   if(count>=(grid?30:10)||total>=60)return null
   requests.set(lane,count+1)
   requests.set('total',total+1)
-  const pending=requestMaps(term,key)
+  if(process.env.VERCEL_ENV==='production'&&!permit)return null
+  const pending=(async()=>{
+    if(permit&&!await permit())throw Error('Search allowance reached')
+    return requestMaps(term,key)
+  })()
   if(cache.size>=80)cache.delete(cache.keys().next().value!)
   cache.set(id,{expires:now+600000,pending})
   try{return await pending}
-  catch{cache.delete(id);throw Error()}
+  catch(err){cache.delete(id);if(err instanceof Error&&err.message==='Search allowance reached')return null;throw Error()}
 }

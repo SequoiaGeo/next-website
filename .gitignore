@@ -47,4 +47,5 @@ next-env.d.ts
 *.webm
 
 .vercel
-.commit_msg.tmp  
+.commit_msg.tmp
+/public/scorecard-assets/guard.js

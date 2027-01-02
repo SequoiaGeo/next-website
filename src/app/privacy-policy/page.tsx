@@ -140,6 +140,7 @@ export default function PrivacyPolicy() {
 
           <section id="scorecard-data" className="scroll-mt-28">
             <h2 className="text-2xl font-bold text-[#0D2318] mb-4">Sequoia Scorecard</h2>
+            <p>We use Vercel BotID to check for automated traffic. To limit repeated requests we use temporary counters keyed by a hashed network address or website. These counters expire within 25 hours and are separate from marketing analytics.</p>
             <p>For up to 90 days our private reporting system keeps a scan reference, time, result, submitted domain and public findings such as business name, service area and contact options. We use them to improve the tool and identify potential business opportunities. A scan alone does not sign you up for outreach. Decline cookies before scanning or use Global Privacy Control to omit the domain and findings from these records.</p>
             <p>With analytics consent we can recognize repeat scans in one browser for up to 30 days, record a general traffic source and link booking clicks in the same tab for 30 minutes. Browser counts are estimates. If you ask for a review or choose to link your scan to a booking, we use your email to follow up and match the request with appointments and client records. These separate business records may outlast the scan history. We do not store pasted AI answers in these logs.</p>
           </section>

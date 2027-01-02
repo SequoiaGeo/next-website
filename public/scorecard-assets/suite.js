@@ -20,16 +20,36 @@
     if(!response.ok)throw Error()
     return await response.json()
   }
-  const readinessLabel=scan=>scan.readiness?Object.values(scan.readiness).filter(Boolean).length+'/4':''
+  // Only comparable evidence belongs in a denominator. A JS widget or
+  // substituted phone number needs a human check, never an automatic failure.
+  function pending(k,yes,e) {
+    if ((k==='phone'||k==='call') && e?.phoneIssue) return 'Verify number'
+    if (yes) return ''
+    if ((k==='request'||k==='contact') && e?.candidate) return 'Possible widget'
+    if ((k==='market'||k==='area') && e?.locator) return 'Check location finder'
+    return ''
+  }
+  function assessment(values,e) {
+    const keys=Object.keys(values)
+    const waiting=keys.filter(k=>pending(k,values[k],e))
+    const known=keys.filter(k=>!waiting.includes(k))
+    const count=known.filter(k=>values[k]).length
+    const total=known.length
+    const label=(total?count+' / '+total:'')+(waiting.length?(total?' · ':'')+waiting.length+' to verify':'')
+    return {count,total,waiting,label}
+  }
+  window.scoreProof={pending,assessment}
+  const readinessLabel=scan=>scan.readiness?assessment(scan.readiness,scan.signals?.evidence).label:''
   function facts(){
     const {scan,cityRows}=data, checks=scan.checks
-    grades=scores.map(([label,keys])=>[label,checks?keys.filter(k=>checks[k]).length:null,keys.length])
+    grades=scores.map(([label,keys])=>[label,checks?assessment(Object.fromEntries(keys.map(k=>[k,checks[k]])),scan.signals?.evidence):null])
     const box=$('grades')
     box.replaceChildren()
-    for(const [label,count,total] of grades){
+    for(const [label,result] of grades){
+      const {count,total}=result||{}
       const card=el('div')
-      card.append(el('span',label),el('strong',count===null?'Unavailable':count+' / '+total))
-      if(count!==null){
+      card.append(el('span',label),el('strong',result?.label||'Unavailable'))
+      if(total){
         const meter=el('progress')
         meter.max=total;meter.value=count;if(count<total)meter.className='partial';meter.setAttribute('aria-label',label)
         card.append(meter)
@@ -37,7 +57,7 @@
       box.append(card)
     }
     const local=group()
-    summary=[...grades.map(([label,n,t])=>metric(label,n===null?'Unknown':n+'/'+t)),
+    summary=[...grades.map(([label,result])=>metric(label,result?.label||'Unavailable')),
       ...(checks?.indexBlock?['Homepage noindex detected']:[]),metric('Maps domain',coverage(cityRows))]
     if(scan.userSelected)summary.push(metric('Selected guidance',scan.signals.audience==='general'?'General':'Home service company'))
     if(scan.readiness){
@@ -257,22 +277,24 @@
       if(!rows.length)return
       out.append(el('h3','Saved on this device · '+marketName()))
       const list=el('ul')
-      for(const r of rows.slice(-6).reverse())list.append(el('li',date(r.stamp)+' · '+r.grade+(r.version!==3?' (earlier rules)':'')+(r.ready?' · Readiness '+r.ready:'')+' · Maps '+r.rank+(r.mobile!=null?' · Mobile '+r.mobile+'/100':'')))
+      for(const r of rows.slice(-6).reverse())list.append(el('li',date(r.stamp)+' · '+r.grade+(r.version!==4?' (earlier rules)':'')+(r.ready?' · Readiness '+r.ready:'')+' · Maps '+r.rank+(r.mobile!=null?' · Mobile '+r.mobile+'/100':'')))
       out.append(list)
-      const prev=rows.filter(r=>r.version===3&&r.stamp!==stamp&&r.grade!=='Unavailable').at(-1)
+      const prev=rows.filter(r=>r.version===4&&r.stamp!==stamp&&r.grade!=='Unavailable').at(-1)
       if(prev&&data.scan.checks){
         const before=new Set(prev.found)
-        const changed=Object.keys(signalNames).filter(k=>before.has(k)!==data.scan.checks[k])
-        out.append(el('p',changed.length?'Changed since the previous saved check · '+changed.map(k=>signalNames[k]+(data.scan.checks[k]?' now detected':' no longer detected')).join(', '):'No change in the seven homepage signals since the previous saved check.'))
+        const changed=Object.keys(signalNames).filter(k=>!prev.pending?.includes(k)&&!pending(k,data.scan.checks[k],data.scan.signals?.evidence)&&before.has(k)!==data.scan.checks[k])
+        out.append(el('p',changed.length?'Changed since the previous saved check · '+changed.map(k=>signalNames[k]+(data.scan.checks[k]?' now detected':' no longer detected')).join(', '):'No changes confirmed among comparable checks.'))
       }
     }catch{$('history-status').textContent='Device storage unavailable. Save a PDF instead.'}
   }
   $('record').onclick=()=>{
     try{
-      const found=Object.keys(signalNames).filter(k=>data.scan.checks?.[k])
-      const grade=data.scan.checks?found.length+'/7 signals':'Unavailable'
+      const keys=Object.keys(signalNames)
+      const result=assessment(Object.fromEntries(keys.map(k=>[k,data.scan.checks?.[k]])),data.scan.signals?.evidence)
+      const found=keys.filter(k=>data.scan.checks?.[k]&&!result.waiting.includes(k))
+      const grade=data.scan.checks?result.label+' signals':'Unavailable'
       const rows=history().filter(r=>r.scope!==scope||r.stamp!==stamp)
-      rows.push({scope,stamp,grade,found,version:3,ready:readinessLabel(data.scan),rank:coverage(data.cityRows),mobile:mobile?.score})
+      rows.push({scope,stamp,grade,found,version:4,pending:result.waiting,ready:readinessLabel(data.scan),rank:coverage(data.cityRows),mobile:mobile?.score})
       localStorage.setItem(storeKey(),JSON.stringify(rows.slice(-50)))
       $('history-status').textContent='Saved on this device. We keep the last 50 checks per website.'
       trend()

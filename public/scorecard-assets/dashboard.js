@@ -124,8 +124,9 @@
     tasks.replaceChildren()
     for(const item of $('signals').children){
       const line=make('li')
-      const found=item.querySelector('b')?.textContent==='Found'
-      line.append(make('span',null,item.firstChild.textContent),make('strong',found?'detected':'missing',found?'Found':'Not detected'))
+      const result=item.querySelector('b')?.textContent||'Check manually'
+      const found=result==='Found'
+      line.append(make('span',null,item.firstChild.textContent),make('strong',found?'detected':'missing',result))
       list.append(line)
     }
     for(const li of [...$('plan-steps').children].slice(0,3)){

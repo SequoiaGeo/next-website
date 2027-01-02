@@ -23,13 +23,15 @@
       ['Tap to call',r.phone,'Labeled link',e.phoneIssue?'Verify the phone link against the displayed number and approved tracking numbers.':'Give the phone link a clear label and test it on mobile.'],
       ['Online request',r.request,(e.scheduler?'Scheduling ':'Request ')+(channels[e.scheduler||e.direct]||'').toLowerCase(),e.candidate?'Try the possible widget on mobile and confirm where the request goes.':'Check for a booking or quote option after the page loads.']
     ]
-    const gap=rows.find(row=>!row[1])
-    $('ready-count').textContent=rows.filter(row=>row[1]).length+' / 4'
+    const keys=['trade','market','phone','request']
+    const gap=rows.find((row,i)=>!row[1]||window.scoreProof.pending(keys[i],row[1],e))
+    $('ready-count').textContent=window.scoreProof.assessment(r,e).label
     $('ready-next').textContent=gap?gap[3]:'All four signals found. Try a test request on your phone and confirm who receives it.'
-    for(const [name,found,detail] of rows){
+    for(const [i,[name,found,detail]] of rows.entries()){
+      const reason=window.scoreProof.pending(keys[i],found,e)
       const li=make('li','')
-      li.append(make('span',name),make('strong',found?detail:name==='Online request'&&e.candidate?'Possible widget':name==='Tap to call'&&e.phoneIssue?'Verify number':'Check manually'))
-      if(!found)li.className='ready-gap'
+      li.append(make('span',name),make('strong',reason||(found?detail:'Not detected')))
+      if(!found||reason)li.className='ready-gap'
       $('ready-list').append(li)
     }
   }
@@ -39,8 +41,9 @@
     $('score').textContent = host
     $('warning').hidden = !flags.indexBlock
     $('signals').replaceChildren(...checks.map(([key,label]) => {
-      const li = make('li',label), status = make('b', flags[key] ? 'Found' : 'Not detected')
-      if (!flags[key]) status.className='review'
+      const reason=window.scoreProof.pending(key,flags[key],signals?.evidence)
+      const li = make('li',label), status = make('b', reason || (flags[key] ? 'Found' : 'Not detected'))
+      if (reason || !flags[key]) status.className='review'
       li.append(status)
       return li
     }))
@@ -176,7 +179,7 @@
       if(!response.ok){
         invalid=response.status===400
         error=invalid?'Only the main domain and www are supported. For example, use example.com instead of blog.example.com. Check the domain ending too.':
-          response.status===429?'Too many checks. Wait a minute before trying again.':'The Scorecard service is unavailable. Please retry later.'
+          response.status===403?'Browser verification failed. Reload and try again.':response.status===429?'Check limit reached. Please try again later.':'The Scorecard service is unavailable. Please retry later.'
         return
       }
       panels(true)
