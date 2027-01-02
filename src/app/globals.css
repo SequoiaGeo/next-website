@@ -399,3 +399,17 @@ body.viewing-scorecard .sequoia-sticky-contact { display: none; }
   .forest-home > nav { --home-reserve: 360px; }
   .forest-home > [aria-labelledby="expertise-title"] + section { --home-reserve: 290px; }
 }
+
+/* One layout pass on narrow screens. Keep the header and report in normal flow. */
+@media screen and (max-width: 767px) {
+  body:has(.forest-home) {
+    display: block;
+    --font-inter: Arial;
+    font-family: Arial, sans-serif;
+  }
+  .forest-home :is(h1, h2, h3, p) { text-wrap: wrap; }
+  .forest-home > [aria-labelledby="scorecard-benefits-title"]:not(:focus-within, :target, :has(:target)) {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 460px;
+  }
+}

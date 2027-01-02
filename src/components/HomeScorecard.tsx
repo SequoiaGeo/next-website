@@ -8,6 +8,10 @@ declare global {
     scorecardJourney?: { context(entry:string):Record<string,string>; remember(scanId:string):void; current():string|undefined }
   }
 }
+// Load verification on intent, keeping the homepage render independent.
+const prepareCheck = () => process.env.NEXT_PUBLIC_VERCEL_ENV === 'production'
+  ? import('@/lib/scorecard-client') : Promise.resolve()
+
 const checks = [
   ["call", "Tap to call"], ["contact", "Contact or booking"], ["area", "Service area"],
   ["title", "Page title"], ["heading", "Main heading"], ["mobile", "Mobile viewport"],
@@ -102,13 +106,15 @@ export default function HomeScorecard() {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 14000);
     try {
+      await prepareCheck();
       const response = await fetch("/api/scorecard", {
         method: "POST", mode: "same-origin", credentials: "omit", redirect: "error",
         headers: { ...window.scorecardJourney?.context("home"), "Content-Type": "application/json" }, body: JSON.stringify({ website }), signal: controller.signal,
       });
       if (!response.ok) {
         setError(response.status === 400 ? "Check the domain. Use your main website or its www address."
-          : response.status === 429 ? "Too many checks. Please try again in a minute."
+          : response.status === 403 ? "We couldn’t verify this browser. Reload or open the full Scorecard below."
+          : response.status === 429 ? "Check limit reached. Please try again later."
           : "We couldn’t read that homepage. Check the address or try again later.");
         return;
       }
@@ -155,7 +161,7 @@ export default function HomeScorecard() {
         <form action="/scorecard" onSubmit={run} className="flex items-center gap-2 rounded-full bg-white p-2 pl-5 text-[#11271f] shadow-sm focus-within:ring-2 focus-within:ring-[#f5c973] focus-within:ring-offset-2 focus-within:ring-offset-[#132d23] sm:pl-6">
           <svg className="mr-1 hidden shrink-0 text-[#43634e] sm:block" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
           <label className="sr-only" htmlFor="home-domain">Your website address</label>
-          <input ref={field} id="home-domain" data-clarity-mask="true" type="text" inputMode="url" enterKeyHint="go" autoCapitalize="none" autoCorrect="off" spellCheck={false} autoComplete="url" maxLength={512} required placeholder="Enter your website" readOnly={busy} aria-describedby="home-check-status home-check-help" onChange={() => { setError(""); setScan(null); }} className="min-w-0 flex-1 bg-transparent py-2 text-base text-[#102b1f] outline-none placeholder:text-[#56695e] sm:text-lg" />
+          <input ref={field} id="home-domain" onFocus={() => { void prepareCheck().catch(() => {}); }} data-clarity-mask="true" type="text" inputMode="url" enterKeyHint="go" autoCapitalize="none" autoCorrect="off" spellCheck={false} autoComplete="url" maxLength={512} required placeholder="Enter your website" readOnly={busy} aria-describedby="home-check-status home-check-help" onChange={() => { setError(""); setScan(null); }} className="min-w-0 flex-1 bg-transparent py-2 text-base text-[#102b1f] outline-none placeholder:text-[#56695e] sm:text-lg" />
           <button type="submit" disabled={busy} aria-label="Check my website" data-analytics-source="home_scorecard" className="flex h-12 w-12 items-center justify-center gap-2 sm:w-auto sm:px-5 shrink-0 rounded-full font-bold bg-[#dda335] text-[#102b1f] hover:bg-[#efb64c] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0d3827] disabled:opacity-60">
             <span className="hidden sm:inline">Check my website</span>
             <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="none" strokeWidth="2"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>

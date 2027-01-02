@@ -207,7 +207,7 @@ export default function RootLayout({
         <Script src="/scorecard-assets/journey.js?v=1" strategy="afterInteractive" />
         <CookieBanner gaId={process.env.NEXT_PUBLIC_GA_ID} clarityId={process.env.NEXT_PUBLIC_CLARITY_ID} />
         <ChromeGate>
-          <Navigation />
+          <Suspense fallback={null}><Navigation /></Suspense>
         </ChromeGate>
         <main id="main-content" className="flex-1">{children}</main>
         <ChromeGate>
@@ -216,7 +216,7 @@ export default function RootLayout({
 
         {/* Sticky mobile call/book bar, sitewide. The component skips the paid
             landing pages that ship their own StickyCallBar. */}
-        <StickyMobileCTA />
+        <Suspense fallback={null}><StickyMobileCTA /></Suspense>
 
         <SequoiaKnowledgeInterface />
 

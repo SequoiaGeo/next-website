@@ -14,13 +14,13 @@ const html = `<!doctype html>
 <script src="/scorecard-assets/check.js?v=3" defer></script>
 <script src="/scorecard-assets/markets.js?v=3" defer></script>
 <link rel="stylesheet" href="/scorecard-assets/suite.css?v=3">
-<script src="/scorecard-assets/suite.js?v=10" defer></script>
+<script src="/scorecard-assets/suite.js?v=11" defer></script>
 <script src="/scorecard-assets/plan.js?v=6" defer></script>
 <script src="/scorecard-assets/local.js?v=8" defer></script>
 <link rel="stylesheet" href="/scorecard-assets/dashboard.css?v=4">
-<script src="/scorecard-assets/dashboard.js?v=3" defer></script>
+<script src="/scorecard-assets/dashboard.js?v=4" defer></script>
 <script src="/scorecard-assets/journey.js?v=1" defer></script>
-<script src="/scorecard-assets/site.js?v=13" defer></script></head>
+<script src="/scorecard-assets/site.js?v=14" defer></script></head>
 <body><header class="site-header"><div class="bar"><a class="brand" href="/" aria-label="Sequoia GEO home"><svg width="32" height="38" viewBox="0 0 36 40" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.6" d="M18 38V3M3 30l15-15 15 15M7 20 18 9l11 11M4 36l14-14 14 14"/></svg>Sequoia GEO</a>
   <button type="button" id="site-menu" aria-expanded="false" aria-controls="site-links">Menu</button>
   <nav id="site-links" aria-label="Main navigation">
@@ -74,7 +74,7 @@ ${scorecardBenefits.map(({ title, detail }) => `<div><h3>${title}</h3><p>${detai
 <p id="ready-next"></p>
 <ul id="ready-list"></ul>
 <details><summary>How this score works</summary>
-<p>Each of the four checks earns one point. We look for a trade in the title or first main heading, a named U.S. service area in the title, heading or text, a labeled phone link and a scheduling or quote option. Possible script controls need a manual check before they get credit. A general contact link counts toward the seven basics only.</p>
+<p>We score only the checks we can assess. We look for a trade in the title or first main heading, a named U.S. service area in the title, heading or text, a labeled phone link and a scheduling or quote option. A possible widget, location finder or number mismatch is listed separately for review and excluded from the score. A general contact link counts toward the seven basics only.</p>
 <p>We inspect initial HTML and skip explicitly hidden controls. CSS and scripts can change what customers see. Check the page on a phone. We haven’t called, tested delivery or confirmed appointments.</p></details>
 </section>
 <section id="action-plan" class="card" aria-labelledby="action-title" hidden>
@@ -195,7 +195,8 @@ export function GET(request: Request) {
   const inline = new URL(request.url).searchParams.get('view') === 'inline' &&
     request.headers.get('sec-fetch-site') === 'same-origin' && request.headers.get('sec-fetch-dest') === 'iframe'
 
-  const page=html
+  const page=process.env.VERCEL_ENV==='production'
+    ? html.replace('</head>', '<script src="/scorecard-assets/guard.js?v=1" defer></script></head>') : html
   return new Response(inline ? page.replace('<body>', '<body class="inline-report">') : page, { headers: {
     "Cache-Control":"no-store",
     ...(inline ? {"X-Robots-Tag":"noindex, nofollow"} : {}),

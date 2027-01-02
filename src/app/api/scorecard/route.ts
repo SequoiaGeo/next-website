@@ -1,3 +1,6 @@
+import {timingSafeEqual} from 'node:crypto'
+import {checkBotId} from 'botid/server'
+import {reserve} from '@/lib/scorecard-quota'
 import {journey,seal,scanDetails} from '@/lib/scorecard-private'
 import {scoreEvent,validScanId} from "@/lib/scorecard-events"
 import {checkHome,domain,failureInfo} from '@/lib/homepage-check'
@@ -28,6 +31,14 @@ function reply(body:object,status:number) {
   }})
 }
 
+// The internal weekly benchmark has one fixed target and uses normal quotas.
+function isBenchmark(req:NextRequest,host:string) {
+  const expected=process.env.SCORECARD_MONITOR_SECRET?.trim()
+  const presented=req.headers.get('x-sc-monitor')
+  return host==='sequoiageo.com' && req.headers.get('x-scorecard-test')==='1' &&
+    !!expected && expected.length===64 && !!presented && /^[0-9a-f]{64}$/i.test(presented) &&
+    /^[0-9a-f]{64}$/i.test(expected) && timingSafeEqual(Buffer.from(presented),Buffer.from(expected))
+}
 export async function POST(req:NextRequest) {
   const origin=req.headers.get('origin')
   const allowed=process.env.VERCEL ? ['https://www.sequoiageo.com','https://sequoiageo.com',
@@ -87,12 +98,21 @@ export async function POST(req:NextRequest) {
   if(query && !authorized(key,host,ip,token))return reply({error:'expired'},403)
   if (!admit((mode==='grid'?'grid:':'')+ip,mode==='grid'?'grid:'+host:query?'maps:'+host:host)) return reply({error:'wait'},429)
   active++
+  let admitted=false
   try {
+    if(!query){
+      if(process.env.VERCEL_ENV==='production' && !isBenchmark(req,host)){
+        const verdict=await checkBotId({advancedOptions:{checkLevel:'basic'}})
+        if(verdict.isBot||!verdict.isHuman)return reply({error:'verify'},403)
+      }
+      if(!await reserve('scan',ip,host))return reply({error:'wait'},429)
+    }
+    admitted=true
     if(mode==='grid' && area) {
       const nearby=neighborhood(area.zip,points)
       const cells=await Promise.all(nearby.slice(batch*5,batch*5+5).map(async cell=>{
         try{
-          const result=await lookup(area!.term.replace(area!.zip,cell.zip),key,ip,true)
+          const result=await lookup(area!.term.replace(area!.zip,cell.zip),key,ip,true,()=>reserve('grid',ip))
           if(result?.rows.length)return {...cell,...result}
         }catch{ /* Unknown cells never count as misses. */ }
         return {...cell,rows:null}
@@ -100,12 +120,13 @@ export async function POST(req:NextRequest) {
       return reply({cells,total:nearby.length},200)
     }
     if(mode==='mobile'||mode==='ai'){
+      if(!await reserve(mode,ip))return reply({error:'wait'},429)
       const {mobileTest,aiTest}=await import('@/lib/scorecard-tests')
       const data=mode==='mobile'?await mobileTest(host,ip):await aiTest(query!,ip)
       return data?reply(data,200):reply({error:'unavailable'},503)
     }
     if(query){
-      const result=await lookup(query,key,ip)
+      const result=await lookup(query,key,ip,false,()=>reserve('map',ip))
       return result?reply(area?{...result,zip:area.zip,point:area.point}:result,200):reply({error:'wait'},429)
     }
     const data=await checkHome(host)
@@ -115,6 +136,7 @@ export async function POST(req:NextRequest) {
     return reply(withMaps({...data,scanId,liveAI:!!process.env.OPENAI_API_KEY&&process.env.SCORECARD_LIVE_AI==='enabled'},key,ip),200)
   }
   catch (error) {
+    if(!admitted)return reply({error:'verify'},503)
     if (!query && req.headers.get('x-scorecard-peer') !== '1' && req.headers.get('x-scorecard-test') !== '1')
       { const scanId=crypto.randomUUID(); scoreEvent("scorecard_scan_failed", {scanId,sealed:scanDetails(scanId,host,req.headers)}) }
     return query?reply({error:'unavailable'},503):reply({error:'unreadable',...failureInfo(error),maps:grant(key,host,ip)},422)

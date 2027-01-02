@@ -1,3 +1,5 @@
+import { withBotId } from "botid/next/config";
+if (process.env.VERCEL === '1') await import('./scripts/build-scorecard-guard.mjs')
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   async rewrites() { return [{ source: "/outback-proposal", destination: "/proposals/outback/index.html" }]; },
@@ -164,4 +166,4 @@ const nextConfig = {
   },
 };
 
-export default nextConfig;
+export default withBotId(nextConfig);
