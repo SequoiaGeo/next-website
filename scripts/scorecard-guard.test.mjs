@@ -55,3 +55,14 @@ test('ambiguous evidence is excluded, confirmed omissions still affect results',
  assert.equal(assessment({market:false,phone:true},{}).label,'1 / 2')
  assert.equal(assessment({request:true},{candidate:'schedule'}).label,'1 / 1')
 })
+
+import {inspectHome} from '../src/lib/homepage-check.ts'
+test('national service is marked for review and never becomes a city',()=>{
+ const signals={booking:{}}
+ const sample=text=>'<body><h1>Independent consultants</h1><p>'+'Example services. '.repeat(8)+'</p><footer>'+text+'</footer></body>'
+ assert.equal(inspectHome(sample('Serving Nationwide'),signals).area,false)
+ assert.equal(signals.evidence.nationwide,true)
+ assert.equal(signals.evidence.market,null)
+ inspectHome(sample('Read our nationwide survey'),signals)
+ assert.equal(signals.evidence.nationwide,undefined)
+})

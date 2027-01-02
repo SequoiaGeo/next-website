@@ -50,6 +50,7 @@
     $('next-title').textContent = missing.length ? 'What to check first' : 'Now test the customer experience'
     const e=signals?.evidence
     const next = missing.length ? missing.slice(0,3).map(row => {
+      if(row[0]==='area'&&e?.nationwide)return ['National coverage','Confirm which services are available nationally and which require a local office.']
       if(row[0]==='area'&&e?.locator)return ['Test the location finder','Enter a ZIP code and check which office covers it.']
       if(row[0]==='contact'&&e?.candidate)return ['Test the possible widget','Open the control on a phone before deciding whether another form is needed.']
       if(row[0]==='call'&&e?.phoneIssue)return ['Verify the number','Inspect the dial target for placeholders or tracking substitutions.']

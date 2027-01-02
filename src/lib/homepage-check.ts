@@ -121,7 +121,7 @@ type Booking = {schedule:boolean, inquiry:boolean, embedded:boolean, callback:bo
 type Source = 'button'|'link'|'form'|'widget'
 type Evidence = {
   businessName?:string,
-  service:string|null, market:string|null, schemaMarket:string|null, locator:boolean,
+  service:string|null, market:string|null, schemaMarket:string|null, locator:boolean, nationwide?:boolean,
   phoneIssue?:'placeholder'|'mismatch', candidate?:'schedule'|'request', regions?:string[], marketSource?:'heading'|'copy',
   labeledCall:boolean, direct:Source|null, scheduler:Source|null
 }
@@ -371,6 +371,9 @@ export function inspectHome(html:string, signals?:Signals, host?:string) {
   const primary=title+' '+firstHeading
   evidence.service=primary.match(trades)?.[0]||null
   evidence.market=namedMarket(copy.replace(/\s+/g,' '))||namedMarket(firstHeading)||headlineMarket(firstHeading)
+  // A declared national footprint is a service area, never a city for Maps.
+  if(/\b(?:serving nationwide|we (?:serve|work with) (?:clients|customers|businesses|contractors|homeowners) nationwide|serving all 50 states)\b/i.test(copy))
+    evidence.nationwide=true
   if(evidence.market)evidence.marketSource='copy'
   else{
     evidence.market=namedMarket(title)||headlineMarket(title)

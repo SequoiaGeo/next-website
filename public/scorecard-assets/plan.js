@@ -46,6 +46,7 @@
     const found=cityRows?.filter(own)
     if(gaps.length)add('Check coverage in '+gaps.map(a=>a.zip).join(', '),'We couldn’t match this domain in those ZIP searches. We’d verify the profile link, add a real local job with photos to the relevant service page and repeat the same ZIP searches.')
     else if(cityRows?.length&&!found.length)add('Check the listing for '+focus(),'No website match in the city sample. We’d confirm the profile category and website link, then compare the linked page with '+cityRows[0].name+' for service details and local proof.')
+    else if(e?.nationwide&&!e.market)add('Check national coverage','Confirm which services are available nationwide and where any location restrictions apply.')
     else if(e?.locator&&!e.market){
       if(c.contact||e.candidate)add('Test the location finder','Try a ZIP code inside your service area and one outside it. Confirm visitors can select the right branch and reach its team.')
     }

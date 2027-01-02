@@ -26,6 +26,7 @@
     if ((k==='phone'||k==='call') && e?.phoneIssue) return 'Verify number'
     if (yes) return ''
     if ((k==='request'||k==='contact') && e?.candidate) return 'Possible widget'
+    if ((k==='market'||k==='area') && e?.nationwide) return 'National coverage, verify locally'
     if ((k==='market'||k==='area') && e?.locator) return 'Check location finder'
     return ''
   }

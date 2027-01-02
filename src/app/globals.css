@@ -407,6 +407,8 @@ body.viewing-scorecard .sequoia-sticky-contact { display: none; }
     --font-inter: Arial;
     font-family: Arial, sans-serif;
   }
+  /* Preserve order-last for the privacy control when the prompt is dismissed. */
+  body:has(.forest-home):has(> button.order-last) { display: flex; }
   .forest-home :is(h1, h2, h3, p) { text-wrap: wrap; }
   .forest-home > [aria-labelledby="scorecard-benefits-title"]:not(:focus-within, :target, :has(:target)) {
     content-visibility: auto;
