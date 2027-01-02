@@ -14,7 +14,7 @@ export async function generateMetadata({
   const post = posts[slug];
   if (!post) return { title: "Post Not Found" };
   return {
-    title: `${post.title} | Sequoia GEO`,
+    title: `${post.searchTitle ?? post.title} | Sequoia GEO`,
     description: post.description,
     openGraph: {
       type: "article",

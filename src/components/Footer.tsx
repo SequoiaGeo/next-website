@@ -73,7 +73,8 @@ export default function Footer() {
             <div className="flex items-center gap-3 mb-4">
               <Image
                 src="/logo.png"
-                alt=""
+                  alt="Sequoia GEO logo"
+                  aria-hidden="true"
                 width={40}
                 height={40}
                 className="rounded-lg brightness-0 invert"

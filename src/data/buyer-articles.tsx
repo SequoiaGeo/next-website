@@ -11,7 +11,7 @@ export const buyerCards = articles.map(({ slug, title, description }) => ({
 export const buyerPosts: Record<string, Post> = Object.fromEntries(articles.map(({ slug, title, description, body, links, modifiedDateISO }, index) => {
   const { date, category, readTime } = buyerCards[index];
   const post: Post = {
-    title, description, date, category, readTime, dateISO: "2027-01-01", modifiedDateISO,
+    title, searchTitle: articles[index].searchTitle, description, date, category, readTime, dateISO: "2027-01-01", modifiedDateISO,
     modifiedDate: modifiedDateISO && new Date(modifiedDateISO).toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" }),
     content: <>
       {body.map((block, i) => {

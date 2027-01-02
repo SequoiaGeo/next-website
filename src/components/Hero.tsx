@@ -4,7 +4,7 @@ import Image from "next/image";
 export default function Hero() {
   return (
     <section className="forest-hero" aria-labelledby="hero-heading">
-      <Image src="/images/sequoia-painted-landscape-hero.webp" alt="" fill priority sizes="100vw" className="forest-hero-image" />
+      <Image src="/images/sequoia-painted-landscape-hero.webp" alt="Sequoia trees overlooking a mountain valley" aria-hidden="true" fill priority sizes="100vw" className="forest-hero-image" />
       <div className="forest-hero-shade" aria-hidden="true" />
       <div className="forest-hero-content">
         <h1 id="hero-heading">AI Search &amp; Local SEO for Home Service Companies</h1>
